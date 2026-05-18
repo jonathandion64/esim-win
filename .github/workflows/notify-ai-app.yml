@@ -1,0 +1,47 @@
+name: Notify ai.esim.win on catalog change
+
+# When catalog.json changes on main, trigger a Vercel rebuild of the
+# ai.esim.win app so it picks up the new catalog snapshot. Without this
+# the AI advisor serves a stale catalog until the next ai-esim-win
+# commit.
+#
+# Setup (one-time):
+# 1. Create a Vercel Deploy Hook for ai-esim-win:
+#      Vercel dashboard → ai-esim-win → Settings → Git → Deploy Hooks
+#      Name: "catalog-refresh", Branch: main → Create Hook
+#      Copy the generated URL (looks like https://api.vercel.com/v1/integrations/deploy/prj_.../...).
+# 2. Add it as a repo secret on this repo:
+#      GitHub → esim-win repo → Settings → Secrets and variables → Actions
+#      New repository secret: VERCEL_DEPLOY_HOOK_AI = <the URL>
+# 3. Push or commit — this workflow fires on the next change.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalog.json'
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy for ai-esim-win
+        env:
+          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_AI }}
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "::warning::VERCEL_DEPLOY_HOOK_AI secret not set — skipping deploy trigger."
+            echo "See workflow file for setup instructions."
+            exit 0
+          fi
+          # POST with retries — Vercel deploy hooks are idempotent.
+          curl --fail --silent --show-error \
+               --retry 3 --retry-delay 5 \
+               --max-time 30 \
+               -X POST "$DEPLOY_HOOK" \
+               | sed 's/.*/&/' # passthrough so any response body shows in the log
+          echo ""
+          echo "✓ Vercel deploy triggered for ai-esim-win"
