@@ -2301,3 +2301,17 @@ for slug, c in COUNTRIES.items():
     print(f'  wrote {slug}.html ({len(c["plans"])} plans)')
 
 print(f'\nDone — {len(COUNTRIES)} country pages generated.')
+
+# ---------------------------------------------------------------------------
+# Catalog export — used by the ai.esim.win Next.js app.
+#
+# The AI advisor at ai.esim.win fetches https://esim.win/catalog.json at
+# build time so it can look up plans without duplicating the catalog in
+# two repos. Keep this file in sync with COUNTRIES on every regeneration.
+# Compact JSON (no indent) to keep the file size small (~150 KB).
+# ---------------------------------------------------------------------------
+import json
+catalog_path = os.path.join(out_dir, 'catalog.json')
+with open(catalog_path, 'w') as f:
+    json.dump(COUNTRIES, f, separators=(',', ':'))
+print(f'  wrote catalog.json ({len(COUNTRIES)} countries)')
