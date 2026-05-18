@@ -2308,10 +2308,46 @@ print(f'\nDone — {len(COUNTRIES)} country pages generated.')
 # The AI advisor at ai.esim.win fetches https://esim.win/catalog.json at
 # build time so it can look up plans without duplicating the catalog in
 # two repos. Keep this file in sync with COUNTRIES on every regeneration.
+#
+# We also bolt the regional `europe` entry on top of COUNTRIES here so
+# the AI can search Europe. europe.html itself remains hand-edited and
+# is NOT regenerated from this data — these plans are extracted from
+# europe.html and kept in sync manually when the regional plan list
+# changes. If the two ever drift, the source of truth is europe.html.
+#
 # Compact JSON (no indent) to keep the file size small (~150 KB).
 # ---------------------------------------------------------------------------
 import json
+
+EUROPE_PLANS = [
+    {"label":"5 GB","days":"7 days","price":"$9.90","perday":"$1.41/day","id":"3312305170027","calls":False},
+    {"label":"15 GB","days":"15 days","price":"$15.90","perday":"$1.06/day","id":"3526356063671","calls":False},
+    {"label":"20 GB","days":"15 days","price":"$23.90","perday":"$1.59/day","id":"3526356063672","calls":True},
+    {"label":"10 GB","days":"30 days","price":"$21.90","perday":"$0.73/day","id":"8595106658537","calls":True},
+    {"label":"20 GB","days":"30 days","price":"$28.90","perday":"$0.96/day","id":"3561292347756","calls":True,"badge":"Popular"},
+    {"label":"20 GB","days":"30 days","price":"$29.90","perday":"$1.00/day","id":"8595106658538","calls":True},
+    {"label":"30 GB","days":"30 days","price":"$32.90","perday":"$1.10/day","id":"3526356063683","calls":True},
+    {"label":"60 GB","days":"30 days","price":"$39.90","perday":"$1.33/day","id":"3522405130016","calls":True},
+    {"label":"120 GB","days":"30 days","price":"$59.90","perday":"$2.00/day","id":"3526350133054","calls":True},
+    {"label":"50 GB","days":"31 days","price":"$49.90","perday":"$1.61/day","id":"3561292346865","calls":True},
+    {"label":"100 GB","days":"31 days","price":"$55.90","perday":"$1.80/day","id":"3561292400826","calls":True,"badge":"Best Value"},
+    {"label":"50 GB","days":"60 days","price":"$49.90","perday":"$0.83/day","id":"3312306230010","calls":False},
+    {"label":"Unlimited","days":"7 days","price":"$24.90","perday":"$3.56/day","id":"3352408060016","calls":False},
+    {"label":"Unlimited","days":"14 days","price":"$39.90","perday":"$2.85/day","id":"3352408060023","calls":False},
+]
+
+catalog_for_export = dict(COUNTRIES)
+catalog_for_export['europe'] = {
+    "name": "Europe",
+    "flag": "🇪🇺",
+    "slug": "europe",
+    "desc": "One eSIM that works across 30+ European countries. From $9.90.",
+    "subtitle": "Multi-country coverage across Europe. Many plans include voice calls and SMS.",
+    "compatible": "Works with iPhone XS+, Pixel 3+, Samsung S20+ and most modern phones.",
+    "plans": EUROPE_PLANS,
+}
+
 catalog_path = os.path.join(out_dir, 'catalog.json')
 with open(catalog_path, 'w') as f:
-    json.dump(COUNTRIES, f, separators=(',', ':'))
-print(f'  wrote catalog.json ({len(COUNTRIES)} countries)')
+    json.dump(catalog_for_export, f, separators=(',', ':'))
+print(f'  wrote catalog.json ({len(catalog_for_export)} entries — adds europe)')
