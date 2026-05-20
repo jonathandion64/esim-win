@@ -718,9 +718,34 @@
   </footer>
 
   <script>
+    // Meta cross-domain attribution: append _fbp/_fbc cookies to outbound
+    // simoptions URLs so the Purchase event on simoptions.com can match
+    // back to this visitor. Synthesizes _fbc from ?fbclid= when the
+    // cookie hasn't been set yet (visitor just landed from a Meta ad).
+    function _metaDecorateSimoptionsUrl(url) {
+      try {
+        if (!url || url.indexOf('simoptions.com') === -1) return url;
+        var m = function(name) {
+          var x = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return x ? decodeURIComponent(x[1]) : '';
+        };
+        var fbp = m('_fbp'), fbc = m('_fbc');
+        if (!fbc) {
+          var fbclid = new URLSearchParams(location.search).get('fbclid');
+          if (fbclid) fbc = 'fb.2.' + Date.now() + '.' + fbclid;
+        }
+        if (!fbp && !fbc) return url;
+        var u = new URL(url, location.href);
+        if (fbp) u.searchParams.set('fbp', fbp);
+        if (fbc) u.searchParams.set('fbc', fbc);
+        return u.toString();
+      } catch (_e) { return url; }
+    }
     function goToSimOptions(url) {
+      // Decorate with fbp/fbc FIRST (Meta IDs are synchronous from cookies),
+      // then dispatch mousedown to trigger GA4's linker decoration (adds _gl).
       var a = document.createElement('a');
-      a.href = url;
+      a.href = _metaDecorateSimoptionsUrl(url);
       document.body.appendChild(a);
       a.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
       setTimeout(function() {

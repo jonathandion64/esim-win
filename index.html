@@ -1194,5 +1194,47 @@
     // Init: apply default filter (hides extra cards, shows "View all" button)
     filterDestinations();
   </script>
+
+  <!-- Meta cross-domain: decorate outbound simoptions.com links with _fbp/_fbc
+       so the Purchase event there can attribute back to this visitor. -->
+  <script>
+  (function() {
+    function _cookie(name) {
+      var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+      return m ? decodeURIComponent(m[1]) : '';
+    }
+    window._metaDecorateSimoptionsUrl = function(url) {
+      try {
+        if (!url || url.indexOf('simoptions.com') === -1) return url;
+        var fbp = _cookie('_fbp'), fbc = _cookie('_fbc');
+        if (!fbc) {
+          var fbclid = new URLSearchParams(location.search).get('fbclid');
+          if (fbclid) fbc = 'fb.2.' + Date.now() + '.' + fbclid;
+        }
+        if (!fbp && !fbc) return url;
+        var u = new URL(url, location.href);
+        if (fbp) u.searchParams.set('fbp', fbp);
+        if (fbc) u.searchParams.set('fbc', fbc);
+        return u.toString();
+      } catch (_e) { return url; }
+    };
+    function _decorateOutboundLinks() {
+      document.querySelectorAll('a[href*="simoptions.com"]').forEach(function(a) {
+        if (a.dataset.metaDecorated) return;
+        a.dataset.metaDecorated = '1';
+        // mousedown fires before click; navigation uses the latest href value,
+        // so this works for left-click, middle-click, and cmd-click.
+        a.addEventListener('mousedown', function() {
+          a.href = window._metaDecorateSimoptionsUrl(a.href);
+        });
+      });
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', _decorateOutboundLinks);
+    } else {
+      _decorateOutboundLinks();
+    }
+  })();
+  </script>
 </body>
 </html>
