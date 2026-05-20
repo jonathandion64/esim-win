@@ -382,20 +382,28 @@
           items: [{ item_id: el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }]
         });
       }
-      // Meta ViewContent — same Pixel ID simoptions.com fires for Purchase
-      // so Meta can stitch the funnel. content_ids must be the SimOptions
-      // product_id (= the last path segment of the checkout URL).
+      // Meta ViewContent + AddToCart — same Pixel ID simoptions.com fires
+      // for Purchase so Meta can stitch the funnel. Both fire on the same
+      // click: ViewContent because the user looked at this specific plan,
+      // AddToCart because selecting it represents intent to buy. The
+      // explicit AddToCart with full product data is what Meta uses for
+      // ad optimisation / value-based lookalikes — and it overrides the
+      // automatic SubscribedButtonClick noise event Meta would otherwise
+      // fire against the Buy Now button with no product context.
       if (typeof fbq === 'function') {
         try {
           var _mid = el.dataset.url.split('/').filter(Boolean).pop();
           var _mp  = parseFloat(el.dataset.price.replace('$',''));
-          fbq('track', 'ViewContent', {
+          var _mname = 'Romania ' + el.dataset.label + ' · ' + el.dataset.days;
+          var _mdata = {
             content_ids: [_mid],
             content_type: 'product',
-            content_name: 'Romania ' + el.dataset.label + ' · ' + el.dataset.days,
+            content_name: _mname,
             value: isFinite(_mp) ? _mp : undefined,
             currency: 'USD'
-          });
+          };
+          fbq('track', 'ViewContent', _mdata);
+          fbq('track', 'AddToCart', _mdata);
         } catch (_e) { /* analytics must never break the UI */ }
       }
     }
