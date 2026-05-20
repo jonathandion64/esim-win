@@ -4,7 +4,12 @@ Generate all 20 country eSIM pages for esim.win
 Run: python3 generate.py
 """
 
-UTM = "?utm_medium=wpam_id_702"
+# Affiliate id for WPAM (SimOptions' WordPress Affiliate Manager).
+# Passed as a standalone `wpam_id=` URL param. We previously shipped
+# `utm_medium=wpam_id_702`, mistakenly thinking WPAM parsed the medium
+# field — it does not. Affiliate credit was failing silently.
+# utm_medium is now free for descriptive analytics.
+UTM = "?utm_source=esim_win&utm_medium=organic&wpam_id=702"
 
 COUNTRIES = {
     "japan": {
