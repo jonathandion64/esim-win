@@ -1866,6 +1866,26 @@ GTM_SNIPPET = '''  <!-- Google tag (gtag.js) -->
     });
   </script>'''
 
+# Meta Pixel — SAME ID as simoptions.com so Meta can stitch the funnel
+# (PageView/ViewContent on esim.win → Purchase on simoptions.com) under a
+# single dataset. Forwarding `_fbp`/`_fbc` through the checkout URL (see
+# the Buy Now click handler below) makes the link deterministic instead
+# of relying on Meta's IP/UA fingerprinting fallback, which fails often
+# on Safari/iOS.
+#
+# CAPI is NOT installed on this static site — there's no Node backend.
+# The browser pixel still fires server-bound ping requests Meta accepts;
+# CAPI redundancy is handled on ai.esim.win (Next.js app routes) and
+# simoptions.com (their own checkout integration).
+META_PIXEL_ID = '760209431780849'
+META_PIXEL_SNIPPET = f'''  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '{META_PIXEL_ID}');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id={META_PIXEL_ID}&ev=PageView&noscript=1"/></noscript>'''
+
 NAV_LINKS = '''    <div class="hidden md:flex items-center gap-8">
           <a href="/" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">Home</a>
           <a href="#plans" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">Plans</a>
@@ -1975,6 +1995,8 @@ def generate(slug, c):
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 {GTM_SNIPPET}
+
+{META_PIXEL_SNIPPET}
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2215,16 +2237,74 @@ def generate(slug, c):
           items: [{{ item_id: el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }}]
         }});
       }}
+      // Meta ViewContent — same Pixel ID simoptions.com fires for Purchase
+      // so Meta can stitch the funnel. content_ids must be the SimOptions
+      // product_id (= the last path segment of the checkout URL).
+      if (typeof fbq === 'function') {{
+        try {{
+          var _mid = el.dataset.url.split('/').filter(Boolean).pop();
+          var _mp  = parseFloat(el.dataset.price.replace('$',''));
+          fbq('track', 'ViewContent', {{
+            content_ids: [_mid],
+            content_type: 'product',
+            content_name: '{name} ' + el.dataset.label + ' · ' + el.dataset.days,
+            value: isFinite(_mp) ? _mp : undefined,
+            currency: 'USD'
+          }});
+        }} catch (_e) {{ /* analytics must never break the UI */ }}
+      }}
+    }}
+
+    // Meta cross-domain attribution: read this domain's _fbp/_fbc cookies
+    // (set by fbq init / by an inbound ad click) and append to the checkout
+    // URL so simoptions.com can deterministically link the Purchase event
+    // back to this visitor. Without this Meta has to guess via IP+UA, which
+    // fails often on Safari/iOS.
+    function _metaCookie(name) {{
+      var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+      return m ? decodeURIComponent(m[1]) : '';
+    }}
+    function _metaAppendIds(url) {{
+      try {{
+        var fbp = _metaCookie('_fbp');
+        var fbc = _metaCookie('_fbc');
+        if (!fbc) {{
+          var fbclid = new URLSearchParams(location.search).get('fbclid');
+          if (fbclid) fbc = 'fb.2.' + Date.now() + '.' + fbclid;
+        }}
+        if (!fbp && !fbc) return url;
+        var u = new URL(url, location.href);
+        if (fbp) u.searchParams.set('fbp', fbp);
+        if (fbc) u.searchParams.set('fbc', fbc);
+        return u.toString();
+      }} catch (_e) {{ return url; }}
     }}
 
     document.getElementById('buy-now-btn').addEventListener('click', function() {{
       if (!selectedUrl) return;
+      var price = parseFloat(document.getElementById('bar-price').textContent.replace('$',''));
+      var productId = selectedUrl.split('/').filter(Boolean).pop();
+
       if (typeof gtag === 'function') {{
-        var price = parseFloat(document.getElementById('bar-price').textContent.replace('$',''));
-        gtag('event','begin_checkout',{{ currency:'USD', value:price, items:[{{ item_id:selectedUrl.split('/').filter(Boolean).pop(), item_name:document.getElementById('bar-label').textContent, item_category:'{name} eSIM', price:price, currency:'USD', quantity:1 }}] }});
+        gtag('event','begin_checkout',{{ currency:'USD', value:price, items:[{{ item_id:productId, item_name:document.getElementById('bar-label').textContent, item_category:'{name} eSIM', price:price, currency:'USD', quantity:1 }}] }});
       }}
-      // Cross-domain: dispatch mousedown so GA4 native linker decorates href with _gl token.
-      var url = selectedUrl;
+      // Meta InitiateCheckout — fires alongside GA's begin_checkout.
+      if (typeof fbq === 'function') {{
+        try {{
+          fbq('track', 'InitiateCheckout', {{
+            content_ids: [productId],
+            content_type: 'product',
+            content_name: document.getElementById('bar-label').textContent,
+            value: isFinite(price) ? price : undefined,
+            currency: 'USD',
+            num_items: 1
+          }});
+        }} catch (_e) {{ /* analytics must never break the UI */ }}
+      }}
+
+      // Build the outbound URL: Meta IDs first (synchronous), then GA4
+      // linker (async via dispatched mousedown event) decorates with _gl.
+      var url = _metaAppendIds(selectedUrl);
       var tmpA = document.createElement('a');
       tmpA.href = url;
       document.body.appendChild(tmpA);

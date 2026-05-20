@@ -30,6 +30,14 @@
     });
   </script>
 
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '760209431780849');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=760209431780849&ev=PageView&noscript=1"/></noscript>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -405,16 +413,74 @@
           items: [{ item_id: el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }]
         });
       }
+      // Meta ViewContent — same Pixel ID simoptions.com fires for Purchase
+      // so Meta can stitch the funnel. content_ids must be the SimOptions
+      // product_id (= the last path segment of the checkout URL).
+      if (typeof fbq === 'function') {
+        try {
+          var _mid = el.dataset.url.split('/').filter(Boolean).pop();
+          var _mp  = parseFloat(el.dataset.price.replace('$',''));
+          fbq('track', 'ViewContent', {
+            content_ids: [_mid],
+            content_type: 'product',
+            content_name: 'Netherlands ' + el.dataset.label + ' · ' + el.dataset.days,
+            value: isFinite(_mp) ? _mp : undefined,
+            currency: 'USD'
+          });
+        } catch (_e) { /* analytics must never break the UI */ }
+      }
+    }
+
+    // Meta cross-domain attribution: read this domain's _fbp/_fbc cookies
+    // (set by fbq init / by an inbound ad click) and append to the checkout
+    // URL so simoptions.com can deterministically link the Purchase event
+    // back to this visitor. Without this Meta has to guess via IP+UA, which
+    // fails often on Safari/iOS.
+    function _metaCookie(name) {
+      var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+      return m ? decodeURIComponent(m[1]) : '';
+    }
+    function _metaAppendIds(url) {
+      try {
+        var fbp = _metaCookie('_fbp');
+        var fbc = _metaCookie('_fbc');
+        if (!fbc) {
+          var fbclid = new URLSearchParams(location.search).get('fbclid');
+          if (fbclid) fbc = 'fb.2.' + Date.now() + '.' + fbclid;
+        }
+        if (!fbp && !fbc) return url;
+        var u = new URL(url, location.href);
+        if (fbp) u.searchParams.set('fbp', fbp);
+        if (fbc) u.searchParams.set('fbc', fbc);
+        return u.toString();
+      } catch (_e) { return url; }
     }
 
     document.getElementById('buy-now-btn').addEventListener('click', function() {
       if (!selectedUrl) return;
+      var price = parseFloat(document.getElementById('bar-price').textContent.replace('$',''));
+      var productId = selectedUrl.split('/').filter(Boolean).pop();
+
       if (typeof gtag === 'function') {
-        var price = parseFloat(document.getElementById('bar-price').textContent.replace('$',''));
-        gtag('event','begin_checkout',{ currency:'USD', value:price, items:[{ item_id:selectedUrl.split('/').filter(Boolean).pop(), item_name:document.getElementById('bar-label').textContent, item_category:'Netherlands eSIM', price:price, currency:'USD', quantity:1 }] });
+        gtag('event','begin_checkout',{ currency:'USD', value:price, items:[{ item_id:productId, item_name:document.getElementById('bar-label').textContent, item_category:'Netherlands eSIM', price:price, currency:'USD', quantity:1 }] });
       }
-      // Cross-domain: dispatch mousedown so GA4 native linker decorates href with _gl token.
-      var url = selectedUrl;
+      // Meta InitiateCheckout — fires alongside GA's begin_checkout.
+      if (typeof fbq === 'function') {
+        try {
+          fbq('track', 'InitiateCheckout', {
+            content_ids: [productId],
+            content_type: 'product',
+            content_name: document.getElementById('bar-label').textContent,
+            value: isFinite(price) ? price : undefined,
+            currency: 'USD',
+            num_items: 1
+          });
+        } catch (_e) { /* analytics must never break the UI */ }
+      }
+
+      // Build the outbound URL: Meta IDs first (synchronous), then GA4
+      // linker (async via dispatched mousedown event) decorates with _gl.
+      var url = _metaAppendIds(selectedUrl);
       var tmpA = document.createElement('a');
       tmpA.href = url;
       document.body.appendChild(tmpA);
