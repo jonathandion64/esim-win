@@ -5,11 +5,16 @@ Run: python3 generate.py
 """
 
 # Affiliate id for WPAM (SimOptions' WordPress Affiliate Manager).
-# Passed as a standalone `wpam_id=` URL param. We previously shipped
-# `utm_medium=wpam_id_702`, mistakenly thinking WPAM parsed the medium
-# field — it does not. Affiliate credit was failing silently.
-# utm_medium is now free for descriptive analytics.
-UTM = "?utm_source=esim_win&utm_medium=organic&wpam_id=702"
+# WPAM is configured server-side to parse the affiliate id out of the
+# `utm_medium` value when it matches the `wpam_id_<N>` pattern. So
+# `utm_medium=wpam_id_702` IS the affiliate signal — it's not just an
+# analytics field. CONFIRMED working in production with the SimOptions
+# affiliate dashboard.
+#
+# Do NOT switch this to `?wpam_id=702` (a standalone param) — that
+# format is NOT what their WPAM install reads, and revenue stops landing
+# under affiliate id 702 silently.
+UTM = "?utm_medium=wpam_id_702"
 
 COUNTRIES = {
     "japan": {
