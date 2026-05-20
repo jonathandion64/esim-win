@@ -1867,16 +1867,23 @@ GTM_SNIPPET = '''  <!-- Google tag (gtag.js) -->
   </script>'''
 
 # Meta Pixel — SAME ID as simoptions.com so Meta can stitch the funnel
-# (PageView/ViewContent on esim.win → Purchase on simoptions.com) under a
-# single dataset. Forwarding `_fbp`/`_fbc` through the checkout URL (see
-# the Buy Now click handler below) makes the link deterministic instead
-# of relying on Meta's IP/UA fingerprinting fallback, which fails often
-# on Safari/iOS.
+# (PageView/ViewContent/AddToCart on esim.win → Purchase on simoptions.com)
+# under a single dataset. Forwarding `_fbp`/`_fbc` through the checkout
+# URL (see the Buy Now click handler below) makes the link deterministic
+# instead of relying on Meta's IP/UA fingerprinting fallback, which fails
+# often on Safari/iOS.
 #
-# CAPI is NOT installed on this static site — there's no Node backend.
-# The browser pixel still fires server-bound ping requests Meta accepts;
-# CAPI redundancy is handled on ai.esim.win (Next.js app routes) and
-# simoptions.com (their own checkout integration).
+# CAPI redundancy: every event the browser pixel fires from the page-bottom
+# JS is mirrored server-side through /api/meta-events (Cloudflare Pages
+# Function at functions/api/meta-events.js). Each pair shares a uuid
+# event_id so Meta dedupes them into one canonical event.
+#
+# Why we keep the no-eventID PageView in the head: it fires immediately on
+# parse, before the bottom <script> block. If the bottom JS ever errors
+# or the user navigates away before it runs, we still get a basic
+# PageView signal — at the cost of being uncorrelated with the CAPI
+# mirror's PageView. The deduplicated PageView (with eventID + CAPI
+# pair) fires later from the bottom of the page.
 META_PIXEL_ID = '760209431780849'
 META_PIXEL_SNIPPET = f'''  <!-- Meta Pixel -->
   <script>
@@ -2215,6 +2222,40 @@ def generate(slug, c):
   <script>
     var selectedUrl = '';
 
+    // Meta event helper: fires fbq (browser) + POSTs to /api/meta-events
+    // (CAPI) with a shared event_id so Meta dedupes the pair into one
+    // canonical event. Mirrors the pattern from ai.esim.win's React app.
+    function _metaEventId() {{
+      try {{ return (crypto && crypto.randomUUID) ? crypto.randomUUID() : ''; }}
+      catch (_e) {{}}
+      return 'evt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 11);
+    }}
+    function _metaTrack(name, data) {{
+      var eid = _metaEventId();
+      try {{
+        if (typeof fbq === 'function') fbq('track', name, data || {{}}, {{ eventID: eid }});
+      }} catch (_e) {{ /* never break the UI */ }}
+      try {{
+        fetch('/api/meta-events', {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{
+            event_name: name,
+            event_id: eid,
+            event_source_url: location.href,
+            custom_data: data
+          }}),
+          keepalive: true
+        }}).catch(function() {{ /* network blip — pixel side already fired */ }});
+      }} catch (_e) {{}}
+    }}
+
+    // Mirror the head's auto-fired PageView with an eventID + CAPI so the
+    // server side has a dedup partner. Meta consolidates by event_id.
+    if (typeof fbq === 'function') {{
+      _metaTrack('PageView', {{}});
+    }}
+
     function selectPlan(el) {{
       document.querySelectorAll('.plan-row').forEach(function(row) {{
         row.classList.remove('selected');
@@ -2245,22 +2286,23 @@ def generate(slug, c):
       // ad optimisation / value-based lookalikes — and it overrides the
       // automatic SubscribedButtonClick noise event Meta would otherwise
       // fire against the Buy Now button with no product context.
-      if (typeof fbq === 'function') {{
-        try {{
-          var _mid = el.dataset.url.split('/').filter(Boolean).pop();
-          var _mp  = parseFloat(el.dataset.price.replace('$',''));
-          var _mname = '{name} ' + el.dataset.label + ' · ' + el.dataset.days;
-          var _mdata = {{
-            content_ids: [_mid],
-            content_type: 'product',
-            content_name: _mname,
-            value: isFinite(_mp) ? _mp : undefined,
-            currency: 'USD'
-          }};
-          fbq('track', 'ViewContent', _mdata);
-          fbq('track', 'AddToCart', _mdata);
-        }} catch (_e) {{ /* analytics must never break the UI */ }}
-      }}
+      //
+      // Both events flow through _metaTrack → browser pixel + CAPI mirror
+      // with shared event_id (dedup via Meta on the server side).
+      try {{
+        var _mid = el.dataset.url.split('/').filter(Boolean).pop();
+        var _mp  = parseFloat(el.dataset.price.replace('$',''));
+        var _mname = '{name} ' + el.dataset.label + ' · ' + el.dataset.days;
+        var _mdata = {{
+          content_ids: [_mid],
+          content_type: 'product',
+          content_name: _mname,
+          value: isFinite(_mp) ? _mp : undefined,
+          currency: 'USD'
+        }};
+        _metaTrack('ViewContent', _mdata);
+        _metaTrack('AddToCart', _mdata);
+      }} catch (_e) {{ /* analytics must never break the UI */ }}
     }}
 
     // Meta cross-domain attribution: read this domain's _fbp/_fbc cookies
@@ -2297,18 +2339,17 @@ def generate(slug, c):
         gtag('event','begin_checkout',{{ currency:'USD', value:price, items:[{{ item_id:productId, item_name:document.getElementById('bar-label').textContent, item_category:'{name} eSIM', price:price, currency:'USD', quantity:1 }}] }});
       }}
       // Meta InitiateCheckout — fires alongside GA's begin_checkout.
-      if (typeof fbq === 'function') {{
-        try {{
-          fbq('track', 'InitiateCheckout', {{
-            content_ids: [productId],
-            content_type: 'product',
-            content_name: document.getElementById('bar-label').textContent,
-            value: isFinite(price) ? price : undefined,
-            currency: 'USD',
-            num_items: 1
-          }});
-        }} catch (_e) {{ /* analytics must never break the UI */ }}
-      }}
+      // Flows through _metaTrack → browser pixel + CAPI mirror.
+      try {{
+        _metaTrack('InitiateCheckout', {{
+          content_ids: [productId],
+          content_type: 'product',
+          content_name: document.getElementById('bar-label').textContent,
+          value: isFinite(price) ? price : undefined,
+          currency: 'USD',
+          num_items: 1
+        }});
+      }} catch (_e) {{ /* analytics must never break the UI */ }}
 
       // Build the outbound URL: Meta IDs first (synchronous), then GA4
       // linker (async via dispatched mousedown event) decorates with _gl.
