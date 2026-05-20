@@ -1898,6 +1898,7 @@ NAV_LINKS = '''    <div class="hidden md:flex items-center gap-8">
           <a href="#plans" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">Plans</a>
           <a href="#how-it-works" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">How It Works</a>
           <a href="#faq" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">FAQ</a>
+          <a href="https://ai.esim.win/" class="text-sm font-medium text-brand-600 hover:text-brand-700 transition-colors">Win — AI eSIM Advisor</a>
         </div>'''
 
 def is_unlimited(p):
@@ -2063,6 +2064,7 @@ def generate(slug, c):
         <a href="#plans"       class="block rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50">Plans</a>
         <a href="#how-it-works" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50">How It Works</a>
         <a href="#faq"         class="block rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50">FAQ</a>
+        <a href="https://ai.esim.win/" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-brand-600 hover:bg-orange-50">Win — AI eSIM Advisor</a>
       </div>
     </div>
   </nav>
@@ -2183,6 +2185,7 @@ def generate(slug, c):
         <a href="#faq"   class="hover:text-white transition-colors">FAQ</a>
         <a href="/europe"     class="hover:text-white transition-colors">Europe eSIM</a>
         <a href="/best-esim" class="hover:text-white transition-colors">Best eSIM</a>
+        <a href="https://ai.esim.win/" class="text-brand-400 hover:text-white transition-colors">Win — AI eSIM Advisor</a>
       </div>
       <div class="border-t border-gray-800 pt-6 text-xs text-gray-500 space-y-1.5">
         <p class="font-semibold text-gray-400">Arty Digital Ltd</p>
