@@ -760,6 +760,29 @@
         goToSimOptions(this.href);
       });
     });
+
+    // CAPI PageView mirror — see comment in best-esim.html. Browser pixel
+    // already fired PageView from the head with no event_id; this second
+    // PageView ships an event_id + CAPI mirror so Meta dedupes the pair.
+    (function() {
+      if (typeof fbq !== 'function') return;
+      var eid;
+      try { eid = (crypto && crypto.randomUUID) ? crypto.randomUUID() : ''; } catch (_e) {}
+      if (!eid) eid = 'evt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 11);
+      try { fbq('track', 'PageView', {}, { eventID: eid }); } catch (_e) {}
+      try {
+        fetch('/api/meta-events', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            event_name: 'PageView',
+            event_id: eid,
+            event_source_url: location.href,
+          }),
+          keepalive: true,
+        }).catch(function() {});
+      } catch (_e) {}
+    })();
   </script>
 </body>
 </html>

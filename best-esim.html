@@ -578,6 +578,29 @@
         goToSimOptions(this.href);
       });
     });
+
+    // CAPI PageView mirror — the head's fbq('track', 'PageView') already
+    // fired (no eventID). This second PageView carries an event_id and
+    // posts to /api/meta-events so Meta dedupes the browser + CAPI pair.
+    (function() {
+      if (typeof fbq !== 'function') return;
+      var eid;
+      try { eid = (crypto && crypto.randomUUID) ? crypto.randomUUID() : ''; } catch (_e) {}
+      if (!eid) eid = 'evt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 11);
+      try { fbq('track', 'PageView', {}, { eventID: eid }); } catch (_e) {}
+      try {
+        fetch('/api/meta-events', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            event_name: 'PageView',
+            event_id: eid,
+            event_source_url: location.href,
+          }),
+          keepalive: true,
+        }).catch(function() {});
+      } catch (_e) {}
+    })();
   </script>
 </body>
 </html>

@@ -849,6 +849,30 @@
     } else {
       _decorateOutboundLinks();
     }
+
+    // CAPI PageView mirror — matches the dedup pattern from generate.py.
+    function _metaEventId() {
+      try { if (crypto && crypto.randomUUID) return crypto.randomUUID(); } catch (_e) {}
+      return 'evt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 11);
+    }
+    function _metaTrackPageView() {
+      if (typeof fbq !== 'function') return;
+      var eid = _metaEventId();
+      try { fbq('track', 'PageView', {}, { eventID: eid }); } catch (_e) {}
+      try {
+        fetch('/api/meta-events', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            event_name: 'PageView',
+            event_id: eid,
+            event_source_url: location.href,
+          }),
+          keepalive: true,
+        }).catch(function() {});
+      } catch (_e) {}
+    }
+    _metaTrackPageView();
   })();
   </script>
 </body>
