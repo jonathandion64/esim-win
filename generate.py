@@ -1862,7 +1862,7 @@ COUNTRIES = {
     },
 }
 
-GTM_SNIPPET = '''  <!-- Google tag (gtag.js) -->
+GTM_SNIPPET = '''  <!-- Google tag (gtag.js) — GA4 + Google Ads share the same gtag.js loader. -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FWN5WTYV2V"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -1874,6 +1874,7 @@ GTM_SNIPPET = '''  <!-- Google tag (gtag.js) -->
         domains: ['esim.win', 'simoptions.com', 'www.simoptions.com']
       }
     });
+    gtag('config', 'AW-17177131534');
   </script>'''
 
 # Meta Pixel — SAME ID as simoptions.com so Meta can stitch the funnel
