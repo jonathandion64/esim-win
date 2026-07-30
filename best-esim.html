@@ -227,7 +227,7 @@
               <div class="pro">Unlimited data plans available</div>
               <div class="pro">Global Monthly Unlimited subscription — <a href="https://esimgenius.ai/global-monthly?ref=PTCNMSOK" class="text-brand-600 underline hover:text-brand-700">$54.90/mo</a>, cancel anytime</div>
               <div class="pro">Top up the same eSIM — no reinstall, no new QR</div>
-              <div class="pro">Real iOS &amp; Android apps, not just a website</div>
+              <div class="pro">Real iOS &amp; Android apps — live on both stores, not just a website</div>
               <div class="pro">24/7 instant support, AI first then a human</div>
             </div>
           </div>
@@ -258,11 +258,26 @@
             <div class="text-[10px] text-gray-500">support</div>
           </div>
         </div>
-        <!-- CTA -->
-        <a href="https://esimgenius.ai/?ref=PTCNMSOK"
-           class="inline-flex items-center gap-1.5 bg-brand-500 hover:bg-brand-600 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-all active:scale-95">
-          Get your eSIM on esimgenius →
-        </a>
+        <!-- CTA + app store links. No ?ref on the store URLs: Apple and Google
+             strip unknown query params, and the affiliate cookie is set by the
+             web CTA above, so adding it there would only look like tracking
+             that works when it doesn't. -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a href="https://esimgenius.ai/?ref=PTCNMSOK"
+             class="inline-flex items-center gap-1.5 bg-brand-500 hover:bg-brand-600 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-all active:scale-95">
+            Get your eSIM on esimgenius →
+          </a>
+          <a href="https://apps.apple.com/app/esim-genius/id6782817433"
+             target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 border border-gray-300 hover:border-gray-400 hover:bg-gray-50 text-gray-800 font-semibold px-3.5 py-2.5 rounded-lg text-xs transition-all active:scale-95">
+             App Store
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=ai.esimgenius.app"
+             target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 border border-gray-300 hover:border-gray-400 hover:bg-gray-50 text-gray-800 font-semibold px-3.5 py-2.5 rounded-lg text-xs transition-all active:scale-95">
+            ▶ Google Play
+          </a>
+        </div>
       </div>
     </div>
 
