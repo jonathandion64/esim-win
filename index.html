@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>eSIM Store | Travel Without Roaming Fees | esim.win</title>
-  <meta name="description" content="Buy prepaid eSIM data plans for 200+ destinations worldwide. Instant activation, no roaming fees. Japan, Thailand, Europe, USA and more from $3.90.">
+  <meta name="description" content="Buy prepaid eSIM data plans for 200+ destinations worldwide. Instant activation, no roaming fees. Japan, Thailand, Europe, USA and more from $1.00.">
   <link rel="canonical" href="https://esim.win/">
   <meta name='impact-site-verification' value='806e7cff-3078-41c9-9805-2d56e63de5ae'>
   <meta property="og:title" content="eSIM Store | Travel Without Roaming Fees | esim.win">
@@ -26,7 +26,7 @@
     gtag('config', 'G-FWN5WTYV2V', {
       linker: {
         accept_incoming: true,
-        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com']
+        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com', 'esimgenius.ai']
       }
     });
     gtag('config', 'AW-17177131534');
@@ -1209,7 +1209,8 @@
     }
     window._metaDecorateSimoptionsUrl = function(url) {
       try {
-        if (!url || url.indexOf('simoptions.com') === -1) return url;
+        if (!url || (url.indexOf('simoptions.com') === -1 &&
+                    url.indexOf('esimgenius.ai') === -1)) return url;
         var fbp = _cookie('_fbp'), fbc = _cookie('_fbc');
         if (!fbc) {
           var fbclid = new URLSearchParams(location.search).get('fbclid');
@@ -1223,7 +1224,7 @@
       } catch (_e) { return url; }
     };
     function _decorateOutboundLinks() {
-      document.querySelectorAll('a[href*="simoptions.com"]').forEach(function(a) {
+      document.querySelectorAll('a[href*="simoptions.com"], a[href*="esimgenius.ai"]').forEach(function(a) {
         if (a.dataset.metaDecorated) return;
         a.dataset.metaDecorated = '1';
         // mousedown fires before click; navigation uses the latest href value,

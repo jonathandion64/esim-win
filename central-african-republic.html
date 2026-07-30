@@ -25,7 +25,7 @@
     gtag('config', 'G-FWN5WTYV2V', {
       linker: {
         accept_incoming: true,
-        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com']
+        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com', 'esimgenius.ai']
       }
     });
     gtag('config', 'AW-17177131534');
@@ -90,7 +90,7 @@
           <a href="#plans" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">Plans</a>
           <a href="#how-it-works" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">How It Works</a>
           <a href="#faq" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">FAQ</a>
-          <a href="https://esimgenius.ai/advisor?ref=PTCNMSOK" class="text-sm font-medium text-brand-600 hover:text-brand-700 transition-colors">Roger — AI eSIM Advisor</a>
+          <a href="https://ai.esim.win/" class="text-sm font-medium text-brand-600 hover:text-brand-700 transition-colors">Win — AI eSIM Advisor</a>
         </div>
         <button id="menu-toggle" class="md:hidden p-2 -mr-1 rounded-xl hover:bg-gray-100" aria-label="Menu">
           <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -103,7 +103,7 @@
         <a href="#plans"       class="block rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50">Plans</a>
         <a href="#how-it-works" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50">How It Works</a>
         <a href="#faq"         class="block rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50">FAQ</a>
-        <a href="https://esimgenius.ai/advisor?ref=PTCNMSOK" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-brand-600 hover:bg-orange-50">Roger — AI eSIM Advisor</a>
+        <a href="https://ai.esim.win/" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-brand-600 hover:bg-orange-50">Win — AI eSIM Advisor</a>
       </div>
     </div>
   </nav>
@@ -173,7 +173,7 @@
         <div class="validity-label"><span>31 days</span></div>
         <div class="space-y-2">
         <div onclick="selectPlan(this)"
-             data-url="https://www.simoptions.com/checkout/esim/3561292400796/?utm_medium=wpam_id_702" data-ptype="data"
+             data-url="https://www.simoptions.com/checkout/esim/3561292400796/?utm_medium=wpam_id_702" data-ptype="data" data-sku="3561292400796"
              data-label="20 GB" data-days="31 days" data-price="$39.90" data-perday="$1.29/day" data-calls="1"
              class="plan-row flex items-center gap-3.5 bg-white rounded-2xl px-4 py-3.5 cursor-pointer border-2 border-transparent shadow-plan">
           <div class="plan-check w-5 h-5 rounded-full border-2 border-gray-200 shrink-0 flex items-center justify-center">
@@ -241,7 +241,7 @@
         <a href="#faq"   class="hover:text-white transition-colors">FAQ</a>
         <a href="/europe"     class="hover:text-white transition-colors">Europe eSIM</a>
         <a href="/best-esim" class="hover:text-white transition-colors">Best eSIM</a>
-        <a href="https://esimgenius.ai/advisor?ref=PTCNMSOK" class="text-brand-400 hover:text-white transition-colors">Roger — AI eSIM Advisor</a>
+        <a href="https://ai.esim.win/" class="text-brand-400 hover:text-white transition-colors">Win — AI eSIM Advisor</a>
       </div>
       <div class="border-t border-gray-800 pt-6 text-xs text-gray-500 space-y-1.5">
         <p class="font-semibold text-gray-400">Arty Digital Ltd</p>
@@ -280,6 +280,7 @@
 
   <script>
     var selectedUrl = '';
+    var selectedSku = '';
 
     // Meta event helper: fires fbq (browser) + POSTs to /api/meta-events
     // (CAPI) with a shared event_id so Meta dedupes the pair into one
@@ -327,6 +328,7 @@
       el.querySelector('.plan-check').style.borderColor = '#ff6b1a';
       el.querySelector('.plan-check-icon').classList.remove('hidden');
       selectedUrl = el.dataset.url;
+      selectedSku = el.dataset.sku || '';
       document.getElementById('bar-label').textContent  = el.dataset.label + ' · ' + el.dataset.days;
       document.getElementById('bar-price').textContent  = el.dataset.price;
       document.getElementById('bar-perday').textContent = el.dataset.perday;
@@ -334,7 +336,7 @@
       if (typeof gtag === 'function') {
         gtag('event', 'select_item', {
           item_list_name: 'Central African Republic eSIM Plans',
-          items: [{ item_id: el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }]
+          items: [{ item_id: el.dataset.sku || el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }]
         });
       }
       // Meta ViewContent + AddToCart — same Pixel ID simoptions.com fires
@@ -349,7 +351,7 @@
       // Both events flow through _metaTrack → browser pixel + CAPI mirror
       // with shared event_id (dedup via Meta on the server side).
       try {
-        var _mid = el.dataset.url.split('/').filter(Boolean).pop();
+        var _mid = el.dataset.sku || el.dataset.url.split('/').filter(Boolean).pop();
         var _mp  = parseFloat(el.dataset.price.replace('$',''));
         var _mname = 'Central African Republic ' + el.dataset.label + ' · ' + el.dataset.days;
         var _mdata = {
@@ -392,7 +394,7 @@
     document.getElementById('buy-now-btn').addEventListener('click', function() {
       if (!selectedUrl) return;
       var price = parseFloat(document.getElementById('bar-price').textContent.replace('$',''));
-      var productId = selectedUrl.split('/').filter(Boolean).pop();
+      var productId = selectedSku || selectedUrl.split('/').filter(Boolean).pop();
 
       if (typeof gtag === 'function') {
         gtag('event','begin_checkout',{ currency:'USD', value:price, items:[{ item_id:productId, item_name:document.getElementById('bar-label').textContent, item_category:'Central African Republic eSIM', price:price, currency:'USD', quantity:1 }] });

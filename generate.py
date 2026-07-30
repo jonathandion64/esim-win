@@ -1871,7 +1871,7 @@ GTM_SNIPPET = '''  <!-- Google tag (gtag.js) — GA4 + Google Ads share the same
     gtag('config', 'G-FWN5WTYV2V', {
       linker: {
         accept_incoming: true,
-        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com']
+        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com', 'esimgenius.ai']
       }
     });
     gtag('config', 'AW-17177131534');
@@ -1916,7 +1916,11 @@ def is_unlimited(p):
     return p['label'].startswith('Unlimited')
 
 def plan_row(p):
-    url = f"https://www.simoptions.com/checkout/esim/{p['id']}/{UTM}"
+    # Migrated countries carry their own destination in p['url'] (an esimgenius
+    # country page + affiliate ref, injected below from esimgenius-plans.json).
+    # Countries esimgenius does not stock keep the SimOptions checkout, because
+    # you cannot sell what you do not have.
+    url = p.get('url') or f"https://www.simoptions.com/checkout/esim/{p['id']}/{UTM}"
     calls_attr = ' data-calls="1"' if p.get('calls') else ''
     ptype = 'unlimited' if is_unlimited(p) else 'data'
     badge = p.get('badge','')
@@ -1929,8 +1933,10 @@ def plan_row(p):
     label_inner = f'<span class="text-[15px] font-bold text-gray-900">{p["label"]}</span>'
     label_div = f'<div class="flex-1 flex items-center gap-2 min-w-0">{label_inner}{(" " + badge_html) if badge_html else ""}</div>'
 
+    sku = p.get('sku') or p.get('id', '')
+
     return f'''        <div onclick="selectPlan(this)"
-             data-url="{url}" data-ptype="{ptype}"
+             data-url="{url}" data-ptype="{ptype}" data-sku="{sku}"
              data-label="{p["label"]}" data-days="{p["days"]}" data-price="{p["price"]}" data-perday="{p["perday"]}"{calls_attr}
              class="plan-row flex items-center gap-3.5 bg-white rounded-2xl px-4 py-3.5 cursor-pointer border-2 border-transparent shadow-plan">
           <div class="plan-check w-5 h-5 rounded-full border-2 border-gray-200 shrink-0 flex items-center justify-center">
@@ -2235,6 +2241,7 @@ def generate(slug, c):
 
   <script>
     var selectedUrl = '';
+    var selectedSku = '';
 
     // Meta event helper: fires fbq (browser) + POSTs to /api/meta-events
     // (CAPI) with a shared event_id so Meta dedupes the pair into one
@@ -2282,6 +2289,7 @@ def generate(slug, c):
       el.querySelector('.plan-check').style.borderColor = '#ff6b1a';
       el.querySelector('.plan-check-icon').classList.remove('hidden');
       selectedUrl = el.dataset.url;
+      selectedSku = el.dataset.sku || '';
       document.getElementById('bar-label').textContent  = el.dataset.label + ' · ' + el.dataset.days;
       document.getElementById('bar-price').textContent  = el.dataset.price;
       document.getElementById('bar-perday').textContent = el.dataset.perday;
@@ -2289,7 +2297,7 @@ def generate(slug, c):
       if (typeof gtag === 'function') {{
         gtag('event', 'select_item', {{
           item_list_name: '{name} eSIM Plans',
-          items: [{{ item_id: el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }}]
+          items: [{{ item_id: el.dataset.sku || el.dataset.url.split('/').filter(Boolean).pop(), item_name: el.dataset.label + ' · ' + el.dataset.days, price: parseFloat(el.dataset.price.replace('$','')), currency:'USD', quantity:1 }}]
         }});
       }}
       // Meta ViewContent + AddToCart — same Pixel ID simoptions.com fires
@@ -2304,7 +2312,7 @@ def generate(slug, c):
       // Both events flow through _metaTrack → browser pixel + CAPI mirror
       // with shared event_id (dedup via Meta on the server side).
       try {{
-        var _mid = el.dataset.url.split('/').filter(Boolean).pop();
+        var _mid = el.dataset.sku || el.dataset.url.split('/').filter(Boolean).pop();
         var _mp  = parseFloat(el.dataset.price.replace('$',''));
         var _mname = '{name} ' + el.dataset.label + ' · ' + el.dataset.days;
         var _mdata = {{
@@ -2347,7 +2355,7 @@ def generate(slug, c):
     document.getElementById('buy-now-btn').addEventListener('click', function() {{
       if (!selectedUrl) return;
       var price = parseFloat(document.getElementById('bar-price').textContent.replace('$',''));
-      var productId = selectedUrl.split('/').filter(Boolean).pop();
+      var productId = selectedSku || selectedUrl.split('/').filter(Boolean).pop();
 
       if (typeof gtag === 'function') {{
         gtag('event','begin_checkout',{{ currency:'USD', value:price, items:[{{ item_id:productId, item_name:document.getElementById('bar-label').textContent, item_category:'{name} eSIM', price:price, currency:'USD', quantity:1 }}] }});
@@ -2433,6 +2441,57 @@ def generate(slug, c):
 </html>'''
     return html
 
+
+# -------------------------------------------------------------------------
+# esimgenius migration (option 1: adopt esimgenius's real tier ladder).
+#
+# esim.win historically advertised SimOptions' fixed-GB-at-30-days ladder.
+# esimgenius sells a different ladder entirely (1/3/5/10/20/50/60/100 GB at
+# 3-180 days, plus Unlimited 3-30d) and has NO 30-day plan below 50 GB, so a
+# tier-for-tier remap is impossible without inventing products. We therefore
+# replace the ladder with what esimgenius actually sells, and each row links
+# to the matching esimgenius country page.
+#
+# Plan data is generated from the LIVE esimgenius catalog into
+# esimgenius-plans.json. Regenerate that file when the catalog changes and
+# re-run this script -- never hand-edit plan rows in the HTML, they are
+# overwritten on every run.
+#
+# Countries absent from the file (21 of 133 -- Bermuda, Botswana, Cameroon,
+# several Pacific islands and African nations) are NOT stocked by esimgenius
+# and deliberately stay on SimOptions.
+# -------------------------------------------------------------------------
+import json as _json
+import os as _os
+import re as _re
+
+_eg_path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),
+                        'esimgenius-plans.json')
+_migrated = 0
+if _os.path.exists(_eg_path):
+    with open(_eg_path, encoding='utf-8') as _f:
+        _EG = _json.load(_f)
+    for _slug, _data in _EG.items():
+        if _slug not in COUNTRIES:
+            continue
+        # Stable per-plan SKU for GA4/Meta item_id: the esimgenius URL is
+        # per-country, so it cannot identify a plan on its own.
+        for _p in _data['plans']:
+            _p['sku'] = _re.sub(r'[^a-z0-9]+', '-',
+                                (_slug + '-' + _p['label'] + '-' + _p['days'])
+                                .lower()).strip('-')
+        COUNTRIES[_slug]['plans'] = _data['plans']
+        # Keep the advertised entry price honest -- every desc/subtitle says
+        # "from $X.XX" and those figures were SimOptions'.
+        _from = 'from $' + _data['from']
+        for _k in ('desc', 'subtitle'):
+            if _k in COUNTRIES[_slug]:
+                COUNTRIES[_slug][_k] = _re.sub(
+                    r'from \$[0-9]+(?:\.[0-9]{2})?', _from,
+                    COUNTRIES[_slug][_k])
+        _migrated += 1
+    print('esimgenius ladder applied to %d countries (%d remain on SimOptions)'
+          % (_migrated, len(COUNTRIES) - _migrated))
 
 import os
 out_dir = '/Users/jonathandion/esim.win'

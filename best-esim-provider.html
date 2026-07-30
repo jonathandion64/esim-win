@@ -23,7 +23,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-FWN5WTYV2V', { linker: { accept_incoming: true, domains: ['esim.win', 'simoptions.com', 'www.simoptions.com'] } });
+    gtag('config', 'G-FWN5WTYV2V', { linker: { accept_incoming: true, domains: ['esim.win', 'simoptions.com', 'www.simoptions.com', 'esimgenius.ai'] } });
     gtag('config', 'AW-17177131534');
   </script>
 
@@ -139,7 +139,7 @@
   <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
     <div class="max-w-4xl mx-auto px-4 flex items-center justify-between h-14">
       <a href="/" class="font-black text-xl tracking-tight">esim<span class="text-brand-500">.win</span></a>
-      <a href="https://www.simoptions.com/?utm_medium=wpam_id_702" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-500 hover:bg-brand-600 text-white text-sm font-bold px-4 py-2 rounded-xl transition-all">Get eSIM →</a>
+      <a href="https://esimgenius.ai/?ref=PTCNMSOK" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-500 hover:bg-brand-600 text-white text-sm font-bold px-4 py-2 rounded-xl transition-all">Get eSIM →</a>
     </div>
   </nav>
 
@@ -645,8 +645,8 @@
     <!-- CTA Banner -->
     <div class="bg-gradient-to-r from-orange-500 to-orange-400 text-white rounded-2xl p-6 text-center">
       <h3 class="text-lg font-extrabold mb-1">Ready to stay connected anywhere?</h3>
-      <p class="text-orange-100 text-sm mb-4">Plans from $4.50 · Instant delivery · No contract</p>
-      <a href="https://www.simoptions.com/?utm_medium=wpam_id_702"
+      <p class="text-orange-100 text-sm mb-4">Plans from $1.00 · Instant delivery · No contract</p>
+      <a href="https://esimgenius.ai/?ref=PTCNMSOK"
          class="inline-flex items-center gap-2 bg-white text-orange-600 font-extrabold px-7 py-3 rounded-xl text-sm hover:bg-orange-50 transition-all active:scale-95 shadow-lg">
         Get My eSIM Now →
       </a>
@@ -726,7 +726,8 @@
     // cookie hasn't been set yet (visitor just landed from a Meta ad).
     function _metaDecorateSimoptionsUrl(url) {
       try {
-        if (!url || url.indexOf('simoptions.com') === -1) return url;
+        if (!url || (url.indexOf('simoptions.com') === -1 &&
+                    url.indexOf('esimgenius.ai') === -1)) return url;
         var m = function(name) {
           var x = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
           return x ? decodeURIComponent(x[1]) : '';
@@ -756,7 +757,7 @@
         window.location.href = finalUrl;
       }, 200);
     }
-    document.querySelectorAll('a[href*="simoptions.com"]').forEach(function(link) {
+    document.querySelectorAll('a[href*="simoptions.com"], a[href*="esimgenius.ai"]').forEach(function(link) {
       link.addEventListener('click', function(e) {
         e.preventDefault();
         goToSimOptions(this.href);
