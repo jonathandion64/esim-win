@@ -11,9 +11,9 @@ Produces (relative to repo root):
 - apple-touch-icon.png — 180×180 PNG for iOS
 
 Design:
-- Orange-gradient SIM card with a notched top-right corner
-- 2x2 rounded-square chip pattern in white (forms a plus via the gaps)
-- Four orange circuit traces extending out the left side, each ending
+- Gold-gradient SIM card with a notched top-right corner
+- 2x2 rounded-square chip pattern in ink (#111B24) (forms a plus via the gaps)
+- Four gold circuit traces extending out the left side, each ending
   in a small filled dot
 
 Run:
@@ -36,8 +36,8 @@ from PIL import Image, ImageDraw
 VIEWBOX = 256
 
 # Brand gradient stops (top-left → bottom-right)
-GRADIENT_START = (255, 133, 67)   # #ff8543
-GRADIENT_END   = (232, 85, 0)     # #e85500
+GRADIENT_START = (216, 178, 74)   # #d8b24a (eSIM.win chip gold)
+GRADIENT_END   = (180, 140, 34)   # #b48c22
 
 # SIM card body — rounded with a notched top-right corner.
 # Path described as a sequence of points; rounded corners handled by Pillow.
@@ -72,7 +72,7 @@ TRACE_DOT_RADIUS = 7
 def build_svg() -> str:
     """Return the SVG document as a string."""
     chips = "\n    ".join(
-        f'<rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}" rx="{CHIP_RADIUS}" fill="white"/>'
+        f'<rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}" rx="{CHIP_RADIUS}" fill="#111B24"/>'
         for x0, y0, x1, y1 in CHIP_RECTS
     )
 
@@ -178,7 +178,7 @@ def render_png(size: int) -> Image.Image:
         draw.rounded_rectangle(
             (s(x0), s(y0), s(x1), s(y1)),
             radius=s(CHIP_RADIUS),
-            fill=(255, 255, 255, 255),
+            fill=(17, 27, 36, 255),
         )
 
     # Traces with end-cap dots
