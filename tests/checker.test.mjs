@@ -117,6 +117,24 @@ test("device(): iPhone, Android with and without client hints, desktop", async (
   assert.equal(desktop.os, "other");
 });
 
+test("other brands: exact names from the makers' own eSIM lists", () => {
+  const xiaomi = "Xiaomi 13T / 14 / 15 series (or newer)";
+  assert.equal(lineOf("Xiaomi 14"), xiaomi);
+  assert.equal(C.match("Xiaomi 14").model.name, "Xiaomi 14");
+  assert.equal(C.match("Xiaomi 14").verdict, "maybe");
+  assert.equal(C.match("Redmi Note 13 Pro+ 5G").model.name, "Redmi Note 13 Pro+ 5G");
+  // Not on Xiaomi's list by that name (the 4G Redmi Note 13 Pro is another phone): brand only
+  assert.equal(C.match("Redmi Note 13 Pro").model, null);
+  assert.equal(C.match("Redmi Note 13 Pro").brand.line, xiaomi);
+  assert.equal(lineOf("Honor 90"), "Honor Magic5 / 90 or newer");
+  assert.ok(/Europe/.test(C.match("vivo V50e").model.note));
+  assert.ok(/Japan/.test(C.match("Nothing Phone (3a)").model.note));
+  assert.equal(C.match("Nothing Phone (2)").model.name, "Nothing Phone (2)");
+  // Makers that publish no eSIM list keep the brand answer
+  assert.equal(C.match("OnePlus 12").model, null);
+  assert.equal(C.match("OnePlus 12").brand.line, "OnePlus 11 or newer");
+});
+
 test("Pixel and other brands: reported names go through the checker", () => {
   const p = C.readModel("Pixel 9 Pro Fold");
   assert.equal(p.kind, "match");

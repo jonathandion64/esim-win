@@ -172,6 +172,7 @@ def main():
     check_ai_files(D)
     check_indexnow(D)
     check_model_pages(D, locs)
+    check_maker_lines(D, locs, review, a.today)
     check_guides(D, locs, review, a.today)
     check_embed(D, locs)
     check_this_phone(D)
@@ -429,6 +430,8 @@ def check_model_pages(D, locs):
                 fail(f"{rel}: citation #{i} has no source entry")
         if "!" in re.sub(r"<!doctype html>|<!--.*?-->|<script.*?</script>", "", t, flags=re.S | re.I).replace("<!", ""):
             fail(f"{rel}: exclamation mark in the page")
+        if p["publish_at"] and FREEZE[0] <= p["publish_at"] < FREEZE[1] and FROZEN.search(t):
+            fail(f"{rel}: published {p['publish_at']}, links the Turkey, Egypt or Albania page (new links frozen until {FREEZE[1]})")
 
     for b in ("apple", "samsung", "google"):
         f = D / "phones" / b / "index.html"
@@ -445,6 +448,86 @@ def check_model_pages(D, locs):
             fail(f"{rel}: brand hub not in the sitemap")
         if f'href="/phones/{b}/"' not in (D / "phones/index.html").read_text(encoding="utf-8"):
             fail(f"/phones/ does not link the {b} brand hub")
+
+
+# One-brand lines of "Other brands" (W1, generic brands): the maker's own eSIM list or no page.
+# maker key (data/phones.json "maker", brand_info key) -> the maker's own domain; every fact on the
+# page must come from it.
+MAKER_DOMAINS = {"xiaomi": "www.mi.com", "honor": "www.honor.com", "vivo": "www.vivo.com", "nothing": "support.nothing.tech"}
+GENERIC = {"xiaomi": "Xiaomi", "oneplus": "OnePlus", "motorola": "Motorola", "oppo": "Oppo", "nothing-phone": "Nothing",
+           "honor": "Honor", "sony-xperia": "Sony", "vivo": "vivo", "huawei": "Huawei"}  # slug -> name in data/left-out.md
+
+
+def check_maker_lines(D, locs, review, today=None):
+    """Generic brands: a line with a page has the maker's own model list (models[]), the maker's
+    use-abroad steps and limits in brand_info[maker], and cites only the maker's own pages; a line
+    whose maker publishes no list has publish_at null, no page, and a reason in data/left-out.md."""
+    import datetime as dt
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    src, bi = phones["sources"], phones.get("brand_info", {})
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    left = (ROOT / "data/left-out.md").read_text(encoding="utf-8")
+    held = left.split("## Generic brands", 1)[1] if "## Generic brands" in left else ""
+    if not held:
+        fail("data/left-out.md has no '## Generic brands' section (why each held brand has no page)")
+    P = {p["slug"]: p for p in phones["phones"] if p["slug"]}
+    for slug, label in GENERIC.items():
+        p = P.get(slug)
+        if not p:
+            fail(f"generic brand line {slug} missing from data/phones.json")
+            continue
+        page = D / "phones" / slug / "index.html"
+        if not p["publish_at"]:
+            if p.get("models"):
+                fail(f"{slug}: has models[] but publish_at is null")
+            if page.exists() or f"/phones/{slug}/" in locs:
+                fail(f"{slug}: held (publish_at null) but built or in the sitemap")
+            if not re.search(r"^### " + re.escape(label) + r"\b", held, flags=re.M):
+                fail(f"{slug}: held without a '### {label}' reason in data/left-out.md")
+            continue
+        mk = p.get("maker")
+        if not p.get("models") or mk not in MAKER_DOMAINS:
+            fail(f"{slug}: a page is scheduled ({p['publish_at']}) without the maker's own model list (models[] and maker)")
+            continue
+        info = bi.get(mk, {})
+        if not info.get("name") or not info.get("codes_note") or not info.get("limits"):
+            fail(f"brand_info.{mk}: needs name, codes_note and limits")
+        if not 1 <= len(info.get("abroad", [])) <= 3:
+            fail(f"brand_info.{mk}.abroad must have 1 to 3 steps from the maker's pages")
+        if not any(info.get(k) for k in ("dual", "store", "find")):
+            fail(f"brand_info.{mk}: needs at least one of dual, store, find (the page's questions)")
+        dom = MAKER_DOMAINS[mk]
+        ids = set(p["sources"]) | {i for m in p["models"] for i in m["sources"]} | {i for f in p["facts"] for i in f["sources"]}
+        ids |= {i for x in info.get("abroad", []) + info.get("limits", []) for i in x["sources"]}
+        ids |= {i for k in ("codes_note", "eid", "add", "dual", "store", "find") if k in info for i in info[k]["sources"]}
+        for i in sorted(ids):
+            if i not in src:
+                fail(f"{slug}: unknown source {i}")
+            elif not src[i]["url"].startswith(f"https://{dom}/"):
+                fail(f"{slug}: source {i} is not a {dom} page ({src[i]['url']})")
+        names = [m["name"] for m in p["models"]]
+        if len(set(names)) != len(names):
+            fail(f"{slug}: duplicate model names")
+        if not p.get("verdict_note"):
+            fail(f"{slug}: needs a verdict_note that sums up the maker's list")
+        live = review or p["publish_at"] <= today
+        if not live:
+            if page.exists() or f"/phones/{slug}/" in locs:
+                fail(f"{slug}: built or in the sitemap before its publish date {p['publish_at']}")
+            continue
+        if not page.exists():
+            fail(f"{slug}: page missing (publish date {p['publish_at']})")
+            continue
+        t = page.read_text(encoding="utf-8")
+        rel = f"phones/{slug}/index.html"
+        name = info.get("name", "")
+        if f"<h1>Which {name} phones support eSIM?</h1>" not in t:
+            fail(f"{rel}: h1 should be 'Which {name} phones support eSIM?'")
+        for i in re.findall(r'id="src-([^"]+)"', t):
+            if i in src and not src[i]["url"].startswith(f"https://{dom}/"):
+                fail(f"{rel}: cites {i}, not a {dom} page")
+        if "<h2>Use it abroad</h2>" not in t:
+            fail(f"{rel}: no 'Use it abroad' steps")
 
 
 GUIDE_BRANDS = {"apple", "samsung", "google", "microsoft", "other", None}  # build.py Build.MAKER, null = plain section
