@@ -549,6 +549,26 @@
    "url": "https://www.samsung.com/sec/smartphones/galaxy-s24-fe-s721/SM-S721NZKWKOO/",
    "title": "Galaxy S24 FE, SM-S721N (Samsung Korea shop, in Korean)",
    "read": "2026-12-03"
+  },
+  "apple-spec-xr": {
+   "url": "https://support.apple.com/en-us/111868",
+   "title": "iPhone XR - Technical Specifications (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-se2": {
+   "url": "https://support.apple.com/en-us/111882",
+   "title": "iPhone SE (2nd generation) - Tech Specs (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "ss-a546b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a54-5g-green-128gb-sm-a546blgceub/",
+   "title": "Galaxy A54 5G, SM-A546B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a546w-ca": {
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a54-5g-awesome-graphite-128gb-sm-a546wzkbxac/",
+   "title": "Galaxy A54 5G, SM-A546W (Samsung Canada shop)",
+   "read": "2026-12-03"
   }
  },
  "phones": [
@@ -8379,6 +8399,440 @@
     {
      "q": "Can the Pixel 10a use two eSIMs at once?",
      "a": "Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a54-5g",
+   "line": "galaxy-a54-a55-a56",
+   "row": "Galaxy A54",
+   "name": "Galaxy A54 5G",
+   "title": "Galaxy A54 5G eSIM: yes in Europe, North America, Korea and Japan",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A54 for Europe, North America, Korea and Japan only. Model numbers on Samsung's own shops: SM-A546B in the UK and SM-A546W in Canada. An A54 sold anywhere else is not on the list.",
+    "sources": [
+     "samsung-list",
+     "ss-a546b-uk",
+     "ss-a546w-ca"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A546B",
+       "page": "Samsung UK",
+       "source": "ss-a546b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-A546W",
+       "page": "Samsung Canada",
+       "source": "ss-a546w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Korea",
+     "codes": [],
+     "codes_text": "Not found on Samsung Korea's shop",
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A54 with the note “Only Europe, North America, Korea, Japan”. The A55 and A56 next to it carry no region note.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My Galaxy A54 5G is from another country. Does it have eSIM?",
+     "a": "Samsung's list doesn't name the A54 outside Europe, North America, Korea and Japan, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID.",
+     "sources": [
+      "samsung-list",
+      "samsung-esim"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-xr",
+   "line": "iphone-xr-xs",
+   "row": "iPhone XR",
+   "name": "iPhone XR",
+   "title": "iPhone XR eSIM: yes, except China mainland, Hong Kong and Macao",
+   "answer": {
+    "text": "Yes, except the XR bought in China mainland, Hong Kong or Macao, which Apple lists with two nano-SIM cards; its China mainland model number is A2108. Apple's eSIM page asks for an iPhone XS, iPhone XS Max, iPhone XR or later, and the XR's tech specs give Dual SIM with a nano-SIM and an eSIM.",
+    "sources": [
+     "apple-nano",
+     "apple-models",
+     "apple-esim",
+     "apple-spec-xr"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A1984"
+      }
+     ],
+     "region": "",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2105"
+      }
+     ],
+     "region": "",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2106"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2107"
+      }
+     ],
+     "region": "",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2108"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "no",
+     "sim": "Two nano-SIM cards",
+     "sources": [
+      "apple-models",
+      "apple-nano"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs: Dual SIM (nano-SIM and eSIM). Apple adds that eSIM is not supported in all regions.",
+     "sources": [
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "text": "Apple's two nano-SIM page lists the iPhone XR among the models with Dual SIM with two nano-SIM cards when bought in China mainland, Hong Kong or Macao.",
+     "sources": [
+      "apple-nano"
+     ]
+    },
+    {
+     "text": "Apple gives a region for two XR model numbers only: A2106 (Japan) and A2108 (China mainland).",
+     "sources": [
+      "apple-models"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My iPhone XR is from Hong Kong. Does it have eSIM?",
+     "a": "Apple lists the iPhone XR bought in China mainland, Hong Kong or Macao among the models with Dual SIM with two nano-SIM cards, so it may have no eSIM. Check yours: open Settings → General → About and scroll down. If an EID is listed, it has eSIM.",
+     "sources": [
+      "apple-nano",
+      "apple-eid"
+     ]
+    },
+    {
+     "q": "Can the iPhone XR use two eSIMs at once?",
+     "a": "Apple's tech specs for the XR give Dual SIM with a nano-SIM and an eSIM. Dual SIM with two eSIMs is a feature Apple lists for iPhone 13 models and later.",
+     "sources": [
+      "apple-spec-xr",
+      "apple-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-se-2nd-generation",
+   "line": "iphone-se",
+   "row": "iPhone SE (2nd generation)",
+   "name": "iPhone SE (2nd generation)",
+   "title": "iPhone SE (2nd generation) eSIM: yes, except the China model",
+   "answer": {
+    "text": "Yes, in every version except A2298, sold in China mainland. The 2020 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them.",
+    "sources": [
+     "apple-models",
+     "apple-spec-se2",
+     "apple-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A2275"
+      }
+     ],
+     "region": "Canada, United States",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se2"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2296"
+      }
+     ],
+     "region": "other countries and regions",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se2"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2298"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "no",
+     "sim": "Nano-SIM. Not on Apple's list of iPhones with eSIM in China mainland.",
+     "sources": [
+      "apple-models",
+      "apple-dual"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs for iPhone SE (2nd generation): Dual SIM (nano-SIM and eSIM). Apple adds that eSIM is not supported in all regions.",
+     "sources": [
+      "apple-spec-se2"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, Apple sends owners of the iPhone SE (2nd and 3rd generation) to its page on Dual SIM with an eSIM, not to its two nano-SIM page.",
+     "sources": [
+      "apple-nano"
+     ]
+    },
+    {
+     "text": "In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which iPhone SE is the 2nd generation?",
+     "a": "The 2020 model. Its model numbers are A2275, A2296 and A2298. To read yours, open Settings → General → About and tap the part number next to Model Number. The 2022 iPhone SE (3rd generation) has other numbers: A2595, A2782, A2783, A2784 and A2785.",
+     "sources": [
+      "apple-models",
+      "apple-modelnum"
+     ]
+    },
+    {
+     "q": "Can it use two eSIMs at once?",
+     "a": "Apple's tech specs for the iPhone SE (2nd generation) give Dual SIM with a nano-SIM and an eSIM. Dual SIM with two eSIMs is a feature Apple lists for iPhone 13 models and later.",
+     "sources": [
+      "apple-spec-se2",
+      "apple-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "pixel-6a",
+   "line": "pixel-6-7",
+   "row": "Pixel 6a",
+   "name": "Pixel 6a",
+   "title": "Pixel 6a eSIM: yes, every version, one eSIM next to a nano SIM",
+   "answer": {
+    "text": "Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 6a, and eSIM under each of its four model codes. Google says two eSIMs at once need a Pixel 7 or later, so the 6a runs one eSIM next to a nano SIM.",
+    "sources": [
+     "google-specs",
+     "google-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "GX7AS"
+      }
+     ],
+     "region": "US, Canada, Taiwan, Singapore, India",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G1AZG"
+      }
+     ],
+     "region": "UK, Germany, Ireland, France, Spain, Italy, Australia, Denmark, Norway, Sweden, Netherlands",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GB62Z"
+      }
+     ],
+     "region": "Verizon",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GB17L"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "On the Pixel 8, Pixel 8 Pro and earlier phones, such as the 6a, while you are on a call on one SIM, calls to the other SIM go to voicemail.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can the Pixel 6a use two eSIMs at once?",
+     "a": "No. Google says two eSIM profiles at once need a Pixel 7, Pixel 7 Pro or later phone. The 6a runs a nano SIM and an eSIM side by side.",
      "sources": [
       "google-dual"
      ]
