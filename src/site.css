@@ -1,0 +1,128 @@
+/* eSIM.win: one stylesheet. Tokens first; every color comes from here. */
+:root{
+  --paper:#EDF0F3; --card:#FFFFFF; --ink:#111B24; --muted:#566574; --rule:#D3DAE1;
+  --chip:#C49A2C; --chip-deep:#8A6A14; --link:#1D4F80;
+  --yes:#127046; --yes-bg:#E1F3E8; --maybe:#9A5300; --maybe-bg:#FBEBD3; --no:#B0261E; --no-bg:#FBE2DF;
+  --display:"DIN Alternate","DIN Condensed","Bahnschrift","Roboto Condensed","sans-serif-condensed","Arial Narrow",system-ui,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Roboto Mono",monospace;
+  --r:14px; --cut:34px; --w:46rem;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#0C131A; --card:#151F29; --ink:#E6ECF1; --muted:#95A5B4; --rule:#263340;
+  --chip:#D8B24A; --chip-deep:#E9CB78; --link:#8DC1F2;
+  --yes:#53CF92; --yes-bg:#0F2A1D; --maybe:#F2A944; --maybe-bg:#2E2210; --no:#FF8C82; --no-bg:#301615;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--body)}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--chip);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem;z-index:9}
+
+/* Header: wordmark with a SIM chip for the dot */
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.6rem;flex-wrap:wrap}
+.mark{font:700 1.45rem/1 var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none;display:inline-flex;align-items:baseline}
+.mark i{display:inline-block;width:.42em;height:.5em;margin:0 .08em;border-radius:2px;background:
+  linear-gradient(var(--chip-deep),var(--chip-deep)) 50% 0/1px 100% no-repeat,
+  linear-gradient(var(--chip-deep),var(--chip-deep)) 0 50%/100% 1px no-repeat,var(--chip)}
+.top nav{display:flex;gap:1.1rem;font-size:.95rem}
+.top nav a{color:var(--ink);text-decoration:none}
+.top nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--chip);text-decoration-thickness:3px}
+
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em;margin:0 0 .6rem}
+h1{font-size:clamp(2.1rem,7vw,3.3rem)}
+h2{font-size:1.6rem;margin-top:2.6rem}
+h3{font-size:1.2rem;margin-top:1.4rem}
+p{margin:0 0 1rem}
+.lede{font-size:1.1rem;color:var(--muted);max-width:36rem}
+.eyebrow{font:600 .78rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
+.crumbs{font-size:.85rem;color:var(--muted);margin:1.2rem 0 1.4rem}
+.crumbs a{color:var(--muted)}
+main{padding:1.6rem 0 3rem}
+code,kbd,.mono{font-family:var(--mono);font-size:.92em}
+kbd{background:var(--card);border:1px solid var(--rule);border-bottom-width:2px;border-radius:6px;padding:.05em .4em}
+
+/* The checker */
+.check{margin:1.6rem 0 0}
+.check label{display:block;font-weight:600;margin-bottom:.45rem}
+.field{display:flex;align-items:center;background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:0 .3rem 0 1rem}
+.field input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:500 1.2rem/1 var(--body);padding:1rem 0}
+.field input:focus{outline:none}
+.field:focus-within{box-shadow:0 0 0 4px color-mix(in srgb,var(--chip) 45%,transparent)}
+.hint{font-size:.88rem;color:var(--muted);margin:.55rem 0 0}
+.tries{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 0;padding:0;list-style:none}
+.tries button{font:inherit;font-size:.9rem;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
+.tries button:hover{border-color:var(--ink)}
+
+/* Signature: the verdict is a SIM card. Cut corner, gold chip, one big word. */
+.sim{position:relative;margin:1.4rem 0;padding:1.3rem 1.3rem 1.2rem;background:var(--v-bg,var(--card));color:var(--ink);
+  clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%);border-radius:var(--r) 0 var(--r) var(--r)}
+.sim::before{content:"";position:absolute;right:1.3rem;top:calc(var(--cut) + .5rem);width:2.6rem;height:2rem;border-radius:6px;background:
+  linear-gradient(var(--chip-deep),var(--chip-deep)) 33% 0/1px 100% no-repeat,
+  linear-gradient(var(--chip-deep),var(--chip-deep)) 67% 0/1px 100% no-repeat,
+  linear-gradient(var(--chip-deep),var(--chip-deep)) 0 50%/100% 1px no-repeat,var(--chip);opacity:.9}
+.sim[data-v=yes]{--v:var(--yes);--v-bg:var(--yes-bg)}
+.sim[data-v=maybe]{--v:var(--maybe);--v-bg:var(--maybe-bg)}
+.sim[data-v=no]{--v:var(--no);--v-bg:var(--no-bg)}
+.sim .word{display:block;font:700 clamp(3rem,15vw,4.6rem)/.9 var(--display);letter-spacing:-.02em;color:var(--v);text-transform:uppercase;margin:0 4rem .5rem 0}
+.sim .line{font-family:var(--mono);font-size:.85rem;color:var(--muted);margin:0 0 .6rem}
+.sim p{max-width:34rem}
+.sim .meta{font-size:.82rem;color:var(--muted);margin:0}
+.sim a.more{font-weight:600}
+.sim.idle{--v-bg:var(--card);border:1px dashed var(--rule)}
+.sim.idle .word{color:var(--muted);font-size:2rem}
+@media (prefers-reduced-motion:no-preference){.sim.pop{animation:pop .22s ease-out}@keyframes pop{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}}
+
+/* Steps are a real sequence, so they are numbered */
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 1rem}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 .9rem 2.6rem}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:-.05rem;width:1.8rem;height:1.8rem;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font:700 .9rem/1 var(--display)}
+.path{font-family:var(--mono);font-size:.9rem;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:.1rem .45rem;white-space:normal}
+
+/* Lists and tables */
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.6rem;padding:0;list-style:none;margin:1rem 0}
+.brands a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:.9rem 1rem;text-decoration:none;color:var(--ink);font:700 1.1rem/1.2 var(--display)}
+.brands a span{display:block;font:400 .82rem/1.4 var(--body);color:var(--muted);margin-top:.25rem}
+.brands a:hover{border-color:var(--ink)}
+.models{list-style:none;padding:0;margin:0 0 1rem;border-top:1px solid var(--rule)}
+.models li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+.pill{flex:none;font:700 .78rem/1 var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:.35rem .55rem;border-radius:6px}
+.pill.yes{color:var(--yes);background:var(--yes-bg)}.pill.maybe{color:var(--maybe);background:var(--maybe-bg)}.pill.no{color:var(--no);background:var(--no-bg)}
+.soon{color:var(--muted)}
+.facts{padding-left:1.2rem}.facts li{margin-bottom:.6rem}
+sup a{text-decoration:none;font-family:var(--mono);font-size:.75rem}
+.sources{font-size:.88rem;color:var(--muted)}.sources li{margin-bottom:.3rem;overflow-wrap:anywhere}
+details{border-bottom:1px solid var(--rule);padding:.8rem 0}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:.6rem 0 0}
+.note{border-left:4px solid var(--chip);padding:.2rem 0 .2rem 1rem;margin:1.2rem 0}
+
+/* Partner box: always labelled */
+.partner{margin:2.8rem 0 0;padding:1.2rem 1.3rem;border:1px solid var(--rule);border-radius:var(--r);background:var(--card)}
+.partner .tag{font:600 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.partner h2{margin:.5rem 0 .4rem;font-size:1.35rem}
+.partner p{color:var(--muted);font-size:.95rem}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;border-radius:10px;padding:.75rem 1.1rem}
+.btn:hover{opacity:.9}
+.partner .also{font-size:.88rem;margin:.9rem 0 0;color:var(--muted)}
+
+/* Calculator */
+.calc{display:grid;gap:1rem;margin:1.4rem 0}
+.row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.4rem 1rem;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:.9rem 1rem}
+.row label{font-weight:600}
+.row small{grid-column:1/-1;color:var(--muted);font-size:.82rem}
+.row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--chip-deep)}
+.row output{font:700 1.15rem/1 var(--display)}
+.row select,.row input[type=number]{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:.35rem .5rem}
+.row input[type=number]{width:5.5rem}
+
+footer{border-top:1px solid var(--rule);font-size:.85rem;color:var(--muted);padding:1.6rem 0 2.4rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-bottom:.6rem}
+footer a{color:var(--muted)}
+@media (max-width:30rem){.top nav{gap:.8rem;font-size:.9rem}.sim{--cut:26px}}
+.sim.result{--v:var(--ink);--v-bg:var(--card);border:1px solid var(--rule)}
