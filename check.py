@@ -28,6 +28,7 @@ BANNED = ["SimOptions", "Sparks", "1GLOBAL", "+1", "fair use", "daily cap", "dai
           "Jonathan", "Dion", "same owner", "same company"]
 TRACKERS = ["googletagmanager", "gtag(", "fbq(", "connect.facebook", "facebook.com/tr", "/api/meta-events", "fonts.googleapis"]
 MAX_BYTES = 60 * 1024
+FRAME = "embed/checker.html"   # the embeddable checker, served at /embed/checker
 fails, warns = [], []
 
 
@@ -172,9 +173,15 @@ def main():
     check_indexnow(D)
     check_model_pages(D, locs)
     check_guides(D, locs, review, a.today)
+    check_embed(D, locs)
+    check_this_phone(D)
     for p in gen:
+        if p.relative_to(D).as_posix() == FRAME:
+            continue  # the embeddable checker has no site header or footer, see check_embed()
         if 'href="/data/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "data/index.html":
             fail(f"{p.relative_to(D).as_posix()}: footer lacks the Open data link")
+        if 'href="/embed/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "embed/index.html":
+            fail(f"{p.relative_to(D).as_posix()}: footer lacks the Embed the checker link")
         if not re.search(r'<nav aria-label="Main">.*?<a href="/guides/"', p.read_text(encoding="utf-8")):
             fail(f"{p.relative_to(D).as_posix()}: header lacks the Guides link")
     for f in (ROOT / "data").glob("*.json"):
@@ -581,6 +588,140 @@ def check_guides(D, locs, review, today=None):
     for g in guides:
         if g not in live and f"/guides/{g['slug']}/" in llms + full:
             fail(f"llms files name the guide {g['slug']} before its publish date")
+
+
+def check_embed(D, locs):
+    """W4 embeddable checker: /embed/ page with the code, the frame embed/checker.html, framing headers."""
+    page, frame = D / "embed/index.html", D / FRAME
+    if not page.exists() or not frame.exists():
+        fail("embed/index.html or embed/checker.html missing")
+        return
+    t, f = page.read_text(encoding="utf-8"), frame.read_text(encoding="utf-8")
+    if "/embed/" not in locs:
+        fail("/embed/ missing from the sitemap")
+    if "/embed/checker" in locs or "/embed/checker.html" in locs:
+        fail("the embed frame is in the sitemap")
+    code = re.search(r'<code id="snippet"[^>]*>(.*?)</code>', t, flags=re.S)
+    if not code:
+        fail("embed/index.html: no copy-paste snippet")
+    else:
+        snip = html.unescape(code.group(1))
+        for need in ['<iframe src="https://esim.win/embed/checker"', 'sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"',
+                     'title="', 'height="', 'loading="lazy"']:
+            if need not in snip:
+                fail(f"embed snippet lacks {need!r}")
+        if "<script" in snip or "esimgenius" in snip:
+            fail("embed snippet must be a plain iframe (no script, no partner link)")
+    if 'src="/embed/checker.html"' not in t or 'id="copy"' not in t:
+        fail("embed/index.html: no live preview or no Copy button")
+    if 'class="partner"' in t:
+        fail("embed/index.html: no partner box on the embed page")
+    # the frame
+    if 'name="robots" content="noindex,indexifembedded"' not in f:
+        fail("embed frame: needs robots noindex,indexifembedded")
+    if not re.search(r'<p class="credit"><span>Phone check by <a href="https://esim\.win/">eSIM\.win</a></span>', f):
+        fail("embed frame: credit line 'Phone check by eSIM.win' with a link is missing")
+    if '<base target="_blank">' not in f:
+        fail("embed frame: links must open in a new tab (<base target=\"_blank\">)")
+    for bad, why in [("esimgenius", "partner link"), ('class="partner"', "partner box"), ("style=", "inline style (blocked by its CSP)"),
+                     (" onsubmit=", "inline handler (blocked by its CSP)"), (" onclick=", "inline handler (blocked by its CSP)")]:
+        if bad in f:
+            fail(f"embed frame: {why}")
+    for m in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", f):
+        fail(f"embed frame: inline script {m} (blocked by its CSP)")
+    for u in re.findall(r'(?:href|src)="(https?://[^"]+)"', f):
+        if not u.startswith("https://esim.win/"):
+            fail(f"embed frame: outside URL {u}")
+    for need in ['id="phone"', 'id="verdict"', 'id="steps"']:
+        if need not in f:
+            fail(f"embed frame: {need} missing (the checker needs it)")
+    js = [D / a.lstrip("/") for a in re.findall(r'(?:src|href)="(/assets/[^"]+)"', f)]
+    if not any(re.search(r"/checker\.[0-9a-f]{10}\.js$", str(x)) for x in js):
+        fail("embed frame does not load the shared checker.js")
+    home = (D / "index.html").read_text(encoding="utf-8")
+    home_js = re.search(r'src="(/assets/checker\.[0-9a-f]{10}\.js)"', home)
+    if home_js and f'src="{home_js.group(1)}"' not in f:
+        fail("embed frame and home page load different checker.js files (same verdict data required)")
+    for x in js:
+        body = x.read_text(encoding="utf-8")
+        for w in ["document.cookie", "localStorage", "sessionStorage", "indexedDB", "fetch(", "XMLHttpRequest", "sendBeacon", "WebSocket"]:
+            if w in body:
+                fail(f"{x.name}: {w} (the frame promises no cookies, no tracking, nothing sent)")
+    hd = (D / "_headers").read_text()
+    for path in ("/embed/checker", "/embed/checker.html"):
+        blk = re.search(r"^" + re.escape(path) + r"\n((?:  .*\n)+)", hd, flags=re.M)
+        if not blk or "frame-ancestors *" not in blk.group(1) or "default-src 'none'" not in blk.group(1):
+            fail(f"_headers: {path} needs a CSP with default-src 'none' and frame-ancestors *")
+    if re.search(r"X-Frame-Options", hd, flags=re.I):
+        fail("_headers sets X-Frame-Options: the embed frame could not be framed")
+    if "https://esim.win/embed/" not in (D / "llms.txt").read_text(encoding="utf-8"):
+        fail("llms.txt does not list the embed page")
+
+
+def check_this_phone(D):
+    """"Check this phone" on the home page: Samsung model-number list, the panel, methodology table, JS tests."""
+    try:
+        codes = json.loads((ROOT / "data/model-codes.json").read_text(encoding="utf-8"))["samsung"]
+    except (OSError, ValueError, KeyError) as ex:
+        fail(f"data/model-codes.json unreadable ({ex})")
+        return
+    stems = [c.get("stem", "") for c in codes]
+    if len(set(stems)) != len(stems):
+        fail("data/model-codes.json: duplicate stems")
+    for c in codes:
+        st = c.get("stem", "")
+        if not re.fullmatch(r"[A-Z]\d{3}", st):
+            fail(f"model-codes: bad stem {st!r}")
+        if not c.get("name", "").startswith("Galaxy "):
+            fail(f"model-codes {st}: name should start with 'Galaxy ': {c.get('name')!r}")
+        u = c.get("url", "")
+        if not u.startswith("https://www.samsung.com/") or f"sm-{st.lower()}" not in u:
+            fail(f"model-codes {st}: source must be a samsung.com page naming the model number: {u}")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c.get("read", "")):
+            fail(f"model-codes {st}: no read date")
+        if not c.get("codes") or any(not x.startswith(f"SM-{st}") for x in c["codes"]):
+            fail(f"model-codes {st}: codes seen on the page must start with SM-{st}")
+        if not c.get("page"):
+            fail(f"model-codes {st}: no page label")
+    home = (D / "index.html").read_text(encoding="utf-8")
+    for need in ['id="thisphone"', 'id="test"']:
+        if need not in home:
+            fail(f"index.html: {need} missing (Check this phone)")
+    m = re.search(r'src="(/assets/checker\.[0-9a-f]{10}\.js)"', home)
+    js = (D / m.group(1).lstrip("/")).read_text(encoding="utf-8") if m else ""
+    for c in codes:
+        if f'"{c["stem"]}":' not in js:
+            fail(f"checker.js lacks the Samsung model number {c['stem']}")
+    meth = (D / "methodology/index.html").read_text(encoding="utf-8")
+    if 'id="this-phone"' not in meth or 'href="/methodology/samsung-model-numbers/"' not in meth:
+        fail("methodology: no 'Check this phone' section (#this-phone) linking the Samsung model numbers")
+    sp = D / "methodology/samsung-model-numbers/index.html"
+    if not sp.exists():
+        fail("methodology/samsung-model-numbers/ missing")
+        return
+    st = sp.read_text(encoding="utf-8")
+    for c in codes:
+        row = re.search(r"<tr><th scope=\"row\" data-l=\"Model number\"><code>SM-" + c["stem"] + r"…</code></th><td[^>]*>(.*?)</td><td[^>]*><a href=\"([^\"]+)\"", st)
+        if not row or html.unescape(row.group(1)) != c["name"] or html.unescape(row.group(2)) != c["url"]:
+            fail(f"samsung-model-numbers: row for SM-{c['stem']} missing or not matching data/model-codes.json")
+    if not (ROOT / "tests/checker.test.mjs").exists():
+        fail("tests/checker.test.mjs missing")
+        return
+    import os
+    import shutil
+    node = shutil.which("node")
+    ver = subprocess.run([node, "--version"], capture_output=True, text=True).stdout.strip() if node else ""
+    vm_ = re.match(r"v(\d+)\.(\d+)", ver)
+    if not vm_ or (int(vm_.group(1)), int(vm_.group(2))) < (20, 10):
+        warn(f"node 20.10 or newer not found ({ver or 'none'}): tests/checker.test.mjs not run")
+        return
+    r = subprocess.run([node, "--test", "--test-concurrency=2", str(ROOT / "tests/checker.test.mjs")],
+                       capture_output=True, text=True, env={**os.environ, "ESIMWIN_DIR": str(D)}, timeout=120)
+    if r.returncode != 0:
+        lines = [l for l in (r.stdout + r.stderr).splitlines() if re.search(r"not ok|error|expected|actual", l, flags=re.I)]
+        fail("tests/checker.test.mjs failed:\n" + "\n".join(lines[:25]))
+    else:
+        print("node tests: " + (re.search(r"# pass \d+", r.stdout).group(0) if re.search(r"# pass \d+", r.stdout) else "ok"))
 
 
 def smoke(D, urls):
