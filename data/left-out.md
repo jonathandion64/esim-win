@@ -40,3 +40,17 @@ Facts we looked for on the phone makers' own pages and did not find, so they are
 - Galaxy XCover, Note10 and tablets: model numbers seen on Samsung's pages, but no phone line on the site covers them. Not mapped.
 - The model a browser reports: Chrome and most Android browsers now send a fixed placeholder ("K") in the User-Agent; the model comes only from the browser's own model hint (User-Agent Client Hints), which Firefox and Safari don't offer. Browser behaviour, not a maker fact: not cited.
 - iPhones: Safari reports no model. The site shows the iPhone EID test (Settings → General → About, Apple's page) instead of a guess.
+
+## Guides 5 to 9 (read 2026-12-03)
+- Found today and used in guides 5, 7 and 9 only (the phone pages are unchanged): Data Roaming steps on Apple's roaming page (support.apple.com/en-us/109037), Samsung UK's data roaming page and Google's Pixel mobile network page; where a Galaxy shows its model number (Settings → About phone, Samsung Australia's page; no Samsung UK page found). The entries above that say these were not found still describe the phone pages.
+- Whether any Mac has cellular or takes an eSIM: no Apple page read says either way. Guide 9 gives only the route Apple describes for a Mac: join an iPhone's Personal Hotspot.
+- Which Galaxy models run two eSIMs at once: Samsung's Gulf page says only one eSIM can be active at a time "on most" Galaxy devices and names no exceptions; no Samsung page read lists the exceptions (Samsung Community posts about the S25 are not maker guidance). Guide 8 says "most", as Samsung does.
+- Samsung Gulf's "Does the S23 Series have a SIM card slot" page: not used. It lists "Galaxy A series (A53, A73, and newer models)" with eSIM, which Samsung's own eSIM list contradicts (no A53 or A73 on it).
+- Samsung Gulf's rule that only one eSIM can be opened per carrier: left out (a carrier subscription rule on a regional page, not a phone fact).
+- How the Galaxy Data Roaming switch works with two SIMs: Samsung UK's page shows one switch under Mobile Networks and doesn't say whether it applies per SIM. Guide 5 gives that switch and puts mobile data on the travel eSIM.
+- Samsung's hotspot steps: no Samsung UK page found; guide 9 uses Samsung New Zealand's page (updated 11 Nov 2021).
+- Whether a deleted travel eSIM can be reinstalled from the same QR code on a phone: no Apple, Samsung or Google phone page says so. Guide 6 gives Apple's line (an erased eSIM means a new one from the carrier) and Google's Chromebook line (some eSIM profiles install on one device only).
+- Whether Wi-Fi Calling on the home line avoids roaming fees abroad: no maker page read says so. Not claimed.
+- How many eSIMs a Pixel stores, other than the US Pixel 10 and Pixel 11 phones (8 or more): not on Google's pages read. Not shown.
+- Which Chromebooks and which Windows laptops have eSIM: Google and Microsoft give a Settings check, no model list. Guide 9 gives the Settings checks only.
+- Galaxy Tab and Galaxy Watch eSIM: not covered (guide 9 is about iPad, Apple Watch and laptops); Samsung's eSIM list names Galaxy Tab models with eSIM.

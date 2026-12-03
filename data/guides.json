@@ -1,5 +1,5 @@
 {
- "_about": "Guides for /guides/<slug>/ (build.py). publish_at = the day the guide goes live (UTC); the daily Action publishes it. Text: **x** = on-screen label, [text](/path) = internal link, 'Settings → …' runs are styled as menu paths. Every step and note cites ids from data/phones.json 'sources' (maker pages read on 'checked'). Menu names are copied from those maker pages.",
+ "_about": "Guides for /guides/<slug>/ (build.py). publish_at = the day the guide goes live (UTC); the daily Action publishes it. Text: **x** = on-screen label, [text](/path) = internal link, 'Settings → …' runs are styled as menu paths. Every step and note cites ids from data/phones.json 'sources' (maker pages read on 'checked'). Menu names are copied from those maker pages. Section 'brand' is apple, samsung, google, microsoft, other or null; optional 'jump' names the section in the 'Jump to' links. Optional 'partner_also' = slugs for the partner box's 'Popular' line (default europe, turkey, egypt); guides published from 2026-12-04 use [\"europe\"]: no new links to the Turkey, Egypt or Albania pages before 2026-12-15 (check.py).",
  "guides": [
   {
    "slug": "find-eid",
@@ -831,6 +831,1145 @@
      "a": "No. They are the first steps the phone makers suggest. If they don't help, contact the carrier that issued the eSIM with the error message and the phone's IMEI or EID.",
      "s": [
       "apple-esim-help"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "home-sim-and-travel-esim",
+   "title": "Home SIM plus travel eSIM: two lines, no data roaming | eSIM.win",
+   "h1": "Home SIM plus travel eSIM: use two lines without paying for data roaming",
+   "desc": "Keep your home number for calls and texts and put the data on a travel eSIM: the exact iPhone, Samsung and Pixel settings, and what can still count as roaming.",
+   "publish_at": "2026-12-04",
+   "checked": "2026-12-03",
+   "partner_also": [
+    "europe"
+   ],
+   "lede": "With two lines on one phone, your home number stays reachable while a travel eSIM carries the data. Three settings decide it: the data line, Data Roaming on each line, and what you switch back at home.",
+   "short": {
+    "t": "Make the travel eSIM the line for data, turn on Data Roaming for that line if its provider asks, and keep the home line on for calls and texts with its data roaming off. Apple warns you might still pay roaming fees on the home line, so ask your home carrier how it bills calls and texts abroad.",
+    "s": [
+     "apple-travel",
+     "apple-roam",
+     "samsung-roam",
+     "google-network"
+    ]
+   },
+   "sections": [
+    {
+     "id": "before",
+     "brand": null,
+     "h2": "Before you go",
+     "steps": [],
+     "notes": [
+      {
+       "t": "**The phone must take two lines.** Apple lists Dual SIM with an eSIM on iPhone XS, XS Max, XR and later. Google says a Pixel 3a or later can use one physical SIM and one eSIM. Samsung keeps a list of the Galaxy models with eSIM. Check yours in the [eSIM checker](/).",
+       "s": [
+        "apple-dual",
+        "google-dual",
+        "samsung-list"
+       ]
+      },
+      {
+       "t": "**It must be unlocked.** Apple says that to use two carriers, your carrier must unlock your iPhone, or both plans must come from the same carrier. See [how to check a carrier lock](/guides/carrier-locked-phone/).",
+       "s": [
+        "apple-dual"
+       ]
+      },
+      {
+       "t": "Google's advice to avoid roaming charges: use a prepaid eSIM and activate it when you arrive at your destination.",
+       "s": [
+        "google-esim-about"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "iphone",
+     "brand": "apple",
+     "h2": "iPhone",
+     "steps": [
+      {
+       "t": "Open Settings → Cellular → Cellular Data and select the travel line. Apple says one number at a time can use cellular data.",
+       "s": [
+        "apple-dual"
+       ]
+      },
+      {
+       "t": "Back in Settings → Cellular, tap the travel number, then **Cellular Data Options**, and turn on **Data Roaming** and any other setting its provider suggests.",
+       "s": [
+        "apple-roam"
+       ]
+      },
+      {
+       "t": "Tap your home number, then **Cellular Data Options**, and turn **Data Roaming** off.",
+       "s": [
+        "apple-roam"
+       ]
+      },
+      {
+       "t": "Keep the home line turned on. Apple says that if you keep both lines on, the capabilities of your primary line keep working.",
+       "s": [
+        "apple-travel"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "With iOS 26 and later, a **Turn On Travel eSIM** notification can appear when you arrive. Choose **Travel eSIM and Current eSIM** to keep both: Apple says the travel eSIM is then used for data, and you might still incur roaming fees from your home eSIM.",
+       "s": [
+        "apple-travel"
+       ]
+      },
+      {
+       "t": "Apple says that with **Allow Cellular Data Switching** on, the iPhone uses cellular data from both plans depending on coverage. Leave it off if all data should stay on the travel line.",
+       "s": [
+        "apple-dual"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "samsung",
+     "brand": "samsung",
+     "h2": "Samsung Galaxy",
+     "steps": [
+      {
+       "t": "Open Settings → Connections → SIM manager (on some Galaxy phones: SIM card manager).",
+       "s": [
+        "samsung-list",
+        "samsung-dual"
+       ]
+      },
+      {
+       "t": "Tap **Mobile data** and pick the travel eSIM. Tap **Calls** and **Text Messages** and pick your home SIM.",
+       "s": [
+        "samsung-dual"
+       ]
+      },
+      {
+       "t": "Open Settings → Connections → Mobile Networks and turn on **Data Roaming**. Samsung says this lets the phone use mobile internet abroad.",
+       "s": [
+        "samsung-roam"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Samsung warns that your provider may charge extra for data roaming, which is why data goes to the travel eSIM. If the Data Roaming switch is greyed out, Samsung says to check that Mobile data is on.",
+       "s": [
+        "samsung-roam"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pixel",
+     "brand": "google",
+     "h2": "Google Pixel",
+     "steps": [
+      {
+       "t": "Open Settings → Network & internet → SIMs.",
+       "s": [
+        "google-dual"
+       ]
+      },
+      {
+       "t": "Under “Your primary SIMs”, tap **Mobile data** and choose the travel eSIM. Set **Calls** and **Texts** to your home SIM.",
+       "s": [
+        "google-dual"
+       ]
+      },
+      {
+       "t": "Tap the travel SIM and turn on **Roaming**. Google says it lets the phone send data over other carriers' networks when you leave your carrier's area.",
+       "s": [
+        "google-fix",
+        "google-network"
+       ]
+      },
+      {
+       "t": "Tap your home SIM and check that **Roaming** is off.",
+       "s": [
+        "google-fix",
+        "google-network"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Google says only one SIM can be the default for data, and that dual SIM and eSIM work with some carriers only.",
+       "s": [
+        "google-dual"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "home",
+     "brand": null,
+     "h2": "Back home",
+     "steps": [],
+     "notes": [
+      {
+       "t": "With iOS 26 and later, Apple says the iPhone turns off the travel eSIM and turns your home SIM back on when you return, depending on your country or region. If it doesn't, open Settings → Cellular, make sure **Turn On this Line** is on for your home line, and turn off travel lines you no longer use.",
+       "s": [
+        "apple-travel"
+       ]
+      },
+      {
+       "t": "On a Galaxy, switch **Mobile data** back to the home SIM in SIM manager. On a Pixel, do it under “Your primary SIMs”, and turn off **Use this SIM** for the travel SIM to switch it off without deleting it.",
+       "s": [
+        "samsung-dual",
+        "google-dual"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will I still get calls and texts on my home number?",
+     "a": "Yes, if the home line stays on. Apple says the capabilities of your primary line keep working when both lines are on, and Samsung says two active SIMs both receive calls and messages.",
+     "s": [
+      "apple-travel",
+      "samsung-dual"
+     ]
+    },
+    {
+     "q": "Can calls on my home line abroad still count as roaming?",
+     "a": "They can. Apple says you might still incur roaming fees from your home eSIM when both lines are on. Ask your home carrier how it bills calls and texts abroad.",
+     "s": [
+      "apple-travel"
+     ]
+    },
+    {
+     "q": "Do I need Data Roaming on for the travel eSIM?",
+     "a": "Follow its provider's instructions. Apple's steps for a line used abroad are to turn on Data Roaming and the other settings the carrier suggests.",
+     "s": [
+      "apple-roam"
+     ]
+    },
+    {
+     "q": "Do iMessage and FaceTime keep my home number?",
+     "a": "Apple says that if you use only the travel eSIM, FaceTime and iMessage continue to work on your home line.",
+     "s": [
+      "apple-travel"
+     ]
+    },
+    {
+     "q": "Can both lines use mobile data at the same time?",
+     "a": "No. Apple says one number at a time can use cellular data, and Google says only one SIM can be the default for data.",
+     "s": [
+      "apple-dual",
+      "google-dual"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "move-esim-to-new-phone",
+   "title": "Moving an eSIM to a new phone: what moves, what doesn't | eSIM.win",
+   "h1": "Moving an eSIM to a new phone: what moves and what does not",
+   "desc": "How iPhone, Samsung Galaxy and Pixel move an eSIM to a new phone, what stays behind, and why not to delete an eSIM you still need. Menu names from the makers' pages.",
+   "publish_at": "2026-12-04",
+   "checked": "2026-12-03",
+   "partner_also": [
+    "europe"
+   ],
+   "lede": "An eSIM can't be popped out and put in the new phone. Depending on the carrier, the phone moves it for you, or the carrier issues a new one.",
+   "short": {
+    "t": "iPhone, Galaxy and Pixel can each move an eSIM from the old phone in Settings, if the carrier supports it. The line moves: the old phone's SIM stops working. Without a transfer, the carrier issues a new eSIM. Don't delete an eSIM you still need: Apple says an erased eSIM means getting a new one from the carrier.",
+    "s": [
+     "apple-esim",
+     "samsung-list",
+     "google-transfer",
+     "apple-erase"
+    ]
+   },
+   "sections": [
+    {
+     "id": "what",
+     "brand": null,
+     "h2": "What moves, and what does not",
+     "steps": [],
+     "notes": [
+      {
+       "t": "**The line moves, it isn't copied.** Apple says the plan on the new iPhone deactivates the previous SIM when it activates. After a transfer from Android, the SIM on the Android phone deactivates.",
+       "s": [
+        "apple-esim",
+        "apple-android"
+       ]
+      },
+      {
+       "t": "**Only with a carrier that supports it.** Apple's eSIM Quick Transfer works if your carrier supports it. Samsung lists the carriers that may allow its transfer, and Google says that, depending on your carrier, it may happen during setup.",
+       "s": [
+        "apple-esim",
+        "samsung-list",
+        "google-transfer"
+       ]
+      },
+      {
+       "t": "**A deleted eSIM doesn't come back by itself.** Apple says that if you erase an eSIM, you need to contact your carrier to get a new one. Google's Chromebook help adds that some eSIM profiles can only be installed on one device.",
+       "s": [
+        "apple-erase",
+        "chromebook-esim"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "iphone",
+     "brand": "apple",
+     "h2": "To a new iPhone",
+     "steps": [
+      {
+       "t": "Sign in to both iPhones with your Apple Account, keep them close with Bluetooth on, and update both to iOS 18.4 or later.",
+       "s": [
+        "apple-esim"
+       ]
+      },
+      {
+       "t": "On the new iPhone, open Settings → Cellular and tap **Set Up Cellular** or **Add eSIM**.",
+       "s": [
+        "apple-esim"
+       ]
+      },
+      {
+       "t": "Choose the plan to transfer. If no list of numbers appears, tap **Transfer From Nearby iPhone**.",
+       "s": [
+        "apple-esim"
+       ]
+      },
+      {
+       "t": "On the old iPhone, tap **Transfer**, or enter the code the new iPhone shows. Wait for the plan to activate.",
+       "s": [
+        "apple-esim"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "With iOS 26 or later, Apple says you can transfer more than one phone number.",
+       "s": [
+        "apple-esim"
+       ]
+      },
+      {
+       "t": "From Android: with iOS 26 and later, some carriers and phone makers support Settings → Cellular → **Add eSIM** → **Transfer from Android** (iPhone 11 or later, Android 16 or later). If yours don't, Apple says to contact your carrier.",
+       "s": [
+        "apple-android"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "samsung",
+     "brand": "samsung",
+     "h2": "To a Samsung Galaxy",
+     "steps": [
+      {
+       "t": "Check that the new Galaxy is unlocked: Samsung says the transfer needs it.",
+       "s": [
+        "samsung-list"
+       ]
+      },
+      {
+       "t": "On the new phone, open Settings → Connections → SIM manager and tap **Add eSIM**.",
+       "s": [
+        "samsung-list"
+       ]
+      },
+      {
+       "t": "Tap **Transfer SIM from Galaxy/Android phone**, or **Transfer SIM from iPhone**.",
+       "s": [
+        "samsung-list"
+       ]
+      },
+      {
+       "t": "From an Android phone, tap **Transfer** on the old phone and enter the 6-digit code the new one shows. From an iPhone, scan the QR code on the Galaxy with the iPhone and choose the number.",
+       "s": [
+        "samsung-list"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Carrier not on Samsung's list for this eSIM Instant Transfer? Samsung says to contact your network carrier.",
+       "s": [
+        "samsung-list"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pixel",
+     "brand": "google",
+     "h2": "To a Google Pixel",
+     "steps": [
+      {
+       "t": "For an automatic transfer, Google asks for Android 12 or later on both phones, the current Google Play services and a screen lock.",
+       "s": [
+        "google-transfer"
+       ]
+      },
+      {
+       "t": "During setup, keep the other phone near, choose the SIM to transfer, and tap **Transfer**, then **Activate**.",
+       "s": [
+        "google-transfer"
+       ]
+      },
+      {
+       "t": "After setup: Settings → Network & internet → SIMs → **Add SIM** → **Transfer SIM from another device**.",
+       "s": [
+        "google-transfer"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Google says your existing phone or eSIM can still work if the transfer fails. Try again, and contact your carrier if it keeps failing.",
+       "s": [
+        "google-transfer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "old",
+     "brand": null,
+     "h2": "Before the old phone leaves your hands",
+     "steps": [],
+     "notes": [
+      {
+       "t": "**iPhone:** Apple says to erase the eSIM once its plan is on another device, or before you sell, trade in or give the phone away: Settings → Cellular, then **Delete eSIM**, or tap the plan and **Delete Plan**. Apple also says not to erase an eSIM to fix a problem unless your carrier tells you to.",
+       "s": [
+        "apple-erase"
+       ]
+      },
+      {
+       "t": "**Galaxy:** Settings → Connections → SIM card manager, select the plan, switch it off and tap **Remove**. Samsung says removing a plan doesn't affect your contract with the network provider.",
+       "s": [
+        "samsung-esim"
+       ]
+      },
+      {
+       "t": "**Pixel:** Settings → Network & internet → Mobile network, select the eSIM and tap **Erase eSIM**.",
+       "s": [
+        "google-dual"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does my eSIM move to a new phone by itself?",
+     "a": "Only if the carrier supports it. Apple's eSIM Quick Transfer, Samsung's eSIM Instant Transfer and Google's SIM transfer all depend on the carrier. Otherwise the carrier sets up a new eSIM.",
+     "s": [
+      "apple-esim",
+      "samsung-list",
+      "google-transfer"
+     ]
+    },
+    {
+     "q": "Can I move an eSIM from Android to iPhone?",
+     "a": "With iOS 26 and later, some carriers and phone makers support it in the iPhone's Settings. If yours don't, Apple says to contact your carrier.",
+     "s": [
+      "apple-android"
+     ]
+    },
+    {
+     "q": "Can I reinstall a deleted eSIM from the same QR code?",
+     "a": "Don't count on it. Apple says that after you erase an eSIM you need a new one from your carrier, and Google says some eSIM profiles can only be installed on one device.",
+     "s": [
+      "apple-erase",
+      "chromebook-esim"
+     ]
+    },
+    {
+     "q": "Should I erase the eSIM before selling my phone?",
+     "a": "Yes. Apple says to erase it when you sell, trade in or give away the device, and to choose to erase the device and the eSIM profile when asked.",
+     "s": [
+      "apple-erase",
+      "apple-sell"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "phone-bought-abroad-esim",
+   "title": "Phone bought abroad: does it have eSIM? | eSIM.win",
+   "h1": "Phone bought abroad: does it have eSIM?",
+   "desc": "The same phone can differ by country. Read the model number on iPhone, Samsung and Pixel, compare it with the maker's list, then check the EID and the carrier lock.",
+   "publish_at": "2026-12-04",
+   "checked": "2026-12-03",
+   "partner_also": [
+    "europe"
+   ],
+   "lede": "A phone's name doesn't settle it: the version sold in one country can differ from the version sold in another. Find the model number, compare it with the maker's list, then check the phone itself.",
+   "short": {
+    "t": "Read the model number in Settings (iPhone: General → About; Galaxy and Pixel: About phone) and compare it with the maker's list. The makers name the versions that differ: iPhones from China mainland, Hong Kong and Macao, some Galaxy A models, and eSIM-only US iPhones and Pixels. Then look for an EID and check the carrier lock.",
+    "s": [
+     "apple-modelnum",
+     "samsung-model",
+     "google-model",
+     "apple-nano",
+     "samsung-list",
+     "apple-models",
+     "google-esim-about"
+    ]
+   },
+   "sections": [
+    {
+     "id": "iphone",
+     "brand": "apple",
+     "h2": "iPhone",
+     "steps": [
+      {
+       "t": "Open Settings → General → About. To the right of **Model Number** is a part number: tap it to show the model number (Apple's look like A3287).",
+       "s": [
+        "apple-modelnum",
+        "apple-models"
+       ]
+      },
+      {
+       "t": "Find that number in Apple's list of iPhone models, which names the countries or regions for each one, or in our [iPhone table](/phones/apple/).",
+       "s": [
+        "apple-models"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Apple says certain iPhone models bought in China mainland, Hong Kong or Macao have Dual SIM with two nano-SIM cards. In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM.",
+       "s": [
+        "apple-nano",
+        "apple-china"
+       ]
+      },
+      {
+       "t": "An eSIM iPhone bought in China mainland can add a travel eSIM outside China mainland, with location services on. Apple says eSIMs from other carriers can't be installed while you are in China mainland, and the phone holds up to two eSIMs.",
+       "s": [
+        "apple-china"
+       ]
+      },
+      {
+       "t": "Apple's model list shows no SIM tray on US models from the iPhone 14 on, and on iPhone 17 and iPhone 18 Pro models from the US, Canada, Japan, Mexico and several Gulf countries, among others. iPhone Air and iPhone Duo have no SIM tray anywhere.",
+       "s": [
+        "apple-models"
+       ]
+      },
+      {
+       "t": "Apple says an unlocked eSIM-only iPhone can be activated with carriers all over the world, and to check its cellular band support for the country. It also says an eSIM from a China mainland carrier can't be used on an iPhone bought outside China mainland.",
+       "s": [
+        "apple-travel"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "samsung",
+     "brand": "samsung",
+     "h2": "Samsung Galaxy",
+     "steps": [
+      {
+       "t": "Open Settings → About phone. Samsung shows the model number there with the IMEI and the serial number. On older software, tap **Status** first.",
+       "s": [
+        "samsung-model"
+       ]
+      },
+      {
+       "t": "Find the model in Samsung's eSIM list or in our [Samsung table](/phones/samsung/), and read any region note next to it.",
+       "s": [
+        "samsung-list"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Samsung lists some models for some regions only: for example the Galaxy A36 for Europe, North America and Korea, the A26 for North America and the A25 5G for Japan.",
+       "s": [
+        "samsung-list"
+       ]
+      },
+      {
+       "t": "Samsung adds that, depending on the country of origin, eSIM may not be supported even on a model it lists.",
+       "s": [
+        "samsung-list"
+       ]
+      },
+      {
+       "t": "Samsung says the model number varies with the release year, the colour, the carrier and other factors, so two phones with the same name can carry different numbers.",
+       "s": [
+        "samsung-model"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pixel",
+     "brand": "google",
+     "h2": "Google Pixel",
+     "steps": [
+      {
+       "t": "Open Settings → About phone and scroll to **Model**.",
+       "s": [
+        "google-model"
+       ]
+      },
+      {
+       "t": "Compare it with the codes in Google's spec sheet, which lists separate codes for some versions, such as Japan, or use our [Pixel table](/phones/google/).",
+       "s": [
+        "google-specs"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Google says a Pixel 3a bought in Japan can't have two SIMs.",
+       "s": [
+        "google-dual"
+       ]
+      },
+      {
+       "t": "Google's spec sheet gives the US versions of the Pixel 10, 10 Pro and 10 Pro XL and of the Pixel 11, 11 Pro and 11 Pro XL two eSIMs and no nano SIM. The versions for the rest of the world take one nano SIM and one eSIM.",
+       "s": [
+        "google-specs"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "then",
+     "brand": null,
+     "h2": "Then check the phone itself",
+     "steps": [],
+     "notes": [
+      {
+       "t": "Look for an EID in Settings. If one is listed, the phone has eSIM: see [where each maker puts it](/guides/find-eid/).",
+       "s": []
+      },
+      {
+       "t": "A phone sold by a carrier may be locked to it. Google says a phone bought from a carrier could be SIM-locked for up to 2 years. See [how to check a carrier lock](/guides/carrier-locked-phone/).",
+       "s": [
+        "google-unlock"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does an iPhone from Hong Kong have eSIM?",
+     "a": "It depends on the model. Apple lists the iPhone XR, XS Max and the iPhone 11 to 16 models from Hong Kong and Macao with two nano-SIM cards, except the mini models and the 16e. For those and for the iPhone XS, SE (2nd and 3rd generation), Air, Duo and the iPhone 17 and 18 Pro models, Apple points owners in Hong Kong and Macao to its eSIM page.",
+     "s": [
+      "apple-nano"
+     ]
+    },
+    {
+     "q": "Does a US iPhone work abroad?",
+     "a": "Apple says an unlocked eSIM-only iPhone can be activated with carriers all over the world, and to check its cellular band support for the country. US models from the iPhone 14 on have no SIM tray.",
+     "s": [
+      "apple-travel",
+      "apple-models"
+     ]
+    },
+    {
+     "q": "Is a Galaxy from another country the same phone?",
+     "a": "Not always. Samsung lists some models with eSIM for some regions only, and says eSIM may not be supported depending on the country of origin, even on a model it lists.",
+     "s": [
+      "samsung-list"
+     ]
+    },
+    {
+     "q": "Can an iPhone from China mainland use a travel eSIM?",
+     "a": "If it is one of the models that support eSIM there, yes, outside China mainland and with location services on. Apple says eSIMs from carriers outside China mainland can't be installed while you are there.",
+     "s": [
+      "apple-china"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "how-many-esims",
+   "title": "How many eSIMs can a phone hold, and how many work at once | eSIM.win",
+   "h1": "How many eSIMs can a phone hold, and how many work at once",
+   "desc": "Stored and active are two different numbers. What Apple, Samsung and Google say for iPhone, Galaxy and Pixel, and for iPad, Apple Watch and Chromebook.",
+   "publish_at": "2026-12-04",
+   "checked": "2026-12-03",
+   "partner_also": [
+    "europe"
+   ],
+   "lede": "Two numbers matter: how many eSIMs a phone can store, and how many lines it can use at the same time. A travel eSIM you are not using can stay stored and switched off. Here is what each maker says.",
+   "short": {
+    "t": "iPhone: eight or more stored, two lines at once (two eSIMs on iPhone 13 and later). Galaxy: up to 20 eSIM profiles, fewer if they are large, and on most models one eSIM active at a time, next to a physical SIM. Pixel: one physical SIM and one eSIM, or two eSIMs at once on Pixel 7 and later if the carrier allows.",
+    "s": [
+     "apple-esim",
+     "apple-dual",
+     "samsung-esim-max",
+     "samsung-esim-active",
+     "google-dual"
+    ]
+   },
+   "sections": [
+    {
+     "id": "iphone",
+     "brand": "apple",
+     "h2": "iPhone",
+     "steps": [
+      {
+       "t": "Open Settings → Cellular and tap a plan to manage it.",
+       "s": [
+        "apple-dual"
+       ]
+      },
+      {
+       "t": "Use **Turn On this Line** to switch a stored line on or off.",
+       "s": [
+        "apple-travel"
+       ]
+      },
+      {
+       "t": "Choose which line carries data in Settings → Cellular → Cellular Data.",
+       "s": [
+        "apple-dual"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Apple says an iPhone can manage up to eight or more eSIMs.",
+       "s": [
+        "apple-esim"
+       ]
+      },
+      {
+       "t": "Dual SIM works with a physical SIM and an eSIM, and iPhone 13 models and later also support two eSIMs. Both numbers make and receive calls; one number at a time uses cellular data.",
+       "s": [
+        "apple-dual"
+       ]
+      },
+      {
+       "t": "An eSIM iPhone bought in China mainland stores up to two eSIMs. With two installed, Apple says you have to delete one to add a travel eSIM abroad.",
+       "s": [
+        "apple-china"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "samsung",
+     "brand": "samsung",
+     "h2": "Samsung Galaxy",
+     "steps": [
+      {
+       "t": "Open Settings → Connections → SIM manager (on some phones: SIM card manager).",
+       "s": [
+        "samsung-list",
+        "samsung-dual"
+       ]
+      },
+      {
+       "t": "Tap a SIM or eSIM plan and use its switch to turn it on or off.",
+       "s": [
+        "samsung-dual",
+        "samsung-esim"
+       ]
+      },
+      {
+       "t": "Choose the SIM for **Calls**, **Text Messages** and **Mobile data** in the same menu.",
+       "s": [
+        "samsung-dual"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Samsung's Gulf support says a Galaxy can download up to 20 eSIM profiles, fewer if large profiles fill the eSIM chip's memory, and that this is not the number of eSIMs that can be open.",
+       "s": [
+        "samsung-esim-max"
+       ]
+      },
+      {
+       "t": "Another Samsung Gulf page says only one eSIM can be active at a time on most Galaxy devices. Samsung's US page says eSIM phones also have space for one physical SIM.",
+       "s": [
+        "samsung-esim-active",
+        "samsung-sim-types"
+       ]
+      },
+      {
+       "t": "With two SIMs on, Samsung says you receive calls and messages on both, but while you are on a call on one, the other can't take a new call.",
+       "s": [
+        "samsung-dual"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pixel",
+     "brand": "google",
+     "h2": "Google Pixel",
+     "steps": [
+      {
+       "t": "Open Settings → Network & internet → SIMs to see your SIMs.",
+       "s": [
+        "google-dual"
+       ]
+      },
+      {
+       "t": "To add a second eSIM on a Pixel 7 or later, tap **Add SIM** and follow the instructions.",
+       "s": [
+        "google-dual"
+       ]
+      },
+      {
+       "t": "To switch a SIM off without deleting it: Settings → Network & internet → Mobile network, tap the SIM and turn off **Use this SIM**.",
+       "s": [
+        "google-dual"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Google says a Pixel 3a or later can use one physical SIM and one eSIM, and a Pixel 7 or later two eSIM profiles at once if the carrier allows it. Only one SIM can be the default for data.",
+       "s": [
+        "google-dual"
+       ]
+      },
+      {
+       "t": "Google's spec sheet gives the US versions of the Pixel 10 and Pixel 11 phones, except the Pro Fold models and the 10a, two active eSIMs and room for 8 or more.",
+       "s": [
+        "google-specs"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "devices",
+     "brand": null,
+     "h2": "iPad, Apple Watch and Chromebook",
+     "steps": [],
+     "notes": [
+      {
+       "t": "**iPad:** Apple says an eSIM iPad can manage eight or more eSIMs.",
+       "s": [
+        "apple-ipad-esim"
+       ]
+      },
+      {
+       "t": "**Apple Watch:** Apple says up to five cellular plans, but the watch connects to one at a time.",
+       "s": [
+        "apple-watch-dual"
+       ]
+      },
+      {
+       "t": "**Chromebook:** Google says you can add up to 5 eSIM profiles. More in [eSIM on iPad, Apple Watch and laptops](/guides/esim-ipad-apple-watch-laptop/).",
+       "s": [
+        "chromebook-esim"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "trip",
+     "brand": null,
+     "h2": "What it means for a trip",
+     "steps": [],
+     "notes": [
+      {
+       "t": "Two active lines are enough for the usual setup: the home line for calls and texts, the travel eSIM for data. See [how to set up two lines](/guides/home-sim-and-travel-esim/).",
+       "s": []
+      },
+      {
+       "t": "Travel eSIMs from earlier trips can stay stored and switched off. Delete one only if you are sure: Apple says an erased eSIM means getting a new one from the carrier.",
+       "s": [
+        "apple-erase"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many eSIMs can an iPhone hold?",
+     "a": "Apple says eight or more. Two lines can be active at once.",
+     "s": [
+      "apple-esim",
+      "apple-dual"
+     ]
+    },
+    {
+     "q": "Can a Samsung Galaxy use two eSIMs at the same time?",
+     "a": "Samsung's Gulf support says only one eSIM can be active at a time on most Galaxy devices. The second line is then a physical SIM.",
+     "s": [
+      "samsung-esim-active",
+      "samsung-sim-types"
+     ]
+    },
+    {
+     "q": "Which Pixel phones can use two eSIMs at once?",
+     "a": "Google says a Pixel 7, Pixel 7 Pro or later, if your carrier allows it.",
+     "s": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can two lines use mobile data at the same time?",
+     "a": "No. Apple says one number at a time can use cellular data, and Google says only one SIM can be the default for data.",
+     "s": [
+      "apple-dual",
+      "google-dual"
+     ]
+    },
+    {
+     "q": "How many plans can an Apple Watch hold?",
+     "a": "Apple says up to five cellular plans, with the watch connected to one at a time.",
+     "s": [
+      "apple-watch-dual"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "esim-ipad-apple-watch-laptop",
+   "title": "eSIM on iPad, Apple Watch and laptops for travel | eSIM.win",
+   "h1": "eSIM on iPad, Apple Watch and laptops for travel",
+   "desc": "Which iPads take an eSIM, why Apple Watch follows your iPhone's carrier, and how to add an eSIM on a Windows laptop or a Chromebook, with the makers' menu names.",
+   "publish_at": "2026-12-04",
+   "checked": "2026-12-03",
+   "partner_also": [
+    "europe"
+   ],
+   "lede": "A phone is not the only device that takes an eSIM. Here is what Apple, Microsoft and Google say about iPad, Apple Watch, Windows laptops and Chromebooks, and the fallback for a laptop without one: your phone's hotspot.",
+   "short": {
+    "t": "Many iPad Wi-Fi + Cellular models take an eSIM. Apple Watch uses a plan from your iPhone's carrier, so a travel eSIM goes on the iPhone. A Windows PC with a Cellular page in Settings, or a Chromebook with Mobile data, can add an eSIM profile. Any other laptop can share your phone's data through its hotspot.",
+    "s": [
+     "apple-ipad-esim",
+     "apple-watch-cell",
+     "ms-esim",
+     "chromebook-esim",
+     "apple-hotspot"
+    ]
+   },
+   "sections": [
+    {
+     "id": "ipad",
+     "brand": "apple",
+     "jump": "iPad",
+     "h2": "iPad",
+     "steps": [
+      {
+       "t": "Check the model: only the Wi-Fi + Cellular iPads in Apple's list take an eSIM (see the first question below).",
+       "s": [
+        "apple-ipad-esim"
+       ]
+      },
+      {
+       "t": "With a QR code from the provider: scan it with the Camera app, tap the **Cellular Plan Detected** notification, then **Continue** and **Add Cellular Plan**.",
+       "s": [
+        "apple-ipad-esim"
+       ]
+      },
+      {
+       "t": "Abroad: Settings → Cellular Data, turn on Cellular Data, tap **Cellular Data Options** and turn on **Data Roaming** and any other setting the provider suggests.",
+       "s": [
+        "apple-roam"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "iPad Pro (M4), iPad Air (M2), iPad (A16), iPad mini (A17 Pro) and later models are eSIM-only, with no SIM tray, Apple says.",
+       "s": [
+        "apple-ipad-esim"
+       ]
+      },
+      {
+       "t": "If your iPad is unlocked, Apple says you can use eSIM plans from other carriers too.",
+       "s": [
+        "apple-ipad-carriers"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "watch",
+     "brand": "apple",
+     "jump": "Apple Watch",
+     "h2": "Apple Watch",
+     "steps": [
+      {
+       "t": "Ask your iPhone carrier to add the watch to your iPhone's roaming plan. Apple says not all carriers support international roaming on Apple Watch.",
+       "s": [
+        "apple-watch-cell"
+       ]
+      },
+      {
+       "t": "On the watch, open Settings → Cellular and turn on **Data Roaming**.",
+       "s": [
+        "apple-watch-cell"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Apple says your iPhone and Apple Watch must use the same carrier, and that prepaid accounts aren't currently supported. A prepaid travel eSIM from another provider belongs on the iPhone.",
+       "s": [
+        "apple-watch-cell"
+       ]
+      },
+      {
+       "t": "Roaming needs watchOS 9.1 or later on a cellular Apple Watch Series 5 or later, SE or later, or Ultra or later. Cellular models come in regional versions: Apple says no single Apple Watch model supports every band used worldwide.",
+       "s": [
+        "apple-watch-cell"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "windows",
+     "brand": "microsoft",
+     "jump": "Windows",
+     "h2": "Windows laptops",
+     "steps": [
+      {
+       "t": "Open Start → Settings → Network & internet. If a **Cellular** page is listed, the PC supports cellular connectivity.",
+       "s": [
+        "ms-esim"
+       ]
+      },
+      {
+       "t": "Open Settings → Network & internet → Cellular → eSIM profiles and select **Add profile**.",
+       "s": [
+        "ms-esim"
+       ]
+      },
+      {
+       "t": "Select **Let me enter an activation code I have from my mobile operator**, scan the QR code or type the code, then select **Download**.",
+       "s": [
+        "ms-esim"
+       ]
+      },
+      {
+       "t": "Choose the profile under eSIM profiles and select **Use**.",
+       "s": [
+        "ms-esim"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Microsoft says **Data roaming options** (Settings → Network & internet → Cellular) decides whether cellular data stays on outside your mobile operator's network.",
+       "s": [
+        "ms-cellular"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chromebook",
+     "brand": "google",
+     "jump": "Chromebook",
+     "h2": "Chromebooks",
+     "steps": [
+      {
+       "t": "Select the time at the bottom right, then Settings. A **Mobile data** option under Network means the Chromebook can connect to a mobile network.",
+       "s": [
+        "chromebook-mobile"
+       ]
+      },
+      {
+       "t": "Connect to Wi-Fi, then select **Mobile data** and **Add cellular**. Scan for profiles, or choose **Manually** to scan the provider's QR code.",
+       "s": [
+        "chromebook-esim"
+       ]
+      },
+      {
+       "t": "Abroad, turn on **Allow mobile data roaming** in the Mobile data settings.",
+       "s": [
+        "chromebook-mobile"
+       ]
+      }
+     ],
+     "notes": [
+      {
+       "t": "Google says eSIM needs ChromeOS version 92 or later, that a Chromebook holds up to 5 eSIM profiles, and that some eSIM profiles can only be installed on one device.",
+       "s": [
+        "chromebook-esim"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hotspot",
+     "brand": null,
+     "h2": "No eSIM in the laptop: use your phone's hotspot",
+     "steps": [],
+     "notes": [
+      {
+       "t": "**iPhone:** Settings → Personal Hotspot (or Settings → Cellular → Personal Hotspot), then turn on **Allow Others to Join**. On a Mac, click Wi-Fi in the menu bar and choose the iPhone.",
+       "s": [
+        "apple-hotspot"
+       ]
+      },
+      {
+       "t": "**Samsung Galaxy:** Settings → Connections → **Mobile Hotspot and Tethering**, then the switch next to **Mobile Hotspot**.",
+       "s": [
+        "samsung-hotspot"
+       ]
+      },
+      {
+       "t": "**Pixel and other Android phones:** swipe down from the top of the screen and tap **Hotspot**.",
+       "s": [
+        "google-hotspot"
+       ]
+      },
+      {
+       "t": "The laptop then uses the phone's data line, so make the travel eSIM the data line first. Apple says Personal Hotspot needs a carrier that supports it, and Google says some carriers limit tethering. Google's Chromebook help also says using your phone's mobile data network with a Chromebook is not recommended.",
+       "s": [
+        "apple-hotspot",
+        "google-hotspot",
+        "chromebook-mobile"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which iPads take an eSIM?",
+     "a": "Apple lists the Wi-Fi + Cellular models of iPad Pro 11-inch (1st generation and later), iPad Pro 13-inch (3rd generation and later), iPad Air (3rd generation and later), iPad (7th generation and later) and iPad mini (5th generation and later).",
+     "s": [
+      "apple-ipad-esim"
+     ]
+    },
+    {
+     "q": "Can I put a travel eSIM on my Apple Watch?",
+     "a": "Apple says the iPhone and the watch must use the same carrier, and that prepaid accounts aren't currently supported. For roaming, the watch joins your iPhone carrier's roaming plan.",
+     "s": [
+      "apple-watch-cell"
+     ]
+    },
+    {
+     "q": "How do I know if my Windows laptop takes an eSIM?",
+     "a": "Microsoft says to look for a Cellular page in Settings → Network & internet, and for eSIM in the Use this SIM for cellular data list.",
+     "s": [
+      "ms-esim"
+     ]
+    },
+    {
+     "q": "How many eSIM profiles does a Chromebook hold?",
+     "a": "Google says you can add up to 5 eSIM profiles.",
+     "s": [
+      "chromebook-esim"
+     ]
+    },
+    {
+     "q": "Can my laptop use my travel eSIM's data?",
+     "a": "Through the phone's hotspot, if the provider allows it. Apple says Personal Hotspot needs a carrier that supports it, and Google says some carriers limit tethering.",
+     "s": [
+      "apple-hotspot",
+      "google-hotspot"
      ]
     }
    ]
