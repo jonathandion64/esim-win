@@ -217,9 +217,10 @@
     here.innerHTML = '<div class="tp-t"><p class="tp-eye">' + eyebrow + '</p>' + body + '</div>' + (button || "");
     here.hidden = false;
   }
+  var motion = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) ? "smooth" : "auto";
   function toTest() {
     var h = $("test");
-    if (h && h.scrollIntoView) h.scrollIntoView({behavior: "smooth", block: "start"});
+    if (h && h.scrollIntoView) h.scrollIntoView({behavior: motion, block: "start"});
   }
   device(navigator).then(function (d) {
     if (d.os === "ios") {
@@ -242,7 +243,7 @@
           '<button type="button" class="tp-btn alt" data-tp="test">Show the 30-second test</button>');
       }
       var b = here.querySelector('[data-tp="check"]');
-      if (b) b.addEventListener("click", function () { input.value = r.name; render(); out.scrollIntoView && out.scrollIntoView({behavior: "smooth", block: "nearest"}); });
+      if (b) b.addEventListener("click", function () { input.value = r.name; render(); if (out.scrollIntoView) out.scrollIntoView({behavior: motion, block: "nearest"}); });
     }
     var t = here.querySelector('[data-tp="test"]');
     if (t) t.addEventListener("click", toTest);
