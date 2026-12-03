@@ -1,6 +1,7 @@
 {
- "_about": "Site-wide settings for build.py. contact_email is the address the old legal page already published.",
+ "_about": "Site-wide settings for build.py. contact_email is the address the old legal page already published. indexnow_key is public by design: build.py serves it at /<key>.txt so IndexNow can verify the pings from the daily Action.",
  "content_updated": "2026-12-03",
  "legal_updated": "2026-12-03",
- "contact_email": "privacy@esim.win"
+ "contact_email": "privacy@esim.win",
+ "indexnow_key": "a032b06762efe90b4d5daf5351c21295"
 }
