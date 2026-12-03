@@ -40,6 +40,9 @@ BRAND_SHORT = {"apple": "Apple", "samsung": "Samsung", "google": "Google", "othe
 HUBS = {"apple": "apple", "samsung": "samsung", "google": "google"}  # brand hub slugs: /phones/<slug>/
 DATA_JSON = "/data/esim-win-phones.json"   # open list downloads (data/ also holds the source files,
 DATA_CSV = "/data/esim-win-phones.csv"     # so data/phones.json is taken)
+EMBED_URL = SITE + "/embed/checker"        # what other sites put in their iframe (Cloudflare serves
+EMBED_FILE = "embed/checker.html"          # embed/checker.html at /embed/checker)
+EMBED_H = 640
 LICENCE = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/")
 
 e = html.escape
@@ -70,6 +73,7 @@ class Build:
             p["live"] = bool(p["slug"]) and (review or p["publish_at"] <= today.isoformat())
             p["url"] = f"/phones/{p['slug']}/" if p["live"] else None
         self.guides = load("guides.json")["guides"]
+        self.codes = load("model-codes.json")
         for g in self.guides:
             g["live"] = review or g["publish_at"] <= today.isoformat()
             g["url"] = f"/guides/{g['slug']}/" if g["live"] else None
@@ -135,7 +139,7 @@ class Build:
 {body}
 </div></main>
 <footer><div class="wrap">
-<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/guides/">Guides</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/legal">Legal</a></nav>
+<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/guides/">Guides</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/embed/">Embed the checker</a><a href="/legal">Legal</a></nav>
 <p>eSIM.win is run by Arty Digital Ltd and is an affiliate partner of eSIM Genius. Links marked “Partner link” may earn us a commission. This site sets no cookies of its own.</p>
 </div></footer>
 {js}
@@ -229,6 +233,18 @@ class Build:
         return '<ol class="steps">' + "".join(s) + "</ol>"
 
     # ----------------------------------------------------------------------- #
+    def model_index(self):
+        """[model name, index into lines, note] for every row of the maker tables, so the
+        checker can resolve an exact model name ("Galaxy S23 FE") to its line. The mainland
+        China line is left out: its rows repeat the regular iPhone names."""
+        idx = []
+        for i, p in enumerate(self.data["phones"]):
+            if p["slug"] == "iphone-mainland-china":
+                continue
+            for m in p.get("models", []):
+                idx.append([m["name"], i, m.get("note", "")])
+        return idx
+
     def home(self):
         reason = {
             "yes": "This model line supports eSIM in essentially all retail versions. Make sure it is carrier-unlocked.",
@@ -246,6 +262,9 @@ class Build:
             "reason": reason,
             "checked": nice_date(self.checked),
             "steps": {b: self.steps(b, with_cites=False) for b in BRAND_ORDER},
+            "models": self.model_index(),
+            "codes": {c["stem"]: c["name"] for c in self.codes["samsung"]},
+            "how": "/methodology/samsung-model-numbers/",
         }
         js = (ROOT / "src/checker.js").read_text(encoding="utf-8").replace(
             "/*DATA*/null", json.dumps(D, ensure_ascii=False, separators=(",", ":"))
@@ -264,7 +283,8 @@ class Build:
         body = f"""<p class="eyebrow">Phone eSIM checker · list checked {nice_date(self.checked)}</p>
 <h1>Does my phone support eSIM?</h1>
 <p class="lede">Type your phone's name. You get the answer, the reason, and a 30-second test to confirm it on the phone itself.</p>
-<form class="check" role="search" onsubmit="return false">
+<div id="thisphone" class="tp" aria-live="polite" hidden></div>
+<form class="check" role="search">
 <label for="phone">Your phone</label>
 <div class="field"><input id="phone" name="phone" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. iPhone 13, Galaxy A54, Pixel 7a" maxlength="60"></div>
 <p class="hint">Runs on this page. Nothing you type is sent anywhere.</p>
@@ -272,7 +292,7 @@ class Build:
 </form>
 <div id="verdict" class="sim idle" aria-live="polite"><span class="word">Type a phone</span><p class="meta">The answer shows here as you type.</p></div>
 <noscript><p class="note">The checker needs JavaScript. The <a href="/phones/">full eSIM phone list</a> works without it.</p></noscript>
-<h2>Check it on the phone in 30 seconds</h2>
+<h2 id="test">Check it on the phone in 30 seconds</h2>
 <div id="steps">{self.steps("other", with_cites=False)}</div>
 <h2>Browse by brand</h2>
 <ul class="brands">{brands}</ul>
@@ -378,8 +398,10 @@ class Build:
         brand = p["brand"]
         bi = self.data["brand_info"].get(brand, {})
         srcs = self.model_ids(p)
-        if brand == "apple" and "apple-eid" not in srcs:
-            srcs.append("apple-eid")
+        # Sources the 30-second steps cite: the brand's EID page, or all three makers' for other brands
+        step_ids = {"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}.get(
+            brand, ["apple-eid", "samsung-esim", "google-ids"])
+        srcs += [s for s in step_ids if s not in srcs]
         pf = self.path_fact(brand)
         if pf:
             srcs += [s for s in pf["sources"] if s not in srcs]
@@ -713,6 +735,100 @@ class Build:
                   body, current="/data-calculator/", jsonld=[ld], scripts=["calc.js"])
 
     # ----------------------------------------------------------------------- #
+    # Embeddable checker (W4): /embed/ explains it and gives the code; the frame
+    # itself is embed/checker.html (served at /embed/checker). Same checker.js and
+    # the same verdict data as the home page. No cookies, no trackers, no partner
+    # link inside the frame; every link in it opens eSIM.win in a new tab.
+    # ----------------------------------------------------------------------- #
+    def theme_css(self):
+        """html[data-theme=light|dark] overrides, copied from the colour tokens in site.css,
+        so a site can pin the frame to its own light or dark look."""
+        css = (ROOT / "src/site.css").read_text(encoding="utf-8")
+        dark = re.search(r"@media \(prefers-color-scheme:dark\)\{:root\{(.*?)\}\}", css, flags=re.S).group(1)
+        names = re.findall(r"(--[a-z-]+):", dark)
+        root = re.search(r":root\{(.*?)\}", css, flags=re.S).group(1)
+        light = "".join(f"{n}:{v.strip()};" for n, v in re.findall(r"(--[a-z-]+):([^;]+);", root) if n in names)
+        darkv = "".join(f"{n}:{v.strip()};" for n, v in re.findall(r"(--[a-z-]+):([^;]+);", dark))
+        return f"html[data-theme=light]{{color-scheme:light;{light}}}\nhtml[data-theme=dark]{{color-scheme:dark;{darkv}}}\n"
+
+    def snippet(self):
+        """The code other sites paste. embed-page.js only swaps its src for a colour choice."""
+        return (f'<iframe src="{EMBED_URL}" title="eSIM phone checker by eSIM.win" width="100%" height="{EMBED_H}" '
+                'loading="lazy" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" '
+                'style="border:0;border-radius:14px;max-width:640px"></iframe>')
+
+    def embed_frame(self):
+        tries = "".join(f'<li><button type="button" data-try="{t}">{t}</button></li>' for t in ["iPhone 13", "Galaxy A54", "Pixel 7a"])
+        doc = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eSIM phone checker | eSIM.win</title>
+<meta name="description" content="Does this phone support eSIM? Type a phone model and get the answer, the reason and a 30-second test. A free checker by eSIM.win for any website.">
+<link rel="canonical" href="{SITE}/embed/checker">
+<meta name="robots" content="noindex,indexifembedded">
+<meta property="og:title" content="eSIM phone checker | eSIM.win">
+<base target="_blank">
+<script src="{self.assets['embed-frame.js']}"></script>
+<link rel="stylesheet" href="{self.assets['site.css']}"><link rel="stylesheet" href="{self.assets['embed.css']}">
+</head>
+<body>
+<main class="w">
+<h1>Does my phone support eSIM?</h1>
+<form class="check" role="search">
+<label class="vh" for="phone">Your phone</label>
+<div class="field"><input id="phone" name="phone" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type a phone, e.g. iPhone 13" maxlength="60"></div>
+<ul class="tries" aria-label="Examples">{tries}</ul>
+</form>
+<div id="verdict" class="sim idle" aria-live="polite"><span class="word">Type a phone</span><p class="meta">The answer shows here as you type.</p></div>
+<noscript><p class="note">This checker needs JavaScript. The <a href="{SITE}/phones/">full eSIM phone list</a> works without it.</p></noscript>
+<details class="wsteps"><summary>Check it on the phone in 30 seconds</summary><div id="steps">{self.steps("other", with_cites=False)}</div></details>
+<p class="credit"><span>Phone check by <a href="{SITE}/">eSIM.win</a></span><span>List checked {nice_date(self.checked)} · nothing you type is sent</span></p>
+</main>
+<script src="{self.assets['checker.js']}" defer></script>
+</body>
+</html>
+"""
+        self.write(EMBED_FILE, doc)
+
+    def embed_page(self):
+        self.embed_frame()
+        cr, bl = self.crumbs([("Embed the checker", "/embed/")])
+        themes = [("", "Match the reader's device"), ("light", "Always light"), ("dark", "Always dark")]
+        radios = "".join(
+            f'<label><input type="radio" name="theme" value="{v}"{" checked" if not v else ""}> {t}</label>' for v, t in themes)
+        body = f"""{cr}
+<p class="eyebrow">Free for any website · no cookies · no sign-up</p>
+<h1>Put the eSIM phone checker on your site</h1>
+<p class="lede">Your readers type their phone and get the same answer as on eSIM.win: yes, check your version, or no, with the reason and a 30-second test on the phone itself.</p>
+<div class="demo"><p class="eyebrow">Live preview</p>
+<iframe id="demo" src="/{EMBED_FILE}" title="eSIM phone checker by eSIM.win" width="100%" height="{EMBED_H}" loading="lazy" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe></div>
+<h2 id="code">Copy the code</h2>
+<fieldset class="theme"><legend>Colours</legend>{radios}</fieldset>
+<div class="snip"><pre><code id="snippet" data-base="{EMBED_URL}">{e(self.snippet())}</code></pre>
+<button type="button" id="copy" class="btn">Copy code</button><span id="copied" class="hint" role="status"></span></div>
+<p class="hint">Paste it where the checker should go, in your editor's HTML view or an HTML block. Change <code>height="{EMBED_H}"</code> to suit your page: if an answer is longer, the frame scrolls.</p>
+<h2>What your readers get</h2>
+<ul class="facts">
+<li>The same verdicts as this site, with the reason and the 30-second test from the phone makers' own pages.</li>
+<li>An up-to-date list: when we update eSIM.win, the checker on your page updates too. Nothing to maintain.</li>
+<li>No cookies, no trackers, no ads. What a reader types stays in their browser.</li>
+<li>Links inside the frame, such as the full answer for a phone, open eSIM.win in a new tab.</li>
+</ul>
+<h2>The few rules</h2>
+<ul class="facts">
+<li>Free, on personal and commercial sites alike.</li>
+<li>Keep the line “Phone check by eSIM.win” visible: it is part of the frame.</li>
+<li>The frame runs sandboxed: it can't read or change anything on your page.</li>
+</ul>
+<h2>Prefer the list itself?</h2>
+<p>The <a href="/data/">open eSIM phone list</a> has every verdict as CSV or JSON, free to reuse under {LICENCE[0]} with a credit link. Where the answers come from: <a href="/methodology/">how we check</a>.</p>"""
+        self.page("/embed/", "Free eSIM phone checker for your website: embed code | eSIM.win",
+                  "Add a free eSIM phone checker to your site with one line of code. Same verdicts as eSIM.win, no cookies, no trackers, no sign-up.",
+                  body, jsonld=[bl], scripts=["embed-page.js"], css=["embed.css"])
+
+    # ----------------------------------------------------------------------- #
     def contact_line(self):
         c = self.site.get("contact_email") or ""
         if c:
@@ -729,7 +845,7 @@ class Build:
 <h2>How we make money</h2>
 <p>We are an affiliate partner of <a href="{SHOP}/">eSIM Genius</a>, a travel eSIM shop: when you buy there through one of our partner links, we may earn a commission at no extra cost to you. Partner links are labelled “Partner link”. The partnership doesn't change any verdict: a phone that can't use an eSIM is marked No.</p>
 <h2>No cookies, no trackers</h2>
-<p>This site sets no cookies of its own and loads no analytics, ad pixels or outside fonts. The phone checker and the data calculator run in your browser: what you type is not sent anywhere.</p>
+<p>This site sets no cookies of its own and loads no analytics, ad pixels or outside fonts. The phone checker and the data calculator run in your browser: what you type is not sent anywhere. On an Android phone, the checker may read the model name your browser reports, to offer “Check this phone”; that also stays on the phone (<a href="/methodology/#this-phone">how it works</a>). The <a href="/embed/">embeddable checker</a> works the same way on other sites.</p>
 <h2>Where the answers come from</h2>
 <p>See <a href="/methodology/">how we check</a>.</p>"""
         self.page("/about/", "About eSIM.win: who runs it and how it makes money",
@@ -754,6 +870,7 @@ class Build:
 <p>Every other fact on a phone page (regional versions, how many eSIMs, menu names) comes from the phone maker's own support pages, and each page links its sources. If a maker doesn't say it, we leave it out. When a maker's page and the list differ, we show what the maker says next to the verdict.</p>
 <h2>How often we recheck</h2>
 <p>Each phone page shows the date it was checked. We recheck the list and the maker pages when a new flagship ships.</p>
+{self.this_phone_section()}
 <h2>Found a mistake?</h2>
 <p>Tell us the phone model, the country it was bought in, and what you see in Settings. To report it, {self.contact_line()}.</p>
 <h2>Maker pages we use</h2>
@@ -761,6 +878,34 @@ class Build:
         self.page("/methodology/", "How we check eSIM compatibility | eSIM.win",
                   "Where eSIM.win's phone verdicts come from, which maker pages back each fact, and how often they are rechecked.",
                   body, jsonld=[ld])
+        self.samsung_codes_page()
+
+    def this_phone_section(self):
+        """How "Check this phone" on the home page reads the model. The Samsung table is its own page."""
+        n = len(self.codes["samsung"])
+        return f"""<h2 id="this-phone">“Check this phone”: how we read the model</h2>
+<p>On an Android phone, the home page asks the browser which model it is running on, using the browser's own model hint or, in older browsers, its User-Agent text. This happens on the phone: nothing is sent to us or anyone else. Many browsers share no model at all; then you type it.</p>
+<p>A Google Pixel reports its name, for example “Pixel 7a”, and we look it up like a typed name. A Samsung Galaxy reports a model number, for example SM-A546B. We match the first letter and three digits after “SM-” with the phone name Samsung gives them on its own shop pages: <a href="/methodology/samsung-model-numbers/">the {n} Samsung model numbers we read</a>, each with its Samsung page. You can also type a model number into the checker. iPhones don't tell websites their model, so on an iPhone we show the 30-second test instead.</p>"""
+
+    def samsung_codes_page(self):
+        """The Samsung model numbers behind "Check this phone", one Samsung page per row (noindex: a source list)."""
+        codes = sorted(self.codes["samsung"], key=lambda c: (c["stem"][0], c["stem"]))
+        reads = sorted({c["read"] for c in codes})
+        when = nice_date(reads[0]) if len(reads) == 1 else f"{nice_date(reads[0])} to {nice_date(reads[-1])}"
+        rows = "".join(
+            f'<tr><th scope="row" data-l="Model number"><code>SM-{e(c["stem"])}…</code></th><td data-l="Phone">{e(c["name"])}</td>'
+            f'<td data-l="Samsung page"><a href="{e(c["url"])}" rel="noopener">{e(c["page"])}</a></td></tr>' for c in codes)
+        cr, bl = self.crumbs([("How we check", "/methodology/"), ("Samsung model numbers", "/methodology/samsung-model-numbers/")])
+        body = f"""{cr}
+<p class="eyebrow">{len(codes)} model numbers · Samsung pages read {when}</p>
+<h1>Samsung model numbers we read</h1>
+<p class="lede">A Galaxy phone tells the browser its model number, such as SM-A546B, not its name. These are the numbers “Check this phone” and the checker recognise, each paired with the name on one of Samsung's own shop pages.</p>
+<p>We match the first letter and three digits after “SM-”. A version sold in another country can end in other letters (for example SM-A546U); we read it as the same phone. Samsung's pages don't say that in words, so the 30-second test on the phone stays the final check. To get a verdict, <a href="/">type the model number into the checker</a>.</p>
+<div class="mt"><table><thead><tr><th scope="col">Model number</th><th scope="col">Phone</th><th scope="col">Samsung page</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="note">Not here: phones whose model number we found on no live Samsung page, for example the first Galaxy Fold (2019). See <a href="/methodology/">how we check</a>.</p>"""
+        self.page("/methodology/samsung-model-numbers/", "Samsung model numbers we read (SM-…) | eSIM.win",
+                  "The Samsung Galaxy model numbers the eSIM.win checker recognises, each paired with the phone name on Samsung's own shop page.",
+                  body, jsonld=[bl], noindex=True, css=["phones.css"])
 
     def legal(self):
         c = self.site.get("contact_email") or ""
@@ -770,7 +915,7 @@ class Build:
 <p>eSIM.win is operated by Arty Digital Ltd, 9B Amtel Building, 148 Des Voeux Road, Central, Hong Kong.</p>
 <p><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#affiliate">Affiliate disclosure</a> · <a href="#cookies">Cookies</a></p>
 <h2 id="privacy">Privacy</h2>
-<p>We don't ask for your name, email or payment details, and we don't run analytics or ad pixels. The phone checker and data calculator run in your browser; nothing you type is sent to us.</p>
+<p>We don't ask for your name, email or payment details, and we don't run analytics or ad pixels. The phone checker and data calculator run in your browser; nothing you type is sent to us. On Android, the checker may read the phone model your browser reports, to offer “Check this phone”; it is used on the phone only and not sent to us. The same applies to the checker when another site embeds it.</p>
 <p>Our hosting provider (Cloudflare) processes standard technical data, such as IP addresses, to deliver the site and protect it from abuse, under its own privacy policy.</p>
 <p>When you follow a partner link to eSIM Genius, you leave eSIM.win; that site's own privacy policy and cookies apply there.</p>
 <p>Depending on where you live (for example under the GDPR or Hong Kong's PDPO), you may have rights to access, correct or delete personal data. Contact: {contact}.</p>
@@ -994,6 +1139,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 - [Travel data calculator]({SITE}/data-calculator/): GB needed for a trip
 - [How we check]({SITE}/methodology/): sources and recheck policy
 - [Open eSIM phone list]({SITE}/data/): the full list to download, CC BY 4.0
+- [Embed the checker]({SITE}/embed/): free eSIM phone checker for other websites (one iframe, no cookies)
 - [About]({SITE}/about/)
 
 ## Data and full text
@@ -1063,6 +1209,12 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
 
 /favicon.svg
   Cache-Control: public, max-age=86400
+
+/embed/checker
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://esim.win; style-src 'self' https://esim.win; img-src 'self' https://esim.win; base-uri 'self'; form-action 'none'; frame-ancestors *
+
+/embed/checker.html
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://esim.win; style-src 'self' https://esim.win; img-src 'self' https://esim.win; base-uri 'self'; form-action 'none'; frame-ancestors *
 """)
 
     def clean(self):
@@ -1095,6 +1247,9 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
         self.asset("site.css", (ROOT / "src/site.css").read_text(encoding="utf-8"))
         self.asset("phones.css", (ROOT / "src/phones.css").read_text(encoding="utf-8"))
         self.asset("guides.css", (ROOT / "src/guides.css").read_text(encoding="utf-8"))
+        self.asset("embed.css", (ROOT / "src/embed.css").read_text(encoding="utf-8") + self.theme_css())
+        self.asset("embed-frame.js", (ROOT / "src/embed-frame.js").read_text(encoding="utf-8"))
+        self.asset("embed-page.js", (ROOT / "src/embed-page.js").read_text(encoding="utf-8"))
         self.home()
         self.phones_index()
         for b in HUBS:
@@ -1107,6 +1262,7 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
             if g["url"]:
                 self.guide(g)
         self.calculator()
+        self.embed_page()
         self.about()
         self.methodology()
         self.legal()
