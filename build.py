@@ -318,6 +318,8 @@ class Build:
             "maybe": f"It depends on the exact model and version. Some versions of {e(name)} have eSIM and some don't, so test yours with the steps below.",
             "no": f"No. The {e(p['line'])} line has no eSIM hardware.",
         }[v]
+        if p.get("verdict_note"):
+            verdict_text = e(p["verdict_note"])
         facts = [f for f in p["facts"] if not f["text"].startswith(("To add an eSIM", "The EID"))]
         facts_html = ""
         if facts:
@@ -330,7 +332,7 @@ class Build:
                     + (" On iPhone you can also look in Settings → General → About." if brand == "apple" else "")))
         if pf:
             faq.append(("Where do I add the eSIM?", e(pf["text"].replace("To add an eSIM: ", "Go to "))))
-        dual = [f for f in p["facts"] if ("Dual SIM" in f["text"] or "two SIMs" in f["text"] or "two eSIMs" in f["text"].lower())
+        dual = [f for f in p["facts"] if ("Dual SIM" in f["text"] or "two SIMs" in f["text"] or "two eSIMs" in f["text"].lower() or "two active" in f["text"])
                 and "instead of eSIM" not in f["text"] and "can't have" not in f["text"]]
         if dual and v != "no":
             faq.append(("Can I keep my home SIM and add a travel eSIM?", " ".join(e(f["text"]) for f in dual)))

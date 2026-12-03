@@ -79,7 +79,7 @@
    "brand": "apple",
    "line": "iPhone SE (2020 or 2022)",
    "slug": "iphone-se",
-   "name": "iPhone SE (2020 and 2022)",
+   "name": "iPhone SE (2020 or 2022)",
    "verdict": "yes",
    "facts": [
     {
@@ -432,7 +432,8 @@
    ],
    "checked": "2026-12-03",
    "publish_at": "2026-12-27",
-   "list_order": 10
+   "list_order": 10,
+   "verdict_note": "It depends on the model. Apple says only a few iPhones sold in mainland China support eSIM (listed below). Test yours with the steps below."
   },
   {
    "brand": "google",
@@ -1140,13 +1141,7 @@
      ]
     },
     {
-     "text": "Google: in the US, a Pixel 10 or later can only use an eSIM, except the Pixel 10 Pro Fold.",
-     "sources": [
-      "google-dual"
-     ]
-    },
-    {
-     "text": "Google's spec sheet for Pixel 10a and Pixel 10 Pro Fold: Dual SIM (single nano SIM and eSIM).",
+     "text": "Google's spec sheet for Pixel 10a, Pixel 10 Pro Fold and Pixel 11 Pro Fold: Dual SIM (single nano SIM and eSIM).",
      "sources": [
       "google-specs"
      ]
