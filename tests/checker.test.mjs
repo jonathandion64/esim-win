@@ -145,3 +145,18 @@ test("Pixel and other brands: reported names go through the checker", () => {
   assert.equal(C.readModel("CPH2581").kind, "unknown");
   assert.equal(C.readModel("").kind, "none");
 });
+
+test("an exact model with its own page links that page, once the page is built", () => {
+  const phones = JSON.parse(readFileSync(path.join(root, "data", "phones.json"), "utf8"));
+  const exact = phones.exact || [];
+  assert.ok(exact.length > 0, "expected exact-model pages in data/phones.json");
+  for (const x of exact) {
+    let built = true;
+    try { readFileSync(path.join(dir, "phones", x.slug, "index.html")); } catch { built = false; }
+    const m = C.match(x.row);
+    assert.ok(m.model, `${x.row} resolves to its maker-table row`);
+    assert.equal(m.model.url, built ? `/phones/${x.slug}/` : "", x.slug);
+  }
+  // A model without a page of its own still gets its line's page
+  assert.equal(C.match("Galaxy S23 Ultra").model.url, "");
+});
