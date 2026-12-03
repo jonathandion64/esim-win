@@ -368,9 +368,7 @@ def check_model_pages(D, locs):
         for f in p.get("limits", []):
             if any(i not in src for i in f["sources"]):
                 fail(f"{p['slug']}: limit with unknown source")
-    for day, n in per_day.items():
-        if n > 5 and day >= phones.get("launch_date", "0"):
-            fail(f"{n} Apple/Samsung/Google pages scheduled on {day} (max 5 a day)")
+    # No daily cap (owner, 3 Dec 2026: "publish as many page as you want"): a page goes live when it is ready.
 
     def faq_count(t):
         for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, flags=re.S):

@@ -206,9 +206,18 @@ class Build:
 
     def steps(self, brand, with_cites=True):
         c = (lambda ids: self.cite(ids)) if with_cites else (lambda ids: "")
-        s = ['<li>Open the Phone app and dial <kbd>*#06#</kbd>. If a number labelled <b>EID</b> appears, the phone has eSIM.'
-             + (f' On iPhone the EID is also in <span class="path">Settings → General → About</span>.{c(["apple-eid"])}' if brand == "apple" else "")
-             + "</li>"]
+        eid = {
+            "apple": ('Settings → General → About', ' and scroll down', ["apple-eid"]),
+            "samsung": ('Settings → About phone → Status', '', ["samsung-esim"]),
+            "google": ('Settings → About phone → SIM status', '', ["google-ids"]),
+        }.get(brand)
+        if eid:
+            s = [f'<li>Open <span class="path">{eid[0]}</span>{eid[1]}. If an <b>EID</b> is listed, the phone has eSIM.{c(eid[2])}</li>']
+        else:
+            s = ['<li>Look for an <b>EID</b> in Settings: on iPhone <span class="path">Settings → General → About</span>'
+                 f'{c(["apple-eid"])}, on Samsung <span class="path">Settings → About phone → Status</span>{c(["samsung-esim"])}, '
+                 f'on Pixel <span class="path">Settings → About phone → SIM status</span>{c(["google-ids"])}. '
+                 'If an EID is listed, the phone has eSIM. <a href="/guides/find-eid/">Where to find the EID</a>.</li>']
         f = self.path_fact(brand)
         if f:
             txt = e(f["text"]).replace("To add an eSIM: ", "")
@@ -422,8 +431,11 @@ class Build:
         if bi.get("find") and models:
             faq.append((bi["find"].get("q", "How do I find which model I have?"), e(bi["find"]["text"]), bi["find"]["sources"]))
         faq.append(("How do I check my exact phone for eSIM?",
-                    "Dial *#06# in the Phone app. If a number labelled EID appears, the phone has eSIM."
-                    + (" On iPhone you can also look in Settings → General → About." if brand == "apple" else ""), []))
+                    {"apple": "Open Settings → General → About and scroll down. If an EID is listed, the phone has eSIM.",
+                     "samsung": "Open Settings → About phone → Status. If an EID is listed, the phone has eSIM.",
+                     "google": "Open Settings → About phone → SIM status. If an EID is listed, the phone has eSIM."}.get(
+                        brand, "Look for an EID in Settings → About phone. If an EID is listed, the phone has eSIM."),
+                    {"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}.get(brand, [])))
         if v != "no":
             if bi.get("dual"):
                 faq.append(("Can I keep my home SIM and add a travel eSIM?", e(bi["dual"]["text"]), bi["dual"]["sources"]))
@@ -897,7 +909,7 @@ How to cite: {self.cite_line(plain=True)}
 Verdicts follow the eSIM compatibility list of our partner eSIM Genius ({SITE}/methodology/). Every other fact comes from the phone maker's own support page, cited below. A phone must also be carrier-unlocked to use another provider's eSIM.
 
 ## Check any phone in 30 seconds
-1. Open the Phone app and dial *#06#. If a number labelled EID appears, the phone has eSIM. On iPhone the EID is also in Settings → General → About.
+1. Look for an EID in Settings: iPhone Settings → General → About; Samsung Settings → About phone → Status; Pixel Settings → About phone → SIM status. If an EID is listed, the phone has eSIM.
 2. No EID? Open Settings and look for an option to add an eSIM in the SIM or mobile network section.
 3. Make sure the phone is carrier-unlocked. If you got it from a carrier, ask them.
 """]
@@ -996,7 +1008,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 {glines if glines else "- (first guides are published soon)"}
 
 ## Verdicts ({len(self.data['phones'])} lines)
-Yes = eSIM in essentially all retail versions. Check = depends on the version (test with *#06#: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
+Yes = eSIM in essentially all retail versions. Check = depends on the version (look for an EID in Settings: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
 {allv}
 """)
         rd = load("redirects.json")

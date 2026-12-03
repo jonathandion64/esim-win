@@ -11,7 +11,7 @@ How to cite: eSIM.win, “eSIM phone compatibility list”, checked 3 Dec 2026, 
 Verdicts follow the eSIM compatibility list of our partner eSIM Genius (https://esim.win/methodology/). Every other fact comes from the phone maker's own support page, cited below. A phone must also be carrier-unlocked to use another provider's eSIM.
 
 ## Check any phone in 30 seconds
-1. Open the Phone app and dial *#06#. If a number labelled EID appears, the phone has eSIM. On iPhone the EID is also in Settings → General → About.
+1. Look for an EID in Settings: iPhone Settings → General → About; Samsung Settings → About phone → Status; Pixel Settings → About phone → SIM status. If an EID is listed, the phone has eSIM.
 2. No EID? Open Settings and look for an option to add an eSIM in the SIM or mobile network section.
 3. Make sure the phone is carrier-unlocked. If you got it from a carrier, ask them.
 
@@ -19,6 +19,7 @@ Verdicts follow the eSIM compatibility list of our partner eSIM Genius (https://
 
 ### iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer)
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-18/
 - iPhone 18 Pro, iPhone 18 Pro Max and iPhone Duo are on Apple's short list of iPhones that support eSIM in mainland China. [1]
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - iPhone 13 models and later also support Dual SIM with two eSIMs. [1]
@@ -39,6 +40,7 @@ Sources:
 
 ### iPhone 17 / 17 Pro / iPhone Air / 17e
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-17/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - iPhone 13 models and later also support Dual SIM with two eSIMs. [1]
 - iPhone Air and iPhone 17e are on Apple's short list of iPhones that support eSIM in mainland China. [1]
@@ -62,6 +64,7 @@ Sources:
 
 ### iPhone 16 / 16 Pro / 16e
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-16/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - iPhone 13 models and later also support Dual SIM with two eSIMs. [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
@@ -84,6 +87,7 @@ Sources:
 
 ### iPhone 15 / 15 Pro
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-15/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - iPhone 13 models and later also support Dual SIM with two eSIMs. [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
@@ -105,6 +109,7 @@ Sources:
 
 ### iPhone 14 / 14 Pro
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-14/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - iPhone 13 models and later also support Dual SIM with two eSIMs. [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
@@ -126,6 +131,7 @@ Sources:
 
 ### iPhone 13 / 13 mini / 13 Pro
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-13/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - iPhone 13 models and later also support Dual SIM with two eSIMs. [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
@@ -147,6 +153,7 @@ Sources:
 
 ### iPhone 12 / 12 mini / 12 Pro
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-12/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
@@ -167,6 +174,7 @@ Sources:
 
 ### iPhone 11 / 11 Pro
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-11/
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
@@ -186,6 +194,7 @@ Sources:
 
 ### iPhone SE (2020 or 2022)
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-se/
 - The first iPhone SE (2016) is older than the iPhone XS, the first model Apple lists for eSIM. [3]
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
@@ -204,6 +213,7 @@ Sources:
 
 ### iPhone XS / XS Max / XR
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-xr-xs/
 - Apple lists iPhone XS, iPhone XS Max and iPhone XR as the first models that support eSIM. [3]
 - Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later). [1]
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
@@ -225,6 +235,7 @@ Sources:
 ### iPhone bought in mainland China
 Verdict: Check. Checked 2026-12-03.
 It depends on the model. Apple says only a few iPhones sold in mainland China support eSIM (listed below). Test yours with the steps below.
+Page: https://esim.win/phones/iphone-mainland-china/
 - In mainland China, Apple says only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM. [1]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
@@ -278,6 +289,7 @@ Sources:
 
 ### iPhone X / 8 or older
 Verdict: No. Checked 2026-12-03.
+Page: https://esim.win/phones/iphone-x-8-older/
 - Apple lists iPhone XS, iPhone XS Max and iPhone XR as the first models with eSIM, so the iPhone X and older have none. [1]
 Models (name | model numbers | eSIM | at once):
 - iPhone X | A1865; A1901; A1902 (Japan) | No | - [2][1]
@@ -298,6 +310,7 @@ Sources:
 
 ### Galaxy S26 series (or newer)
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s26/
 - Samsung's eSIM list names the Galaxy S26, S26+, S26 Ultra and S26 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -311,6 +324,7 @@ Sources:
 
 ### Galaxy S25 series / S25 Edge
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s25/
 - Samsung's eSIM list names the Galaxy S25, S25+, S25 Ultra, S25 Edge and S25 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -325,6 +339,7 @@ Sources:
 
 ### Galaxy S24 series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s24/
 - Samsung's eSIM list names the Galaxy S24, S24+, S24 Ultra and S24 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -340,6 +355,7 @@ Sources:
 
 ### Galaxy S23 series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s23/
 - Samsung's eSIM list names the Galaxy S23, S23+, S23 Ultra and S23 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -353,6 +369,7 @@ Sources:
 
 ### Galaxy S22 series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s22/
 - Samsung's eSIM list names the Galaxy S22, S22+ and S22 Ultra. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -365,6 +382,7 @@ Sources:
 
 ### Galaxy S21 series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s21/
 - Samsung's eSIM list names the Galaxy S21, S21+ and S21 Ultra. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -377,6 +395,7 @@ Sources:
 
 ### Galaxy S20 series / Note20
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s20-note20/
 - Samsung's current eSIM list names the Galaxy S20, S20+ and S20 Ultra. It does not name the Note20, so check a Note20 with the test below. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -391,6 +410,7 @@ Sources:
 
 ### Galaxy Z Flip / Z Fold (any)
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-z-flip-fold/
 - Samsung's eSIM list includes every Z Flip and Z Fold, from the first Galaxy Fold and Z Flip to the Z Fold8 and Z Flip8, plus the Z TriFold. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -419,6 +439,7 @@ Sources:
 
 ### Galaxy S20 FE / S21 FE
 Verdict: Check. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s20-fe-s21-fe/
 - Samsung's current eSIM list names the S23 FE and later FE models, but not the S20 FE or S21 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
@@ -430,6 +451,7 @@ Sources:
 
 ### Galaxy A54 / A55 / A56
 Verdict: Check. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-a54-a55-a56/
 - Samsung lists the Galaxy A54 as eSIM-capable only in Europe, North America, Korea and Japan. [1]
 - Samsung lists the Galaxy A55 and A56 with no region note. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
@@ -443,6 +465,7 @@ Sources:
 
 ### Other Galaxy A / M series
 Verdict: Check. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-a-m-series/
 - Samsung's list names only some A models, several of them for one region only: for example the A36 (Europe, North America, Korea), the A26 (North America) and the A25 5G (Japan). [1]
 - No Galaxy M model is on Samsung's eSIM list. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
@@ -464,6 +487,7 @@ Sources:
 
 ### Galaxy S10 or older
 Verdict: No. Checked 2026-12-03.
+Page: https://esim.win/phones/galaxy-s10-older/
 - The oldest S model on Samsung's eSIM list is the Galaxy S20. [1]
 Models (name | model numbers | eSIM | at once):
 - Galaxy S10, S10+, S10e and older S models | - | Not listed | - | Not on Samsung's eSIM list: the oldest S model on it is the Galaxy S20. [1]
@@ -474,6 +498,7 @@ Sources:
 
 ### Pixel 10 series (or newer)
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/pixel-10/
 - US models of the Pixel 10, 10 Pro and 10 Pro XL (and the Pixel 11 phones) take eSIM only: two active eSIMs, 8 or more stored. Elsewhere they take one nano SIM and one eSIM. [2]
 - Google's spec sheet for Pixel 10a, Pixel 10 Pro Fold and Pixel 11 Pro Fold: Dual SIM (single nano SIM and eSIM). [2]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
@@ -494,6 +519,7 @@ Sources:
 
 ### Pixel 9 / 9 Pro / 9a
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/pixel-9/
 - Google's spec sheet for Pixel 9, 9 Pro, 9 Pro XL, 9 Pro Fold and 9a: Dual SIM (single nano SIM and eSIM). [2]
 - Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
@@ -509,6 +535,7 @@ Sources:
 
 ### Pixel 8 / 8 Pro / 8a
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/pixel-8/
 - Google's spec sheet for Pixel 8, 8 Pro and 8a: Dual SIM (single nano SIM and eSIM). [2]
 - Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
@@ -523,6 +550,7 @@ Sources:
 
 ### Pixel 6 / 7 series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/pixel-6-7/
 - Google's spec sheet for Pixel 6, 6 Pro, 6a, 7, 7 Pro and 7a: Dual SIM (single nano SIM and eSIM). [2]
 - Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
@@ -540,6 +568,7 @@ Sources:
 
 ### Pixel 4 / 5 series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/pixel-4-5/
 - Pixel 3a and later can use two SIMs: one physical SIM and one eSIM. Google notes this works with some carriers only. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
 - Pixel 4 and 4 XL: eSIM enabled only in Australia, Canada, Germany, Spain, the UK, Japan, Taiwan and the US. [2]
@@ -556,6 +585,7 @@ Sources:
 
 ### Pixel 3 / 3a series
 Verdict: Yes. Checked 2026-12-03.
+Page: https://esim.win/phones/pixel-3-3a/
 - Pixel 3a and later can use two SIMs: one physical SIM and one eSIM. Google notes this works with some carriers only. [1]
 - Google says a Pixel 3a bought in Japan can't have two SIMs. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
@@ -699,6 +729,90 @@ Sources:
 [3] Use your Pixel phone with any mobile carrier (Pixel Phone Help): https://support.google.com/pixelphone/answer/7107188?hl=en (read 2026-12-03)
 [4] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
 [5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+
+### No “Add eSIM” option on Android: what it means
+Page: https://esim.win/guides/no-add-esim-option-android/. Published 2026-12-03, maker pages read 2026-12-03.
+In short: On a Galaxy the option is in Settings → Connections → SIM manager. On a Pixel it is in Settings → Network & internet → SIMs → Add SIM. If it is missing, the usual reasons on the makers' pages are a model or country version without eSIM, a carrier that doesn't support it, or older software. [1][2][3]
+Samsung Galaxy: where the option is:
+1. Connect to Wi-Fi or mobile data first, as Samsung asks. [4]
+2. Open Settings → Connections → SIM manager. [1]
+3. Tap Add eSIM. [1]
+- Another Samsung page names the same menu SIM card manager and the button Add mobile plan, followed by Add using QR code or Add using activation code. Look for either name. [4]
+Google Pixel: where the option is:
+1. Open Settings → Network & internet → SIMs. [2]
+2. Tap Add SIM. [2]
+3. Tap Set up an eSIM and follow the steps on screen. [2]
+- Google says that on Pixel phones some of these steps only work on Android 11 and up. [3]
+What a missing option can mean:
+- The model has no eSIM. Samsung keeps a list of the Galaxy models with eSIM. Google says Pixel 3a and later phones can use one physical SIM and one eSIM. Check your line in the eSIM phone list. [1][3]
+- The version sold in your country. Samsung says that depending on the country the phone comes from, eSIM may not be supported even on a model it lists. Google says a Pixel 3a bought in Japan can't have two SIMs. [1][3]
+- The carrier. Samsung says eSIM service may vary depending on the country and the carrier. Google says dual SIM and eSIM work with some carriers only, and to ask your carrier. [1][3]
+- The software. On a Pixel, Google ties some eSIM steps to Android 11 and up. On any phone, an update is worth installing before you look again. [3]
+What to try next:
+1. Update the phone. Samsung: Settings → Software update, then Download and install. Pixel: Settings → System → System Update. [5][6]
+2. Look up your exact model in the Samsung table or the Pixel table. No means the line has no eSIM; Not listed means Samsung's eSIM list doesn't include the model.
+3. If the model should have eSIM, ask your carrier. Google says to contact them to check that they support eSIM, and to confirm the phone's IMEI or device ID, if you didn't buy the phone from them. [2]
+- Other Android makers name the menu their own way, and we only print names a maker publishes. Check your maker's support site for its eSIM menu, or type the model in the eSIM checker.
+- Even with the option on screen, a phone locked to one carrier can't use another provider's eSIM. See how to check a carrier lock.
+Questions:
+Q: Why is there no Add eSIM option on my Samsung? A: Samsung says that depending on the country the phone comes from, eSIM may not be supported even on a model it lists, and that eSIM service varies by country and carrier. Look in Settings → Connections → SIM manager (on some pages: SIM card manager) first. [1][4]
+Q: Where is the eSIM option on a Google Pixel? A: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [2]
+Q: Which Pixel phones take an eSIM? A: Google says Pixel 3a and later phones can use one physical SIM and one eSIM, and that a Pixel 3a bought in Japan can't have two SIMs. [3]
+Q: Can the carrier be the reason? A: It can. Samsung says eSIM service varies by carrier, and Google says dual SIM and eSIM work with some carriers only, so ask yours. [1][3]
+Q: What if my phone has no eSIM? A: An eSIM needs eSIM hardware. The usual alternatives are a physical SIM card or another phone that supports eSIM.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Set up a new eSIM (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115470?hl=en (read 2026-12-03)
+[3] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[4] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[5] How to troubleshoot mobile data issues (Samsung UK support, updated 5 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-troubleshoot-mobile-data-issues/ (read 2026-12-03)
+[6] Fix mobile connectivity issues (Pixel Phone Help): https://support.google.com/pixelphone/answer/14116080?hl=en (read 2026-12-03)
+
+### “eSIM not supported” or stuck on “Activating”: what to try
+Page: https://esim.win/guides/esim-not-supported-or-activating/. Published 2026-12-03, maker pages read 2026-12-03.
+In short: Check the connection and the software, switch Airplane Mode or the SIM off and on, restart, then reset the network settings if your maker suggests it. A “not supported” message can mean a carrier-locked phone. If nothing works, contact your carrier with the error message and the phone's IMEI or EID. [1][2][3][4]
+What the messages point to:
+- Apple says an alert can appear when the activation server is unavailable or the SIM card or eSIM is unsupported. When the server can't be reached, Apple says to wait a few minutes and try again. [5]
+- For The SIM card inserted in this iPhone does not appear to be supported, Apple's advice is to check Carrier Lock in Settings → General → About and to contact your carrier if it doesn't say No SIM restrictions. [2]
+- On a Pixel, Google says SIM card isn't supported or Your service can't be activated can appear after a carrier lock is removed, and its page gives steps to refresh the SIM status. [6]
+iPhone:
+1. Connect to Wi-Fi or a hotspot and install the latest iOS your iPhone can run. Apple says some eSIM-only models can activate without Wi-Fi in some countries. [1]
+2. Turn Airplane Mode on, then off. [1]
+3. Open Settings → Cellular. If the number you are activating is listed, turn that line off and back on. [1]
+4. Restart the iPhone. After each step, open Control Center and see whether your carrier shows in the status bar. [1]
+5. Check for a carrier settings update: Settings → General → About, scroll to the eSIM section and tap the version number next to Carrier. If an update is offered, tap OK or Update. [1]
+Samsung Galaxy:
+1. Connect to Wi-Fi or mobile data before you add the plan. [7]
+2. Update the software: Settings → Software update, then Download and install. [4]
+3. Force a restart: hold the Volume down and Side keys, select Power off, then hold both keys again until the Samsung logo appears. Samsung says your data and files are kept. [4]
+4. Reset the network settings: Settings → General management → Reset → Reset network settings, then Reset settings and Reset. Samsung says this resets your Wi-Fi, Bluetooth and other network settings, so you will reconnect to Wi-Fi afterwards. [4]
+- Samsung says to check with your carrier whether automatic activation is available, and that the carrier provides the QR code. [7][8]
+Google Pixel:
+1. Open Settings → Network & internet and make sure Airplane mode is off. [3]
+2. Open Settings → Network & internet → SIMs, tap your carrier's name and make sure Use SIM is on. [3]
+3. Power the phone off (Google says not to choose restart), wait 30 seconds, and turn it on. [3]
+4. Update Android: Settings → System → System Update. [3]
+5. Reset the mobile network settings: Settings → System → Reset options → Reset mobile network settings. [3]
+- Google says that if the SIM isn't detected at setup, you may need to activate the eSIM through your carrier first, and that if a transfer fails you should try again. [9]
+When to contact your carrier:
+- If the steps above don't work, the makers send you to the carrier that issued the eSIM. Apple says to note the error message and have your phone number, your account password or PIN, and the IMEI or EID ready (find your EID). [1]
+- Not sure the phone has eSIM at all? Type it in the eSIM checker. Not sure it is unlocked? See how to check a carrier lock.
+Questions:
+Q: What does “SIM not supported” mean on an iPhone? A: Apple ties the message “The SIM card inserted in this iPhone does not appear to be supported” to the carrier lock: check Carrier Lock in Settings → General → About, and contact your carrier if it doesn't say No SIM restrictions. [2]
+Q: Why is my eSIM stuck on Activating? A: Apple says activation can fail when the activation server is unavailable or can't be reached, and suggests waiting a few minutes and trying again. Check the Wi-Fi connection and the software first. [5][1]
+Q: Do I need Wi-Fi to set up an eSIM on iPhone? A: Apple lists a Wi-Fi network or hotspot as a requirement, except for some eSIM-only models in some countries. [1]
+Q: What does resetting network settings erase on a Galaxy? A: Samsung says it resets your Wi-Fi, Bluetooth and other network settings. [4]
+Q: Do these steps fix every eSIM problem? A: No. They are the first steps the phone makers suggest. If they don't help, contact the carrier that issued the eSIM with the error message and the phone's IMEI or EID. [1]
+Sources:
+[1] If you can't set up an eSIM on your iPhone (Apple Support): https://support.apple.com/en-us/102478 (read 2026-12-03)
+[2] How to unlock your iPhone for use with a different carrier (Apple Support): https://support.apple.com/en-us/109316 (read 2026-12-03)
+[3] Fix mobile connectivity issues (Pixel Phone Help): https://support.google.com/pixelphone/answer/14116080?hl=en (read 2026-12-03)
+[4] How to troubleshoot mobile data issues (Samsung UK support, updated 5 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-troubleshoot-mobile-data-issues/ (read 2026-12-03)
+[5] If you can't activate your iPhone or iPad (Wi-Fi + Cellular) (Apple Support): https://support.apple.com/en-us/109326 (read 2026-12-03)
+[6] Use your Pixel phone with any mobile carrier (Pixel Phone Help): https://support.google.com/pixelphone/answer/7107188?hl=en (read 2026-12-03)
+[7] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[9] Set up a new eSIM (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115470?hl=en (read 2026-12-03)
 
 ## Travel data calculator (https://esim.win/data-calculator/)
 Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attachment 300 KB (AT&T Data Calculator, https://www.att.com/support/pages/data-calculator/); video calls about 540 MB an hour and internet voice calls about 72 MB an hour (Zoom system requirements, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748); video streaming up to 0.3, 0.7, 1 or 3 GB an hour by quality (Netflix Help Center, https://help.netflix.com/en/node/87).

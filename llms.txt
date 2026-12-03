@@ -20,14 +20,45 @@
 - [eSIM phone list, CSV](https://esim.win/data/esim-win-phones.csv): the same list as a spreadsheet file (CC BY 4.0)
 
 ## Phone pages
-- (first model pages are published soon)
+- [iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer)](https://esim.win/phones/iphone-18/): Yes
+- [iPhone 17 / 17 Pro / iPhone Air / 17e](https://esim.win/phones/iphone-17/): Yes
+- [iPhone 16 / 16 Pro / 16e](https://esim.win/phones/iphone-16/): Yes
+- [iPhone 15 / 15 Pro](https://esim.win/phones/iphone-15/): Yes
+- [iPhone 14 / 14 Pro](https://esim.win/phones/iphone-14/): Yes
+- [iPhone 13 / 13 mini / 13 Pro](https://esim.win/phones/iphone-13/): Yes
+- [iPhone 12 / 12 mini / 12 Pro](https://esim.win/phones/iphone-12/): Yes
+- [iPhone 11 / 11 Pro](https://esim.win/phones/iphone-11/): Yes
+- [iPhone SE (2020 or 2022)](https://esim.win/phones/iphone-se/): Yes
+- [iPhone XS / XS Max / XR](https://esim.win/phones/iphone-xr-xs/): Yes
+- [iPhone bought in mainland China](https://esim.win/phones/iphone-mainland-china/): Check
+- [iPhone X / 8 or older](https://esim.win/phones/iphone-x-8-older/): No
+- [Galaxy S26 series (or newer)](https://esim.win/phones/galaxy-s26/): Yes
+- [Galaxy S25 series / S25 Edge](https://esim.win/phones/galaxy-s25/): Yes
+- [Galaxy S24 series](https://esim.win/phones/galaxy-s24/): Yes
+- [Galaxy S23 series](https://esim.win/phones/galaxy-s23/): Yes
+- [Galaxy S22 series](https://esim.win/phones/galaxy-s22/): Yes
+- [Galaxy S21 series](https://esim.win/phones/galaxy-s21/): Yes
+- [Galaxy S20 series / Note20](https://esim.win/phones/galaxy-s20-note20/): Yes
+- [Galaxy Z Flip / Z Fold (any)](https://esim.win/phones/galaxy-z-flip-fold/): Yes
+- [Galaxy S20 FE / S21 FE](https://esim.win/phones/galaxy-s20-fe-s21-fe/): Check
+- [Galaxy A54 / A55 / A56](https://esim.win/phones/galaxy-a54-a55-a56/): Check
+- [Other Galaxy A / M series](https://esim.win/phones/galaxy-a-m-series/): Check
+- [Galaxy S10 or older](https://esim.win/phones/galaxy-s10-older/): No
+- [Pixel 10 series (or newer)](https://esim.win/phones/pixel-10/): Yes
+- [Pixel 9 / 9 Pro / 9a](https://esim.win/phones/pixel-9/): Yes
+- [Pixel 8 / 8 Pro / 8a](https://esim.win/phones/pixel-8/): Yes
+- [Pixel 6 / 7 series](https://esim.win/phones/pixel-6-7/): Yes
+- [Pixel 4 / 5 series](https://esim.win/phones/pixel-4-5/): Yes
+- [Pixel 3 / 3a series](https://esim.win/phones/pixel-3-3a/): Yes
 
 ## Guides
 - [How to find your EID on iPhone, Samsung and Pixel](https://esim.win/guides/find-eid/): Where Apple, Samsung and Google say the EID is: the exact Settings menus, the box, and when a carrier asks for it. Checked on the makers' pages.
 - [Is my phone carrier-locked? How to check, and what to ask your carrier](https://esim.win/guides/carrier-locked-phone/): A locked phone can't use another provider's eSIM. How to check on iPhone, what Samsung and Google say about locks, and the questions to ask your carrier.
+- [No “Add eSIM” option on Android: what it means](https://esim.win/guides/no-add-esim-option-android/): Where Samsung and Google put the option to add an eSIM, and what their own pages say when it is missing: the model, the country version, the carrier, the software.
+- [“eSIM not supported” or stuck on “Activating”: what to try](https://esim.win/guides/esim-not-supported-or-activating/): The steps Apple, Samsung and Google give when an eSIM won't set up or activate, with their exact menu names, and what to have ready for your carrier.
 
 ## Verdicts (42 lines)
-Yes = eSIM in essentially all retail versions. Check = depends on the version (test with *#06#: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
+Yes = eSIM in essentially all retail versions. Check = depends on the version (look for an EID in Settings: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
 - iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer): Yes
 - iPhone 17 / 17 Pro / iPhone Air / 17e: Yes
 - iPhone 16 / 16 Pro / 16e: Yes
