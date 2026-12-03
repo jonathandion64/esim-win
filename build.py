@@ -12,8 +12,8 @@
                                      first model page 3 days after that launch
                                      date, then one every 2 days; then exit
 
-Inputs: data/phones.json, data/redirects.json, data/site.json, src/*.
-Outputs (live mode): index.html, phones/, data-calculator/, about/,
+Inputs: data/phones.json, data/guides.json, data/redirects.json, data/site.json, src/*.
+Outputs (live mode): index.html, phones/, guides/, data-calculator/, about/,
 methodology/, legal.html, 404.html, assets/, sitemap.xml, robots.txt,
 llms.txt, _redirects, _headers.
 """
@@ -69,6 +69,10 @@ class Build:
         for p in self.data["phones"]:
             p["live"] = bool(p["slug"]) and (review or p["publish_at"] <= today.isoformat())
             p["url"] = f"/phones/{p['slug']}/" if p["live"] else None
+        self.guides = load("guides.json")["guides"]
+        for g in self.guides:
+            g["live"] = review or g["publish_at"] <= today.isoformat()
+            g["url"] = f"/guides/{g['slug']}/" if g["live"] else None
         self.assets = {}
         self.files = []  # (path, lastmod) for the sitemap
 
@@ -89,7 +93,7 @@ class Build:
     # ---- layout ---------------------------------------------------------- #
     def page(self, path, title, desc, body, current=None, jsonld=(), scripts=(), lastmod=None, noindex=False, css=()):
         canon = SITE + path
-        nav = [("/phones/", "Phones"), ("/data-calculator/", "Data calculator"), ("/about/", "About")]
+        nav = [("/phones/", "Phones"), ("/guides/", "Guides"), ("/data-calculator/", "Data calculator"), ("/about/", "About")]
         navh = "".join(
             f'<a href="{u}"{CUR if u == current else ""}>{t}</a>' for u, t in nav
         )
@@ -131,7 +135,7 @@ class Build:
 {body}
 </div></main>
 <footer><div class="wrap">
-<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/legal">Legal</a></nav>
+<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/guides/">Guides</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/legal">Legal</a></nav>
 <p>eSIM.win is run by Arty Digital Ltd and is an affiliate partner of eSIM Genius. Links marked “Partner link” may earn us a commission. This site sets no cookies of its own.</p>
 </div></footer>
 {js}
@@ -180,14 +184,16 @@ class Build:
     def cite(self, ids):
         return "".join(f'<sup><a href="#src-{i}">[{self.src_index[i]}]</a></sup>' for i in ids)
 
-    def source_list(self, ids):
+    def source_list(self, ids, verdicts=True):
         self.src_index = {i: n + 1 for n, i in enumerate(ids)}
         items = "".join(
             f'<li id="src-{i}">[{n + 1}] <a href="{e(self.src[i]["url"])}" rel="noopener">{e(self.src[i]["title"])}</a>'
             + (f', read {nice_date(self.src[i]["read"])}' if self.src[i].get("read") else "") + "</li>"
             for n, i in enumerate(ids)
         )
-        return f'<h2>Sources</h2><ul class="sources">{items}<li>Verdicts: the eSIM compatibility list of our partner eSIM Genius, as explained in <a href="/methodology/">how we check</a>.</li></ul>'
+        tail = ('<li>Verdicts: the eSIM compatibility list of our partner eSIM Genius, as explained in <a href="/methodology/">how we check</a>.</li>'
+                if verdicts else "")
+        return f'<h2>Sources</h2><ul class="sources">{items}{tail}</ul>'
 
     # ---- check steps (shared by the tool and the model pages) ------------- #
     def path_fact(self, brand):
@@ -549,6 +555,108 @@ class Build:
                   body, current="/phones/", jsonld=[bl, faq_ld], lastmod=self.checked, css=["phones.css"])
 
     # ----------------------------------------------------------------------- #
+    # Guides (W3): /guides/<slug>/ and the hub /guides/. Text and sources in
+    # data/guides.json; every step cites a maker page from data/phones.json.
+    # ----------------------------------------------------------------------- #
+    MAKER = {"apple": ("Apple", "Menus as Apple names them"), "samsung": ("Samsung", "Menus as Samsung names them"),
+             "google": ("Google", "Menus as Google names them"), "other": ("Other", "No maker menus published here")}
+
+    def fmt(self, text):
+        """**label** = on-screen label, [text](/path) = internal link, 'Settings → …' = menu path."""
+        t = e(text, quote=False)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+        live = {g["url"] for g in self.guides if g["url"]}
+        # A link to a guide that is not published yet stays plain text until its date.
+        t = re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)",
+                   lambda m: m.group(1) if m.group(2).startswith("/guides/") and m.group(2) not in live
+                   else f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
+        return re.sub(r"(Settings(?: → [A-Z][^→.,:<(]*?)+)(?=[.,:)]| \(|, then| and| or|$)", r'<span class="path">\1</span>', t)
+
+    @staticmethod
+    def plain(text):
+        t = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
+        return re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)", r"\1", t)
+
+    def guide_ids(self, g):
+        ids = []
+        items = [g["short"]] + [x for s in g["sections"] for x in s["steps"] + s["notes"]] + g["faq"]
+        for x in items:
+            ids += [i for i in x["s"] if i not in ids]
+        return ids
+
+    def guide(self, g):
+        sources_html = self.source_list(self.guide_ids(g), verdicts=False)  # sets citation numbers
+        c = lambda x: self.cite(list(dict.fromkeys(x["s"])))
+        jump = [(s["id"], self.MAKER[s["brand"]][0] if s["brand"] in ("apple", "samsung", "google") else s["h2"])
+                for s in g["sections"] if s["brand"]]
+        jump_html = ('<nav class="jump" aria-label="Jump to your phone"><span>Jump to</span>'
+                     + "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in jump) + "</nav>") if len(jump) > 1 else ""
+        secs = []
+        for s in g["sections"]:
+            steps = ('<ol class="steps">' + "".join(f"<li>{self.fmt(x['t'])}{c(x)}</li>" for x in s["steps"]) + "</ol>") if s["steps"] else ""
+            notes = ('<ul class="facts">' + "".join(f"<li>{self.fmt(x['t'])}{c(x)}</li>" for x in s["notes"]) + "</ul>") if s["notes"] else ""
+            if s["brand"]:
+                tag = self.MAKER[s["brand"]][1]
+                secs.append(f'<section class="maker" id="{s["id"]}" aria-labelledby="h-{s["id"]}"><p class="mtag">{e(tag)}</p>'
+                            f'<h2 id="h-{s["id"]}">{e(s["h2"])}</h2>{steps}{notes}</section>')
+            else:
+                secs.append(f'<h2 id="{s["id"]}">{e(s["h2"])}</h2>{steps}{notes}')
+        faq_html = "<h2>Questions</h2>" + "".join(
+            f"<details><summary>{e(f['q'])}</summary><p>{self.fmt(f['a'])}{c(f)}</p></details>" for f in g["faq"])
+        others = [x for x in self.guides if x["url"] and x is not g]
+        more = ("<h2>More guides</h2><ul class=\"models\">" + "".join(
+            f'<li><a href="{x["url"]}">{e(x["h1"])}</a></li>' for x in others) + "</ul>") if others else ""
+        cr, bl = self.crumbs([("Guides", "/guides/"), (g["h1"], g["url"])])
+        updated = max(g["checked"], g["publish_at"])
+        body = f"""{cr}
+<article class="guide">
+<p class="eyebrow">Guide · {nice_date(g["publish_at"])} · maker pages read {nice_date(g["checked"])}</p>
+<h1>{e(g["h1"])}</h1>
+<p class="lede">{self.fmt(g["lede"])}</p>
+<div class="short"><p class="mtag">In short</p><p>{self.fmt(g["short"]["t"])}{c(g["short"])}</p></div>
+{jump_html}
+{"".join(secs)}
+{faq_html}
+</article>
+{more}
+<p>Is your phone on the list? <a href="/">Use the eSIM checker</a> or see <a href="/phones/">every eSIM phone</a>.</p>
+{self.partner(g["url"])}
+{sources_html}"""
+        strip = lambda s: re.sub(r"\s+", " ", self.plain(s)).strip()
+        faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": strip(f["q"]), "acceptedAnswer": {"@type": "Answer", "text": strip(f["a"])}} for f in g["faq"]]}
+        art_ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
+                  "datePublished": g["publish_at"], "dateModified": updated, "url": SITE + g["url"],
+                  "mainEntityOfPage": SITE + g["url"], "image": SITE + "/favicon-512.png",
+                  "author": {"@type": "Organization", "name": "eSIM.win", "url": SITE + "/"},
+                  "publisher": {"@type": "Organization", "name": "Arty Digital Ltd", "url": SITE + "/",
+                                "logo": {"@type": "ImageObject", "url": SITE + "/favicon-512.png"}},
+                  "citation": [self.src[i]["url"] for i in self.guide_ids(g)]}
+        self.page(g["url"], g["title"], g["desc"], body, current="/guides/", jsonld=[bl, art_ld, faq_ld],
+                  lastmod=updated, css=["guides.css"])
+
+    def guides_hub(self):
+        live = [g for g in self.guides if g["url"]]
+        cr, bl = self.crumbs([("Guides", "/guides/")])
+        cards = "".join(
+            f'<li><a href="{g["url"]}"><b>{e(g["h1"])}</b><span>{e(g["desc"])}</span>'
+            f'<small>{nice_date(g["publish_at"])}</small></a></li>' for g in sorted(live, key=lambda g: g["publish_at"]))
+        body = f"""{cr}
+<p class="eyebrow">{len(live)} guide{"s" if len(live) != 1 else ""} · steps from the phone makers' own pages</p>
+<h1>eSIM guides</h1>
+<p class="lede">Short how-tos for the questions that come before a travel eSIM: does the phone take one, is it locked, and what to do when setup stalls. Each step uses the menu names Apple, Samsung and Google print, with the page we read.</p>
+<ul class="glist">{cards}</ul>
+<p>Looking for one phone? <a href="/">Use the eSIM checker</a> or see <a href="/phones/">every eSIM phone</a>.</p>
+{self.partner("/guides/")}"""
+        items = {"@context": "https://schema.org", "@type": "ItemList", "name": "eSIM guides", "itemListElement": [
+            {"@type": "ListItem", "position": n + 1, "url": SITE + g["url"], "name": g["h1"]}
+            for n, g in enumerate(sorted(live, key=lambda g: g["publish_at"]))]}
+        lastmod = max([self.site["content_updated"]] + [max(g["checked"], g["publish_at"]) for g in live])
+        self.page("/guides/", "eSIM guides: EID, carrier lock, setup problems | eSIM.win",
+                  "How to find your EID, check a carrier lock and get past eSIM setup errors on iPhone, Samsung Galaxy and Google Pixel, with the makers' menu names.",
+                  body, current="/guides/", jsonld=[bl, items], lastmod=lastmod, css=["guides.css"])
+
+    # ----------------------------------------------------------------------- #
     def calculator(self):
         self.asset("calc.js", (ROOT / "src/calc.js").read_text(encoding="utf-8"))
         cr, ld = self.crumbs([("Data calculator", "/data-calculator/")])
@@ -818,6 +926,7 @@ Verdicts follow the eSIM compatibility list of our partner eSIM Genius ({SITE}/m
                     lines.append("Sources:")
                     lines += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']}" + (f" (read {self.src[i]['read']})" if self.src[i].get("read") else "") for i in ids]
                 out.append("\n".join(lines) + "\n")
+        out.append(self.guides_text())
         out.append(f"""## Travel data calculator ({SITE}/data-calculator/)
 Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attachment 300 KB (AT&T Data Calculator, https://www.att.com/support/pages/data-calculator/); video calls about 540 MB an hour and internet voice calls about 72 MB an hour (Zoom system requirements, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748); video streaming up to 0.3, 0.7, 1 or 3 GB an hour by quality (Netflix Help Center, https://help.netflix.com/en/node/87).
 
@@ -826,6 +935,25 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 - {SITE}{DATA_JSON}
 """)
         self.write("llms-full.txt", "\n".join(out))
+
+    def guides_text(self):
+        out = ["## Guides\n"]
+        for g in sorted((g for g in self.guides if g["url"]), key=lambda g: g["publish_at"]):
+            ids = self.guide_ids(g)
+            num = {i: n + 1 for n, i in enumerate(ids)}
+            ref = lambda x: " " + "".join(f"[{num[i]}]" for i in x["s"]) if x["s"] else ""
+            L = [f"### {g['h1']}", f"Page: {SITE}{g['url']}. Published {g['publish_at']}, maker pages read {g['checked']}.",
+                 f"In short: {self.plain(g['short']['t'])}{ref(g['short'])}"]
+            for s in g["sections"]:
+                L.append(f"{s['h2']}:")
+                L += [f"{n + 1}. {self.plain(x['t'])}{ref(x)}" for n, x in enumerate(s["steps"])]
+                L += [f"- {self.plain(x['t'])}{ref(x)}" for x in s["notes"]]
+            L.append("Questions:")
+            L += [f"Q: {f['q']} A: {self.plain(f['a'])}{ref(f)}" for f in g["faq"]]
+            L.append("Sources:")
+            L += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']} (read {self.src[i]['read']})" for i in ids]
+            out.append("\n".join(L) + "\n")
+        return "\n".join(out)
 
     # ----------------------------------------------------------------------- #
     def extras(self):
@@ -838,6 +966,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
             self.write(f"{key}.txt", key + "\n")
         live = [p for p in sorted(self.data["phones"], key=lambda p: (BRAND_ORDER.index(p["brand"]), p["list_order"])) if p["url"]]
         lines = "\n".join(f"- [{p['line']}]({SITE}{p['url']}): {WORD[p['verdict']]}" for p in live)
+        glines = "\n".join(f"- [{g['h1']}]({SITE}{g['url']}): {g['desc']}" for g in sorted(self.guides, key=lambda g: g["publish_at"]) if g["url"])
         allv = "\n".join(f"- {p['line']}: {WORD[p['verdict']]}" for p in sorted(self.data["phones"], key=lambda p: (BRAND_ORDER.index(p["brand"]), p["list_order"])))
         self.write("llms.txt", f"""# eSIM.win
 
@@ -849,6 +978,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 - [Which iPhones support eSIM]({SITE}/phones/apple/): every iPhone with Apple's model numbers
 - [Which Samsung Galaxy phones support eSIM]({SITE}/phones/samsung/): every Galaxy model on Samsung's list
 - [Which Pixel phones support eSIM]({SITE}/phones/google/): every Pixel with Google's model codes
+- [eSIM guides]({SITE}/guides/): EID, carrier lock and setup problems, with the makers' menu names
 - [Travel data calculator]({SITE}/data-calculator/): GB needed for a trip
 - [How we check]({SITE}/methodology/): sources and recheck policy
 - [Open eSIM phone list]({SITE}/data/): the full list to download, CC BY 4.0
@@ -861,6 +991,9 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 
 ## Phone pages
 {lines if lines else "- (first model pages are published soon)"}
+
+## Guides
+{glines if glines else "- (first guides are published soon)"}
 
 ## Verdicts ({len(self.data['phones'])} lines)
 Yes = eSIM in essentially all retail versions. Check = depends on the version (test with *#06#: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
@@ -910,6 +1043,9 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
 /data/site.json
   X-Robots-Tag: noindex
 
+/data/guides.json
+  X-Robots-Tag: noindex
+
 /data/left-out.md
   X-Robots-Tag: noindex
 
@@ -930,6 +1066,11 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
             for d in pd.iterdir():
                 if d.is_dir() and d.name not in live:
                     shutil.rmtree(d)
+        gd = self.out / "guides"
+        if gd.exists():
+            for d in gd.iterdir():
+                if d.is_dir() and d.name not in {g["slug"] for g in self.guides if g["url"]}:
+                    shutil.rmtree(d)
 
     def run(self):
         if self.review:
@@ -941,6 +1082,7 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
             shutil.copy(ROOT / "apple-touch-icon.png", self.out / "apple-touch-icon.png")
         self.asset("site.css", (ROOT / "src/site.css").read_text(encoding="utf-8"))
         self.asset("phones.css", (ROOT / "src/phones.css").read_text(encoding="utf-8"))
+        self.asset("guides.css", (ROOT / "src/guides.css").read_text(encoding="utf-8"))
         self.home()
         self.phones_index()
         for b in HUBS:
@@ -948,6 +1090,10 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
         for p in self.data["phones"]:
             if p["url"]:
                 self.model(p)
+        self.guides_hub()
+        for g in self.guides:
+            if g["url"]:
+                self.guide(g)
         self.calculator()
         self.about()
         self.methodology()
@@ -958,7 +1104,8 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
         self.extras()
         self.clean()
         n = sum(1 for p in self.data["phones"] if p["url"])
-        print(f"built {self.out} ({n} model pages live, today={self.today})")
+        ng = sum(1 for g in self.guides if g["url"])
+        print(f"built {self.out} ({n} model pages, {ng} guides live, today={self.today})")
 
 
 def reschedule(launch):
