@@ -12,6 +12,7 @@
 - [Travel data calculator](https://esim.win/data-calculator/): GB needed for a trip
 - [How we check](https://esim.win/methodology/): sources and recheck policy
 - [Open eSIM phone list](https://esim.win/data/): the full list to download, CC BY 4.0
+- [Embed the checker](https://esim.win/embed/): free eSIM phone checker for other websites (one iframe, no cookies)
 - [About](https://esim.win/about/)
 
 ## Data and full text
