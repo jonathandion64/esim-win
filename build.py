@@ -37,6 +37,7 @@ WORD = {"yes": "Yes", "maybe": "Check", "no": "No"}
 BRAND_ORDER = ["apple", "samsung", "google", "other"]
 BRAND_ANCHOR = {"apple": "apple", "samsung": "samsung", "google": "google", "other": "other"}
 BRAND_SHORT = {"apple": "Apple", "samsung": "Samsung", "google": "Google", "other": "Other"}
+HUBS = {"apple": "apple", "samsung": "samsung", "google": "google"}  # brand hub slugs: /phones/<slug>/
 DATA_JSON = "/data/esim-win-phones.json"   # open list downloads (data/ also holds the source files,
 DATA_CSV = "/data/esim-win-phones.csv"     # so data/phones.json is taken)
 LICENCE = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/")
@@ -86,7 +87,7 @@ class Build:
             p.write_text(text, encoding="utf-8")
 
     # ---- layout ---------------------------------------------------------- #
-    def page(self, path, title, desc, body, current=None, jsonld=(), scripts=(), lastmod=None, noindex=False):
+    def page(self, path, title, desc, body, current=None, jsonld=(), scripts=(), lastmod=None, noindex=False, css=()):
         canon = SITE + path
         nav = [("/phones/", "Phones"), ("/data-calculator/", "Data calculator"), ("/about/", "About")]
         navh = "".join(
@@ -117,7 +118,7 @@ class Build:
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="{self.assets['site.css']}">
+<link rel="stylesheet" href="{self.assets['site.css']}">{"".join(f'<link rel="stylesheet" href="{self.assets[c]}">' for c in css)}
 {ld}
 </head>
 <body>
@@ -182,7 +183,8 @@ class Build:
     def source_list(self, ids):
         self.src_index = {i: n + 1 for n, i in enumerate(ids)}
         items = "".join(
-            f'<li id="src-{i}">[{n + 1}] <a href="{e(self.src[i]["url"])}" rel="noopener">{e(self.src[i]["title"])}</a></li>'
+            f'<li id="src-{i}">[{n + 1}] <a href="{e(self.src[i]["url"])}" rel="noopener">{e(self.src[i]["title"])}</a>'
+            + (f', read {nice_date(self.src[i]["read"])}' if self.src[i].get("read") else "") + "</li>"
             for n, i in enumerate(ids)
         )
         return f'<h2>Sources</h2><ul class="sources">{items}<li>Verdicts: the eSIM compatibility list of our partner eSIM Genius, as explained in <a href="/methodology/">how we check</a>.</li></ul>'
@@ -283,7 +285,9 @@ class Build:
                 f'<span class="pill {p["verdict"]}">{WORD[p["verdict"]]}</span></li>'
                 for p in rows
             )
-            groups.append(f'<h2 id="{BRAND_ANCHOR[b]}">{e(self.data["brands"][b])}</h2><ul class="models">{li}</ul>')
+            hub = (f'<p class="hint"><a href="/phones/{HUBS[b]}/">Every {BRAND_SHORT[b]} model with model numbers</a></p>'
+                   if b in HUBS else "")
+            groups.append(f'<h2 id="{BRAND_ANCHOR[b]}">{e(self.data["brands"][b])}</h2>{hub}<ul class="models">{li}</ul>')
         cr, ld = self.crumbs([("eSIM phones", "/phones/")])
         live = [p["publish_at"] for p in self.data["phones"] if p["url"]]
         lastmod = max([self.site["content_updated"]] + ([max(live)] if live and not self.review else []))
@@ -300,6 +304,50 @@ class Build:
                   body, current="/phones/", jsonld=[ld], lastmod=lastmod)
 
     # ----------------------------------------------------------------------- #
+    # Model pages, version 2: verdict, model-by-model table, 30-second check,
+    # use it abroad, known limits, questions, dated sources.
+    # ----------------------------------------------------------------------- #
+    ESIM_WORD = {"yes": ("Yes", "yes"), "no": ("No", "no"), "depends": ("Depends", "maybe"),
+                 "unlisted": ("Not listed", "maybe"), "listed": ("Listed", "maybe")}
+
+    def model_ids(self, p):
+        """Every source id a line's page cites, in a stable order."""
+        ids = list(p["sources"])
+        bi = self.data["brand_info"].get(p["brand"], {})
+        groups = [p.get("models", [])] + [[x] for x in p["facts"]] + [p.get("limits", [])]
+        groups += [bi.get("abroad", []), bi.get("limits", []), [bi[k] for k in ("codes_note", "dual", "store", "find", "first") if k in bi]]
+        for g in groups:
+            for x in g:
+                ids += [s for s in x["sources"] if s not in ids]
+        return ids
+
+    def model_table(self, models, link=None):
+        """The model-by-model table. Stacks into cards on narrow screens (see site.css)."""
+        has_codes = any(m["codes"] for m in models)
+        has_dual = any(m.get("dual") for m in models)
+        head = "<th scope=\"col\">Model</th>" + ("<th scope=\"col\">Model numbers</th>" if has_codes else "") \
+            + "<th scope=\"col\">eSIM</th>" + ("<th scope=\"col\">At once</th>" if has_dual else "")
+        rows = []
+        for m in models:
+            nm = e(m["name"])
+            if link and link.get(m["name"]):
+                nm = f'<a href="{link[m["name"]]}">{nm}</a>'
+            note = f'<small>{e(m["note"])}</small>' if m.get("note") else ""
+            cells = f'<th scope="row" data-l="Model">{nm}{note}</th>'
+            if has_codes:
+                li = "".join(
+                    ('<li class="x">' if cd.get("esim") == "no" and m["esim"] != "no" else "<li>") + f'<code>{e(cd["code"])}</code>'
+                    + (f' {e(cd["region"])}' if cd["region"] else "")
+                    + (' <b>no eSIM</b>' if cd.get("esim") == "no" and m["esim"] != "no" else "") + "</li>"
+                    for cd in m["codes"])
+                cells += f'<td data-l="Model numbers">' + (f'<ul class="codes">{li}</ul>' if li else '<span class="soon">Not published</span>') + "</td>"
+            w, cls = self.ESIM_WORD[m["esim"]]
+            cells += f'<td data-l="eSIM"><span class="pill {cls}">{w}</span></td>'
+            if has_dual:
+                cells += f'<td data-l="At once">{e(m["dual"]) if m.get("dual") else "<span class=soon>Not stated</span>"}</td>'
+            rows.append(f"<tr>{cells}</tr>")
+        return f'<div class="mt"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
     def model(self, p):
         name = p["name"]
         plural = name.endswith("phones") or " and " in name
@@ -307,54 +355,91 @@ class Build:
         q = f"{'Do' if plural else 'Does'} {art}{name} support eSIM?"
         Q = q[0].upper() + q[1:]
         v = p["verdict"]
-        tail = {"yes": "Yes: how to check and set it up", "maybe": "It depends: how to check yours",
-                "no": "No: what it means for travel"}[v]
+        tail = {"yes": "Yes: model list and how to check", "maybe": "It depends: model list and how to check",
+                "no": "No: model list and what it means"}[v]
         title = f"{Q} {tail}"
         if len(title) > 70:
             title = f"{Q} {tail.split(':')[0]}"
         brand = p["brand"]
-        srcs = p["sources"] + (["apple-eid"] if brand == "apple" and "apple-eid" not in p["sources"] else [])
+        bi = self.data["brand_info"].get(brand, {})
+        srcs = self.model_ids(p)
+        if brand == "apple" and "apple-eid" not in srcs:
+            srcs.append("apple-eid")
         pf = self.path_fact(brand)
         if pf:
             srcs += [s for s in pf["sources"] if s not in srcs]
         sources_html = self.source_list(srcs)  # sets citation numbers
-        it = "they" if plural else "it"
         verdict_text = {
             "yes": f"Yes. The {e(p['line'])} line supports eSIM in essentially all retail versions.",
-            "maybe": f"It depends on the exact model and version. Some versions of {e(name)} have eSIM and some don't, so test yours with the steps below.",
+            "maybe": f"It depends on the exact model and version. Some versions of {e(name)} have eSIM and some don't, so find yours in the table and test it with the steps below.",
             "no": f"No. The {e(p['line'])} line has no eSIM hardware.",
         }[v]
+        models = p.get("models", [])
+        if v == "yes" and any(m["esim"] != "yes" for m in models):
+            # The maker's own pages limit eSIM on some models of a Yes line: say so next to the verdict.
+            verdict_text = (f"Yes for most versions of the {e(p['line'])} line. The maker limits eSIM on some models "
+                            "or regions: find yours in the table below.")
         if p.get("verdict_note"):
             verdict_text = e(p["verdict_note"])
+        counts = {}
+        for m in models:
+            counts[m["esim"]] = counts.get(m["esim"], 0) + 1
+        summary = ", ".join(f"{n} {self.ESIM_WORD[k][0].lower()}" for k, n in counts.items())
+        cn = bi.get("codes_note")
+        table_html = ""
+        if models:
+            msrc = list(dict.fromkeys(s for m in models for s in m["sources"]))
+            table_html = (f'<h2 id="models">Model by model</h2><p class="hint">{len(models)} model{"s" if len(models) > 1 else ""}: {e(summary)}.{self.cite(msrc)}'
+                          + (f" {e(cn['text'])}{self.cite(cn['sources'])}" if cn else "") + "</p>"
+                          + self.model_table(models))
         facts = [f for f in p["facts"] if not f["text"].startswith(("To add an eSIM", "The EID"))]
-        facts_html = ""
-        if facts:
-            facts_html = "<h2>What the maker says</h2><ul class=\"facts\">" + "".join(
-                f"<li>{e(f['text'])}{self.cite(f['sources'])}</li>" for f in facts) + "</ul>"
-        # FAQ: only answers we can back up
-        faq = [(Q, verdict_text)]
-        faq.append(("How do I check my exact phone?",
-                    "Dial *#06# in the Phone app. If a number labelled EID appears, the phone has eSIM."
-                    + (" On iPhone you can also look in Settings → General → About." if brand == "apple" else "")))
-        if pf:
-            faq.append(("Where do I add the eSIM?", e(pf["text"].replace("To add an eSIM: ", "Go to "))))
-        dual = [f for f in p["facts"] if ("Dual SIM" in f["text"] or "two SIMs" in f["text"] or "two eSIMs" in f["text"].lower() or "two active" in f["text"])
-                and "instead of eSIM" not in f["text"] and "can't have" not in f["text"]]
-        if dual and v != "no":
-            faq.append(("Can I keep my home SIM and add a travel eSIM?", " ".join(e(f["text"]) for f in dual)))
+        abroad_html = ""
+        if v != "no" and bi.get("abroad"):
+            abroad_html = "<h2>Use it abroad</h2><ol class=\"steps\">" + "".join(
+                f"<li>{self.pathify(x['text'])}{self.cite(x['sources'])}</li>" for x in bi["abroad"]) + "</ol>"
+        limits = []
         if v != "no":
+            limits = list(p.get("limits", [])) + [x for x in bi.get("limits", [])]
+            seen = {x["text"] for x in limits}
+            # With a model table, the per-model notes carry the line facts; the limits are the line's and the brand's.
+            for f in ([] if models else facts):
+                if any(w in f["text"] for w in ("region", "country", "China", "Hong Kong", "Japan", "not name", "does not", "isn't", "only")) \
+                        and f["text"] not in seen and "Dual SIM works" not in f["text"]:
+                    limits.append(f)
+                    seen.add(f["text"])
+        else:
+            limits = facts
+        limits_html = ("<h2>Known limits</h2><p class=\"hint\">Only what the maker's own pages say.</p><ul class=\"facts\">"
+                       + "".join(f"<li>{e(x['text'])}{self.cite(x['sources'])}</li>" for x in limits) + "</ul>") if limits else ""
+        # Questions: only answers a maker page or the verdict backs up
+        faq = [(Q, verdict_text, [])]
+        if bi.get("find") and models:
+            faq.append((bi["find"].get("q", "How do I find which model I have?"), e(bi["find"]["text"]), bi["find"]["sources"]))
+        faq.append(("How do I check my exact phone for eSIM?",
+                    "Dial *#06# in the Phone app. If a number labelled EID appears, the phone has eSIM."
+                    + (" On iPhone you can also look in Settings → General → About." if brand == "apple" else ""), []))
+        if v != "no":
+            if bi.get("dual"):
+                faq.append(("Can I keep my home SIM and add a travel eSIM?", e(bi["dual"]["text"]), bi["dual"]["sources"]))
+            if bi.get("store"):
+                faq.append(("How many eSIMs can it hold?", e(bi["store"]["text"]), bi["store"]["sources"]))
             lock = [f for f in p["facts"] if "unlock" in f["text"]]
             faq.append(("Does the phone need to be unlocked?",
                         "Yes. A phone locked to one carrier can't use another provider's eSIM. "
-                        + (" ".join(e(f["text"]) for f in lock) if lock else "If you got it from a carrier, ask them whether it is unlocked.")))
-        why = [f for f in facts if "region" in f["text"] or "country" in f["text"] or "China" in f["text"] or "Hong Kong" in f["text"] or "Japan" in f["text"]]
-        if v == "maybe" and why:
-            faq.append(("Why does it depend on the version?", " ".join(e(f["text"]) for f in why)))
-        if v == "no":
+                        + (" ".join(e(f["text"]) for f in lock) if lock else "If you got it from a carrier, ask them whether it is unlocked."),
+                        sum((f["sources"] for f in lock), [])))
+            dep = [m for m in models if m["esim"] != "yes" and m.get("note")]
+            if v == "maybe" and dep:
+                faq.append(("Why does it depend on the version?",
+                            " ".join(e(f"{m['name']}: {m['note']}") for m in dep[:3]), sum((m["sources"] for m in dep[:3]), [])))
+        else:
+            if bi.get("first"):
+                faq.append((bi["first"]["q"], e(bi["first"]["text"]), bi["first"]["sources"]))
             faq.append(("Can I still use a travel eSIM?",
-                        f"Not on this phone: an eSIM needs eSIM hardware. The usual alternatives are a physical SIM card or another phone that supports eSIM."))
+                        "Not on this phone: an eSIM needs eSIM hardware. The usual alternatives are a physical SIM card or another phone that supports eSIM.", []))
         faq = faq[:6]
-        faq_html = "<h2>Questions</h2>" + "".join(f"<details><summary>{q_}</summary><p>{a}</p></details>" for q_, a in faq)
+        faq_html = "<h2>Questions</h2>" + "".join(
+            f"<details><summary>{e(q_)}</summary><p>{a}{self.cite(list(dict.fromkeys(s)))}</p></details>" for q_, a, s in faq)
         related = [x for x in sorted(self.data["phones"], key=lambda x: x["list_order"])
                    if x["brand"] == brand and x["url"] and x is not p]
         related.sort(key=lambda x: abs(x["list_order"] - p["list_order"]))
@@ -363,34 +448,105 @@ class Build:
             rel_html = "<h2>Related models</h2><ul class=\"models\">" + "".join(
                 f'<li><a href="{x["url"]}">{e(x["line"])}</a><span class="pill {x["verdict"]}">{WORD[x["verdict"]]}</span></li>'
                 for x in related[:4]) + "</ul>"
-        cr, bl = self.crumbs([("eSIM phones", "/phones/"), (self.data["brands"][brand], f"/phones/#{BRAND_ANCHOR[brand]}"),
-                              (p["line"], p["url"])])
+        hub = HUBS.get(brand)
+        crumb_b = (self.data["brands"][brand], f"/phones/{hub}/" if hub else f"/phones/#{BRAND_ANCHOR[brand]}")
+        cr, bl = self.crumbs([("eSIM phones", "/phones/"), crumb_b, (p["line"], p["url"])])
         target = {"apple": "", "samsung": "destinations", "google": "destinations", "other": "destinations"}[brand]
+        hub_line = f' Every {BRAND_SHORT[brand]} model on one page: <a href="/phones/{hub}/">the full {BRAND_SHORT[brand]} table</a>.' if hub else ""
         body = f"""{cr}
 <h1>{e(Q)}</h1>
 <div class="sim" data-v="{v}">
 <span class="word">{WORD[v]}</span>
 <p class="line">{e(p['line'])}</p>
 <p>{verdict_text}</p>
-<p class="meta">Checked {nice_date(p['checked'])}</p>
+<p class="meta">Checked {nice_date(p['checked'])}{' · <a href="#models">model list</a>' if models else ''}</p>
 </div>
-{facts_html}
+{table_html}
 <h2>Check {'yours' if plural else 'it'} in 30 seconds</h2>
 {self.steps(brand)}
+{abroad_html}
+{limits_html}
 {faq_html}
 {rel_html}
-<p>Another phone? <a href="/">Use the checker</a> or see the <a href="/phones/">full list</a>.</p>
+<p>Another phone? <a href="/">Use the checker</a> or see the <a href="/phones/">full list</a>.{hub_line}</p>
 {self.partner(p['url'], target=target)}
 {sources_html}"""
-        strip = lambda s: re.sub(r"<[^>]+>", "", html.unescape(s))
+        strip = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(s))).strip()
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-            {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a in faq]}
-        desc = {"yes": f"Yes, {name} supports eSIM. Checked {nice_date(p['checked'])}: the 30-second test, where to add the eSIM, and the carrier-lock check.",
-                "maybe": f"{name}: eSIM depends on the version. See what the maker says and test yours in 30 seconds. Checked {nice_date(p['checked'])}.",
-                "no": f"No, {name} has no eSIM. What that means for travel, and how to confirm it. Checked {nice_date(p['checked'])}."}[v]
+            {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
+        nm = len(models)
+        desc = {"yes": f"Yes, {name} supports eSIM. Model by model with model numbers, the 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
+                "maybe": f"{name}: eSIM depends on the version. Model-by-model list from the maker, a 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
+                "no": f"No, {name} has no eSIM. The models, what it means for travel, and how to confirm it. Checked {nice_date(p['checked'])}."}[v]
         desc = desc[0].upper() + desc[1:]
         self.page(p["url"], title, desc, body, current="/phones/", jsonld=[bl, faq_ld],
-                  lastmod=max(p["checked"], p["publish_at"]))
+                  lastmod=max(p["checked"], p["publish_at"] or p["checked"]), css=["phones.css"])
+
+    def pathify(self, text):
+        """Wrap 'Settings → … → …' runs in the path style."""
+        t = e(text)
+        return re.sub(r"(Settings(?: → [A-Z][^→.,:]*?)+)(?=[.,:]|, then| and|$)", r'<span class="path">\1</span>', t)
+
+    # ----------------------------------------------------------------------- #
+    def brand_hub(self, brand):
+        slug = HUBS[brand]
+        bi = self.data["brand_info"][brand]
+        lines = sorted((p for p in self.data["phones"] if p["brand"] == brand and p.get("models")), key=lambda p: p["list_order"])
+        if brand == "apple":
+            lines = [p for p in lines if p["slug"] != "iphone-mainland-china"]
+        models, link = [], {}
+        for p in lines:
+            for m in p["models"]:
+                models.append(m)
+                if p["url"]:
+                    link[m["name"]] = p["url"]
+        ids = []
+        for m in models:
+            ids += [s for s in m["sources"] if s not in ids]
+        for x in [bi["codes_note"], bi["dual"], bi["find"]] + bi["limits"]:
+            ids += [s for s in x["sources"] if s not in ids]
+        pf = self.path_fact(brand)
+        for x in (["apple-eid"] if brand == "apple" else []) + (pf["sources"] if pf else []):
+            if x not in ids:
+                ids.append(x)
+        sources_html = self.source_list(ids)
+        n = len(models)
+        yes = sum(1 for m in models if m["esim"] == "yes")
+        short = BRAND_SHORT[brand]
+        noun = {"apple": "iPhones", "samsung": "Galaxy phones", "google": "Pixel phones"}[brand]
+        title = {"apple": "Which iPhones support eSIM? Full list with model numbers",
+                 "samsung": "Which Samsung Galaxy phones support eSIM? Full list",
+                 "google": "Which Pixel phones support eSIM? Full list with model codes"}[brand]
+        h1 = title.split("?")[0] + "?"
+        cn = bi["codes_note"]
+        line_links = " · ".join(f'<a href="{p["url"]}">{e(p["line"])}</a>' for p in lines if p["url"])
+        faq = [(h1, f"{yes} of the {n} {noun} in the table support eSIM in every version listed. The table shows which models depend on the region or version, and which have no eSIM.", []),
+               (bi["find"].get("q", "How do I find which model I have?"), e(bi["find"]["text"]), bi["find"]["sources"]),
+               ("Can I keep my home SIM and add a travel eSIM?", e(bi["dual"]["text"]), bi["dual"]["sources"]),
+               ("Does the phone need to be unlocked?", "Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.", [])]
+        cr, bl = self.crumbs([("eSIM phones", "/phones/"), (self.data["brands"][brand], f"/phones/{slug}/")])
+        body = f"""{cr}
+<p class="eyebrow">Checked {nice_date(self.checked)} · {n} models</p>
+<h1>{e(h1)}</h1>
+<p class="lede">Every {short} model we track, with the maker's model numbers and whether it has eSIM. Find yours, then confirm on the phone in 30 seconds.</p>
+<p class="hint">{e(cn["text"])}{self.cite(list(dict.fromkeys(cn["sources"] + [s for m in models for s in m["sources"]])))}</p>
+{self.model_table(models, link=link)}
+<h2>Check yours in 30 seconds</h2>
+{self.steps(brand)}
+<h2>Known limits</h2>
+<ul class="facts">{"".join(f"<li>{e(x['text'])}{self.cite(x['sources'])}</li>" for x in bi["limits"])}</ul>
+<h2>Questions</h2>
+{"".join(f"<details><summary>{e(q_)}</summary><p>{a}{self.cite(s)}</p></details>" for q_, a, s in faq)}
+{f'<h2>Model pages</h2><p>{line_links}</p>' if line_links else ''}
+<p>Another phone? <a href="/">Use the checker</a> or see the <a href="/phones/">full list</a>.</p>
+{self.partner(f"/phones/{slug}/", target="" if brand == "apple" else "destinations")}
+{sources_html}"""
+        strip = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(s))).strip()
+        faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
+        self.page(f"/phones/{slug}/", f"{title} | eSIM.win" if len(title) < 58 else title,
+                  f"Every {short} phone with its eSIM support, model by model{' and model number' if brand != 'samsung' else ''}, from the maker's own pages. Checked {nice_date(self.checked)}.",
+                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=self.checked, css=["phones.css"])
 
     # ----------------------------------------------------------------------- #
     def calculator(self):
@@ -522,7 +678,7 @@ class Build:
 
     def phone_source_ids(self, p):
         ids = list(p["sources"])
-        for f in p["facts"]:
+        for f in p["facts"] + p.get("limits", []) + p.get("models", []):
             ids += [s for s in f["sources"] if s not in ids]
         return ids
 
@@ -649,9 +805,18 @@ Verdicts follow the eSIM compatibility list of our partner eSIM Genius ({SITE}/m
                     lines.append(f"Page: {SITE}{p['url']}")
                 for f in p["facts"]:
                     lines.append(f"- {f['text']} " + "".join(f"[{num[s]}]" for s in f["sources"]))
+                for f in p.get("limits", []):
+                    lines.append(f"- {f['text']} " + "".join(f"[{num[s]}]" for s in f["sources"]))
+                if p.get("models"):
+                    lines.append("Models (name | model numbers | eSIM | at once):")
+                    for m in p["models"]:
+                        cs = "; ".join(c["code"] + (f" ({c['region']})" if c["region"] else "") + (" no eSIM" if c.get("esim") == "no" and m["esim"] != "no" else "")
+                                       for c in m["codes"]) or "-"
+                        lines.append(f"- {m['name']} | {cs} | {self.ESIM_WORD[m['esim']][0]} | {m.get('dual') or '-'}"
+                                     + (f" | {m['note']}" if m.get("note") else "") + " " + "".join(f"[{num[s]}]" for s in m["sources"]))
                 if ids:
                     lines.append("Sources:")
-                    lines += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']}" for i in ids]
+                    lines += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']}" + (f" (read {self.src[i]['read']})" if self.src[i].get("read") else "") for i in ids]
                 out.append("\n".join(lines) + "\n")
         out.append(f"""## Travel data calculator ({SITE}/data-calculator/)
 Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attachment 300 KB (AT&T Data Calculator, https://www.att.com/support/pages/data-calculator/); video calls about 540 MB an hour and internet voice calls about 72 MB an hour (Zoom system requirements, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748); video streaming up to 0.3, 0.7, 1 or 3 GB an hour by quality (Netflix Help Center, https://help.netflix.com/en/node/87).
@@ -681,6 +846,9 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 ## Pages
 - [Phone eSIM checker]({SITE}/): type a phone model, get the verdict
 - [eSIM compatible phones]({SITE}/phones/): every model line with its verdict
+- [Which iPhones support eSIM]({SITE}/phones/apple/): every iPhone with Apple's model numbers
+- [Which Samsung Galaxy phones support eSIM]({SITE}/phones/samsung/): every Galaxy model on Samsung's list
+- [Which Pixel phones support eSIM]({SITE}/phones/google/): every Pixel with Google's model codes
 - [Travel data calculator]({SITE}/data-calculator/): GB needed for a trip
 - [How we check]({SITE}/methodology/): sources and recheck policy
 - [Open eSIM phone list]({SITE}/data/): the full list to download, CC BY 4.0
@@ -756,7 +924,7 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
             for f in ad.iterdir():
                 if f.name not in keep_assets:
                     f.unlink()
-        live = {p["slug"] for p in self.data["phones"] if p["url"]}
+        live = {p["slug"] for p in self.data["phones"] if p["url"]} | set(HUBS.values())
         pd = self.out / "phones"
         if pd.exists():
             for d in pd.iterdir():
@@ -772,8 +940,11 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
                 shutil.copy(f, self.out / f.name)
             shutil.copy(ROOT / "apple-touch-icon.png", self.out / "apple-touch-icon.png")
         self.asset("site.css", (ROOT / "src/site.css").read_text(encoding="utf-8"))
+        self.asset("phones.css", (ROOT / "src/phones.css").read_text(encoding="utf-8"))
         self.home()
         self.phones_index()
+        for b in HUBS:
+            self.brand_hub(b)
         for p in self.data["phones"]:
             if p["url"]:
                 self.model(p)
