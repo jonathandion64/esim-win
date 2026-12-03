@@ -1,5 +1,5 @@
 {
- "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page.",
+ "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page. maker = key into brand_info for a one-brand line of the Other brands group (its maker pages, use-abroad steps and limits).",
  "verdict_source": "esimgenius lib/device-compat.ts @ origin/main, read 2026-12-03",
  "verdict_list_reviewed": "2026-09-11",
  "launch_date": "2026-12-03",
@@ -248,6 +248,186 @@
   "ms-cellular": {
    "title": "Cellular settings in Windows (Microsoft Support)",
    "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/cellular-settings-in-windows",
+   "read": "2026-12-03"
+  },
+  "xiaomi-esim": {
+   "title": "Carriers which support eSIM on your Xiaomi smartphone/smartwatch (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/esim/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-count": {
+   "title": "How many eSIM cards can be added to Xiaomi phones? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-535492/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-15": {
+   "title": "Does the Xiaomi 15 support eSIM card? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-541782/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-15u": {
+   "title": "Does the Xiaomi 15 Ultra support eSIM card? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-541849/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-15t": {
+   "title": "Xiaomi 15T FAQ (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-607966/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-17u": {
+   "title": "Xiaomi 17 Ultra FAQ (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-667490/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-data": {
+   "title": "How to set the default SIM card for mobile data on the Xiaomi 14T? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-513140/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-roam": {
+   "title": "How to manage advanced settings? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/article/KA-36297/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-add": {
+   "title": "How to add an eSIM card from Settings? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/article/KA-36300/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-apply": {
+   "title": "How to apply for an eSIM card? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/article/KA-36305/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-eid": {
+   "title": "How to check EID on the Xiaomi 14T Pro? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-503634/",
+   "read": "2026-12-03"
+  },
+  "honor-esim": {
+   "title": "HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026)",
+   "url": "https://www.honor.com/global/tech/honor-esim/",
+   "read": "2026-12-03"
+  },
+  "honor-esim-guide": {
+   "title": "eSIM (HONOR Global support)",
+   "url": "https://www.honor.com/global/support/content/en-us15873146/",
+   "read": "2026-12-03"
+  },
+  "honor-dual": {
+   "title": "Configure Dual SIM Settings (HONOR Malaysia support)",
+   "url": "https://www.honor.com/my/support/content/en-us15832339/",
+   "read": "2026-12-03"
+  },
+  "honor-data": {
+   "title": "Unable to access the Internet using mobile data (HONOR Malaysia support)",
+   "url": "https://www.honor.com/my/support/content/en-us00409919/",
+   "read": "2026-12-03"
+  },
+  "vivo-list": {
+   "title": "Which vivo phones support eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
+   "read": "2026-12-03"
+  },
+  "vivo-dual": {
+   "title": "Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777",
+   "read": "2026-12-03"
+  },
+  "vivo-add": {
+   "title": "How to activate eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772",
+   "read": "2026-12-03"
+  },
+  "vivo-what": {
+   "title": "What is eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72770",
+   "read": "2026-12-03"
+  },
+  "vivo-transfer": {
+   "title": "How to transfer eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72776",
+   "read": "2026-12-03"
+  },
+  "vivo-carriers": {
+   "title": "What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3": {
+   "title": "Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-4b": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (4b), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-4a": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3a-pro": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (3a) Pro, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/33045821782545-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3a": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3a-lite": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (3a) Lite, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-cmf-2-pro": {
+   "title": "Does the Phone support eSIM? (CMF by Nothing Phone 2 Pro, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-2a-plus": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (2a) Plus, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185287909649-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-2a": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (2a), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/22960579440913-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-2": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (2), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185123585809-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-1": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (1), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185106413457-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-cmf-1": {
+   "title": "Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-data": {
+   "title": "How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2",
+   "read": "2026-12-03"
+  },
+  "nothing-roam": {
+   "title": "What is data roaming? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming",
+   "read": "2026-12-03"
+  },
+  "nothing-dual": {
+   "title": "How does dual SIM work? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work",
    "read": "2026-12-03"
   }
  },
@@ -4211,11 +4391,322 @@
    "slug": "xiaomi",
    "name": "Xiaomi phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "Xiaomi's eSIM page lists 32 phones with eSIM, each with the carriers that support it, country by country.",
+     "sources": [
+      "xiaomi-esim"
+     ]
+    }
+   ],
+   "sources": [
+    "xiaomi-esim"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-27",
-   "list_order": 31
+   "publish_at": "2026-12-04",
+   "list_order": 31,
+   "maker": "xiaomi",
+   "verdict_note": "Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.",
+   "models": [
+    {
+     "name": "Xiaomi 18 Pro Max",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 54 countries and regions."
+    },
+    {
+     "name": "Xiaomi 18 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 51 countries and regions."
+    },
+    {
+     "name": "POCO X8s",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 41 countries and regions."
+    },
+    {
+     "name": "POCO F9 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "POCO F9 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 52 countries and regions."
+    },
+    {
+     "name": "Redmi Note 17 Pro Max",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 61 countries and regions."
+    },
+    {
+     "name": "Redmi Note 17 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 62 countries and regions."
+    },
+    {
+     "name": "Xiaomi 17",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 56 countries and regions."
+    },
+    {
+     "name": "Xiaomi 17 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-17u"
+     ],
+     "dual": "nano SIM + eSIM, or 2 eSIMs",
+     "note": "eSIM carriers listed in 51 countries and regions. Xiaomi: the Leica Version supports either dual eSIM or single eSIM."
+    },
+    {
+     "name": "Xiaomi 17T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 64 countries and regions."
+    },
+    {
+     "name": "Xiaomi 17T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 64 countries and regions."
+    },
+    {
+     "name": "Redmi Note 15 Pro+ 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 55 countries and regions."
+    },
+    {
+     "name": "Redmi Note 15 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 58 countries and regions."
+    },
+    {
+     "name": "POCO F8 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "POCO F8 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 54 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15t"
+     ],
+     "dual": "nano SIM + eSIM, or 2 eSIMs",
+     "note": "eSIM carriers listed in 56 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 57 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15u"
+     ],
+     "dual": "2 eSIMs (up to 10 stored)",
+     "note": "eSIM carriers listed in 39 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15"
+     ],
+     "dual": "2 eSIMs (up to 10 stored)",
+     "note": "eSIM carriers listed in 45 countries and regions."
+    },
+    {
+     "name": "Redmi Note 14 Pro+ 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 53 countries and regions."
+    },
+    {
+     "name": "Redmi Note 14 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "Xiaomi 14T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-count"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions. Xiaomi: takes an eSIM in either SIM slot."
+    },
+    {
+     "name": "Xiaomi 14T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-count"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions. Xiaomi: takes an eSIM in either SIM slot."
+    },
+    {
+     "name": "Xiaomi 14",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 59 countries and regions."
+    },
+    {
+     "name": "Redmi Note 13 Pro+ 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 60 countries and regions."
+    },
+    {
+     "name": "Redmi Note 13 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 60 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 59 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 27 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 29 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 29 countries and regions."
+    },
+    {
+     "name": "Xiaomi 12T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 44 countries and regions."
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4226,7 +4717,7 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-29",
+   "publish_at": null,
    "list_order": 32
   },
   {
@@ -4755,7 +5246,7 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-06",
+   "publish_at": null,
    "list_order": 34
   },
   {
@@ -4767,20 +5258,146 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-08",
+   "publish_at": null,
    "list_order": 33
   },
   {
    "brand": "other",
    "line": "Nothing Phone (2) or newer",
    "slug": "nothing-phone",
-   "name": "Nothing Phone",
+   "name": "Nothing phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "Nothing's support centre answers the eSIM question phone by phone: the Phone (3) has eSIM, 6 phones have it only in versions sold in Japan, 5 have none.",
+     "sources": [
+      "nothing-phone-4b",
+      "nothing-phone-4a",
+      "nothing-phone-3",
+      "nothing-phone-3a-pro",
+      "nothing-phone-3a",
+      "nothing-phone-3a-lite",
+      "nothing-cmf-2-pro",
+      "nothing-phone-2a-plus",
+      "nothing-phone-2a",
+      "nothing-phone-2",
+      "nothing-phone-1",
+      "nothing-cmf-1"
+     ]
+    }
+   ],
+   "sources": [
+    "nothing-phone-3"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-10",
-   "list_order": 35
+   "publish_at": "2026-12-04",
+   "list_order": 35,
+   "maker": "nothing",
+   "verdict_note": "Nothing says the Phone (3) supports eSIM. Of the other Nothing and CMF phones with an eSIM answer on its support centre, 6 have eSIM only in the versions sold in Japan and 5 have none, including the Phone (2).",
+   "models": [
+    {
+     "name": "Nothing Phone (4b)",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-4b"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (4a)",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-4a"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (3)",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "nothing-phone-3"
+     ]
+    },
+    {
+     "name": "Nothing Phone (3a) Pro",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-3a-pro"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (3a)",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-3a"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (3a) Lite",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-3a-lite"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "CMF Phone 2 Pro",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-cmf-2-pro"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (2a) Plus",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-2a-plus"
+     ]
+    },
+    {
+     "name": "Nothing Phone (2a)",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-2a"
+     ]
+    },
+    {
+     "name": "Nothing Phone (2)",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-2"
+     ]
+    },
+    {
+     "name": "Nothing Phone (1)",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-1"
+     ]
+    },
+    {
+     "name": "CMF Phone 1",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-cmf-1"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4788,11 +5405,208 @@
    "slug": "honor",
    "name": "Honor phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "Honor's eSIM page lists 23 phones with eSIM and, country by country, the carriers that support eSIM.",
+     "sources": [
+      "honor-esim"
+     ]
+    }
+   ],
+   "sources": [
+    "honor-esim"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-12",
-   "list_order": 36
+   "publish_at": "2026-12-04",
+   "list_order": 36,
+   "maker": "honor",
+   "verdict_note": "Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. Honor adds that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+   "models": [
+    {
+     "name": "Honor Magic8 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic7 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic6 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic5 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic4 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic V5",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic V3",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic V2",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic Vs",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 600 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 600",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 400 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 400",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 200 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 200",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 90",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic8 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic7 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 600 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 400 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor X9d",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor X9c",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor X8c",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4803,20 +5617,299 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-14",
+   "publish_at": null,
    "list_order": 37
   },
   {
    "brand": "other",
    "line": "Vivo X90 or newer",
    "slug": "vivo",
-   "name": "Vivo X phones",
+   "name": "vivo phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "vivo's eSIM list names 32 phones; on 10 of them vivo supports eSIM only in some regions.",
+     "sources": [
+      "vivo-list"
+     ]
+    }
+   ],
+   "sources": [
+    "vivo-list"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-16",
-   "list_order": 38
+   "publish_at": "2026-12-04",
+   "list_order": 38,
+   "maker": "vivo",
+   "verdict_note": "vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions. Find yours in the table, then test it with the steps below.",
+   "models": [
+    {
+     "name": "vivo X500 E",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X500",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X500 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X500 Pro Max",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X Fold6",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X Fold5",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X100 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X90 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V80",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V80 Lite 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V70 FE",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V70",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V60",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in the Middle East and Africa, vivo says."
+    },
+    {
+     "name": "vivo V60 Lite 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V50",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V50e",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe, vivo says."
+    },
+    {
+     "name": "vivo V50 Lite 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe, vivo says."
+    },
+    {
+     "name": "vivo V40",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe and Latin America, vivo says."
+    },
+    {
+     "name": "vivo V40 SE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V40 SE 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V40 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V29 Lite 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe, vivo says."
+    },
+    {
+     "name": "vivo V29",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe and Latin America, vivo says."
+    },
+    {
+     "name": "vivo Y31 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4827,7 +5920,7 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-18",
+   "publish_at": null,
    "list_order": 39
   },
   {
@@ -5295,6 +6388,313 @@
     "text": "Google's dual SIM help says Pixel 3a and later phones can use one physical SIM and one eSIM.",
     "sources": [
      "google-dual"
+    ]
+   }
+  },
+  "xiaomi": {
+   "name": "Xiaomi",
+   "codes_note": {
+    "text": "The phones on Xiaomi's eSIM page, as Xiaomi names them (Xiaomi, Redmi and POCO), each with the number of countries and regions where Xiaomi lists carriers that support its eSIM. For a phone that is not here, use the test below.",
+    "sources": [
+     "xiaomi-esim"
+    ]
+   },
+   "eid": {
+    "text": "on the Xiaomi 14T Pro, Settings → About phone → Detailed info and specs → Status → EID",
+    "sources": [
+     "xiaomi-eid"
+    ]
+   },
+   "add": {
+    "text": "on the Xiaomi 15, Settings → Mobile networks → Turn on eSIM → Manage SIM → Add eSIM",
+    "sources": [
+     "xiaomi-15"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: on the Xiaomi 15, Settings → Mobile networks → Turn on eSIM → Manage SIM → Add eSIM. Xiaomi's general article names the menu Settings → SIM cards & mobile networks → Manage eSIM → Add mobile plan.",
+     "sources": [
+      "xiaomi-15",
+      "xiaomi-add"
+     ]
+    },
+    {
+     "text": "Use it for data: on the Xiaomi 14T, Settings → Mobile networks, choose the travel eSIM under Data SIM and turn on Mobile data. Xiaomi says the SIM used for data stays the default until you select another.",
+     "sources": [
+      "xiaomi-data"
+     ]
+    },
+    {
+     "text": "Turn on Data roaming: Settings → SIM cards & mobile networks → Advanced settings → Data roaming.",
+     "sources": [
+      "xiaomi-roam"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Xiaomi lists eSIM support carrier by carrier, country by country, and says eSIM availability may vary depending on country, region and carrier.",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15t"
+     ]
+    },
+    {
+     "text": "On some phones, Xiaomi says, the eSIM and SIM 2 can't be used at the same time: with two SIM cards inserted, the eSIM can't be activated until SIM 2 is turned off.",
+     "sources": [
+      "xiaomi-add"
+     ]
+    },
+    {
+     "text": "Some models can use only one eSIM at a time, even with several added.",
+     "sources": [
+      "xiaomi-apply"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Xiaomi says the eSIM generally takes the second SIM slot, next to the SIM in the first, and that some models, such as the Xiaomi 15, 15 Ultra, 14T and 14T Pro, take an eSIM in either slot. On some phones the eSIM can't run next to a second physical SIM.",
+    "sources": [
+     "xiaomi-count",
+     "xiaomi-add"
+    ]
+   },
+   "store": {
+    "text": "Xiaomi says each SIM slot can hold up to 5 eSIMs, depending on the memory each one uses. The Xiaomi 15 and 15 Ultra store up to 10 and use two at once.",
+    "sources": [
+     "xiaomi-count",
+     "xiaomi-15",
+     "xiaomi-15u"
+    ]
+   },
+   "find": {
+    "q": "Where do I find the phone's EID?",
+    "text": "Xiaomi's general article: Settings → SIM cards & mobile networks, turn on Use eSIM, then Manage eSIM → View device EID. On the Xiaomi 14T Pro: Settings → About phone → Detailed info and specs → Status → EID.",
+    "sources": [
+     "xiaomi-apply",
+     "xiaomi-eid"
+    ]
+   }
+  },
+  "honor": {
+   "name": "Honor",
+   "codes_note": {
+    "text": "The phones on Honor's eSIM page, as Honor names them. For a phone that is not here, use the test below.",
+    "sources": [
+     "honor-esim"
+    ]
+   },
+   "eid": {
+    "text": "Settings → About phone → EID",
+    "sources": [
+     "honor-esim-guide"
+    ]
+   },
+   "add": {
+    "text": "Settings → Mobile network → SIM management → Add eSIM",
+    "sources": [
+     "honor-esim"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: Settings → Mobile network → SIM management → Add eSIM.",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "Use it for data and keep your home SIM for calls: in Settings → Mobile network → SIM management, set the travel eSIM as the default mobile data SIM and your home SIM as the default calling SIM.",
+     "sources": [
+      "honor-dual"
+     ]
+    },
+    {
+     "text": "Turn on data roaming: swipe down from the status bar, touch and hold Mobile data, and turn on Data roaming.",
+     "sources": [
+      "honor-data"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Depending on the country the phone comes from, eSIM may not be supported even on a model Honor lists.",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "eSIM service may vary depending on the country and carrier.",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "Only one eSIM can be used at a time.",
+     "sources": [
+      "honor-esim-guide"
+     ]
+    },
+    {
+     "text": "With a physical SIM in the SIM 2 slot, the phone asks you to turn SIM 2 off when you add an eSIM.",
+     "sources": [
+      "honor-esim-guide"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "On dual SIM Honor phones, yes. The eSIM takes the place of SIM 2, and in Settings → Mobile network → SIM management you set one SIM as the default for mobile data and the other as the default for calls.",
+    "sources": [
+     "honor-esim-guide",
+     "honor-dual"
+    ]
+   },
+   "store": {
+    "text": "Several, up to the capacity of the phone's eSIM chip. Only one eSIM can be used at a time.",
+    "sources": [
+     "honor-esim-guide"
+    ]
+   },
+   "find": {
+    "q": "Where do I find the phone's EID?",
+    "text": "Honor says the EID is on the box the phone came in, or in Settings → About phone → EID.",
+    "sources": [
+     "honor-esim"
+    ]
+   }
+  },
+  "vivo": {
+   "name": "vivo",
+   "codes_note": {
+    "text": "The phones on vivo's eSIM list, with the regions vivo gives. For a phone that is not here, use the test below.",
+    "sources": [
+     "vivo-list"
+    ]
+   },
+   "add": {
+    "text": "Settings → Network & internet → SIM card & mobile network, then Add next to eSIM",
+    "sources": [
+     "vivo-add"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: Settings → Network & internet → SIM card & mobile network, tap Add next to eSIM and scan the QR code.",
+     "sources": [
+      "vivo-add"
+     ]
+    },
+    {
+     "text": "Keep your home SIM in SIM 1: vivo phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. In the same menu you choose the physical card or the eSIM for the second line.",
+     "sources": [
+      "vivo-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "On 10 of the models on its list, vivo supports eSIM only in some regions, for example Europe only: see the table.",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "text": "SIM 1, SIM 2 and an eSIM can't run at the same time.",
+     "sources": [
+      "vivo-dual"
+     ]
+    },
+    {
+     "text": "vivo's carrier lists add that eSIM availability may vary depending on country, region and carrier.",
+     "sources": [
+      "vivo-carriers"
+     ]
+    },
+    {
+     "text": "To move an eSIM to another phone, vivo says to contact the carrier.",
+     "sources": [
+      "vivo-transfer"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Yes, with one physical SIM: vivo phones run SIM 1 with SIM 2 or SIM 1 with an eSIM, not all three at once.",
+    "sources": [
+     "vivo-dual"
+    ]
+   },
+   "store": {
+    "text": "vivo says the eSIM chip can store several eSIM numbers and switch between them, and that you can download several eSIMs while two SIM cards are inserted.",
+    "sources": [
+     "vivo-what",
+     "vivo-dual"
+    ]
+   }
+  },
+  "nothing": {
+   "name": "Nothing",
+   "codes_note": {
+    "text": "Every Nothing and CMF phone with an eSIM answer on Nothing's support centre, as Nothing names them.",
+    "sources": [
+     "nothing-phone-4b",
+     "nothing-phone-4a",
+     "nothing-phone-3",
+     "nothing-phone-3a-pro",
+     "nothing-phone-3a",
+     "nothing-phone-3a-lite",
+     "nothing-cmf-2-pro",
+     "nothing-phone-2a-plus",
+     "nothing-phone-2a",
+     "nothing-phone-2",
+     "nothing-phone-1",
+     "nothing-cmf-1"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Use the travel eSIM for data: Settings → Network & internet → Internet, choose the SIM and turn Mobile data on.",
+     "sources": [
+      "nothing-data"
+     ]
+    },
+    {
+     "text": "Turn on roaming for it: Settings → Network & internet → SIMs → Roaming.",
+     "sources": [
+      "nothing-roam"
+     ]
+    },
+    {
+     "text": "Keep your home SIM for calls and texts: with dual SIM, both numbers stay on standby at the same time.",
+     "sources": [
+      "nothing-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Several phones support eSIM only in the versions sold in Japan (6 in the table).",
+     "sources": [
+      "nothing-phone-4b",
+      "nothing-phone-4a",
+      "nothing-phone-3a-pro",
+      "nothing-phone-3a",
+      "nothing-phone-3a-lite",
+      "nothing-cmf-2-pro"
+     ]
+    },
+    {
+     "text": "Dual SIM Dual Standby: both numbers stay on standby, but the phone can't make a call or use data on both at the same time.",
+     "sources": [
+      "nothing-dual"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Yes on its dual SIM phones: Nothing says both numbers stay on standby at the same time. You pick which SIM uses data in Settings → Network & internet → Internet.",
+    "sources": [
+     "nothing-dual",
+     "nothing-data"
     ]
    }
   }

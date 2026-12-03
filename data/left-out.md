@@ -54,3 +54,44 @@ Facts we looked for on the phone makers' own pages and did not find, so they are
 - How many eSIMs a Pixel stores, other than the US Pixel 10 and Pixel 11 phones (8 or more): not on Google's pages read. Not shown.
 - Which Chromebooks and which Windows laptops have eSIM: Google and Microsoft give a Settings check, no model list. Guide 9 gives the Settings checks only.
 - Galaxy Tab and Galaxy Watch eSIM: not covered (guide 9 is about iPad, Apple Watch and laptops); Samsung's eSIM list names Galaxy Tab models with eSIM.
+
+## Generic brands (read 2026-12-03)
+Plan W1: a brand line of "Other brands" gets a page only when the maker publishes its own list of eSIM models. Pages from 4 Dec: Xiaomi, Honor, vivo and Nothing. Held (publish_at null, listed on /phones/ without a page): OnePlus, Motorola, Oppo, Sony and Huawei, for the reasons below.
+
+### OnePlus
+- Held: no list. No page on oneplus.com or service.oneplus.com lists the OnePlus models with eSIM (searched both, 3 Dec). OnePlus's eSIM how-to article ("How to add an eSIM card", service.oneplus.com) loads its text in a script we could not read.
+
+### Motorola
+- Held: no list. Motorola's eSIM page (motorola.com/us/en/motorola-esim) answers "Which Motorola devices can use eSIM?" with a Settings check ("Settings > Mobile Network > Add eSIM. If you see this option, your device is eSIM compatible"), not a list. Its carrier compatibility page has no eSIM column.
+
+### Oppo
+- Held: no list. Oppo gives eSIM per model on each spec page (oppo.com/en: Find X9 "eSIM: Supported", A7 Pro 5G "eSIM: Unsupported"), but no Oppo support or spec page lists the models with eSIM. Oppo's support FAQ "What is OPPO's eSIM" loads its text in a script we could not read.
+
+### Sony
+- Held: Japan only. Sony's Japanese SIM-free spec page (sony.jp/xperia/spec/simfree.html) lists nanoSIM/eSIM dual SIM for the SIM-free Xperia 1 VIII, 1 VII, 1 VI, 10 VIII, 10 VII, 10 VI, 1 V, 5 V and 10 V sold in Japan; it says the 1 VIII can use nano SIM + eSIM or eSIM + eSIM, and the 10 VIII nano SIM + eSIM. Sony's global and European sites (sony.com, sony.co.uk) refused our requests (HTTP 403), so no Sony page for other regions, setup or use abroad could be read. A page would cover Japanese versions only; revisit when a Sony global page can be read.
+
+### Huawei
+- Held: no global list. Huawei's eSIM how-to ("Activate eSIM on your phone", consumer.huawei.com UK and Singapore) carries an "Applicable products" tag (Pura 90s Pro Max, Pura 70 Pro, Pura 80 Pro, Mate 40 Pro, Pura 80 Ultra; Singapore adds Mate X7) and says the feature may vary by device, carrier, country and region; it is not presented as the list of eSIM models. The only model list found (Huawei China, "华为手机eSIM问题汇总") covers eSIMs from mainland Chinese carriers only.
+
+### Xiaomi (page from 4 Dec)
+- Xiaomi Watch 2 Pro and Redmi Pad 2 Pro 5G are on Xiaomi's eSIM page but are not phones: not in the table.
+- Model numbers: Xiaomi's eSIM page names models only.
+- Xiaomi's carrier lists are counted per model (countries and regions), not copied.
+- Menu names differ between Xiaomi models; the use-abroad steps name the model each path comes from (Xiaomi 15, Xiaomi 14T, Xiaomi's general articles). Default calling SIM steps: not on the Xiaomi pages read.
+- How many eSIMs at once: only for the Xiaomi 15, 15 Ultra, 15T and 17 Ultra (and the 14T and 14T Pro taking an eSIM in either slot); other rows say "Not stated".
+- Whether versions sold in mainland China have eSIM: no Xiaomi page read says either way.
+
+### Honor (page from 4 Dec)
+- Model numbers and how many eSIMs at once per model: not on Honor's eSIM page.
+- The dual SIM and mobile data steps come from Honor Malaysia's support pages; no Honor global page with these steps was found.
+- Honor's eSIM Transfer list (models and carriers): not used.
+
+### vivo (page from 4 Dec)
+- Where to find the EID, how to pick the SIM for mobile data, and Data roaming steps: no vivo page found (vivo's eSIM FAQs and network troubleshooting FAQs read). The use-abroad section has two steps.
+- "Some regions" (V80 Lite 5G, V70 FE, V70, V50): vivo names no regions; shown as vivo says it.
+- vivo's per-model carrier lists: not copied.
+
+### Nothing (page from 4 Dec)
+- Nothing Phone (4a) Pro: no eSIM answer on Nothing's support centre: not in the table.
+- How to add an eSIM and where to find the EID: no Nothing support page found. The 30-second check sends readers to the table, then to Settings.
+- CMF watches: not phones.
