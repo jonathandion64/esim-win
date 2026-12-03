@@ -1,0 +1,58 @@
+# eSIM.win
+
+> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-03.
+
+## Pages
+- [Phone eSIM checker](https://esim.win/): type a phone model, get the verdict
+- [eSIM compatible phones](https://esim.win/phones/): every model line with its verdict
+- [Travel data calculator](https://esim.win/data-calculator/): GB needed for a trip
+- [How we check](https://esim.win/methodology/): sources and recheck policy
+- [About](https://esim.win/about/)
+
+## Phone pages
+- (first model pages are published soon)
+
+## Verdicts (42 lines)
+Yes = eSIM in essentially all retail versions. Check = depends on the version (test with *#06#: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
+- iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer): Yes
+- iPhone 17 / 17 Pro / iPhone Air / 17e: Yes
+- iPhone 16 / 16 Pro / 16e: Yes
+- iPhone 15 / 15 Pro: Yes
+- iPhone 14 / 14 Pro: Yes
+- iPhone 13 / 13 mini / 13 Pro: Yes
+- iPhone 12 / 12 mini / 12 Pro: Yes
+- iPhone 11 / 11 Pro: Yes
+- iPhone SE (2020 or 2022): Yes
+- iPhone XS / XS Max / XR: Yes
+- iPhone bought in mainland China: Check
+- iPhone X / 8 or older: No
+- Galaxy S26 series (or newer): Yes
+- Galaxy S25 series / S25 Edge: Yes
+- Galaxy S24 series: Yes
+- Galaxy S23 series: Yes
+- Galaxy S22 series: Yes
+- Galaxy S21 series: Yes
+- Galaxy S20 series / Note20: Yes
+- Galaxy Z Flip / Z Fold (any): Yes
+- Galaxy S20 FE / S21 FE: Check
+- Galaxy A54 / A55 / A56: Check
+- Other Galaxy A / M series: Check
+- Galaxy S10 or older: No
+- Pixel 10 series (or newer): Yes
+- Pixel 9 / 9 Pro / 9a: Yes
+- Pixel 8 / 8 Pro / 8a: Yes
+- Pixel 6 / 7 series: Yes
+- Pixel 4 / 5 series: Yes
+- Pixel 3 / 3a series: Yes
+- Pixel 2 or older: No
+- Xiaomi 13T / 14 / 15 series (or newer): Check
+- OnePlus 11 or newer: Check
+- Oppo Find X3 or newer: Check
+- Motorola Razr / Edge (2022+): Check
+- Nothing Phone (2) or newer: Check
+- Honor Magic5 / 90 or newer: Check
+- Sony Xperia 1 IV or newer: Check
+- Vivo X90 or newer: Check
+- Huawei P40 or newer: Check
+- Another recent phone (2021+): Check
+- A phone from 2018 or earlier: No

@@ -410,7 +410,7 @@ class Build:
 {rng("photos", "Photos posted to social media, per day", 50, 1, 10, "5 MB per photo (AT&T)<sup><a href='#src-att'>[1]</a></sup>")}
 {rng("mails", "Emails with attachments, per day", 50, 1, 10, "300 KB each (AT&T)<sup><a href='#src-att'>[1]</a></sup>")}
 </form>
-<div class="sim" data-v="yes" aria-live="polite">
+<div class="sim result" aria-live="polite">
 <span class="word" id="total">…</span>
 <p class="line" id="perday"></p>
 <p>Estimate: <b id="summary"></b>. Pick a plan with at least that much data and enough days. Usage varies with the app and the network, so these are rough figures.</p>
@@ -506,7 +506,7 @@ class Build:
 <p class="lede">This page doesn't exist, or it moved when eSIM.win became a phone checker.</p>
 <p><a class="btn" href="/">Check your phone</a></p>
 <p>Or see the <a href="/phones/">list of eSIM phones</a>.</p>"""
-        self.page("/404", "Page not found | eSIM.win", "This page doesn't exist on eSIM.win.", body, noindex=True)
+        self.page("/404", "Page not found | eSIM.win", "This page does not exist on eSIM.win. Check your phone for eSIM or browse the list of eSIM phones.", body, noindex=True)
 
     # ----------------------------------------------------------------------- #
     def extras(self):
@@ -558,7 +558,7 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
   Content-Type: text/plain; charset=utf-8
 
 /favicon.svg
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400
 """)
 
     def clean(self):

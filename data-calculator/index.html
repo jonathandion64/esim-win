@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much data do I need for my trip? Travel data calculator | eSIM.win</title>
+<meta name="description" content="Work out how many GB of mobile data your trip needs from your days, browsing, calls, video and photos. Rates from AT&amp;T, Zoom and Netflix.">
+<link rel="canonical" href="https://esim.win/data-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="eSIM.win">
+<meta property="og:title" content="How much data do I need for my trip? Travel data calculator | eSIM.win">
+<meta property="og:description" content="Work out how many GB of mobile data your trip needs from your days, browsing, calls, video and photos. Rates from AT&amp;T, Zoom and Netflix.">
+<meta property="og:url" content="https://esim.win/data-calculator/">
+<meta property="og:image" content="https://esim.win/favicon-512.png">
+<meta name="theme-color" content="#EDF0F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C131A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.e39bc3b655.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://esim.win/"},{"@type":"ListItem","position":2,"name":"Data calculator","item":"https://esim.win/data-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="mark" href="/" aria-label="eSIM.win home">eSIM<i aria-hidden="true"></i>win</a>
+<nav aria-label="Main"><a href="/phones/">Phones</a><a href="/data-calculator/" aria-current="page">Data calculator</a><a href="/about/">About</a></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Data calculator</span></nav>
+<h1>How much data do I need for my trip?</h1>
+<p class="lede">Set how you use your phone on a normal travel day. The total updates as you go.</p>
+<form id="calc" class="calc" onsubmit="return false">
+<div class="row"><label for="days">Trip length (days)</label><input id="days" type="number" min="1" max="365" value="7" inputmode="numeric"></div>
+<div class="row"><label for="web">Web browsing, per day</label><output for="web"></output><input id="web" type="range" min="0" max="8" step="0.5" value="2"><small>15 MB an hour (AT&T)<sup><a href='#src-att'>[1]</a></sup></small></div>
+<div class="row"><label for="vcall">Video calls, per day</label><output for="vcall"></output><input id="vcall" type="range" min="0" max="4" step="0.25" value="0.25"><small>About 540 MB an hour: 600 kbps up and down (Zoom)<sup><a href='#src-zoom'>[2]</a></sup></small></div>
+<div class="row"><label for="call">Internet voice calls, per day</label><output for="call"></output><input id="call" type="range" min="0" max="4" step="0.25" value="0.5"><small>About 72 MB an hour: up to 80 kbps up and down (Zoom)<sup><a href='#src-zoom'>[2]</a></sup></small></div>
+<div class="row"><label for="video">Video streaming, per day</label><output for="video"></output><input id="video" type="range" min="0" max="6" step="0.5" value="0.5"><small>Rate depends on the quality below (Netflix)<sup><a href='#src-netflix'>[3]</a></sup></small></div>
+<div class="row"><label for="quality">Video quality</label><select id="quality">
+<option value="0.3">Basic, up to 0.3 GB an hour</option>
+<option value="0.7" selected>Standard, up to 0.7 GB an hour</option>
+<option value="1">High, SD, up to 1 GB an hour</option>
+<option value="3">High, HD, up to 3 GB an hour</option>
+</select></div>
+<div class="row"><label for="photos">Photos posted to social media, per day</label><output for="photos"></output><input id="photos" type="range" min="0" max="50" step="1" value="10"><small>5 MB per photo (AT&T)<sup><a href='#src-att'>[1]</a></sup></small></div>
+<div class="row"><label for="mails">Emails with attachments, per day</label><output for="mails"></output><input id="mails" type="range" min="0" max="50" step="1" value="10"><small>300 KB each (AT&T)<sup><a href='#src-att'>[1]</a></sup></small></div>
+</form>
+<div class="sim result" aria-live="polite">
+<span class="word" id="total">…</span>
+<p class="line" id="perday"></p>
+<p>Estimate: <b id="summary"></b>. Pick a plan with at least that much data and enough days. Usage varies with the app and the network, so these are rough figures.</p>
+</div>
+<h2>How the numbers work</h2>
+<p>Each slider multiplies a published rate by your hours or items, then by the number of days (1 GB = 1000 MB, rounded up to 0.1 GB). Video streaming uses Netflix's “up to” figures, so it is a ceiling. Calls use Zoom's recommended bandwidth for one-to-one calls, counted in both directions. Maps, music and using the phone as a hotspot are not in the calculator: we have no maker figure for them yet.</p>
+<aside class="partner" aria-label="Partner link">
+<span class="tag">Partner link</span>
+<h2>Phone ready? Get a travel eSIM</h2>
+<p>Our partner eSIM Genius sells data eSIMs for trips abroad. If you buy through this link, eSIM.win may earn a commission at no extra cost to you.</p>
+<a class="btn" href="https://esimgenius.ai/destinations?ref=PTCNMSOK" rel="sponsored noopener">See eSIM Genius destinations</a>
+<p class="also">Popular: <a href="https://esimgenius.ai/europe?ref=PTCNMSOK" rel="sponsored noopener">Europe</a> · <a href="https://esimgenius.ai/turkey?ref=PTCNMSOK" rel="sponsored noopener">Turkey</a> · <a href="https://esimgenius.ai/egypt?ref=PTCNMSOK" rel="sponsored noopener">Egypt</a></p>
+</aside>
+<h2>Sources</h2>
+<ul class="sources">
+<li id="src-att">[1] <a href="https://www.att.com/support/pages/data-calculator/" rel="noopener">AT&amp;T Data Calculator (AT&amp;T support)</a>: web 250 KB a minute (15 MB an hour), photo upload 5 MB, email with attachment 300 KB</li>
+<li id="src-zoom">[2] <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0060748" rel="noopener">Zoom system requirements (Zoom support)</a>: high-quality video 600 kbps up/down, audio 60-80 kbps</li>
+<li id="src-netflix">[3] <a href="https://help.netflix.com/en/node/87" rel="noopener">How to control how much data Netflix uses (Netflix Help Center)</a></li>
+</ul>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/legal">Legal</a></nav>
+<p>eSIM.win is run by Arty Digital Ltd and is an affiliate partner of eSIM Genius. Links marked “Partner link” may earn us a commission. This site sets no cookies of its own.</p>
+</div></footer>
+<script src="/assets/calc.36745beec6.js" defer></script>
+</body>
+</html>

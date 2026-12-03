@@ -125,3 +125,4 @@ footer{border-top:1px solid var(--rule);font-size:.85rem;color:var(--muted);padd
 footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-bottom:.6rem}
 footer a{color:var(--muted)}
 @media (max-width:30rem){.top nav{gap:.8rem;font-size:.9rem}.sim{--cut:26px}}
+.sim.result{--v:var(--ink);--v-bg:var(--card);border:1px solid var(--rule)}
