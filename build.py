@@ -685,7 +685,8 @@ class Build:
                             f'<td data-l="Model numbers">{codes}</td><td data-l="eSIM list">{pill}</td></tr>')
             else:
                 code = " ".join(f'<code>{e(cd["code"])}</code>' for cd in r["codes"])
-                rows.append(f'<tr><th scope="row" data-l="Model number">{code}</th><td data-l="{where}">{e(r["region"])}</td>'
+                reg = e(r["region"]) or '<span class="soon">No region given</span>'
+                rows.append(f'<tr><th scope="row" data-l="Model number">{code}</th><td data-l="{where}">{reg}</td>'
                             f'<td data-l="eSIM">{pill}</td><td data-l="SIM">{e(r["sim"])}</td></tr>')
         if by_region:
             head = ('<th scope="col">Sold in</th><th scope="col">Model numbers on Samsung\'s shops</th>'
@@ -698,6 +699,8 @@ class Build:
         """What to look for, at a glance: the model numbers (Apple, Google) or the regions Samsung lists."""
         if any(cd.get("page") for r in x["rows"] for cd in r["codes"]):
             regs = [r["region"] for r in x["rows"] if r["esim"] == "listed"]
+            if len(regs) == len(x["rows"]):  # listed everywhere: Samsung gives no region note
+                regs = ["Every region, no region note"]
             lab = "On Samsung's eSIM list"
             chips = "".join(f"<li>{e(g)}</li>" for g in regs)
         else:
@@ -1375,7 +1378,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
                  "Model numbers and regions (sold in | model numbers | eSIM | SIM):"]
             for r in x["rows"]:
                 cs = "; ".join(cd["code"] + (f" ({cd['page']})" if cd.get("page") else "") for cd in r["codes"]) or r.get("codes_text", "not checked")
-                L.append(f"- {r['region']}" + (f" ({r['model']})" if r.get("model") else "") + f" | {cs} | {self.EXACT_ESIM[r['esim']][0]}"
+                L.append(f"- {r['region'] or 'no region given'}" + (f" ({r['model']})" if r.get("model") else "") + f" | {cs} | {self.EXACT_ESIM[r['esim']][0]}"
                          + (f" | {r['sim']}" if r.get("sim") else "") + ref(r["sources"] + [cd["source"] for cd in r["codes"] if cd.get("source")]))
             L += [f"- {f['text']}{ref(f['sources'])}" for f in x["facts"]]
             L.append("Questions:")
