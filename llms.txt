@@ -5,6 +5,9 @@
 ## Pages
 - [Phone eSIM checker](https://esim.win/): type a phone model, get the verdict
 - [eSIM compatible phones](https://esim.win/phones/): every model line with its verdict
+- [Which iPhones support eSIM](https://esim.win/phones/apple/): every iPhone with Apple's model numbers
+- [Which Samsung Galaxy phones support eSIM](https://esim.win/phones/samsung/): every Galaxy model on Samsung's list
+- [Which Pixel phones support eSIM](https://esim.win/phones/google/): every Pixel with Google's model codes
 - [Travel data calculator](https://esim.win/data-calculator/): GB needed for a trip
 - [How we check](https://esim.win/methodology/): sources and recheck policy
 - [Open eSIM phone list](https://esim.win/data/): the full list to download, CC BY 4.0

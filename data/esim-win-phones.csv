@@ -1,19 +1,19 @@
 brand,model_line,verdict,checked,page,source_urls
-Apple,iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer),yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 17 / 17 Pro / iPhone Air / 17e,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 16 / 16 Pro / 16e,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 15 / 15 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 14 / 14 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 13 / 13 mini / 13 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 12 / 12 mini / 12 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone 11 / 11 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone SE (2020 or 2022),yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone XS / XS Max / XR,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
-Apple,iPhone bought in mainland China,check,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037
-Apple,iPhone X / 8 or older,no,2026-12-03,,https://support.apple.com/en-us/118669
+Apple,iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer),yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879
+Apple,iPhone 17 / 17 Pro / iPhone Air / 17e,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone 16 / 16 Pro / 16e,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone 15 / 15 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone 14 / 14 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone 13 / 13 mini / 13 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone 12 / 12 mini / 12 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone 11 / 11 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone SE (2020 or 2022),yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879
+Apple,iPhone XS / XS Max / XR,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108898
+Apple,iPhone bought in mainland China,check,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/123879 https://support.apple.com/en-us/108044
+Apple,iPhone X / 8 or older,no,2026-12-03,,https://support.apple.com/en-us/118669 https://support.apple.com/en-us/108044
 Samsung,Galaxy S26 series (or newer),yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
 Samsung,Galaxy S25 series / S25 Edge,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
-Samsung,Galaxy S24 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S24 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ https://www.samsung.com/uk/support/mobile-devices/how-to-install-nano-sim-card-and-esim-on-the-galaxy-s24-series/
 Samsung,Galaxy S23 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
 Samsung,Galaxy S22 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
 Samsung,Galaxy S21 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
@@ -27,9 +27,9 @@ Google,Pixel 10 series (or newer),yes,2026-12-03,,https://support.google.com/pix
 Google,Pixel 9 / 9 Pro / 9a,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
 Google,Pixel 8 / 8 Pro / 8a,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
 Google,Pixel 6 / 7 series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
-Google,Pixel 4 / 5 series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en
-Google,Pixel 3 / 3a series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en
-Google,Pixel 2 or older,no,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en
+Google,Pixel 4 / 5 series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/16043605?hl=en
+Google,Pixel 3 / 3a series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/16043605?hl=en
+Google,Pixel 2 or older,no,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/16043605?hl=en
 Other,Xiaomi 13T / 14 / 15 series (or newer),check,2026-12-03,,
 Other,OnePlus 11 or newer,check,2026-12-03,,
 Other,Oppo Find X3 or newer,check,2026-12-03,,

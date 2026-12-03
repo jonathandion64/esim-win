@@ -25,10 +25,17 @@ Verdict: Yes. Checked 2026-12-03.
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+- iPhone Duo has no SIM tray: it works with eSIM only. [4]
+Models (name | model numbers | eSIM | at once):
+- iPhone 18 Pro | A3472 (USA, Puerto Rico); A3713 (Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar); A3715 (China mainland); A3714 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
+- iPhone 18 Pro Max | A3473 (USA, Puerto Rico); A3716 (Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar); A3718 (China mainland); A3717 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
+- iPhone Duo | A3447 (United States, Puerto Rico); A3719 (Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3721 (China mainland); A3720 (other countries and regions) | Yes | 2 eSIMs (no SIM tray) [4][5][1]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
 
 ### iPhone 17 / 17 Pro / iPhone Air / 17e
 Verdict: Yes. Checked 2026-12-03.
@@ -38,10 +45,20 @@ Verdict: Yes. Checked 2026-12-03.
 - To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”). [3]
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+- iPhone Air has no SIM tray: it works with eSIM only. [4]
+Models (name | model numbers | eSIM | at once):
+- iPhone 17 | A3258 (United States, Puerto Rico); A3519 (Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3521 (China mainland) no eSIM; A3520 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3521 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 17 Pro | A3256 (United States, Puerto Rico); A3522 (Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3524 (China mainland) no eSIM; A3523 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3524 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 17 Pro Max | A3257 (United States, Puerto Rico); A3525 (Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3527 (China mainland) no eSIM; A3526 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3527 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone Air | A3260 (United States, Puerto Rico, Bahrain, Canada, Guam, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3516 (Japan); A3518 (China mainland); A3517 (other countries and regions) | Yes | 2 eSIMs (no SIM tray) [4][5][1]
+- iPhone 17e | A3575 (United States, Puerto Rico, Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3635 (China mainland); A3634 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone 16 / 16 Pro / 16e
 Verdict: Yes. Checked 2026-12-03.
@@ -51,10 +68,19 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone 16 | A3081 (United States, Puerto Rico); A3286 (Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands); A3288 (China mainland, Hong Kong, Macao) no eSIM; A3287 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3288 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 16 Plus | A3082 (United States, Puerto Rico); A3289 (Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands); A3291 (China mainland, Hong Kong, Macao) no eSIM; A3290 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3291 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 16 Pro | A3083 (United States, Puerto Rico); A3292 (Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands); A3294 (China mainland, Hong Kong, Macao) no eSIM; A3293 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3294 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 16 Pro Max | A3084 (United States, Puerto Rico); A3295 (Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands); A3297 (China mainland, Hong Kong, Macao) no eSIM; A3296 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3297 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 16e | A3212 (United States, Puerto Rico); A3408 (Bahrain, Canada, Iraq, Guam, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3410 (China mainland) no eSIM; A3409 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3410 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone 15 / 15 Pro
 Verdict: Yes. Checked 2026-12-03.
@@ -64,10 +90,18 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone 15 | A2846 (United States, Puerto Rico); A3089 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A3092 (China mainland, Hong Kong, Macao) no eSIM; A3090 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3092 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 15 Plus | A2847 (United States, Puerto Rico); A3093 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A3096 (China mainland, Hong Kong, Macao) no eSIM; A3094 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3096 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 15 Pro | A2848 (United States, Puerto Rico); A3101 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A3104 (China mainland, Hong Kong, Macao) no eSIM; A3102 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3104 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 15 Pro Max | A2849 (United States, Puerto Rico); A3105 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A3108 (China mainland, Hong Kong, Macao) no eSIM; A3106 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A3108 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone 14 / 14 Pro
 Verdict: Yes. Checked 2026-12-03.
@@ -77,10 +111,18 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone 14 | A2649 (United States, Puerto Rico); A2881 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A2884 (China mainland, Hong Kong, Macao) no eSIM; A2883 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2882 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2884 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 14 Plus | A2632 (United States, Puerto Rico); A2885 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A2888 (China mainland, Hong Kong, Macao) no eSIM; A2887 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2886 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2888 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 14 Pro | A2650 (United States, Puerto Rico); A2889 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A2892 (China mainland, Hong Kong, Macao) no eSIM; A2891 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2890 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2892 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 14 Pro Max | A2651 (United States, Puerto Rico); A2893 (Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands); A2896 (China mainland, Hong Kong, Macao) no eSIM; A2895 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2894 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2896 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone 13 / 13 mini / 13 Pro
 Verdict: Yes. Checked 2026-12-03.
@@ -90,10 +132,18 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone 13 mini | A2481 (United States); A2626 (Canada, Japan, Mexico, Saudi Arabia); A2629 (China mainland) no eSIM; A2630 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2628 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2629 (China mainland): not among the iPhones that Apple says support eSIM in China mainland. [4][5][1]
+- iPhone 13 | A2482 (United States); A2631 (Canada, Japan, Mexico, Saudi Arabia); A2634 (China mainland, Hong Kong, Macao) no eSIM; A2635 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2633 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2634 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 13 Pro | A2483 (United States); A2636 (Canada, Japan, Mexico, Saudi Arabia); A2639 (China mainland, Hong Kong, Macao) no eSIM; A2640 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2638 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2639 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 13 Pro Max | A2484 (United States); A2641 (Canada, Japan, Mexico, Saudi Arabia); A2644 (China mainland, Hong Kong, Macao) no eSIM; A2645 (Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia); A2643 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM | A2644 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone 12 / 12 mini / 12 Pro
 Verdict: Yes. Checked 2026-12-03.
@@ -102,10 +152,18 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone 12 mini | A2176 (United States); A2398 (Canada, Japan); A2400 (China mainland) no eSIM; A2399 (other countries and regions) | Yes | eSIM + nano-SIM | A2400 (China mainland): not among the iPhones that Apple says support eSIM in China mainland. [4][5][1]
+- iPhone 12 | A2172 (United States); A2402 (Canada, Japan); A2404 (China Mainland, Hong Kong, Macao) no eSIM; A2403 (other countries and regions) | Yes | eSIM + nano-SIM | A2404 (China Mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 12 Pro | A2341 (United States); A2406 (Canada, Japan); A2408 (China mainland, Hong Kong, Macao) no eSIM; A2407 (other countries and regions) | Yes | eSIM + nano-SIM | A2408 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 12 Pro Max | A2342 (United States); A2410 (Canada, Japan); A2412 (China mainland, Hong Kong, Macao) no eSIM; A2411 (other countries and regions) | Yes | eSIM + nano-SIM | A2412 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone 11 / 11 Pro
 Verdict: Yes. Checked 2026-12-03.
@@ -114,10 +172,17 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone 11 | A2111 (Canada, United States); A2223 (China mainland, Hong Kong, Macao) no eSIM; A2221 (other countries and regions) | Yes | eSIM + nano-SIM | A2223 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 11 Pro | A2160 (Canada, United States); A2217 (China mainland, Hong Kong, Macao) no eSIM; A2215 (other countries and regions) | Yes | eSIM + nano-SIM | A2217 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone 11 Pro Max | A2161 (Canada, United States); A2220 (China mainland, Hong Kong, Macao) no eSIM; A2218 (other countries and regions) | Yes | eSIM + nano-SIM | A2220 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone SE (2020 or 2022)
 Verdict: Yes. Checked 2026-12-03.
@@ -127,10 +192,15 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone SE (2nd generation) | A2275 (Canada, United States); A2298 (China mainland) no eSIM; A2296 (other countries and regions) | Yes | eSIM + nano-SIM | A2298 (China mainland): not among the iPhones that Apple says support eSIM in China mainland. [4][5][1]
+- iPhone SE (3rd generation) | A2595 (United States, Canada, Puerto Rico, U.S. Virgin Islands, Guam, Mexico, Saudi Arabia); A2782 (Japan); A2784 (Russia, Armenia, Belarus, Kazakhstan, Kyrgyzstan); A2785 (China) no eSIM; A2783 (other countries and regions) | Yes | eSIM + nano-SIM | A2785 (China): not among the iPhones that Apple says support eSIM in China mainland. [4][5][1]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
 
 ### iPhone XS / XS Max / XR
 Verdict: Yes. Checked 2026-12-03.
@@ -140,10 +210,17 @@ Verdict: Yes. Checked 2026-12-03.
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone XS | A1920; A2097; A2098 (Japan); A2099; A2100 (China mainland) no eSIM | Yes | eSIM + nano-SIM | A2100 (China mainland): not among the iPhones that Apple says support eSIM in China mainland. [4][5][1]
+- iPhone XS Max | A1921; A2101; A2102 (Japan); A2103; A2104 (China mainland) no eSIM | Yes | eSIM + nano-SIM | A2104 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
+- iPhone XR | A1984; A2105; A2106 (Japan); A2107; A2108 (China mainland) no eSIM | Yes | eSIM + nano-SIM | A2108 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland. [4][5][1][6]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
-[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[5] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[6] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
 
 ### iPhone bought in mainland China
 Verdict: Check. Checked 2026-12-03.
@@ -151,15 +228,71 @@ It depends on the model. Apple says only a few iPhones sold in mainland China su
 - In mainland China, Apple says only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM. [1]
 - In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM. [1]
 - The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it. [2]
+- You can have up to two eSIMs on an eSIM-supported iPhone bought in China mainland. [3]
+- eSIMs from carriers outside China mainland can't be installed while you are in China mainland. [3]
+- Outside China mainland, an eSIM-supported iPhone bought there can add a local eSIM; location services must be on. [3]
+- iPhone Duo and iPhone Air bought in China mainland activate by eSIM only. [3]
+Models (name | model numbers | eSIM | at once):
+- iPhone 18 Pro | A3715 (China mainland) | Yes | Up to 2 eSIMs [4][3]
+- iPhone 18 Pro Max | A3718 (China mainland) | Yes | Up to 2 eSIMs [4][3]
+- iPhone Duo | A3721 (China mainland) | Yes | Up to 2 eSIMs [4][3]
+- iPhone 17e | A3635 (China mainland) | Yes | Up to 2 eSIMs [4][3]
+- iPhone Air | A3518 (China mainland) | Yes | Up to 2 eSIMs [4][3]
+- iPhone 17 | A3521 (China mainland) | No | - [4][3]
+- iPhone 17 Pro | A3524 (China mainland) | No | - [4][3]
+- iPhone 17 Pro Max | A3527 (China mainland) | No | - [4][3]
+- iPhone 16e | A3410 (China mainland) | No | - [4][3]
+- iPhone 16 | A3288 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 16 Plus | A3291 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 16 Pro | A3294 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 16 Pro Max | A3297 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 15 | A3092 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 15 Plus | A3096 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 15 Pro | A3104 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 15 Pro Max | A3108 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 14 | A2884 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 14 Plus | A2888 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 14 Pro | A2892 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 14 Pro Max | A2896 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone SE (3rd generation) | A2785 (China) | No | - [4][3]
+- iPhone 13 mini | A2629 (China mainland) | No | - [4][3]
+- iPhone 13 | A2634 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 13 Pro | A2639 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 13 Pro Max | A2644 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 12 mini | A2400 (China mainland) | No | - [4][3]
+- iPhone 12 | A2404 (China Mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 12 Pro | A2408 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 12 Pro Max | A2412 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone SE (2nd generation) | A2298 (China mainland) | No | - [4][3]
+- iPhone 11 | A2223 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 11 Pro | A2217 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone 11 Pro Max | A2220 (China mainland, Hong Kong, Macao) | No | - [4][3]
+- iPhone XS | A2100 (China mainland) | No | - [4][3]
+- iPhone XS Max | A2104 (China mainland) | No | - [4][3]
+- iPhone XR | A2108 (China mainland) | No | - [4][3]
 Sources:
-[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317
-[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037
+[1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[2] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[3] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[4] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
 
 ### iPhone X / 8 or older
 Verdict: No. Checked 2026-12-03.
 - Apple lists iPhone XS, iPhone XS Max and iPhone XR as the first models with eSIM, so the iPhone X and older have none. [1]
+Models (name | model numbers | eSIM | at once):
+- iPhone X | A1865; A1901; A1902 (Japan) | No | - [2][1]
+- iPhone 8 Plus | A1864; A1897; A1898 (Japan) | No | - [2][1]
+- iPhone 8 | A1863; A1905; A1906 (Japan) | No | - [2][1]
+- iPhone 7 Plus | A1661; A1784; A1785 (Japan) | No | - [2][1]
+- iPhone 7 | A1660; A1778; A1779 (Japan) | No | - [2][1]
+- iPhone SE (1st generation) | A1723; A1662; A1724 | No | - [2][1]
+- iPhone 6s Plus | A1634; A1687; A1699 | No | - [2][1]
+- iPhone 6s | A1633; A1688; A1700 | No | - [2][1]
+- iPhone 6 Plus | A1522; A1524; A1593 | No | - [2][1]
+- iPhone 6 | A1549; A1586; A1589 | No | - [2][1]
 Sources:
-[1] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669
+[1] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[2] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
 
 ## Samsung Galaxy
 
@@ -168,72 +301,132 @@ Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list names the Galaxy S26, S26+, S26 Ultra and S26 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S26 | - | Yes | - [1]
+- Galaxy S26+ | - | Yes | - [1]
+- Galaxy S26 Ultra | - | Yes | - [1]
+- Galaxy S26 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S25 series / S25 Edge
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list names the Galaxy S25, S25+, S25 Ultra, S25 Edge and S25 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S25 | - | Yes | - [1]
+- Galaxy S25+ | - | Yes | - [1]
+- Galaxy S25 Ultra | - | Yes | - [1]
+- Galaxy S25 Edge | - | Yes | - [1]
+- Galaxy S25 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S24 series
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list names the Galaxy S24, S24+, S24 Ultra and S24 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+- Using a nano-SIM and an eSIM at the same time may slow data in some areas. [2]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S24 | - | Yes | eSIM + nano-SIM [1][2]
+- Galaxy S24+ | - | Yes | eSIM + nano-SIM [1][2]
+- Galaxy S24 Ultra | - | Yes | eSIM + nano-SIM [1][2]
+- Galaxy S24 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] How to install Nano-SIM card & eSIM on the Galaxy S24 Series (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-install-nano-sim-card-and-esim-on-the-galaxy-s24-series/ (read 2026-12-03)
 
 ### Galaxy S23 series
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list names the Galaxy S23, S23+, S23 Ultra and S23 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S23 | - | Yes | - [1]
+- Galaxy S23+ | - | Yes | - [1]
+- Galaxy S23 Ultra | - | Yes | - [1]
+- Galaxy S23 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S22 series
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list names the Galaxy S22, S22+ and S22 Ultra. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S22 | - | Yes | - [1]
+- Galaxy S22+ | - | Yes | - [1]
+- Galaxy S22 Ultra | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S21 series
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list names the Galaxy S21, S21+ and S21 Ultra. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S21 | - | Yes | - [1]
+- Galaxy S21+ | - | Yes | - [1]
+- Galaxy S21 Ultra | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S20 series / Note20
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's current eSIM list names the Galaxy S20, S20+ and S20 Ultra. It does not name the Note20, so check a Note20 with the test below. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S20 | - | Yes | - [1]
+- Galaxy S20+ | - | Yes | - [1]
+- Galaxy S20 Ultra | - | Yes | - [1]
+- Galaxy Note20 | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
+- Galaxy Note20 Ultra | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy Z Flip / Z Fold (any)
 Verdict: Yes. Checked 2026-12-03.
 - Samsung's eSIM list includes every Z Flip and Z Fold, from the first Galaxy Fold and Z Flip to the Z Fold8 and Z Flip8, plus the Z TriFold. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy Z Fold8 Ultra | - | Yes | - [1]
+- Galaxy Z Fold8 | - | Yes | - [1]
+- Galaxy Z Flip8 | - | Yes | - [1]
+- Galaxy Z TriFold | - | Yes | - [1]
+- Galaxy Z Fold7 | - | Yes | - [1]
+- Galaxy Z Flip7 | - | Yes | - [1]
+- Galaxy Z Flip7 FE | - | Yes | - [1]
+- Galaxy Z Fold6 | - | Yes | - [1]
+- Galaxy Z Flip6 | - | Yes | - [1]
+- Galaxy Z Fold5 | - | Yes | - [1]
+- Galaxy Z Flip5 | - | Yes | - [1]
+- Galaxy Z Fold4 | - | Yes | - [1]
+- Galaxy Z Flip4 | - | Yes | - [1]
+- Galaxy Z Fold3 | - | Yes | - [1]
+- Galaxy Z Flip3 | - | Yes | - [1]
+- Galaxy Z Fold2 | - | Yes | - [1]
+- Galaxy Z Flip 5G | - | Yes | - [1]
+- Galaxy Z Flip | - | Yes | - [1]
+- Galaxy Fold | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S20 FE / S21 FE
 Verdict: Check. Checked 2026-12-03.
 - Samsung's current eSIM list names the S23 FE and later FE models, but not the S20 FE or S21 FE. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S20 FE | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
+- Galaxy S21 FE | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy A54 / A55 / A56
 Verdict: Check. Checked 2026-12-03.
@@ -241,8 +434,12 @@ Verdict: Check. Checked 2026-12-03.
 - Samsung lists the Galaxy A55 and A56 with no region note. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy A56 | - | Yes | - [1]
+- Galaxy A55 | - | Yes | - [1]
+- Galaxy A54 | - | Depends | - | Samsung lists eSIM for this model only in Europe, North America, Korea and Japan. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Other Galaxy A / M series
 Verdict: Check. Checked 2026-12-03.
@@ -250,14 +447,28 @@ Verdict: Check. Checked 2026-12-03.
 - No Galaxy M model is on Samsung's eSIM list. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy A57 | - | Yes | - [1]
+- Galaxy A37 | - | Yes | - [1]
+- Galaxy A36 | - | Depends | - | Samsung lists eSIM for this model only in Europe, North America and Korea. [1]
+- Galaxy A35 | - | Depends | - | Samsung lists eSIM for this model only in Europe, North America and Korea. [1]
+- Galaxy A27 | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
+- Galaxy A26 | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
+- Galaxy A25 5G | - | Depends | - | Samsung lists eSIM for this model only in Japan. [1]
+- Galaxy A23 5G | - | Depends | - | Samsung lists eSIM for this model only in Japan. [1]
+- Galaxy A17 5G | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
+- Galaxy A16 5G | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
+- Galaxy M series (any) | - | Not listed | - | No Galaxy M model is on Samsung's eSIM list. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ### Galaxy S10 or older
 Verdict: No. Checked 2026-12-03.
 - The oldest S model on Samsung's eSIM list is the Galaxy S20. [1]
+Models (name | model numbers | eSIM | at once):
+- Galaxy S10, S10+, S10e and older S models | - | Not listed | - | Not on Samsung's eSIM list: the oldest S model on it is the Galaxy S20. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 
 ## Google Pixel
 
@@ -266,57 +477,110 @@ Verdict: Yes. Checked 2026-12-03.
 - US models of the Pixel 10, 10 Pro and 10 Pro XL (and the Pixel 11 phones) take eSIM only: two active eSIMs, 8 or more stored. Elsewhere they take one nano SIM and one eSIM. [2]
 - Google's spec sheet for Pixel 10a, Pixel 10 Pro Fold and Pixel 11 Pro Fold: Dual SIM (single nano SIM and eSIM). [2]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
+- In the US, Pixel 10 and later phones, except the Pixel 10 Pro Fold, use eSIM only. [1]
+Models (name | model numbers | eSIM | at once):
+- Pixel 11 | GPQQ7 (US); GUJ0N (rest of world incl. Japan) | Yes | US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM [2]
+- Pixel 11 Pro | G7SWN (US); GM45K (rest of world incl. Japan) | Yes | US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM [2]
+- Pixel 11 Pro XL | GBC0H (US); G4HCD (rest of world incl. Japan) | Yes | US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM [2]
+- Pixel 11 Pro Fold | GZDQ6 (global) | Yes | eSIM + nano-SIM [2]
+- Pixel 10 | GLBW0 (US); GL066 (Japan); GK2MP (rest of world) | Yes | US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM [2]
+- Pixel 10 Pro | G4QUR (US); GN4F5 (Japan); GEHN3 (rest of world) | Yes | US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM [2]
+- Pixel 10 Pro XL | GUL82 (US); GYPW4 (Japan); G45RY (rest of world) | Yes | US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM [2]
+- Pixel 10 Pro Fold | GU0NP (global except Japan); GM66V (Japan) | Yes | eSIM + nano-SIM [2]
+- Pixel 10a | GE1GQ (US); GV0BP (Japan); G4H7L (rest of world) | Yes | eSIM + nano-SIM [2]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
-[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
 
 ### Pixel 9 / 9 Pro / 9a
 Verdict: Yes. Checked 2026-12-03.
 - Google's spec sheet for Pixel 9, 9 Pro, 9 Pro XL, 9 Pro Fold and 9a: Dual SIM (single nano SIM and eSIM). [2]
 - Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
+Models (name | model numbers | eSIM | at once):
+- Pixel 9 | G2YBB (US); G1B60 (Japan); GUR25 (rest of world) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 9 Pro | GR83Y (US); GWVK6 (Japan); GEC77 (rest of world) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 9 Pro XL | GGX8B (US); GQ57S (Japan); GZC4K (rest of world) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 9 Pro Fold | GC15S (Japan); GGH2X (rest of world) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 9a | GXQ96 (US); G3Y12 (Japan); GTF7P (rest of world) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
-[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
 
 ### Pixel 8 / 8 Pro / 8a
 Verdict: Yes. Checked 2026-12-03.
 - Google's spec sheet for Pixel 8, 8 Pro and 8a: Dual SIM (single nano SIM and eSIM). [2]
 - Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
+- On Pixel 8, Pixel 8 Pro and earlier, while you are on a call on one SIM, calls to the other SIM go to voicemail. [1]
+Models (name | model numbers | eSIM | at once):
+- Pixel 8 | G9BQD (US and Canada); GKWS6 (US and Canada (5G mmWave)); GZPFO (Japan); GPJ41 (rest of world) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 8 Pro | GC3VE (5G Sub-6 version); G1MNW (5G mmWave version); GE9DP (Japan) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 8a | GKV4X (North America); G8HHN (5G mmWave version); G6GPR (rest of world); G576D (Japan) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
-[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
 
 ### Pixel 6 / 7 series
 Verdict: Yes. Checked 2026-12-03.
 - Google's spec sheet for Pixel 6, 6 Pro, 6a, 7, 7 Pro and 7a: Dual SIM (single nano SIM and eSIM). [2]
 - Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
+- While you are on a call on one SIM, calls to the other SIM go to voicemail (Pixel 8 Pro and earlier). [1]
+Models (name | model numbers | eSIM | at once):
+- Pixel 7 | GVU6C (5G Sub-6 version); GQML3 (5G mmWave version); GO3Z5 (Japan) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 7 Pro | GP4BC (5G Sub-6 version); GE2AE (5G mmWave version); GFE4J (Japan) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 7a | GWKK3 (5G Sub-6 version); GHL1X (5G Sub-6 version); G0DZQ (5G mmWave version); G82U8 (Japan) | Yes | eSIM + nano-SIM, or 2 eSIMs (carrier permitting) [2][1]
+- Pixel 6 | GB7N6 (5G Sub-6 version); G9S9B (5G mmWave version); GR1YH (Japan) | Yes | eSIM + nano-SIM [2][1]
+- Pixel 6 Pro | GLU0G (5G Sub-6 version); G8V0U (5G mmWave version); GF5KQ (Japan) | Yes | eSIM + nano-SIM [2][1]
+- Pixel 6a | GX7AS (US, Canada, Taiwan, Singapore, India); G1AZG (UK, Germany, Ireland, France, Spain, Italy, Australia, Denmark, Norway, Sweden, Netherlands); GB62Z (Verizon); GB17L (Japan) | Yes | eSIM + nano-SIM [2][1]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
-[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
 
 ### Pixel 4 / 5 series
 Verdict: Yes. Checked 2026-12-03.
 - Pixel 3a and later can use two SIMs: one physical SIM and one eSIM. Google notes this works with some carriers only. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
+- Pixel 4 and 4 XL: eSIM enabled only in Australia, Canada, Germany, Spain, the UK, Japan, Taiwan and the US. [2]
+Models (name | model numbers | eSIM | at once):
+- Pixel 5a (5G) | G1F8F (US); G4S1M (Japan) | Yes | eSIM + nano-SIM [2][1]
+- Pixel 5 | GD1YQ (US); GTT9Q (UK, EU, Canada, Australia, Taiwan, Singapore); G5NZ6 (Japan) | Yes | eSIM + nano-SIM [2][1]
+- Pixel 4a (5G) | G025E (US, Canada, Taiwan); G6QU3 (Verizon); G025I (UK, Europe, Australia, Singapore); G025H (Japan) | Yes | eSIM + nano-SIM [2][1]
+- Pixel 4a | G025J (North America, Taiwan); G025N (UK, Europe, Australia, Singapore, India); G025M (Japan) | Depends | eSIM + nano-SIM | Google: eSIM in select markets, see your carrier. [2][1]
+- Pixel 4 | G020I (North America, Taiwan); G020M (rest of world); G020N (Japan) | Depends | eSIM + nano-SIM | Google: eSIM enabled only for AU, CA, DE, ES, GB, JP, TW and US. [2][1]
+- Pixel 4 XL | G020J (North America, Taiwan); G020M (rest of world); G020N (Japan) | Depends | eSIM + nano-SIM | Google: eSIM enabled only for AU, CA, DE, ES, GB, JP, TW and US. [2][1]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs, earlier models (Pixel Phone Help): https://support.google.com/pixelphone/answer/16043605?hl=en (read 2026-12-03)
 
 ### Pixel 3 / 3a series
 Verdict: Yes. Checked 2026-12-03.
 - Pixel 3a and later can use two SIMs: one physical SIM and one eSIM. Google notes this works with some carriers only. [1]
 - Google says a Pixel 3a bought in Japan can't have two SIMs. [1]
 - To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM. [1]
+- A Pixel 3a bought in Japan can't have two SIMs. [1]
+- Google lists eSIM on the Pixel 3 and 3a only in select markets. [2]
+Models (name | model numbers | eSIM | at once):
+- Pixel 3a | - | Depends | eSIM + nano-SIM | Google: eSIM in select markets. Google lists eSIM for the North America and the Europe (incl. UK) and Asia Pacific versions, not for the Japan version. [2][1]
+- Pixel 3a XL | G020A (Verizon); G020E (Verizon); G020C (North America); G020G (North America); G020B (UK, Europe, Asia Pacific); G020F (UK, Europe, Asia Pacific); G020D (Japan); G020H (Japan) | Depends | eSIM + nano-SIM | Google: eSIM in select markets. Google lists eSIM for the Verizon, North America and UK, Europe and Asia Pacific versions, not for the Japan version (G020D, G020H). [2][1]
+- Pixel 3 | - | Depends | - | Google: eSIM in select markets, see your carrier. [2]
+- Pixel 3 XL | - | Depends | - | Google: eSIM in select markets, see your carrier. [2]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs, earlier models (Pixel Phone Help): https://support.google.com/pixelphone/answer/16043605?hl=en (read 2026-12-03)
 
 ### Pixel 2 or older
 Verdict: No. Checked 2026-12-03.
 - Google's dual SIM help starts at the Pixel 3a. [1]
+Models (name | model numbers | eSIM | at once):
+- Pixel 2 | - | Listed | - | Google's spec sheet lists eSIM. Google's dual SIM help starts at the Pixel 3a. [2][1]
+- Pixel 2 XL | - | Listed | - | Google's spec sheet lists eSIM. Google's dual SIM help starts at the Pixel 3a. [2][1]
+- Pixel | - | Not listed | - | Google's spec sheet lists a nano SIM slot and no eSIM. [2]
+- Pixel XL | - | Not listed | - | Google's spec sheet lists a nano SIM slot and no eSIM. [2]
 Sources:
-[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en
+[1] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[2] Pixel phone hardware tech specs, earlier models (Pixel Phone Help): https://support.google.com/pixelphone/answer/16043605?hl=en (read 2026-12-03)
 
 ## Other brands
 
