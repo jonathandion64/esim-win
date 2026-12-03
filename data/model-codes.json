@@ -1,0 +1,1225 @@
+{
+ "_about": "Samsung model numbers for \"Check this phone\" on the home page. Each entry pairs the first letter and three digits after SM- with the phone name on one samsung.com shop or business page, read on the date given (the page shows the name and the model number). Samsung publishes no table of model numbers. Listed on /methodology/#this-phone. What we could not pair is in data/left-out.md.",
+ "samsung": [
+  {
+   "stem": "A032",
+   "name": "Galaxy A03 Core",
+   "codes": [
+    "SM-A032F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a03-sm-a032fzbdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A035",
+   "name": "Galaxy A03",
+   "codes": [
+    "SM-A035F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a03-red-32gb-sm-a035fzrdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A037",
+   "name": "Galaxy A03s",
+   "codes": [
+    "SM-A037F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a03s-sm-a037fzbdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A042",
+   "name": "Galaxy A04e",
+   "codes": [
+    "SM-A042F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a04e-black-32gb-sm-a042fzkdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A045",
+   "name": "Galaxy A04",
+   "codes": [
+    "SM-A045F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a04-black-32gb-sm-a045fzkdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A047",
+   "name": "Galaxy A04s",
+   "codes": [
+    "SM-A047F"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a04s-black-128gb-sm-a047fzkhxsa/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A055",
+   "name": "Galaxy A05",
+   "codes": [
+    "SM-A055F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a05-black-64gb-sm-a055fzkdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A057",
+   "name": "Galaxy A05s",
+   "codes": [
+    "SM-A057G"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a05s-black-64gb-sm-a057gzkueub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A065",
+   "name": "Galaxy A06",
+   "codes": [
+    "SM-A065F"
+   ],
+   "page": "Samsung New Zealand",
+   "url": "https://www.samsung.com/nz/smartphones/galaxy-a/galaxy-a06-black-64gb-sm-a065fzkdxnz/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A066",
+   "name": "Galaxy A06 5G",
+   "codes": [
+    "SM-A066E"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a06-5g-black-64gb-sm-a066ezkmmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A075",
+   "name": "Galaxy A07",
+   "codes": [
+    "SM-A075F"
+   ],
+   "page": "Samsung New Zealand",
+   "url": "https://www.samsung.com/nz/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdxnz/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A076",
+   "name": "Galaxy A07 5G",
+   "codes": [
+    "SM-A076E"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a07-5g-black-128gb-sm-a076ezkcmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A077",
+   "name": "Galaxy A07s",
+   "codes": [
+    "SM-A077F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a07s-black-64gb-sm-a077fzkdmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A085",
+   "name": "Galaxy A08",
+   "codes": [
+    "SM-A085F"
+   ],
+   "page": "Samsung New Zealand",
+   "url": "https://www.samsung.com/nz/smartphones/galaxy-a/galaxy-a08-green-64gb-sm-a085fzgdxnz/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A135",
+   "name": "Galaxy A13",
+   "codes": [
+    "SM-A135F"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a13-black-128gb-sm-a135fzkiats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A136",
+   "name": "Galaxy A13 5G",
+   "codes": [
+    "SM-A136B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a13-5g-awesome-black-128gb-sm-a136bzkeats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A137",
+   "name": "Galaxy A13 2022",
+   "codes": [
+    "SM-A137F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a13-black-64gb-sm-a137fzkgmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A145",
+   "name": "Galaxy A14",
+   "codes": [
+    "SM-A145FB"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/business/smartphones/galaxy-a/galaxy-a14-enterprise-edition-sm-a145fzkzs03/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A146",
+   "name": "Galaxy A14 5G",
+   "codes": [
+    "SM-A146P"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a14-5g-black-128gb-sm-a146pzkeats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A155",
+   "name": "Galaxy A15",
+   "codes": [
+    "SM-A155F"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a15-blue-128gb-sm-a155fzbdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A156",
+   "name": "Galaxy A15 5G",
+   "codes": [
+    "SM-A156B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a15-5g-blue-128gb-sm-a156bzbdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A165",
+   "name": "Galaxy A16",
+   "codes": [
+    "SM-A165F"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-grey-128gb-sm-a165fzabeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A166",
+   "name": "Galaxy A16 5G",
+   "codes": [
+    "SM-A166B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166bzkdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A175",
+   "name": "Galaxy A17",
+   "codes": [
+    "SM-A175F"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-grey-128gb-sm-a175fzabeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A176",
+   "name": "Galaxy A17 5G",
+   "codes": [
+    "SM-A176B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-blue-128gb-sm-a176bzbaeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A185",
+   "name": "Galaxy A18",
+   "codes": [
+    "SM-A185F"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185fzkdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A205",
+   "name": "Galaxy A20",
+   "codes": [
+    "SM-A205W"
+   ],
+   "page": "Samsung Canada",
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a20-sm-a205wzkaxac/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A225",
+   "name": "Galaxy A22",
+   "codes": [
+    "SM-A225F"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a22-black-128gb-sm-a225fzkpxsa/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A226",
+   "name": "Galaxy A22 5G",
+   "codes": [
+    "SM-A226B"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a22-5g-sm-a226blvumea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A235",
+   "name": "Galaxy A23",
+   "codes": [
+    "SM-A235F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a23-black-128gb-sm-a235fzkkmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A236",
+   "name": "Galaxy A23 5G",
+   "codes": [
+    "SM-A236B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a23-5g-awesome-black-64gb-sm-a236bzkueub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A245",
+   "name": "Galaxy A24",
+   "codes": [
+    "SM-A245F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a24-black-128gb-sm-a245fzkumea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A256",
+   "name": "Galaxy A25 5G",
+   "codes": [
+    "SM-A256B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a25-5g-blue-128gb-sm-a256bzbdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A266",
+   "name": "Galaxy A26 5G",
+   "codes": [
+    "SM-A266B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a26-5g-mint-256gb-sm-a266blgceub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A276",
+   "name": "Galaxy A27 5G",
+   "codes": [
+    "SM-A276B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a27-5g-blue-128gb-sm-a276bzbbeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A325",
+   "name": "Galaxy A32",
+   "codes": [
+    "SM-A325F"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/business/smartphones/galaxy-a/galaxy-a32-sm-a325fzkhs03/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A326",
+   "name": "Galaxy A32 5G",
+   "codes": [
+    "SM-A326B"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a32-5g-sm-a326blvwmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A336",
+   "name": "Galaxy A33 5G",
+   "codes": [
+    "SM-A336B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a33-5g-awesome-blue-128gb-sm-a336blbgeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A346",
+   "name": "Galaxy A34 5G",
+   "codes": [
+    "SM-A346B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a34-5g-lime-128gb-sm-a346blgaeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A356",
+   "name": "Galaxy A35 5G",
+   "codes": [
+    "SM-A356B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356bzkbeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A366",
+   "name": "Galaxy A36 5G",
+   "codes": [
+    "SM-A366B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-lime-256gb-sm-a366blggeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A376",
+   "name": "Galaxy A37 5G",
+   "codes": [
+    "SM-A376B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-white-128gb-sm-a376bzwbeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A525",
+   "name": "Galaxy A52",
+   "codes": [
+    "SM-A525F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a52-awesome-violet-128gb-sm-a525flvhmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A528",
+   "name": "Galaxy A52s 5G",
+   "codes": [
+    "SM-A528B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a52s-5g-awesome-black-128gb-sm-a528bzkbats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A536",
+   "name": "Galaxy A53 5G",
+   "codes": [
+    "SM-A536W"
+   ],
+   "page": "Samsung Canada",
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a53-5g-sm-a536wzkaxac/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A546",
+   "name": "Galaxy A54 5G",
+   "codes": [
+    "SM-A546B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a54-5g-green-128gb-sm-a546blgceub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A556",
+   "name": "Galaxy A55 5G",
+   "codes": [
+    "SM-A556B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a55-5g-awesome-navy-128gb-sm-a556bzkaeeb/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A566",
+   "name": "Galaxy A56 5G",
+   "codes": [
+    "SM-A566B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a56-5g-awesome-pink-256gb-sm-a566bliceub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A576",
+   "name": "Galaxy A57 5G",
+   "codes": [
+    "SM-A576B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "A736",
+   "name": "Galaxy A73 5G",
+   "codes": [
+    "SM-A736B"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a73-5g-awesome-gray-128gb-sm-a736bzagmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F700",
+   "name": "Galaxy Z Flip",
+   "codes": [
+    "SM-F700F"
+   ],
+   "page": "Samsung Sweden",
+   "url": "https://www.samsung.com/se/business/smartphones/galaxy-z/galaxy-z-flip-f700-sm-f700fzkdnee/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F707",
+   "name": "Galaxy Z Flip 5G",
+   "codes": [
+    "SM-F707B"
+   ],
+   "page": "Samsung Spain",
+   "url": "https://www.samsung.com/es/business/smartphones/galaxy-z/galaxy-z-flip-5g-sm-f707bzaaphe/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F711",
+   "name": "Galaxy Z Flip3 5G",
+   "codes": [
+    "SM-F711B"
+   ],
+   "page": "Samsung Italy",
+   "url": "https://www.samsung.com/it/business/smartphones/galaxy-z/galaxy-z-flip3-5g-cream-128gb-sm-f711bzebeue/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F721",
+   "name": "Galaxy Z Flip4",
+   "codes": [
+    "SM-F721B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/business/smartphones/galaxy-z/galaxy-z-flip4-sm-f721blbaats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F731",
+   "name": "Galaxy Z Flip5",
+   "codes": [
+    "SM-F731W"
+   ],
+   "page": "Samsung Canada",
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-z/galaxy-z-flip5-sm-f731wzgaxac/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F741",
+   "name": "Galaxy Z Flip6",
+   "codes": [
+    "SM-F741B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-flip6-blue-256gb-sm-f741blbgeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F761",
+   "name": "Galaxy Z Flip7 FE",
+   "codes": [
+    "SM-F761B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-flip7-fe-black-128gb-sm-f761bzkgeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F766",
+   "name": "Galaxy Z Flip7",
+   "codes": [
+    "SM-F766B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-flip7-coralred-256gb-sm-f766bzrgeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F776",
+   "name": "Galaxy Z Flip8",
+   "codes": [
+    "SM-F776B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-flip8-mint-256gb-sm-f776blggeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F916",
+   "name": "Galaxy Z Fold2",
+   "codes": [
+    "SM-F916B"
+   ],
+   "page": "Samsung Spain",
+   "url": "https://www.samsung.com/es/business/smartphones/galaxy-z/galaxy-z-fold2-sm-f916bzkaphe/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F926",
+   "name": "Galaxy Z Fold3 5G",
+   "codes": [
+    "SM-F926B"
+   ],
+   "page": "Samsung Italy",
+   "url": "https://www.samsung.com/it/business/smartphones/galaxy-z/galaxy-z-fold3-5g-phantom-black-256gb-sm-f926bzkdeue/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F936",
+   "name": "Galaxy Z Fold4",
+   "codes": [
+    "SM-F936B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-z/galaxy-z-fold4-phantom-black-256gb-sm-f936bzkaats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F946",
+   "name": "Galaxy Z Fold5",
+   "codes": [
+    "SM-F946W"
+   ],
+   "page": "Samsung Canada",
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-z/galaxy-z-fold5-for-business-sm-f946wzbaxac/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F956",
+   "name": "Galaxy Z Fold6",
+   "codes": [
+    "SM-F956B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-fold6-navy-1tb-sm-f956bdbneub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F966",
+   "name": "Galaxy Z Fold7",
+   "codes": [
+    "SM-F966B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-fold7-jetblack-1tb-sm-f966bzkneub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F971",
+   "name": "Galaxy Z Fold8",
+   "codes": [
+    "SM-F971B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-fold8-cream-1tb-sm-f971bzwneub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "F976",
+   "name": "Galaxy Z Fold8 Ultra",
+   "codes": [
+    "SM-F976B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-fold8-ultra-cream-1tb-sm-f976bzwneub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G780",
+   "name": "Galaxy S20 FE",
+   "codes": [
+    "SM-G780F"
+   ],
+   "page": "Samsung Ireland",
+   "url": "https://www.samsung.com/ie/business/smartphones/galaxy-s/galaxy-s20-fe-sm-g780-sm-g780flvdeua/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G781",
+   "name": "Galaxy S20 FE 5G",
+   "codes": [
+    "SM-G781B"
+   ],
+   "page": "Samsung Ireland",
+   "url": "https://www.samsung.com/ie/business/smartphones/galaxy-s/galaxy-s20-fe-sm-g781-5g-sm-g781blvdeua/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G970",
+   "name": "Galaxy S10e",
+   "codes": [
+    "SM-G970F"
+   ],
+   "page": "Samsung Saudi Arabia",
+   "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-s/galaxy-s10-g970-sm-g970fzkdksa/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G973",
+   "name": "Galaxy S10",
+   "codes": [
+    "SM-G973F"
+   ],
+   "page": "Samsung Saudi Arabia",
+   "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-s/galaxy-s10-g973-sm-g973fzgdksa/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G975",
+   "name": "Galaxy S10+",
+   "codes": [
+    "SM-G975F"
+   ],
+   "page": "Samsung New Zealand",
+   "url": "https://www.samsung.com/nz/business/smartphones/galaxy-s/galaxy-s10-sm-g975fzwatnz/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G980",
+   "name": "Galaxy S20",
+   "codes": [
+    "SM-G980F"
+   ],
+   "page": "Samsung Saudi Arabia",
+   "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-s/galaxy-s20-sm-g980-sm-g980flbdksa/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G981",
+   "name": "Galaxy S20 5G",
+   "codes": [
+    "SM-G981B"
+   ],
+   "page": "Samsung Italy",
+   "url": "https://www.samsung.com/it/business/smartphones/galaxy-s/galaxy-s20-5g-g981-sm-g981bzadeue/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G986",
+   "name": "Galaxy S20+ 5G",
+   "codes": [
+    "SM-G986B"
+   ],
+   "page": "Samsung Ireland",
+   "url": "https://www.samsung.com/ie/business/smartphones/galaxy-s/galaxy-s20-plus-enterprise-edition-sm-g986bzkdeea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G988",
+   "name": "Galaxy S20 Ultra 5G",
+   "codes": [
+    "SM-G988B"
+   ],
+   "page": "Samsung Saudi Arabia",
+   "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-s/galaxy-s20-ultra-sm-g988-sm-g988bzaiksa/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G990",
+   "name": "Galaxy S21 FE 5G",
+   "codes": [
+    "SM-G990E"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/business/smartphones/galaxy-s/galaxy-s21-fe-5g-sm-g990elgaats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G991",
+   "name": "Galaxy S21 5G",
+   "codes": [
+    "SM-G991B"
+   ],
+   "page": "Samsung Italy",
+   "url": "https://www.samsung.com/it/business/smartphones/galaxy-s/galaxy-s21-5g-phantom-gray-128gb-enterprise-edition-sm-g991bzadeee/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G996",
+   "name": "Galaxy S21+ 5G",
+   "codes": [
+    "SM-G996B"
+   ],
+   "page": "Samsung Italy",
+   "url": "https://www.samsung.com/it/business/smartphones/galaxy-s/galaxy-s21-5g-phantom-black-128gb-sm-g996bzkdeue/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "G998",
+   "name": "Galaxy S21 Ultra 5G",
+   "codes": [
+    "SM-G998B"
+   ],
+   "page": "Samsung Italy",
+   "url": "https://www.samsung.com/it/business/smartphones/galaxy-s/galaxy-s21-ultra-5g-phantom-black-128gb-enterprise-edition-sm-g998bzkdeee/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M055",
+   "name": "Galaxy M05",
+   "codes": [
+    "SM-M055F"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m05-light-blue-64gb-sm-m055flgdins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M066",
+   "name": "Galaxy M06 5G",
+   "codes": [
+    "SM-M066B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m06-5g-green-64gb-sm-m066blgdins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M075",
+   "name": "Galaxy M07",
+   "codes": [
+    "SM-M075F"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m07-black-64gb-sm-m075fzkdins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M076",
+   "name": "Galaxy M17e 5G",
+   "codes": [
+    "SM-M076B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17e-5g-blitz-blue-128gb-sm-m076blbains/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M085",
+   "name": "Galaxy M08 LTE",
+   "codes": [
+    "SM-M085F"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M127",
+   "name": "Galaxy M12",
+   "codes": [
+    "SM-M127F"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-m/galaxy-m12-blue-64gb-sm-m127flbgmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M156",
+   "name": "Galaxy M15 5G Prime",
+   "codes": [
+    "SM-M156B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m15-5g-gray-128gb-sm-m156bzahinu/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M166",
+   "name": "Galaxy M16 5G",
+   "codes": [
+    "SM-M166P"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m16-5g-black-128gb-sm-m166pzkdins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M176",
+   "name": "Galaxy M17 5G",
+   "codes": [
+    "SM-M176B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17-5g-black-128gb-sm-m176bzkains/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M325",
+   "name": "Galaxy M32",
+   "codes": [
+    "SM-M325FV"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-m/galaxy-m32-blue-128gb-sm-m325flbgmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M336",
+   "name": "Galaxy M33 5G",
+   "codes": [
+    "SM-M336B"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-m/galaxy-m33-5g-blue-128gb-sm-m336bzbgmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M346",
+   "name": "Galaxy M34 5G",
+   "codes": [
+    "SM-M346B2"
+   ],
+   "page": "Samsung Hong Kong",
+   "url": "https://www.samsung.com/hk_en/smartphones/galaxy-m/galaxy-m34-5g-blue-128gb-sm-m346bzbptgy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M356",
+   "name": "Galaxy M35 5G",
+   "codes": [
+    "SM-M356B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m35-5g-gray-128gb-sm-m356bzabins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M366",
+   "name": "Galaxy M36 5G",
+   "codes": [
+    "SM-M366B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m36-5g-haze-orange-128gb-sm-m366bzobins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M476",
+   "name": "Galaxy M47 5G",
+   "codes": [
+    "SM-M476B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m47-5g-rogue-red-128gb-sm-m476bzrbins/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M536",
+   "name": "Galaxy M53 5G",
+   "codes": [
+    "SM-M536B"
+   ],
+   "page": "Samsung Gulf",
+   "url": "https://www.samsung.com/ae/business/smartphones/galaxy-m/galaxy-m53-5g-blue-128gb-sm-m536bzbgmea/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M546",
+   "name": "Galaxy M54 5G",
+   "codes": [
+    "SM-M546B"
+   ],
+   "page": "Samsung New Zealand",
+   "url": "https://www.samsung.com/nz/smartphones/galaxy-m/galaxy-m54-5g-silver-256gb-sm-m546bzshxnz/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M556",
+   "name": "Galaxy M55 5G",
+   "codes": [
+    "SM-M556B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55-5g-black-128gb-sm-m556bzkains/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M558",
+   "name": "Galaxy M55s 5G",
+   "codes": [
+    "SM-M558B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55s-black-128gb-sm-m558bzkains/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "M566",
+   "name": "Galaxy M56 5G",
+   "codes": [
+    "SM-M566B"
+   ],
+   "page": "Samsung India",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m-black-128gb-sm-m566bzkains/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "N981",
+   "name": "Galaxy Note20 5G",
+   "codes": [
+    "SM-N981B"
+   ],
+   "page": "Samsung Saudi Arabia",
+   "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-note/galaxy-note20-5g-n981-sm-n981bzawksa/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "N986",
+   "name": "Galaxy Note20 Ultra",
+   "codes": [
+    "SM-N986B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-note/galaxy-note20-ultra-5g-256gb-sm-n986-sm-n986bzkgeua/buy/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S711",
+   "name": "Galaxy S23 FE",
+   "codes": [
+    "SM-S711B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s23-fe-mint-128gb-sm-s711blgdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S721",
+   "name": "Galaxy S24 FE",
+   "codes": [
+    "SM-S721B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-fe-blue-128gb-sm-s721blbdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S731",
+   "name": "Galaxy S25 FE",
+   "codes": [
+    "SM-S731B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s25-fe-navy-128gb-sm-s731bdbdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S741",
+   "name": "Galaxy S26 FE",
+   "codes": [
+    "SM-S741B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-s/galaxy-s26-fe-graphite-128gb-sm-s741bzkdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S901",
+   "name": "Galaxy S22 5G",
+   "codes": [
+    "SM-S901B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s22-phantom-black-128gb-sm-s901bzkdeeb/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S906",
+   "name": "Galaxy S22+",
+   "codes": [
+    "SM-S906E"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/business/smartphones/galaxy-s/galaxy-s22-plus-for-business-sm-s906-sm-s906ezkasts/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S908",
+   "name": "Galaxy S22 Ultra",
+   "codes": [
+    "SM-S908E"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/business/smartphones/galaxy-s/galaxy-s22-ultra-for-business-sm-s908-sm-s908edrnats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S911",
+   "name": "Galaxy S23",
+   "codes": [
+    "SM-S911B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-s/galaxy-s23-lime-128gb-sm-s911blgaats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S916",
+   "name": "Galaxy S23+",
+   "codes": [
+    "SM-S916B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-s/galaxy-s23-plus-lime-256gb-sm-s916blgaats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S918",
+   "name": "Galaxy S23 Ultra",
+   "codes": [
+    "SM-S918B"
+   ],
+   "page": "Samsung Australia",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-s/galaxy-s23-ultra-red-1tb-sm-s918bzrnats/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S921",
+   "name": "Galaxy S24",
+   "codes": [
+    "SM-S921B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-onyx-black-128gb-sm-s921bzkdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S926",
+   "name": "Galaxy S24+",
+   "codes": [
+    "SM-S926B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-plus-onyx-black-256gb-sm-s926bzkdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S928",
+   "name": "Galaxy S24 Ultra",
+   "codes": [
+    "SM-S928B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-ultra-titanium-gray-1tb-sm-s928bztpeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S931",
+   "name": "Galaxy S25",
+   "codes": [
+    "SM-S931B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s25-mint-128gb-sm-s931blgdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S936",
+   "name": "Galaxy S25+",
+   "codes": [
+    "SM-S936B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s25-plus-mint-256gb-sm-s936blgdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S937",
+   "name": "Galaxy S25 Edge",
+   "codes": [
+    "SM-S937B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s25-edge-titanium-silver-256gb-sm-s937bzsdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S938",
+   "name": "Galaxy S25 Ultra",
+   "codes": [
+    "SM-S938B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s25-ultra-titanium-grey-1tb-sm-s938bztheub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S942",
+   "name": "Galaxy S26",
+   "codes": [
+    "SM-S942B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s26-black-256gb-sm-s942bzkgeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S947",
+   "name": "Galaxy S26+",
+   "codes": [
+    "SM-S947B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s26-plus-black-256gb-sm-s947bzkdeub/",
+   "read": "2026-12-03"
+  },
+  {
+   "stem": "S948",
+   "name": "Galaxy S26 Ultra",
+   "codes": [
+    "SM-S948B"
+   ],
+   "page": "Samsung UK",
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s26-ultra-black-1tb-sm-s948bzkheub/",
+   "read": "2026-12-03"
+  }
+ ]
+}
