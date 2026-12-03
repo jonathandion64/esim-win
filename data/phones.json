@@ -12,27 +12,128 @@
  "sources": {
   "apple-esim": {
    "title": "Set up eSIM on iPhone (Apple Support)",
-   "url": "https://support.apple.com/en-us/118669"
+   "url": "https://support.apple.com/en-us/118669",
+   "read": "2026-12-03"
   },
   "apple-dual": {
    "title": "Using Dual SIM with an eSIM (Apple Support)",
-   "url": "https://support.apple.com/en-us/109317"
+   "url": "https://support.apple.com/en-us/109317",
+   "read": "2026-12-03"
   },
   "apple-eid": {
    "title": "Find the serial number or IMEI on your iPhone (Apple Support)",
-   "url": "https://support.apple.com/en-us/108037"
+   "url": "https://support.apple.com/en-us/108037",
+   "read": "2026-12-03"
   },
   "samsung-list": {
    "title": "Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026)",
-   "url": "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   "url": "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/",
+   "read": "2026-12-03"
   },
   "google-dual": {
    "title": "How to use dual SIMs on your Google Pixel phone (Pixel Phone Help)",
-   "url": "https://support.google.com/pixelphone/answer/9449293?hl=en"
+   "url": "https://support.google.com/pixelphone/answer/9449293?hl=en",
+   "read": "2026-12-03"
   },
   "google-specs": {
    "title": "Pixel phone hardware tech specs (Pixel Phone Help)",
-   "url": "https://support.google.com/pixelphone/answer/7158570?hl=en"
+   "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+   "read": "2026-12-03"
+  },
+  "apple-models": {
+   "title": "Identify your iPhone model (Apple Support)",
+   "url": "https://support.apple.com/en-us/108044",
+   "read": "2026-12-03"
+  },
+  "apple-modelnum": {
+   "title": "Find the model number of your iPhone, iPad, or iPod touch (Apple Support)",
+   "url": "https://support.apple.com/en-us/106343",
+   "read": "2026-12-03"
+  },
+  "apple-china": {
+   "title": "Using eSIM with your iPhone in China mainland (Apple Support)",
+   "url": "https://support.apple.com/en-us/123879",
+   "read": "2026-12-03"
+  },
+  "apple-nano": {
+   "title": "Using Dual SIM with two nano-SIM cards (Apple Support)",
+   "url": "https://support.apple.com/en-us/108898",
+   "read": "2026-12-03"
+  },
+  "apple-travel": {
+   "title": "Use eSIM while traveling internationally with your iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/118227",
+   "read": "2026-12-03"
+  },
+  "samsung-dual": {
+   "title": "How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/",
+   "read": "2026-12-03"
+  },
+  "samsung-s24": {
+   "title": "How to install Nano-SIM card & eSIM on the Galaxy S24 Series (Samsung UK support)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-install-nano-sim-card-and-esim-on-the-galaxy-s24-series/",
+   "read": "2026-12-03"
+  },
+  "samsung-esim": {
+   "title": "How to use an eSIM with your Galaxy phone (Samsung UK support)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/",
+   "read": "2026-12-03"
+  },
+  "google-specs-old": {
+   "title": "Pixel phone hardware tech specs, earlier models (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16043605?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-ids": {
+   "title": "Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/10402530?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-model": {
+   "title": "Find your device serial number & model (Google Store Help)",
+   "url": "https://support.google.com/store/answer/3333000?hl=en",
+   "read": "2026-12-03"
+  },
+  "apple-unlock": {
+   "title": "How to unlock your iPhone for use with a different carrier (Apple Support)",
+   "url": "https://support.apple.com/en-us/109316",
+   "read": "2026-12-03"
+  },
+  "apple-esim-help": {
+   "title": "If you can't set up an eSIM on your iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/102478",
+   "read": "2026-12-03"
+  },
+  "apple-activate": {
+   "title": "If you can't activate your iPhone or iPad (Wi-Fi + Cellular) (Apple Support)",
+   "url": "https://support.apple.com/en-us/109326",
+   "read": "2026-12-03"
+  },
+  "samsung-lock": {
+   "title": "Why is my Galaxy phone network locked? (Samsung Gulf support, updated 17 Jun 2026)",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/what-to-do-if-galaxy-phone-has-network-lock-issue",
+   "read": "2026-12-03"
+  },
+  "samsung-data": {
+   "title": "How to troubleshoot mobile data issues (Samsung UK support, updated 5 Oct 2026)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-troubleshoot-mobile-data-issues/",
+   "read": "2026-12-03"
+  },
+  "google-unlock": {
+   "title": "Use your Pixel phone with any mobile carrier (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/7107188?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-esim-setup": {
+   "title": "Set up a new eSIM (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16115470?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-fix": {
+   "title": "Fix mobile connectivity issues (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/14116080?hl=en",
+   "read": "2026-12-03"
   }
  },
  "phones": [
@@ -72,8 +173,35 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-06",
-   "list_order": 21
+   "publish_at": "2026-12-03",
+   "list_order": 21,
+   "models": [
+    {
+     "name": "Galaxy A56",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy A55",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy A54",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in Europe, North America, Korea and Japan."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -125,8 +253,76 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-08",
-   "list_order": 8
+   "publish_at": "2026-12-03",
+   "list_order": 8,
+   "models": [
+    {
+     "name": "iPhone SE (2nd generation)",
+     "codes": [
+      {
+       "code": "A2275",
+       "region": "Canada, United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2298",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A2296",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ],
+     "note": "A2298 (China mainland): not among the iPhones that Apple says support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone SE (3rd generation)",
+     "codes": [
+      {
+       "code": "A2595",
+       "region": "United States, Canada, Puerto Rico, U.S. Virgin Islands, Guam, Mexico, Saudi Arabia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2782",
+       "region": "Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2784",
+       "region": "Russia, Armenia, Belarus, Kazakhstan, Kyrgyzstan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2785",
+       "region": "China",
+       "esim": "no"
+      },
+      {
+       "code": "A2783",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ],
+     "note": "A2785 (China): not among the iPhones that Apple says support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -178,8 +374,126 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-10",
-   "list_order": 9
+   "publish_at": "2026-12-03",
+   "list_order": 9,
+   "models": [
+    {
+     "name": "iPhone XS",
+     "codes": [
+      {
+       "code": "A1920",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2097",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2098",
+       "region": "Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2099",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2100",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ],
+     "note": "A2100 (China mainland): not among the iPhones that Apple says support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone XS Max",
+     "codes": [
+      {
+       "code": "A1921",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2101",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2102",
+       "region": "Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2103",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2104",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2104 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone XR",
+     "codes": [
+      {
+       "code": "A1984",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2105",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2106",
+       "region": "Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2107",
+       "region": "",
+       "esim": "yes"
+      },
+      {
+       "code": "A2108",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2108 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -211,8 +525,28 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-12",
-   "list_order": 20
+   "publish_at": "2026-12-03",
+   "list_order": 20,
+   "models": [
+    {
+     "name": "Galaxy S20 FE",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Not on Samsung's current eSIM list. Test the phone."
+    },
+    {
+     "name": "Galaxy S21 FE",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Not on Samsung's current eSIM list. Test the phone."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -258,8 +592,97 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-14",
-   "list_order": 7
+   "publish_at": "2026-12-03",
+   "list_order": 7,
+   "models": [
+    {
+     "name": "iPhone 11",
+     "codes": [
+      {
+       "code": "A2111",
+       "region": "Canada, United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2223",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2221",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2223 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 11 Pro",
+     "codes": [
+      {
+       "code": "A2160",
+       "region": "Canada, United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2217",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2215",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2217 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 11 Pro Max",
+     "codes": [
+      {
+       "code": "A2161",
+       "region": "Canada, United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2220",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2218",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2220 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -305,8 +728,145 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-16",
-   "list_order": 6
+   "publish_at": "2026-12-03",
+   "list_order": 6,
+   "models": [
+    {
+     "name": "iPhone 12 mini",
+     "codes": [
+      {
+       "code": "A2176",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2398",
+       "region": "Canada, Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2400",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A2399",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ],
+     "note": "A2400 (China mainland): not among the iPhones that Apple says support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 12",
+     "codes": [
+      {
+       "code": "A2172",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2402",
+       "region": "Canada, Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2404",
+       "region": "China Mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2403",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2404 (China Mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 12 Pro",
+     "codes": [
+      {
+       "code": "A2341",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2406",
+       "region": "Canada, Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2408",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2407",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2408 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 12 Pro Max",
+     "codes": [
+      {
+       "code": "A2342",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2410",
+       "region": "Canada, Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A2412",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2411",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2412 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -358,8 +918,165 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-18",
-   "list_order": 5
+   "publish_at": "2026-12-03",
+   "list_order": 5,
+   "models": [
+    {
+     "name": "iPhone 13 mini",
+     "codes": [
+      {
+       "code": "A2481",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2626",
+       "region": "Canada, Japan, Mexico, Saudi Arabia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2629",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A2630",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2628",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ],
+     "note": "A2629 (China mainland): not among the iPhones that Apple says support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 13",
+     "codes": [
+      {
+       "code": "A2482",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2631",
+       "region": "Canada, Japan, Mexico, Saudi Arabia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2634",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2635",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2633",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2634 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 13 Pro",
+     "codes": [
+      {
+       "code": "A2483",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2636",
+       "region": "Canada, Japan, Mexico, Saudi Arabia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2639",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2640",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2638",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2639 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 13 Pro Max",
+     "codes": [
+      {
+       "code": "A2484",
+       "region": "United States",
+       "esim": "yes"
+      },
+      {
+       "code": "A2641",
+       "region": "Canada, Japan, Mexico, Saudi Arabia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2644",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2645",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2643",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2644 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -397,8 +1114,107 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-20",
-   "list_order": 22
+   "publish_at": "2026-12-03",
+   "list_order": 22,
+   "models": [
+    {
+     "name": "Galaxy A57",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy A37",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy A36",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in Europe, North America and Korea."
+    },
+    {
+     "name": "Galaxy A35",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in Europe, North America and Korea."
+    },
+    {
+     "name": "Galaxy A27",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in North America."
+    },
+    {
+     "name": "Galaxy A26",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in North America."
+    },
+    {
+     "name": "Galaxy A25 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in Japan."
+    },
+    {
+     "name": "Galaxy A23 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in Japan."
+    },
+    {
+     "name": "Galaxy A17 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in North America."
+    },
+    {
+     "name": "Galaxy A16 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Samsung lists eSIM for this model only in North America."
+    },
+    {
+     "name": "Galaxy M series (any)",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "No Galaxy M model is on Samsung's eSIM list."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -431,9 +1247,597 @@
     "apple-eid"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-22",
+   "publish_at": "2026-12-03",
    "list_order": 10,
-   "verdict_note": "It depends on the model. Apple says only a few iPhones sold in mainland China support eSIM (listed below). Test yours with the steps below."
+   "verdict_note": "It depends on the model. Apple says only a few iPhones sold in mainland China support eSIM (listed below). Test yours with the steps below.",
+   "models": [
+    {
+     "name": "iPhone 18 Pro",
+     "codes": [
+      {
+       "code": "A3715",
+       "region": "China mainland",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ],
+     "dual": "Up to 2 eSIMs"
+    },
+    {
+     "name": "iPhone 18 Pro Max",
+     "codes": [
+      {
+       "code": "A3718",
+       "region": "China mainland",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ],
+     "dual": "Up to 2 eSIMs"
+    },
+    {
+     "name": "iPhone Duo",
+     "codes": [
+      {
+       "code": "A3721",
+       "region": "China mainland",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ],
+     "dual": "Up to 2 eSIMs"
+    },
+    {
+     "name": "iPhone 17e",
+     "codes": [
+      {
+       "code": "A3635",
+       "region": "China mainland",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ],
+     "dual": "Up to 2 eSIMs"
+    },
+    {
+     "name": "iPhone Air",
+     "codes": [
+      {
+       "code": "A3518",
+       "region": "China mainland",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ],
+     "dual": "Up to 2 eSIMs"
+    },
+    {
+     "name": "iPhone 17",
+     "codes": [
+      {
+       "code": "A3521",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 17 Pro",
+     "codes": [
+      {
+       "code": "A3524",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 17 Pro Max",
+     "codes": [
+      {
+       "code": "A3527",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 16e",
+     "codes": [
+      {
+       "code": "A3410",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 16",
+     "codes": [
+      {
+       "code": "A3288",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 16 Plus",
+     "codes": [
+      {
+       "code": "A3291",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 16 Pro",
+     "codes": [
+      {
+       "code": "A3294",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 16 Pro Max",
+     "codes": [
+      {
+       "code": "A3297",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 15",
+     "codes": [
+      {
+       "code": "A3092",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 15 Plus",
+     "codes": [
+      {
+       "code": "A3096",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 15 Pro",
+     "codes": [
+      {
+       "code": "A3104",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 15 Pro Max",
+     "codes": [
+      {
+       "code": "A3108",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 14",
+     "codes": [
+      {
+       "code": "A2884",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 14 Plus",
+     "codes": [
+      {
+       "code": "A2888",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 14 Pro",
+     "codes": [
+      {
+       "code": "A2892",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 14 Pro Max",
+     "codes": [
+      {
+       "code": "A2896",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone SE (3rd generation)",
+     "codes": [
+      {
+       "code": "A2785",
+       "region": "China",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 13 mini",
+     "codes": [
+      {
+       "code": "A2629",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 13",
+     "codes": [
+      {
+       "code": "A2634",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 13 Pro",
+     "codes": [
+      {
+       "code": "A2639",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 13 Pro Max",
+     "codes": [
+      {
+       "code": "A2644",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 12 mini",
+     "codes": [
+      {
+       "code": "A2400",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 12",
+     "codes": [
+      {
+       "code": "A2404",
+       "region": "China Mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 12 Pro",
+     "codes": [
+      {
+       "code": "A2408",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 12 Pro Max",
+     "codes": [
+      {
+       "code": "A2412",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone SE (2nd generation)",
+     "codes": [
+      {
+       "code": "A2298",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 11",
+     "codes": [
+      {
+       "code": "A2223",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 11 Pro",
+     "codes": [
+      {
+       "code": "A2217",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone 11 Pro Max",
+     "codes": [
+      {
+       "code": "A2220",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone XS",
+     "codes": [
+      {
+       "code": "A2100",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone XS Max",
+     "codes": [
+      {
+       "code": "A2104",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    },
+    {
+     "name": "iPhone XR",
+     "codes": [
+      {
+       "code": "A2108",
+       "region": "China mainland",
+       "esim": "no"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "You can have up to two eSIMs on an eSIM-supported iPhone bought in China mainland.",
+     "sources": [
+      "apple-china"
+     ]
+    },
+    {
+     "text": "eSIMs from carriers outside China mainland can't be installed while you are in China mainland.",
+     "sources": [
+      "apple-china"
+     ]
+    },
+    {
+     "text": "Outside China mainland, an eSIM-supported iPhone bought there can add a local eSIM; location services must be on.",
+     "sources": [
+      "apple-china"
+     ]
+    },
+    {
+     "text": "iPhone Duo and iPhone Air bought in China mainland activate by eSIM only.",
+     "sources": [
+      "apple-china"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -466,8 +1870,164 @@
     "google-specs"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-24",
-   "list_order": 27
+   "publish_at": "2026-12-03",
+   "list_order": 27,
+   "models": [
+    {
+     "name": "Pixel 7",
+     "codes": [
+      {
+       "code": "GVU6C",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "GQML3",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "GO3Z5",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 7 Pro",
+     "codes": [
+      {
+       "code": "GP4BC",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "GE2AE",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "GFE4J",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 7a",
+     "codes": [
+      {
+       "code": "GWKK3",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "GHL1X",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "G0DZQ",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "G82U8",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 6",
+     "codes": [
+      {
+       "code": "GB7N6",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "G9S9B",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "GR1YH",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 6 Pro",
+     "codes": [
+      {
+       "code": "GLU0G",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "G8V0U",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "GF5KQ",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 6a",
+     "codes": [
+      {
+       "code": "GX7AS",
+       "region": "US, Canada, Taiwan, Singapore, India"
+      },
+      {
+       "code": "G1AZG",
+       "region": "UK, Germany, Ireland, France, Spain, Italy, Australia, Denmark, Norway, Sweden, Netherlands"
+      },
+      {
+       "code": "GB62Z",
+       "region": "Verizon"
+      },
+      {
+       "code": "GB17L",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM"
+    }
+   ],
+   "limits": [
+    {
+     "text": "While you are on a call on one SIM, calls to the other SIM go to voicemail (Pixel 8 Pro and earlier).",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -487,8 +2047,230 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-26",
-   "list_order": 11
+   "publish_at": "2026-12-03",
+   "list_order": 11,
+   "models": [
+    {
+     "name": "iPhone X",
+     "codes": [
+      {
+       "code": "A1865",
+       "region": ""
+      },
+      {
+       "code": "A1901",
+       "region": ""
+      },
+      {
+       "code": "A1902",
+       "region": "Japan"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 8 Plus",
+     "codes": [
+      {
+       "code": "A1864",
+       "region": ""
+      },
+      {
+       "code": "A1897",
+       "region": ""
+      },
+      {
+       "code": "A1898",
+       "region": "Japan"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 8",
+     "codes": [
+      {
+       "code": "A1863",
+       "region": ""
+      },
+      {
+       "code": "A1905",
+       "region": ""
+      },
+      {
+       "code": "A1906",
+       "region": "Japan"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 7 Plus",
+     "codes": [
+      {
+       "code": "A1661",
+       "region": ""
+      },
+      {
+       "code": "A1784",
+       "region": ""
+      },
+      {
+       "code": "A1785",
+       "region": "Japan"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 7",
+     "codes": [
+      {
+       "code": "A1660",
+       "region": ""
+      },
+      {
+       "code": "A1778",
+       "region": ""
+      },
+      {
+       "code": "A1779",
+       "region": "Japan"
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone SE (1st generation)",
+     "codes": [
+      {
+       "code": "A1723",
+       "region": ""
+      },
+      {
+       "code": "A1662",
+       "region": ""
+      },
+      {
+       "code": "A1724",
+       "region": ""
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 6s Plus",
+     "codes": [
+      {
+       "code": "A1634",
+       "region": ""
+      },
+      {
+       "code": "A1687",
+       "region": ""
+      },
+      {
+       "code": "A1699",
+       "region": ""
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 6s",
+     "codes": [
+      {
+       "code": "A1633",
+       "region": ""
+      },
+      {
+       "code": "A1688",
+       "region": ""
+      },
+      {
+       "code": "A1700",
+       "region": ""
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 6 Plus",
+     "codes": [
+      {
+       "code": "A1522",
+       "region": ""
+      },
+      {
+       "code": "A1524",
+       "region": ""
+      },
+      {
+       "code": "A1593",
+       "region": ""
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    },
+    {
+     "name": "iPhone 6",
+     "codes": [
+      {
+       "code": "A1549",
+       "region": ""
+      },
+      {
+       "code": "A1586",
+       "region": ""
+      },
+      {
+       "code": "A1589",
+       "region": ""
+      }
+     ],
+     "esim": "no",
+     "sources": [
+      "apple-models",
+      "apple-esim"
+     ]
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -520,8 +2302,52 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-28",
-   "list_order": 18
+   "publish_at": "2026-12-03",
+   "list_order": 18,
+   "models": [
+    {
+     "name": "Galaxy S20",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S20+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S20 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Note20",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Not on Samsung's current eSIM list. Test the phone."
+    },
+    {
+     "name": "Galaxy Note20 Ultra",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Not on Samsung's current eSIM list. Test the phone."
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -553,8 +2379,34 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2026-12-30",
-   "list_order": 17
+   "publish_at": "2026-12-03",
+   "list_order": 17,
+   "models": [
+    {
+     "name": "Galaxy S21",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S21+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S21 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -586,8 +2438,97 @@
     "google-dual"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-01",
-   "list_order": 29
+   "publish_at": "2026-12-03",
+   "list_order": 29,
+   "models": [
+    {
+     "name": "Pixel 3a",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM",
+     "note": "Google: eSIM in select markets. Google lists eSIM for the North America and the Europe (incl. UK) and Asia Pacific versions, not for the Japan version."
+    },
+    {
+     "name": "Pixel 3a XL",
+     "codes": [
+      {
+       "code": "G020A",
+       "region": "Verizon"
+      },
+      {
+       "code": "G020E",
+       "region": "Verizon"
+      },
+      {
+       "code": "G020C",
+       "region": "North America"
+      },
+      {
+       "code": "G020G",
+       "region": "North America"
+      },
+      {
+       "code": "G020B",
+       "region": "UK, Europe, Asia Pacific"
+      },
+      {
+       "code": "G020F",
+       "region": "UK, Europe, Asia Pacific"
+      },
+      {
+       "code": "G020D",
+       "region": "Japan"
+      },
+      {
+       "code": "G020H",
+       "region": "Japan"
+      }
+     ],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM",
+     "note": "Google: eSIM in select markets. Google lists eSIM for the Verizon, North America and UK, Europe and Asia Pacific versions, not for the Japan version (G020D, G020H)."
+    },
+    {
+     "name": "Pixel 3",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old"
+     ],
+     "note": "Google: eSIM in select markets, see your carrier."
+    },
+    {
+     "name": "Pixel 3 XL",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old"
+     ],
+     "note": "Google: eSIM in select markets, see your carrier."
+    }
+   ],
+   "limits": [
+    {
+     "text": "A Pixel 3a bought in Japan can't have two SIMs.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "Google lists eSIM on the Pixel 3 and 3a only in select markets.",
+     "sources": [
+      "google-specs-old"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -613,8 +2554,159 @@
     "google-dual"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-03",
-   "list_order": 28
+   "publish_at": "2026-12-03",
+   "list_order": 28,
+   "models": [
+    {
+     "name": "Pixel 5a (5G)",
+     "codes": [
+      {
+       "code": "G1F8F",
+       "region": "US"
+      },
+      {
+       "code": "G4S1M",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 5",
+     "codes": [
+      {
+       "code": "GD1YQ",
+       "region": "US"
+      },
+      {
+       "code": "GTT9Q",
+       "region": "UK, EU, Canada, Australia, Taiwan, Singapore"
+      },
+      {
+       "code": "G5NZ6",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 4a (5G)",
+     "codes": [
+      {
+       "code": "G025E",
+       "region": "US, Canada, Taiwan"
+      },
+      {
+       "code": "G6QU3",
+       "region": "Verizon"
+      },
+      {
+       "code": "G025I",
+       "region": "UK, Europe, Australia, Singapore"
+      },
+      {
+       "code": "G025H",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 4a",
+     "codes": [
+      {
+       "code": "G025J",
+       "region": "North America, Taiwan"
+      },
+      {
+       "code": "G025N",
+       "region": "UK, Europe, Australia, Singapore, India"
+      },
+      {
+       "code": "G025M",
+       "region": "Japan"
+      }
+     ],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM",
+     "note": "Google: eSIM in select markets, see your carrier."
+    },
+    {
+     "name": "Pixel 4",
+     "codes": [
+      {
+       "code": "G020I",
+       "region": "North America, Taiwan"
+      },
+      {
+       "code": "G020M",
+       "region": "rest of world"
+      },
+      {
+       "code": "G020N",
+       "region": "Japan"
+      }
+     ],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM",
+     "note": "Google: eSIM enabled only for AU, CA, DE, ES, GB, JP, TW and US."
+    },
+    {
+     "name": "Pixel 4 XL",
+     "codes": [
+      {
+       "code": "G020J",
+       "region": "North America, Taiwan"
+      },
+      {
+       "code": "G020M",
+       "region": "rest of world"
+      },
+      {
+       "code": "G020N",
+       "region": "Japan"
+      }
+     ],
+     "esim": "depends",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM",
+     "note": "Google: eSIM enabled only for AU, CA, DE, ES, GB, JP, TW and US."
+    }
+   ],
+   "limits": [
+    {
+     "text": "Pixel 4 and 4 XL: eSIM enabled only in Australia, Canada, Germany, Spain, the UK, Japan, Taiwan and the US.",
+     "sources": [
+      "google-specs-old"
+     ]
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -634,8 +2726,19 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-05",
-   "list_order": 23
+   "publish_at": "2026-12-03",
+   "list_order": 23,
+   "models": [
+    {
+     "name": "Galaxy S10, S10+, S10e and older S models",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ],
+     "note": "Not on Samsung's eSIM list: the oldest S model on it is the Galaxy S20."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -687,8 +2790,166 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-07",
-   "list_order": 4
+   "publish_at": "2026-12-03",
+   "list_order": 4,
+   "models": [
+    {
+     "name": "iPhone 14",
+     "codes": [
+      {
+       "code": "A2649",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A2881",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A2884",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2883",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2882",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2884 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 14 Plus",
+     "codes": [
+      {
+       "code": "A2632",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A2885",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A2888",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2887",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2886",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2888 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 14 Pro",
+     "codes": [
+      {
+       "code": "A2650",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A2889",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A2892",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2891",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2890",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2892 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 14 Pro Max",
+     "codes": [
+      {
+       "code": "A2651",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A2893",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A2896",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A2895",
+       "region": "Armenia, Belarus, Kazakhstan, Kyrgyzstan, Russia",
+       "esim": "yes"
+      },
+      {
+       "code": "A2894",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A2896 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -720,8 +2981,34 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-09",
-   "list_order": 16
+   "publish_at": "2026-12-03",
+   "list_order": 16,
+   "models": [
+    {
+     "name": "Galaxy S22",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S22+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S22 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -753,8 +3040,162 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-11",
-   "list_order": 19
+   "publish_at": "2026-12-03",
+   "list_order": 19,
+   "models": [
+    {
+     "name": "Galaxy Z Fold8 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold8",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip8",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z TriFold",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold7",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip7",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip7 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold6",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip6",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold5",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip5",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold4",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip4",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold3",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip3",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Fold2",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Z Flip",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy Fold",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -787,8 +3228,95 @@
     "google-specs"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-13",
-   "list_order": 26
+   "publish_at": "2026-12-03",
+   "list_order": 26,
+   "models": [
+    {
+     "name": "Pixel 8",
+     "codes": [
+      {
+       "code": "G9BQD",
+       "region": "US and Canada"
+      },
+      {
+       "code": "GKWS6",
+       "region": "US and Canada (5G mmWave)"
+      },
+      {
+       "code": "GZPFO",
+       "region": "Japan"
+      },
+      {
+       "code": "GPJ41",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 8 Pro",
+     "codes": [
+      {
+       "code": "GC3VE",
+       "region": "5G Sub-6 version"
+      },
+      {
+       "code": "G1MNW",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "GE9DP",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 8a",
+     "codes": [
+      {
+       "code": "GKV4X",
+       "region": "North America"
+      },
+      {
+       "code": "G8HHN",
+       "region": "5G mmWave version"
+      },
+      {
+       "code": "G6GPR",
+       "region": "rest of world"
+      },
+      {
+       "code": "G576D",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    }
+   ],
+   "limits": [
+    {
+     "text": "On Pixel 8, Pixel 8 Pro and earlier, while you are on a call on one SIM, calls to the other SIM go to voicemail.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -840,8 +3368,146 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-15",
-   "list_order": 3
+   "publish_at": "2026-12-03",
+   "list_order": 3,
+   "models": [
+    {
+     "name": "iPhone 15",
+     "codes": [
+      {
+       "code": "A2846",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3089",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3092",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3090",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3092 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 15 Plus",
+     "codes": [
+      {
+       "code": "A2847",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3093",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3096",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3094",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3096 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 15 Pro",
+     "codes": [
+      {
+       "code": "A2848",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3101",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3104",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3102",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3104 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 15 Pro Max",
+     "codes": [
+      {
+       "code": "A2849",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3105",
+       "region": "Canada, Guam, Japan, Mexico, Saudi Arabia, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3108",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3106",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3108 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -873,8 +3539,42 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-17",
-   "list_order": 15
+   "publish_at": "2026-12-03",
+   "list_order": 15,
+   "models": [
+    {
+     "name": "Galaxy S23",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S23+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S23 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S23 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -895,7 +3595,47 @@
    ],
    "checked": "2026-12-03",
    "publish_at": "2027-01-19",
-   "list_order": 30
+   "list_order": 30,
+   "models": [
+    {
+     "name": "Pixel 2",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "note": "Google's spec sheet lists eSIM. Google's dual SIM help starts at the Pixel 3a."
+    },
+    {
+     "name": "Pixel 2 XL",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "google-specs-old",
+      "google-dual"
+     ],
+     "note": "Google's spec sheet lists eSIM. Google's dual SIM help starts at the Pixel 3a."
+    },
+    {
+     "name": "Pixel",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "google-specs-old"
+     ],
+     "note": "Google's spec sheet lists a nano SIM slot and no eSIM."
+    },
+    {
+     "name": "Pixel XL",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "google-specs-old"
+     ],
+     "note": "Google's spec sheet lists a nano SIM slot and no eSIM."
+    }
+   ]
   },
   {
    "brand": "apple",
@@ -947,8 +3687,180 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-21",
-   "list_order": 2
+   "publish_at": "2026-12-03",
+   "list_order": 2,
+   "models": [
+    {
+     "name": "iPhone 16",
+     "codes": [
+      {
+       "code": "A3081",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3286",
+       "region": "Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3288",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3287",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3288 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 16 Plus",
+     "codes": [
+      {
+       "code": "A3082",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3289",
+       "region": "Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3291",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3290",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3291 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 16 Pro",
+     "codes": [
+      {
+       "code": "A3083",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3292",
+       "region": "Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3294",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3293",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3294 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 16 Pro Max",
+     "codes": [
+      {
+       "code": "A3084",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3295",
+       "region": "Bahrain, Canada, Iraq, Guam, Japan, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3297",
+       "region": "China mainland, Hong Kong, Macao",
+       "esim": "no"
+      },
+      {
+       "code": "A3296",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3297 (China mainland, Hong Kong, Macao): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 16e",
+     "codes": [
+      {
+       "code": "A3212",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3408",
+       "region": "Bahrain, Canada, Iraq, Guam, Jordan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3410",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A3409",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3410 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -980,8 +3892,56 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-23",
-   "list_order": 14
+   "publish_at": "2026-12-03",
+   "list_order": 14,
+   "models": [
+    {
+     "name": "Galaxy S24",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list",
+      "samsung-s24"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Galaxy S24+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list",
+      "samsung-s24"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Galaxy S24 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list",
+      "samsung-s24"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Galaxy S24 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Using a nano-SIM and an eSIM at the same time may slow data in some areas.",
+     "sources": [
+      "samsung-s24"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -1014,8 +3974,121 @@
     "google-specs"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-25",
-   "list_order": 25
+   "publish_at": "2026-12-03",
+   "list_order": 25,
+   "models": [
+    {
+     "name": "Pixel 9",
+     "codes": [
+      {
+       "code": "G2YBB",
+       "region": "US"
+      },
+      {
+       "code": "G1B60",
+       "region": "Japan"
+      },
+      {
+       "code": "GUR25",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 9 Pro",
+     "codes": [
+      {
+       "code": "GR83Y",
+       "region": "US"
+      },
+      {
+       "code": "GWVK6",
+       "region": "Japan"
+      },
+      {
+       "code": "GEC77",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 9 Pro XL",
+     "codes": [
+      {
+       "code": "GGX8B",
+       "region": "US"
+      },
+      {
+       "code": "GQ57S",
+       "region": "Japan"
+      },
+      {
+       "code": "GZC4K",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 9 Pro Fold",
+     "codes": [
+      {
+       "code": "GC15S",
+       "region": "Japan"
+      },
+      {
+       "code": "GGH2X",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    },
+    {
+     "name": "Pixel 9a",
+     "codes": [
+      {
+       "code": "GXQ96",
+       "region": "US"
+      },
+      {
+       "code": "G3Y12",
+       "region": "Japan"
+      },
+      {
+       "code": "GTF7P",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs",
+      "google-dual"
+     ],
+     "dual": "eSIM + nano-SIM, or 2 eSIMs (carrier permitting)"
+    }
+   ]
   },
   {
    "brand": "other",
@@ -1091,8 +4164,179 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-31",
-   "list_order": 1
+   "publish_at": "2026-12-03",
+   "list_order": 1,
+   "models": [
+    {
+     "name": "iPhone 17",
+     "codes": [
+      {
+       "code": "A3258",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3519",
+       "region": "Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3521",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A3520",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3521 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 17 Pro",
+     "codes": [
+      {
+       "code": "A3256",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3522",
+       "region": "Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3524",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A3523",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3524 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone 17 Pro Max",
+     "codes": [
+      {
+       "code": "A3257",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3525",
+       "region": "Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3527",
+       "region": "China mainland",
+       "esim": "no"
+      },
+      {
+       "code": "A3526",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual",
+      "apple-nano"
+     ],
+     "note": "A3527 (China mainland): Apple lists this version with Dual SIM with two nano-SIM cards, and not among the iPhones that support eSIM in China mainland."
+    },
+    {
+     "name": "iPhone Air",
+     "codes": [
+      {
+       "code": "A3260",
+       "region": "United States, Puerto Rico, Bahrain, Canada, Guam, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3516",
+       "region": "Japan",
+       "esim": "yes"
+      },
+      {
+       "code": "A3518",
+       "region": "China mainland",
+       "esim": "yes"
+      },
+      {
+       "code": "A3517",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs (no SIM tray)",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ]
+    },
+    {
+     "name": "iPhone 17e",
+     "codes": [
+      {
+       "code": "A3575",
+       "region": "United States, Puerto Rico, Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3635",
+       "region": "China mainland",
+       "esim": "yes"
+      },
+      {
+       "code": "A3634",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "iPhone Air has no SIM tray: it works with eSIM only.",
+     "sources": [
+      "apple-models"
+     ]
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -1124,8 +4368,50 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-02",
-   "list_order": 13
+   "publish_at": "2026-12-03",
+   "list_order": 13,
+   "models": [
+    {
+     "name": "Galaxy S25",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S25+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S25 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S25 Edge",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S25 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "google",
@@ -1158,8 +4444,192 @@
     "google-specs"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-04",
-   "list_order": 24
+   "publish_at": "2026-12-03",
+   "list_order": 24,
+   "models": [
+    {
+     "name": "Pixel 11",
+     "codes": [
+      {
+       "code": "GPQQ7",
+       "region": "US"
+      },
+      {
+       "code": "GUJ0N",
+       "region": "rest of world incl. Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 11 Pro",
+     "codes": [
+      {
+       "code": "G7SWN",
+       "region": "US"
+      },
+      {
+       "code": "GM45K",
+       "region": "rest of world incl. Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 11 Pro XL",
+     "codes": [
+      {
+       "code": "GBC0H",
+       "region": "US"
+      },
+      {
+       "code": "G4HCD",
+       "region": "rest of world incl. Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 11 Pro Fold",
+     "codes": [
+      {
+       "code": "GZDQ6",
+       "region": "global"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 10",
+     "codes": [
+      {
+       "code": "GLBW0",
+       "region": "US"
+      },
+      {
+       "code": "GL066",
+       "region": "Japan"
+      },
+      {
+       "code": "GK2MP",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 10 Pro",
+     "codes": [
+      {
+       "code": "G4QUR",
+       "region": "US"
+      },
+      {
+       "code": "GN4F5",
+       "region": "Japan"
+      },
+      {
+       "code": "GEHN3",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 10 Pro XL",
+     "codes": [
+      {
+       "code": "GUL82",
+       "region": "US"
+      },
+      {
+       "code": "GYPW4",
+       "region": "Japan"
+      },
+      {
+       "code": "G45RY",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "US: 2 eSIMs (eSIM only). Elsewhere: eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 10 Pro Fold",
+     "codes": [
+      {
+       "code": "GU0NP",
+       "region": "global except Japan"
+      },
+      {
+       "code": "GM66V",
+       "region": "Japan"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "eSIM + nano-SIM"
+    },
+    {
+     "name": "Pixel 10a",
+     "codes": [
+      {
+       "code": "GE1GQ",
+       "region": "US"
+      },
+      {
+       "code": "GV0BP",
+       "region": "Japan"
+      },
+      {
+       "code": "G4H7L",
+       "region": "rest of world"
+      }
+     ],
+     "esim": "yes",
+     "sources": [
+      "google-specs"
+     ],
+     "dual": "eSIM + nano-SIM"
+    }
+   ],
+   "limits": [
+    {
+     "text": "In the US, Pixel 10 and later phones, except the Pixel 10 Pro Fold, use eSIM only.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -1295,8 +4765,114 @@
     "apple-esim"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-20",
-   "list_order": 0
+   "publish_at": "2026-12-03",
+   "list_order": 0,
+   "models": [
+    {
+     "name": "iPhone 18 Pro",
+     "codes": [
+      {
+       "code": "A3472",
+       "region": "USA, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3713",
+       "region": "Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar",
+       "esim": "yes"
+      },
+      {
+       "code": "A3715",
+       "region": "China mainland",
+       "esim": "yes"
+      },
+      {
+       "code": "A3714",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ]
+    },
+    {
+     "name": "iPhone 18 Pro Max",
+     "codes": [
+      {
+       "code": "A3473",
+       "region": "USA, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3716",
+       "region": "Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar",
+       "esim": "yes"
+      },
+      {
+       "code": "A3718",
+       "region": "China mainland",
+       "esim": "yes"
+      },
+      {
+       "code": "A3717",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs, or eSIM + nano-SIM",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ]
+    },
+    {
+     "name": "iPhone Duo",
+     "codes": [
+      {
+       "code": "A3447",
+       "region": "United States, Puerto Rico",
+       "esim": "yes"
+      },
+      {
+       "code": "A3719",
+       "region": "Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+       "esim": "yes"
+      },
+      {
+       "code": "A3721",
+       "region": "China mainland",
+       "esim": "yes"
+      },
+      {
+       "code": "A3720",
+       "region": "other countries and regions",
+       "esim": "yes"
+      }
+     ],
+     "esim": "yes",
+     "dual": "2 eSIMs (no SIM tray)",
+     "sources": [
+      "apple-models",
+      "apple-china",
+      "apple-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "iPhone Duo has no SIM tray: it works with eSIM only.",
+     "sources": [
+      "apple-models"
+     ]
+    }
+   ]
   },
   {
    "brand": "samsung",
@@ -1328,8 +4904,42 @@
     "samsung-list"
    ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-22",
-   "list_order": 12
+   "publish_at": "2026-12-03",
+   "list_order": 12,
+   "models": [
+    {
+     "name": "Galaxy S26",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S26+",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S26 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "name": "Galaxy S26 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -1355,5 +4965,223 @@
    "publish_at": null,
    "list_order": 41
   }
- ]
+ ],
+ "brand_info": {
+  "apple": {
+   "codes_note": {
+    "text": "The model number is an A followed by four digits. Find it in Settings → General → About: tap the part number next to Model Number.",
+    "sources": [
+     "apple-modelnum"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM before you leave: Settings → Cellular → Add eSIM.",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "Use it for data: Settings → Cellular → Cellular Data, then select the travel line.",
+     "sources": [
+      "apple-travel"
+     ]
+    },
+    {
+     "text": "Keep your home line on for calls and messages. Apple says FaceTime and iMessage keep working on your home line, and you might still pay roaming fees on it.",
+     "sources": [
+      "apple-travel"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "In China mainland, Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards.",
+     "sources": [
+      "apple-nano"
+     ]
+    },
+    {
+     "text": "To use two carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "Your iPhone can use one cellular data network at a time.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "If data roaming is on for the number that uses cellular data, your voice-only number turns off Visual Voicemail and MMS.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Yes, on iPhone XS, XS Max, XR and later: one physical SIM and one eSIM. iPhone 13 models and later also take two eSIMs.",
+    "sources": [
+     "apple-dual"
+    ]
+   },
+   "store": {
+    "text": "Apple says an iPhone can manage up to eight or more eSIMs. Two can be in use at once on iPhone 13 and later.",
+    "sources": [
+     "apple-esim",
+     "apple-dual"
+    ]
+   },
+   "find": {
+    "text": "Open Settings → General → About and tap the part number next to Model Number. The model number (A and four digits) appears; find it in the table above.",
+    "sources": [
+     "apple-modelnum"
+    ]
+   },
+   "first": {
+    "q": "Which iPhones have eSIM?",
+    "text": "Apple lists iPhone XS, iPhone XS Max, iPhone XR and later.",
+    "sources": [
+     "apple-esim"
+    ]
+   }
+  },
+  "samsung": {
+   "codes_note": {
+    "text": "Samsung does not publish model codes by region on its eSIM pages, so this table lists models only, as Samsung's eSIM list names them.",
+    "sources": [
+     "samsung-list"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Use it for data: Settings → Connections → SIM card manager → Mobile data, then tap the travel SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    },
+    {
+     "text": "Keep your home SIM on for calls and texts: in the same menu, set Calls and Text messages to your home SIM. Samsung says dual SIM lets you use a local number while keeping your original number active abroad.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Depending on the country the phone comes from, eSIM may not be supported even on a model Samsung lists.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "eSIM service may vary depending on the country and carrier.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "While you are on a call on one SIM, the other SIM can't receive new calls.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "On dual SIM Galaxy phones, yes. Samsung says dual SIM lets you use a local number while keeping your original number active in a foreign country.",
+    "sources": [
+     "samsung-dual"
+    ]
+   },
+   "find": {
+    "text": "Samsung says the EID, the eSIM's ID, is on the box or in Settings → About phone → Status.",
+    "sources": [
+     "samsung-esim"
+    ],
+    "q": "Where do I find the phone's EID?"
+   },
+   "first": {
+    "q": "Which Galaxy S phones have eSIM?",
+    "text": "The oldest Galaxy S model on Samsung's eSIM list is the Galaxy S20. Later S models are on it too.",
+    "sources": [
+     "samsung-list"
+    ]
+   }
+  },
+  "google": {
+   "codes_note": {
+    "text": "Model codes as Google's spec sheets list them, with the region or network version Google gives. To see your phone's model: Settings → About phone, then scroll to Model.",
+    "sources": [
+     "google-model"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "Use it for data: in Settings → Network & internet → SIMs, under “Your primary SIMs”, tap Mobile data and choose the travel eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "Keep your home SIM for calls and texts: under the same heading, set Calls and Texts to your home SIM. Only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Dual SIM and eSIM work with some mobile carriers only. Google says to ask your carrier.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Yes, on Pixel 3a and later: one physical SIM and one eSIM. Pixel 7 and later can also use two eSIMs if the carrier allows it.",
+    "sources": [
+     "google-dual"
+    ]
+   },
+   "find": {
+    "text": "Open Settings → About phone and scroll to Model. The EID is in Settings → About phone → SIM status.",
+    "sources": [
+     "google-model",
+     "google-ids"
+    ]
+   },
+   "first": {
+    "q": "Which Pixel phones have eSIM?",
+    "text": "Google's dual SIM help says Pixel 3a and later phones can use one physical SIM and one eSIM.",
+    "sources": [
+     "google-dual"
+    ]
+   }
+  }
+ }
 }

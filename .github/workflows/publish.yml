@@ -2,7 +2,9 @@ name: Publish scheduled phone pages
 
 # Once a day: rebuild the site so model pages whose publish_at date has come
 # go live, run the self-check, and commit + push to main only if files changed
-# (Cloudflare Pages then deploys). Manual run: Actions → this workflow → Run.
+# (Cloudflare Pages then deploys). After a push, the new or updated URLs are
+# sent to IndexNow (Bing and others) by indexnow.py; that step can never fail
+# the publish. Manual run: Actions → this workflow → Run.
 
 on:
   schedule:
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,11 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Keep the sitemap from before the build
+        run: cp sitemap.xml "$RUNNER_TEMP/sitemap.before.xml"
       - name: Build
         run: python3 build.py
       - name: Self-check
         run: python3 check.py
       - name: Commit and push if anything changed
+        id: push
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "Nothing to publish today."
@@ -42,3 +47,9 @@ jobs:
           git add -A
           git commit -m "Publish scheduled phone pages ($(date -u +%F))"
           git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      - name: Ping IndexNow
+        if: steps.push.outputs.pushed == 'true'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python3 indexnow.py --old "$RUNNER_TEMP/sitemap.before.xml"
