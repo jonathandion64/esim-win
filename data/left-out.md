@@ -55,6 +55,20 @@ Facts we looked for on the phone makers' own pages and did not find, so they are
 - Which Chromebooks and which Windows laptops have eSIM: Google and Microsoft give a Settings check, no model list. Guide 9 gives the Settings checks only.
 - Galaxy Tab and Galaxy Watch eSIM: not covered (guide 9 is about iPad, Apple Watch and laptops); Samsung's eSIM list names Galaxy Tab models with eSIM.
 
+## Exact-model pages (read 2026-12-03)
+Plan W2: one page per exact phone, only where the maker's own pages settle it. 20 pages from 4 Dec (16 from the work order, then Galaxy A54 5G, iPhone XR, iPhone SE (2nd generation) and Pixel 6a from the plan's seed list).
+- Samsung model numbers by region: Samsung's eSIM list names regions (Europe, North America, Korea, Japan), never model numbers. Each Galaxy page pairs a region with the model number on one Samsung shop page in that region (UK, US, Canada, Korea), and says so. No Samsung page says that a model number is sold only in that region.
+- Not found on Samsung's shops (searched the UK, US, Canada and Korea sitemaps): Galaxy A36 5G and A54 5G in Korea; Galaxy A16 5G, A35 5G, A55 5G and A56 5G in the US (the A56 5G page there shows only SM-A566, no full number); Galaxy A26 5G and A55 5G in Canada; Japan not searched. Shown as "Not found on Samsung Korea's shop" or "Not checked".
+- Galaxy S23 FE and S24 FE in the US: only Samsung's Certified Re-Newed store pages, which list many models on one page (SM-S711U1, SM-S721U1 among them) without tying a number to a phone. Not used.
+- Galaxy A55 5G in Korea: the Samsung Korea page found (SM-A556S) sells it under another name (갤럭시 퀀텀5, carrier edition). Not used.
+- Galaxy A34, S20 FE and S21 FE: not on Samsung's current eSIM list and no other Samsung page says either way, so no exact page (the maker doesn't settle them).
+- iPhone 17e A3634 and A3635: Apple publishes tech specs per country site, not per model number. The A3634 row uses Apple's UK tech specs (UK sits in "other countries and regions"); A3635 uses Apple's China mainland eSIM page.
+- iPhone SE (2nd and 3rd generation) A2298 and A2785, iPhone XR A2108: Apple's pages give no SIM setup per model number; eSIM "No" follows Apple's line that only five newer iPhones support eSIM in China mainland, and, for the XR, Apple's two nano-SIM list.
+- iPhone XR bought in Hong Kong or Macao: Apple lists it with two nano-SIM cards but gives no separate model number for it. The page says so and sends readers to the EID test.
+- Pixel 10a in the US: Google's dual SIM page says US Pixel 10 and later phones, except the Pixel 10 Pro Fold, can only use an eSIM; the Pixel 10a spec sheet lists one nano SIM and one eSIM for all three model codes. The page gives both statements, each with its page.
+- Where a Pixel shows its G-code in Settings: still not on Google's pages (Settings → About phone → Model shows the name). The Pixel pages ask readers to check which Pixel they have, not to match the code.
+- Newest models of the generic brands: no exact page. Nothing's support centre answered every request with a browser check (HTTP 403) on 3 Dec, so its eSIM answers for the Phone (3), (4a) and (4b) could not be read again. Xiaomi's and vivo's per-model eSIM answers (carriers by country) load through a script after the page opens and were not readable as pages. Honor publishes one brand-wide list with no per-model regions or model numbers, so a one-model page would add nothing to the Honor page.
+
 ## Generic brands (read 2026-12-03)
 Plan W1: a brand line of "Other brands" gets a page only when the maker publishes its own list of eSIM models. Pages from 4 Dec: Xiaomi, Honor, vivo and Nothing. Held (publish_at null, listed on /phones/ without a page): OnePlus, Motorola, Oppo, Sony and Huawei, for the reasons below.
 
