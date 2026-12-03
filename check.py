@@ -168,6 +168,7 @@ def main():
     check_open_data(D, locs, resolves)
     check_ai_files(D)
     check_indexnow(D)
+    check_model_pages(D, locs)
     for p in gen:
         if 'href="/data/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "data/index.html":
             fail(f"{p.relative_to(D).as_posix()}: footer lacks the Open data link")
@@ -316,6 +317,124 @@ def check_indexnow(D):
         "<url><loc>https://esim.win/c/</loc><lastmod>2026-12-06</lastmod></url>"
     if indexnow.changed(old, new) != ["https://esim.win/b/", "https://esim.win/c/"]:
         fail(f"indexnow.changed() picked {indexnow.changed(old, new)}")
+
+
+def check_model_pages(D, locs):
+    """W1 model pages version 2 and the brand hubs (/phones/apple/, /phones/samsung/, /phones/google/)."""
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    src = phones["sources"]
+    esims = {"yes", "no", "depends", "unlisted", "listed"}
+    if not (ROOT / "data/left-out.md").exists():
+        fail("data/left-out.md (facts left out for lack of a maker page) missing")
+    for k, s_ in src.items():
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s_.get("read", "")):
+            fail(f"source {k} has no read date")
+        if not s_["url"].startswith("https://"):
+            fail(f"source {k} is not https")
+    bi = phones.get("brand_info", {})
+    for b in ("apple", "samsung", "google"):
+        info = bi.get(b)
+        if not info:
+            fail(f"brand_info.{b} missing")
+            continue
+        if len(info.get("abroad", [])) != 3:
+            fail(f"brand_info.{b}.abroad must have 3 steps")
+        for x in info.get("abroad", []) + info.get("limits", []) + [info[k] for k in ("codes_note", "dual", "find") if k in info]:
+            for i in x["sources"]:
+                if i not in src:
+                    fail(f"brand_info.{b}: unknown source {i}")
+    per_day = {}
+    for p in phones["phones"]:
+        if p["brand"] in ("apple", "samsung", "google") and p["slug"]:
+            if not p.get("models"):
+                fail(f"{p['slug']}: no models[] (W1 version 2)")
+            if p["publish_at"]:
+                per_day[p["publish_at"]] = per_day.get(p["publish_at"], 0) + 1
+        for m in p.get("models", []):
+            if set(m) - {"name", "codes", "esim", "dual", "note", "sources"}:
+                fail(f"{p['slug']}/{m.get('name')}: unexpected fields {sorted(set(m))}")
+            if m.get("esim") not in esims:
+                fail(f"{p['slug']}/{m.get('name')}: bad esim value {m.get('esim')!r}")
+            if not m.get("sources") or any(i not in src for i in m["sources"]):
+                fail(f"{p['slug']}/{m.get('name')}: missing or unknown source")
+            for c in m.get("codes", []):
+                if not re.fullmatch(r"[A-Z0-9]{4,6}", c.get("code", "")) or c.get("esim", "yes") not in ("yes", "no"):
+                    fail(f"{p['slug']}/{m['name']}: bad code entry {c}")
+        for f in p.get("limits", []):
+            if any(i not in src for i in f["sources"]):
+                fail(f"{p['slug']}: limit with unknown source")
+    for day, n in per_day.items():
+        if n > 5 and day >= phones.get("launch_date", "0"):
+            fail(f"{n} Apple/Samsung/Google pages scheduled on {day} (max 5 a day)")
+
+    def faq_count(t):
+        for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, flags=re.S):
+            j = json.loads(m)
+            if j.get("@type") == "FAQPage":
+                for q in j["mainEntity"]:
+                    if not q.get("name") or not q.get("acceptedAnswer", {}).get("text"):
+                        fail("FAQPage entry without question or answer")
+                return len(j["mainEntity"])
+        return 0
+
+    def table_ok(rel, t, n):
+        tb = re.search(r'<div class="mt"><table>(.*?)</table></div>', t, flags=re.S)
+        if not tb:
+            fail(f"{rel}: no model-by-model table")
+            return
+        rows = re.findall(r"<tr>(.*?)</tr>", tb.group(1), flags=re.S)
+        if len(rows) - 1 != n:
+            fail(f"{rel}: table has {len(rows) - 1} rows, data has {n} models")
+        for r in rows[1:]:
+            for cell in re.findall(r"<t[hd] [^>]*>", r):
+                if "data-l=" not in cell:
+                    fail(f"{rel}: table cell without data-l (it would not stack on a phone)")
+                    return
+
+    for p in phones["phones"]:
+        if not p.get("models"):
+            continue
+        f = D / "phones" / p["slug"] / "index.html"
+        if not f.exists():
+            continue
+        rel = f.relative_to(D).as_posix()
+        t = f.read_text(encoding="utf-8")
+        table_ok(rel, t, len(p["models"]))
+        need = ["Model by model", "Check ", "in 30 seconds", "Known limits", "<h2>Sources</h2>", ", read "]
+        if p["verdict"] != "no":
+            need.append("<h2>Use it abroad</h2>")
+        for w in need:
+            if w not in t:
+                fail(f"{rel}: missing section {w!r}")
+        n = faq_count(t)
+        if not 5 <= n <= 6:
+            fail(f"{rel}: {n} questions in the FAQ data (want 5 or 6)")
+        if t.count("<details>") != n:
+            fail(f"{rel}: visible questions and FAQ data differ")
+        for i in re.findall(r'id="src-([^"]+)"', t):
+            if i not in src:
+                fail(f"{rel}: cites unknown source {i}")
+        for i in set(re.findall(r'href="#src-([^"]+)"', t)):
+            if f'id="src-{i}"' not in t:
+                fail(f"{rel}: citation #{i} has no source entry")
+        if "!" in re.sub(r"<!doctype html>|<!--.*?-->|<script.*?</script>", "", t, flags=re.S | re.I).replace("<!", ""):
+            fail(f"{rel}: exclamation mark in the page")
+
+    for b in ("apple", "samsung", "google"):
+        f = D / "phones" / b / "index.html"
+        rel = f"phones/{b}/index.html"
+        if not f.exists():
+            fail(f"brand hub {rel} missing")
+            continue
+        t = f.read_text(encoding="utf-8")
+        lines = [p for p in phones["phones"] if p["brand"] == b and p.get("models") and p["slug"] != "iphone-mainland-china"]
+        table_ok(rel, t, sum(len(p["models"]) for p in lines))
+        if faq_count(t) < 4:
+            fail(f"{rel}: fewer than 4 questions in the FAQ data")
+        if f"/phones/{b}/" not in locs:
+            fail(f"{rel}: brand hub not in the sitemap")
+        if f'href="/phones/{b}/"' not in (D / "phones/index.html").read_text(encoding="utf-8"):
+            fail(f"/phones/ does not link the {b} brand hub")
 
 
 def smoke(D, urls):
