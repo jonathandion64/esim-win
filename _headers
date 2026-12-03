@@ -37,6 +37,9 @@
 /data/site.json
   X-Robots-Tag: noindex
 
+/data/guides.json
+  X-Robots-Tag: noindex
+
 /data/left-out.md
   X-Robots-Tag: noindex
 

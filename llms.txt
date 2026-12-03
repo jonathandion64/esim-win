@@ -8,6 +8,7 @@
 - [Which iPhones support eSIM](https://esim.win/phones/apple/): every iPhone with Apple's model numbers
 - [Which Samsung Galaxy phones support eSIM](https://esim.win/phones/samsung/): every Galaxy model on Samsung's list
 - [Which Pixel phones support eSIM](https://esim.win/phones/google/): every Pixel with Google's model codes
+- [eSIM guides](https://esim.win/guides/): EID, carrier lock and setup problems, with the makers' menu names
 - [Travel data calculator](https://esim.win/data-calculator/): GB needed for a trip
 - [How we check](https://esim.win/methodology/): sources and recheck policy
 - [Open eSIM phone list](https://esim.win/data/): the full list to download, CC BY 4.0
@@ -20,6 +21,10 @@
 
 ## Phone pages
 - (first model pages are published soon)
+
+## Guides
+- [How to find your EID on iPhone, Samsung and Pixel](https://esim.win/guides/find-eid/): Where Apple, Samsung and Google say the EID is: the exact Settings menus, the box, and when a carrier asks for it. Checked on the makers' pages.
+- [Is my phone carrier-locked? How to check, and what to ask your carrier](https://esim.win/guides/carrier-locked-phone/): A locked phone can't use another provider's eSIM. How to check on iPhone, what Samsung and Google say about locks, and the questions to ask your carrier.
 
 ## Verdicts (42 lines)
 Yes = eSIM in essentially all retail versions. Check = depends on the version (test with *#06#: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.

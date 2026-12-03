@@ -1,0 +1,23 @@
+/* eSIM.win guides (/guides/ and /guides/<slug>/). Tokens come from site.css. */
+/* "In short": the answer first, set like the verdict card's quieter sibling */
+.short{margin:1.4rem 0;padding:1rem 1.2rem;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--chip);border-radius:var(--r)}
+.short p:last-child{margin:0}
+.mtag{font:600 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .55rem}
+/* Jump links to each maker's steps */
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:1.2rem 0 0;font-size:.9rem}
+.jump span{color:var(--muted);margin-right:.2rem}
+.jump a{color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:.3rem .8rem}
+.jump a:hover{border-color:var(--ink)}
+/* One block per maker: the tag says whose menu names these are */
+.maker{margin:2.4rem 0 0;padding:1.1rem 1.2rem .4rem;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);scroll-margin-top:1rem}
+.maker h2{margin-top:0}
+.maker .path{background:var(--paper)}
+.guide b{font-weight:650}
+/* Hub list */
+.glist{list-style:none;padding:0;margin:1.4rem 0;display:grid;gap:.7rem}
+.glist a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:1rem 1.1rem;color:var(--ink);text-decoration:none}
+.glist a:hover{border-color:var(--ink)}
+.glist b{display:block;font:700 1.2rem/1.2 var(--display);margin-bottom:.35rem}
+.glist span{display:block;color:var(--muted);font-size:.93rem}
+.glist small{display:block;font:600 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:.6rem}
+@media (max-width:30rem){.maker{padding:1rem .9rem .3rem}}
