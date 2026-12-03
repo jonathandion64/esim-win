@@ -389,7 +389,14 @@
    "verdict": "check",
    "checked": "2026-12-03",
    "page": "",
-   "sources": []
+   "sources": [
+    "https://www.mi.com/global/support/esim/",
+    "https://www.mi.com/global/support/faq/details/KA-667490/",
+    "https://www.mi.com/global/support/faq/details/KA-607966/",
+    "https://www.mi.com/global/support/faq/details/KA-541849/",
+    "https://www.mi.com/global/support/faq/details/KA-541782/",
+    "https://www.mi.com/global/support/faq/details/KA-535492/"
+   ]
   },
   {
    "brand": "Other",
@@ -421,7 +428,20 @@
    "verdict": "check",
    "checked": "2026-12-03",
    "page": "",
-   "sources": []
+   "sources": [
+    "https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/33045821782545-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/26185287909649-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/22960579440913-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/26185123585809-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/26185106413457-Does-the-Phone-support-eSIM",
+    "https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM"
+   ]
   },
   {
    "brand": "Other",
@@ -429,7 +449,9 @@
    "verdict": "check",
    "checked": "2026-12-03",
    "page": "",
-   "sources": []
+   "sources": [
+    "https://www.honor.com/global/tech/honor-esim/"
+   ]
   },
   {
    "brand": "Other",
@@ -445,7 +467,9 @@
    "verdict": "check",
    "checked": "2026-12-03",
    "page": "",
-   "sources": []
+   "sources": [
+    "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771"
+   ]
   },
   {
    "brand": "Other",
