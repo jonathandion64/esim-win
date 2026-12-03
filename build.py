@@ -471,7 +471,7 @@ class Build:
 <h2>What we add</h2>
 <p>Every other fact on a phone page (regional versions, how many eSIMs, menu names) comes from the phone maker's own support pages, and each page links its sources. If a maker doesn't say it, we leave it out. When a maker's page and the list differ, we show what the maker says next to the verdict.</p>
 <h2>How often we recheck</h2>
-<p>Each phone page shows the date it was checked. We recheck the list and the maker pages when a new flagship ships, and at least every three months.</p>
+<p>Each phone page shows the date it was checked. We recheck the list and the maker pages when a new flagship ships.</p>
 <h2>Found a mistake?</h2>
 <p>Tell us the phone model, the country it was bought in, and what you see in Settings. To report it, {self.contact_line()}.</p>
 <h2>Maker pages we use</h2>
