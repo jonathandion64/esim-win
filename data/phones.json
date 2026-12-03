@@ -1,0 +1,1364 @@
+{
+ "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page.",
+ "verdict_source": "esimgenius lib/device-compat.ts @ origin/main, read 2026-12-03",
+ "verdict_list_reviewed": "2026-09-11",
+ "launch_date": "2026-12-08",
+ "brands": {
+  "apple": "Apple iPhone",
+  "samsung": "Samsung Galaxy",
+  "google": "Google Pixel",
+  "other": "Other brands"
+ },
+ "sources": {
+  "apple-esim": {
+   "title": "Set up eSIM on iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/118669"
+  },
+  "apple-dual": {
+   "title": "Using Dual SIM with an eSIM (Apple Support)",
+   "url": "https://support.apple.com/en-us/109317"
+  },
+  "apple-eid": {
+   "title": "Find the serial number or IMEI on your iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/108037"
+  },
+  "samsung-list": {
+   "title": "Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+  },
+  "google-dual": {
+   "title": "How to use dual SIMs on your Google Pixel phone (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/9449293?hl=en"
+  },
+  "google-specs": {
+   "title": "Pixel phone hardware tech specs (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/7158570?hl=en"
+  }
+ },
+ "phones": [
+  {
+   "brand": "samsung",
+   "line": "Galaxy A54 / A55 / A56",
+   "slug": "galaxy-a54-a55-a56",
+   "name": "Galaxy A54, A55 and A56",
+   "verdict": "maybe",
+   "facts": [
+    {
+     "text": "Samsung lists the Galaxy A54 as eSIM-capable only in Europe, North America, Korea and Japan.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung lists the Galaxy A55 and A56 with no region note.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-11",
+   "list_order": 21
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone SE (2020 or 2022)",
+   "slug": "iphone-se",
+   "name": "iPhone SE (2020 and 2022)",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "The first iPhone SE (2016) is older than the iPhone XS, the first model Apple lists for eSIM.",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-13",
+   "list_order": 8
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone XS / XS Max / XR",
+   "slug": "iphone-xr-xs",
+   "name": "iPhone XR, XS and XS Max",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Apple lists iPhone XS, iPhone XS Max and iPhone XR as the first models that support eSIM.",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-15",
+   "list_order": 9
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S20 FE / S21 FE",
+   "slug": "galaxy-s20-fe-s21-fe",
+   "name": "Galaxy S20 FE and S21 FE",
+   "verdict": "maybe",
+   "facts": [
+    {
+     "text": "Samsung's current eSIM list names the S23 FE and later FE models, but not the S20 FE or S21 FE.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-17",
+   "list_order": 20
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 11 / 11 Pro",
+   "slug": "iphone-11",
+   "name": "iPhone 11",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-19",
+   "list_order": 7
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 12 / 12 mini / 12 Pro",
+   "slug": "iphone-12",
+   "name": "iPhone 12",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-21",
+   "list_order": 6
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 13 / 13 mini / 13 Pro",
+   "slug": "iphone-13",
+   "name": "iPhone 13",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone 13 models and later also support Dual SIM with two eSIMs.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-23",
+   "list_order": 5
+  },
+  {
+   "brand": "samsung",
+   "line": "Other Galaxy A / M series",
+   "slug": "galaxy-a-m-series",
+   "name": "other Galaxy A and M phones",
+   "verdict": "maybe",
+   "facts": [
+    {
+     "text": "Samsung's list names only some A models, several of them for one region only: for example the A36 (Europe, North America, Korea), the A26 (North America) and the A25 5G (Japan).",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "No Galaxy M model is on Samsung's eSIM list.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-25",
+   "list_order": 22
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone bought in mainland China",
+   "slug": "iphone-mainland-china",
+   "name": "an iPhone bought in mainland China",
+   "verdict": "maybe",
+   "facts": [
+    {
+     "text": "In mainland China, Apple says only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-27",
+   "list_order": 10
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 6 / 7 series",
+   "slug": "pixel-6-7",
+   "name": "Pixel 6 and Pixel 7",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Google's spec sheet for Pixel 6, 6 Pro, 6a, 7, 7 Pro and 7a: Dual SIM (single nano SIM and eSIM).",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "text": "Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual",
+    "google-specs"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-29",
+   "list_order": 27
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone X / 8 or older",
+   "slug": "iphone-x-8-older",
+   "name": "iPhone X, iPhone 8 and older",
+   "verdict": "no",
+   "facts": [
+    {
+     "text": "Apple lists iPhone XS, iPhone XS Max and iPhone XR as the first models with eSIM, so the iPhone X and older have none.",
+     "sources": [
+      "apple-esim"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-31",
+   "list_order": 11
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S20 series / Note20",
+   "slug": "galaxy-s20-note20",
+   "name": "Galaxy S20 and Note20",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's current eSIM list names the Galaxy S20, S20+ and S20 Ultra. It does not name the Note20, so check a Note20 with the test below.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-02",
+   "list_order": 18
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S21 series",
+   "slug": "galaxy-s21",
+   "name": "Galaxy S21",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S21, S21+ and S21 Ultra.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-04",
+   "list_order": 17
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 3 / 3a series",
+   "slug": "pixel-3-3a",
+   "name": "Pixel 3 and 3a",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Pixel 3a and later can use two SIMs: one physical SIM and one eSIM. Google notes this works with some carriers only.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "Google says a Pixel 3a bought in Japan can't have two SIMs.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-06",
+   "list_order": 29
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 4 / 5 series",
+   "slug": "pixel-4-5",
+   "name": "Pixel 4 and 5",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Pixel 3a and later can use two SIMs: one physical SIM and one eSIM. Google notes this works with some carriers only.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-08",
+   "list_order": 28
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S10 or older",
+   "slug": "galaxy-s10-older",
+   "name": "Galaxy S10 and older",
+   "verdict": "no",
+   "facts": [
+    {
+     "text": "The oldest S model on Samsung's eSIM list is the Galaxy S20.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-10",
+   "list_order": 23
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 14 / 14 Pro",
+   "slug": "iphone-14",
+   "name": "iPhone 14",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone 13 models and later also support Dual SIM with two eSIMs.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-12",
+   "list_order": 4
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S22 series",
+   "slug": "galaxy-s22",
+   "name": "Galaxy S22",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S22, S22+ and S22 Ultra.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-14",
+   "list_order": 16
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy Z Flip / Z Fold (any)",
+   "slug": "galaxy-z-flip-fold",
+   "name": "Galaxy Z Flip and Z Fold",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list includes every Z Flip and Z Fold, from the first Galaxy Fold and Z Flip to the Z Fold8 and Z Flip8, plus the Z TriFold.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-16",
+   "list_order": 19
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 8 / 8 Pro / 8a",
+   "slug": "pixel-8",
+   "name": "Pixel 8",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Google's spec sheet for Pixel 8, 8 Pro and 8a: Dual SIM (single nano SIM and eSIM).",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "text": "Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual",
+    "google-specs"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-18",
+   "list_order": 26
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 15 / 15 Pro",
+   "slug": "iphone-15",
+   "name": "iPhone 15",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone 13 models and later also support Dual SIM with two eSIMs.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-20",
+   "list_order": 3
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S23 series",
+   "slug": "galaxy-s23",
+   "name": "Galaxy S23",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S23, S23+, S23 Ultra and S23 FE.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-22",
+   "list_order": 15
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 2 or older",
+   "slug": "pixel-2-older",
+   "name": "Pixel 2 and older",
+   "verdict": "no",
+   "facts": [
+    {
+     "text": "Google's dual SIM help starts at the Pixel 3a.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-24",
+   "list_order": 30
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 16 / 16 Pro / 16e",
+   "slug": "iphone-16",
+   "name": "iPhone 16",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone 13 models and later also support Dual SIM with two eSIMs.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, certain iPhone models have Dual SIM with two nano-SIM cards instead of eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-26",
+   "list_order": 2
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S24 series",
+   "slug": "galaxy-s24",
+   "name": "Galaxy S24",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S24, S24+, S24 Ultra and S24 FE.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-28",
+   "list_order": 14
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 9 / 9 Pro / 9a",
+   "slug": "pixel-9",
+   "name": "Pixel 9",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Google's spec sheet for Pixel 9, 9 Pro, 9 Pro XL, 9 Pro Fold and 9a: Dual SIM (single nano SIM and eSIM).",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "text": "Two eSIMs at once need a Pixel 7, Pixel 7 Pro or later, and a carrier that allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual",
+    "google-specs"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-01-30",
+   "list_order": 25
+  },
+  {
+   "brand": "other",
+   "line": "Xiaomi 13T / 14 / 15 series (or newer)",
+   "slug": "xiaomi",
+   "name": "Xiaomi phones",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-01",
+   "list_order": 31
+  },
+  {
+   "brand": "other",
+   "line": "OnePlus 11 or newer",
+   "slug": "oneplus",
+   "name": "OnePlus phones",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-03",
+   "list_order": 32
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 17 / 17 Pro / iPhone Air / 17e",
+   "slug": "iphone-17",
+   "name": "iPhone 17 and iPhone Air",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone 13 models and later also support Dual SIM with two eSIMs.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone Air and iPhone 17e are on Apple's short list of iPhones that support eSIM in mainland China.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-05",
+   "list_order": 1
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S25 series / S25 Edge",
+   "slug": "galaxy-s25",
+   "name": "Galaxy S25",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S25, S25+, S25 Ultra, S25 Edge and S25 FE.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-07",
+   "list_order": 13
+  },
+  {
+   "brand": "google",
+   "line": "Pixel 10 series (or newer)",
+   "slug": "pixel-10",
+   "name": "Pixel 10 and newer",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "US models of the Pixel 10, 10 Pro and 10 Pro XL (and the Pixel 11 phones) take eSIM only: two active eSIMs, 8 or more stored. Elsewhere they take one nano SIM and one eSIM.",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "text": "Google: in the US, a Pixel 10 or later can only use an eSIM, except the Pixel 10 Pro Fold.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "Google's spec sheet for Pixel 10a and Pixel 10 Pro Fold: Dual SIM (single nano SIM and eSIM).",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Network & internet → SIMs → Add SIM → Set up an eSIM.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "google-dual",
+    "google-specs"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-09",
+   "list_order": 24
+  },
+  {
+   "brand": "other",
+   "line": "Motorola Razr / Edge (2022+)",
+   "slug": "motorola",
+   "name": "Motorola Razr and Edge",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-11",
+   "list_order": 34
+  },
+  {
+   "brand": "other",
+   "line": "Oppo Find X3 or newer",
+   "slug": "oppo",
+   "name": "Oppo Find X",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-13",
+   "list_order": 33
+  },
+  {
+   "brand": "other",
+   "line": "Nothing Phone (2) or newer",
+   "slug": "nothing-phone",
+   "name": "Nothing Phone",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-15",
+   "list_order": 35
+  },
+  {
+   "brand": "other",
+   "line": "Honor Magic5 / 90 or newer",
+   "slug": "honor",
+   "name": "Honor phones",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-17",
+   "list_order": 36
+  },
+  {
+   "brand": "other",
+   "line": "Sony Xperia 1 IV or newer",
+   "slug": "sony-xperia",
+   "name": "Sony Xperia",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-19",
+   "list_order": 37
+  },
+  {
+   "brand": "other",
+   "line": "Vivo X90 or newer",
+   "slug": "vivo",
+   "name": "Vivo X phones",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-21",
+   "list_order": 38
+  },
+  {
+   "brand": "other",
+   "line": "Huawei P40 or newer",
+   "slug": "huawei",
+   "name": "Huawei phones",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-23",
+   "list_order": 39
+  },
+  {
+   "brand": "apple",
+   "line": "iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer)",
+   "slug": "iphone-18",
+   "name": "iPhone 18 Pro and iPhone Duo",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "iPhone 18 Pro, iPhone 18 Pro Max and iPhone Duo are on Apple's short list of iPhones that support eSIM in mainland China.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "Dual SIM works with one physical SIM and one eSIM (Apple lists iPhone XS, XS Max, XR and later).",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "iPhone 13 models and later also support Dual SIM with two eSIMs.",
+     "sources": [
+      "apple-dual"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Cellular, then Add eSIM (Apple also names this step “Set Up Cellular or Add eSIM”).",
+     "sources": [
+      "apple-esim"
+     ]
+    },
+    {
+     "text": "The EID (the eSIM's ID) is listed in Settings → General → About. Scroll down to find it.",
+     "sources": [
+      "apple-eid"
+     ]
+    },
+    {
+     "text": "To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "sources": [
+    "apple-dual",
+    "apple-eid",
+    "apple-esim"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-25",
+   "list_order": 0
+  },
+  {
+   "brand": "samsung",
+   "line": "Galaxy S26 series (or newer)",
+   "slug": "galaxy-s26",
+   "name": "Galaxy S26",
+   "verdict": "yes",
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S26, S26+, S26 Ultra and S26 FE.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "To add an eSIM: Settings → Connections → SIM manager → Add eSIM.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "sources": [
+    "samsung-list"
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2027-02-27",
+   "list_order": 12
+  },
+  {
+   "brand": "other",
+   "line": "Another recent phone (2021+)",
+   "slug": null,
+   "name": "another recent phone",
+   "verdict": "maybe",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": null,
+   "list_order": 40
+  },
+  {
+   "brand": "other",
+   "line": "A phone from 2018 or earlier",
+   "slug": null,
+   "name": "a phone from 2018 or earlier",
+   "verdict": "no",
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-03",
+   "publish_at": null,
+   "list_order": 41
+  }
+ ]
+}
