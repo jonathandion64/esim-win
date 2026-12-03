@@ -1,0 +1,44 @@
+name: Publish scheduled phone pages
+
+# Once a day: rebuild the site so model pages whose publish_at date has come
+# go live, run the self-check, and commit + push to main only if files changed
+# (Cloudflare Pages then deploys). Manual run: Actions → this workflow → Run.
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: python3 build.py
+      - name: Self-check
+        run: python3 check.py
+      - name: Commit and push if anything changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing to publish today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish scheduled phone pages ($(date -u +%F))"
+          git push origin HEAD:main
