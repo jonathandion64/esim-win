@@ -1,6 +1,8 @@
 /* eSIM.win phone checker. Runs in the browser; nothing typed is sent anywhere.
    Matching rules ported from the eSIM Genius phone matcher; verdicts come from
-   data/phones.json (injected by build.py). */
+   data/phones.json (injected by build.py). The same file runs the home page
+   and the embeddable checker (/embed/checker). "Check this phone" (home page
+   only) reads the model the browser itself reports; it sends nothing. */
 (function () {
   "use strict";
   var D = /*DATA*/null;
@@ -8,9 +10,23 @@
   D.lines.forEach(function (l) { byLine[l.line] = l; });
 
   function norm(s) {
-    return s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    return String(s).normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
       .replace(/[_+]/g, " ").replace(/\s+/g, " ").trim();
   }
+  /* Exact model names from the maker tables on the phone pages (models[] in
+     data/phones.json). "Galaxy S23 FE" sits in the Galaxy S23 series line
+     there, so it resolves to that line. A name without "5G" also matches with
+     it ("Galaxy A54" = "Galaxy A54 5G"); a name with "5G" matches only with it. */
+  function mkey(s) {
+    return norm(String(s).replace(/\+/g, " plus ")).replace(/^(samsung|google|apple) /, "").replace(/^galaxy /, "");
+  }
+  var byModel = {};
+  (D.models || []).forEach(function (m) {
+    var rec = {name: m[0], line: D.lines[m[1]], note: m[2] || ""}, k = mkey(m[0]);
+    if (!byModel[k]) byModel[k] = rec;
+    if (!/ 5g$/.test(k) && !byModel[k + " 5g"]) byModel[k + " 5g"] = rec;
+  });
+
   function family(t) {
     if (/\biphone\b|\bapple\b/.test(t)) return "apple";
     if (/\bsamsung\b|\bgalaxy\b/.test(t)) return "samsung";
@@ -52,9 +68,10 @@
       if (v >= 2 && v <= 10) return "Galaxy S10 or older";
       return null;
     }
-    var a = t.match(/(?:^|[\s-])a ?(\d{2})\b/);
+    /* A and M models, with or without a letter after the number (A05s, A52s, M17e) */
+    var a = t.match(/(?:^|[\s-])a ?(\d{2})[a-z]?\b/);
     if (a) return ["54", "55", "56"].indexOf(a[1]) >= 0 ? "Galaxy A54 / A55 / A56" : "Other Galaxy A / M series";
-    if (/(?:^|[\s-])m ?\d{2}\b/.test(t)) return "Other Galaxy A / M series";
+    if (/(?:^|[\s-])m ?\d{2}[a-z]?\b/.test(t)) return "Other Galaxy A / M series";
     return null;
   }
   function pixel(t) {
@@ -75,30 +92,102 @@
 
   function match(input) {
     var t = norm(input), f = family(t), line = null, brandLine = null;
+    /* A Samsung model number, typed or reported by the browser: SM-A546B → Galaxy A54 5G */
+    var sm = t.match(/^(?:samsung )?sm[- ]?([a-z])(\d{3})/);
+    if (sm) {
+      var stem = sm[1].toUpperCase() + sm[2], nm = D.codes && D.codes[stem];
+      if (!nm) return {family: "samsung", line: null, model: null, brand: null, verdict: "maybe"};
+      var r = match(nm);
+      r.code = "SM-" + stem;
+      r.codeName = nm;
+      return r;
+    }
+    var exact = byModel[mkey(input)];
+    if (exact) {
+      f = family(norm(exact.line.line));
+      return {family: f, line: exact.line, model: exact, brand: null, verdict: exact.line.verdict};
+    }
     if (f === "apple") line = iphone(t);
     else if (f === "samsung") line = galaxy(t);
     else if (f === "google") line = pixel(t);
     else OTHER.some(function (o) { if (o[0].test(t)) { brandLine = o[1]; return true; } return false; });
     var l = line ? byLine[line] : null;
-    return {family: f, line: l, brand: brandLine ? byLine[brandLine] : null, verdict: l ? l.verdict : "maybe"};
+    return {family: f, line: l, model: null, brand: brandLine ? byLine[brandLine] : null, verdict: l ? l.verdict : "maybe"};
   }
 
+  /* ---- "Check this phone": what the browser itself reports ------------- */
+  var QUIET = {"": 1, k: 1, mobile: 1, tablet: 1, wv: 1, linux: 1, u: 1};
+  /* Model token in an Android User-Agent: "(Linux; Android 13; SM-A546B Build/…)".
+     Chrome and most Android browsers now send "K" there instead of the model. */
+  function uaModel(ua) {
+    var p = String(ua).match(/\(([^)]*)\)/);
+    if (!p) return "";
+    var parts = p[1].split(/;\s*/), i;
+    for (i = 0; i < parts.length; i++) {
+      if (/^android\b/i.test(parts[i])) {
+        var m = (parts[i + 1] || "").replace(/\s+build\/.*$/i, "").trim();
+        if (/^[a-z]{2}[-_][a-z]{2}$/i.test(m)) m = (parts[i + 2] || "").replace(/\s+build\/.*$/i, "").trim();
+        return QUIET[m.toLowerCase()] ? "" : m;
+      }
+    }
+    return "";
+  }
+  /* What to offer for a reported model. Samsung reports a model number
+     (SM-A546B); Samsung's own shop pages pair the part after "SM-" with the
+     phone's name (D.codes, sources on /methodology/). Pixels report their name. */
+  function readModel(model) {
+    var m = String(model || "").trim().replace(/^samsung[ -]/i, "").slice(0, 40);
+    if (!m) return {kind: "none"};
+    var sm = m.match(/^SM-([A-Z])(\d{3})/i);
+    if (sm) {
+      var stem = sm[1].toUpperCase() + sm[2], nm = D.codes[stem];
+      return nm ? {kind: "match", code: m.toUpperCase(), name: nm, family: "samsung", via: "samsung"}
+        : {kind: "unknown", code: m.toUpperCase(), family: "samsung"};
+    }
+    var r = match(m);
+    if (r.line || r.brand) return {kind: "match", code: m, name: m, family: r.family, via: "name"};
+    return {kind: "unknown", code: m, family: r.family};
+  }
+  function device(nav) {
+    nav = nav || {};
+    var ua = nav.userAgent || "", uad = nav.userAgentData;
+    if (/\biPhone\b|\biPod\b/.test(ua)) return Promise.resolve({os: "ios"});
+    var android = /\bAndroid\b/i.test(ua) || (uad && uad.platform === "Android");
+    if (!android) return Promise.resolve({os: "other"});
+    var fallback = {os: "android", model: uaModel(ua)};
+    if (!uad || typeof uad.getHighEntropyValues !== "function") return Promise.resolve(fallback);
+    return uad.getHighEntropyValues(["model"]).then(function (v) {
+      var m = v && typeof v.model === "string" ? v.model.trim() : "";
+      return m ? {os: "android", model: m} : fallback;
+    }, function () { return fallback; });
+  }
+
+  if (typeof module === "object" && module.exports) {
+    module.exports = {match: match, uaModel: uaModel, readModel: readModel, device: device, data: D};
+    return;
+  }
+
+  /* ---- Page wiring ------------------------------------------------------- */
   var $ = function (id) { return document.getElementById(id); };
-  var input = $("phone"), out = $("verdict"), steps = $("steps");
+  var input = $("phone"), out = $("verdict"), steps = $("steps"), here = $("thisphone");
   if (!input || !out) return;
   var WORD = {yes: "Yes", maybe: "Check", no: "No"};
+  var home = "other";  /* whose 30-second test to show before anything is typed */
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  function stop(s) { s = String(s).trim(); return /[.?]$/.test(s) ? s : s + "."; }
 
   function render() {
     var q = input.value.trim();
     if (q.length < 2) {
       out.className = "sim idle"; out.removeAttribute("data-v");
       out.innerHTML = '<span class="word">Type a phone</span><p class="meta">The answer shows here as you type.</p>';
-      steps.innerHTML = D.steps.other; return;
+      steps.innerHTML = D.steps[home] || D.steps.other; return;
     }
     var m = match(q), html;
     if (m.line) {
-      html = '<span class="word">' + WORD[m.verdict] + '</span><p class="line">Matched: ' + esc(m.line.line) + '</p><p>' + D.reason[m.verdict] + '</p>';
+      html = '<span class="word">' + WORD[m.verdict] + '</span><p class="line">Matched: ' +
+        (m.code ? esc(m.codeName) + " (" + m.code + "…), " : "") + esc(m.line.line) + '</p><p>' + D.reason[m.verdict] + '</p>';
+      if (m.model && m.model.note) html += '<p class="mnote">' + esc(m.model.name) + ": " + esc(stop(m.model.note)) + "</p>";
       if (m.line.url) html += '<p><a class="more" href="' + m.line.url + '">Full answer for ' + esc(m.line.name) + '</a></p>';
     } else if (m.brand) {
       html = '<span class="word">Check</span><p class="line">' + esc(m.brand.name) + '</p><p>' + D.reason.brand + '</p>';
@@ -114,10 +203,48 @@
   }
   var timer;
   input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(render, 120); });
+  if (input.form) input.form.addEventListener("submit", function (ev) { ev.preventDefault(); clearTimeout(timer); render(); });
   document.querySelectorAll("[data-try]").forEach(function (b) {
     b.addEventListener("click", function () { input.value = b.getAttribute("data-try"); render(); input.focus(); });
   });
   var u = new URLSearchParams(location.search).get("phone");
   if (u) input.value = u.slice(0, 60);
   render();
+
+  /* "Check this phone" panel, home page only */
+  if (!here) return;
+  function show(eyebrow, body, button) {
+    here.innerHTML = '<div class="tp-t"><p class="tp-eye">' + eyebrow + '</p>' + body + '</div>' + (button || "");
+    here.hidden = false;
+  }
+  function toTest() {
+    var h = $("test");
+    if (h && h.scrollIntoView) h.scrollIntoView({behavior: "smooth", block: "start"});
+  }
+  device(navigator).then(function (d) {
+    if (d.os === "ios") {
+      home = "apple";
+      if (input.value.trim().length < 2) render();
+      show("On an iPhone", '<p class="tp-txt">iPhones don’t tell websites which model they are, so the test below is the quickest way: <span class="path">Settings → General → About</span>, then look for <b>EID</b>.</p>',
+        '<button type="button" class="tp-btn" data-tp="test">Show the iPhone test</button>');
+    } else if (d.os === "android") {
+      var r = readModel(d.model);
+      if (r.family && r.family !== "other") home = r.family;
+      if (input.value.trim().length < 2) render();
+      if (r.kind === "match") {
+        show("This phone", '<p class="tp-name">' + esc(r.name) + '</p><p class="tp-code">' +
+          (r.via === "samsung" ? 'Model number <code>' + esc(r.code) + '</code> · <a href="' + D.how + '">how we read it</a>' : "As your browser reports it") + '</p>',
+          '<button type="button" class="tp-btn" data-tp="check">Check this phone</button>');
+      } else {
+        show("On Android", '<p class="tp-txt">' + (r.kind === "unknown"
+          ? 'Your browser reports model <code>' + esc(r.code) + '</code>, which isn’t on our list by that name. Type the phone’s name in the box below, or do the 30-second test.'
+          : 'Your browser doesn’t share this phone’s model. Type its name in the box below, or do the 30-second test.') + '</p>',
+          '<button type="button" class="tp-btn alt" data-tp="test">Show the 30-second test</button>');
+      }
+      var b = here.querySelector('[data-tp="check"]');
+      if (b) b.addEventListener("click", function () { input.value = r.name; render(); out.scrollIntoView && out.scrollIntoView({behavior: "smooth", block: "nearest"}); });
+    }
+    var t = here.querySelector('[data-tp="test"]');
+    if (t) t.addEventListener("click", toTest);
+  });
 })();
