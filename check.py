@@ -28,6 +28,7 @@ BANNED = ["SimOptions", "Sparks", "1GLOBAL", "+1", "fair use", "daily cap", "dai
           "Jonathan", "Dion", "same owner", "same company"]
 TRACKERS = ["googletagmanager", "gtag(", "fbq(", "connect.facebook", "facebook.com/tr", "/api/meta-events", "fonts.googleapis"]
 MAX_BYTES = 60 * 1024
+FRAME = "embed/checker.html"   # the embeddable checker, served at /embed/checker
 fails, warns = [], []
 
 
@@ -171,10 +172,18 @@ def main():
     check_ai_files(D)
     check_indexnow(D)
     check_model_pages(D, locs)
+    check_maker_lines(D, locs, review, a.today)
+    check_exact(D, locs, review, a.today)
     check_guides(D, locs, review, a.today)
+    check_embed(D, locs)
+    check_this_phone(D)
     for p in gen:
+        if p.relative_to(D).as_posix() == FRAME:
+            continue  # the embeddable checker has no site header or footer, see check_embed()
         if 'href="/data/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "data/index.html":
             fail(f"{p.relative_to(D).as_posix()}: footer lacks the Open data link")
+        if 'href="/embed/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "embed/index.html":
+            fail(f"{p.relative_to(D).as_posix()}: footer lacks the Embed the checker link")
         if not re.search(r'<nav aria-label="Main">.*?<a href="/guides/"', p.read_text(encoding="utf-8")):
             fail(f"{p.relative_to(D).as_posix()}: header lacks the Guides link")
     for f in (ROOT / "data").glob("*.json"):
@@ -422,6 +431,8 @@ def check_model_pages(D, locs):
                 fail(f"{rel}: citation #{i} has no source entry")
         if "!" in re.sub(r"<!doctype html>|<!--.*?-->|<script.*?</script>", "", t, flags=re.S | re.I).replace("<!", ""):
             fail(f"{rel}: exclamation mark in the page")
+        if p["publish_at"] and FREEZE[0] <= p["publish_at"] < FREEZE[1] and FROZEN.search(t):
+            fail(f"{rel}: published {p['publish_at']}, links the Turkey, Egypt or Albania page (new links frozen until {FREEZE[1]})")
 
     for b in ("apple", "samsung", "google"):
         f = D / "phones" / b / "index.html"
@@ -440,6 +451,272 @@ def check_model_pages(D, locs):
             fail(f"/phones/ does not link the {b} brand hub")
 
 
+# One-brand lines of "Other brands" (W1, generic brands): the maker's own eSIM list or no page.
+# maker key (data/phones.json "maker", brand_info key) -> the maker's own domain; every fact on the
+# page must come from it.
+MAKER_DOMAINS = {"xiaomi": "www.mi.com", "honor": "www.honor.com", "vivo": "www.vivo.com", "nothing": "support.nothing.tech"}
+GENERIC = {"xiaomi": "Xiaomi", "oneplus": "OnePlus", "motorola": "Motorola", "oppo": "Oppo", "nothing-phone": "Nothing",
+           "honor": "Honor", "sony-xperia": "Sony", "vivo": "vivo", "huawei": "Huawei"}  # slug -> name in data/left-out.md
+
+
+def check_maker_lines(D, locs, review, today=None):
+    """Generic brands: a line with a page has the maker's own model list (models[]), the maker's
+    use-abroad steps and limits in brand_info[maker], and cites only the maker's own pages; a line
+    whose maker publishes no list has publish_at null, no page, and a reason in data/left-out.md."""
+    import datetime as dt
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    src, bi = phones["sources"], phones.get("brand_info", {})
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    left = (ROOT / "data/left-out.md").read_text(encoding="utf-8")
+    held = left.split("## Generic brands", 1)[1] if "## Generic brands" in left else ""
+    if not held:
+        fail("data/left-out.md has no '## Generic brands' section (why each held brand has no page)")
+    P = {p["slug"]: p for p in phones["phones"] if p["slug"]}
+    for slug, label in GENERIC.items():
+        p = P.get(slug)
+        if not p:
+            fail(f"generic brand line {slug} missing from data/phones.json")
+            continue
+        page = D / "phones" / slug / "index.html"
+        if not p["publish_at"]:
+            if p.get("models"):
+                fail(f"{slug}: has models[] but publish_at is null")
+            if page.exists() or f"/phones/{slug}/" in locs:
+                fail(f"{slug}: held (publish_at null) but built or in the sitemap")
+            if not re.search(r"^### " + re.escape(label) + r"\b", held, flags=re.M):
+                fail(f"{slug}: held without a '### {label}' reason in data/left-out.md")
+            continue
+        mk = p.get("maker")
+        if not p.get("models") or mk not in MAKER_DOMAINS:
+            fail(f"{slug}: a page is scheduled ({p['publish_at']}) without the maker's own model list (models[] and maker)")
+            continue
+        info = bi.get(mk, {})
+        if not info.get("name") or not info.get("codes_note") or not info.get("limits"):
+            fail(f"brand_info.{mk}: needs name, codes_note and limits")
+        if not 1 <= len(info.get("abroad", [])) <= 3:
+            fail(f"brand_info.{mk}.abroad must have 1 to 3 steps from the maker's pages")
+        if not any(info.get(k) for k in ("dual", "store", "find")):
+            fail(f"brand_info.{mk}: needs at least one of dual, store, find (the page's questions)")
+        dom = MAKER_DOMAINS[mk]
+        ids = set(p["sources"]) | {i for m in p["models"] for i in m["sources"]} | {i for f in p["facts"] for i in f["sources"]}
+        ids |= {i for x in info.get("abroad", []) + info.get("limits", []) for i in x["sources"]}
+        ids |= {i for k in ("codes_note", "eid", "add", "dual", "store", "find") if k in info for i in info[k]["sources"]}
+        for i in sorted(ids):
+            if i not in src:
+                fail(f"{slug}: unknown source {i}")
+            elif not src[i]["url"].startswith(f"https://{dom}/"):
+                fail(f"{slug}: source {i} is not a {dom} page ({src[i]['url']})")
+        names = [m["name"] for m in p["models"]]
+        if len(set(names)) != len(names):
+            fail(f"{slug}: duplicate model names")
+        if not p.get("verdict_note"):
+            fail(f"{slug}: needs a verdict_note that sums up the maker's list")
+        live = review or p["publish_at"] <= today
+        if not live:
+            if page.exists() or f"/phones/{slug}/" in locs:
+                fail(f"{slug}: built or in the sitemap before its publish date {p['publish_at']}")
+            continue
+        if not page.exists():
+            fail(f"{slug}: page missing (publish date {p['publish_at']})")
+            continue
+        t = page.read_text(encoding="utf-8")
+        rel = f"phones/{slug}/index.html"
+        name = info.get("name", "")
+        if f"<h1>Which {name} phones support eSIM?</h1>" not in t:
+            fail(f"{rel}: h1 should be 'Which {name} phones support eSIM?'")
+        for i in re.findall(r'id="src-([^"]+)"', t):
+            if i in src and not src[i]["url"].startswith(f"https://{dom}/"):
+                fail(f"{rel}: cites {i}, not a {dom} page")
+        if "<h2>Use it abroad</h2>" not in t:
+            fail(f"{rel}: no 'Use it abroad' steps")
+
+
+# Exact-model pages (plan W2, data/phones.json "exact", kind "model"): one phone per page.
+EXACT_ESIM = {"yes", "no", "listed", "unlisted"}                      # build.py Build.EXACT_ESIM
+EXACT_DOMAINS = {"apple": "https://support.apple.com/", "samsung": "https://www.samsung.com/", "google": "https://support.google.com/"}
+EXACT_CODE = {"apple": r"A\d{4}", "google": r"G[A-Z0-9]{4}", "samsung": r"SM-[A-Z]\d{3}[A-Z0-9]{1,3}"}
+EXACT_WORDS = (400, 700)
+
+
+def check_exact(D, locs, review, today=None):
+    """Exact-model pages: data rules (maker-only sources, model numbers that match the line's maker
+    table, 4 questions), the built page (title is the answer, 400 to 700 words, table, FAQ data,
+    dated sources, freeze), and the links both ways between a model and its line."""
+    import datetime as dt
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    src = phones["sources"]
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    lines = {p["slug"]: p for p in phones["phones"] if p["slug"]}
+    exact = phones.get("exact", [])
+    slugs = [x.get("slug", "") for x in exact]
+    if len(set(slugs)) != len(slugs):
+        fail("exact: duplicate slugs")
+    for x in exact:
+        s = x.get("slug", "")
+        where = f"exact {s}"
+        if x.get("kind") != "model":
+            fail(f"{where}: kind must be 'model'")
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", s) or s in lines or s in ("apple", "samsung", "google"):
+            fail(f"{where}: slug not lowercase-hyphen, or taken by a line or a brand hub")
+        for k in ("publish_at", "checked"):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.get(k) or ""):
+                fail(f"{where}: {k} is not a date")
+        p = lines.get(x.get("line"))
+        if not p or not p.get("publish_at"):
+            fail(f"{where}: line {x.get('line')!r} missing or without a page")
+            continue
+        brand = p["brand"]
+        if brand not in EXACT_DOMAINS:
+            fail(f"{where}: no maker rules for brand {brand}")
+            continue
+        row = next((m for m in p.get("models", []) if m["name"] == x.get("row")), None)
+        if not row:
+            fail(f"{where}: row {x.get('row')!r} is not in the models[] table of {p['slug']}")
+            continue
+        t = x.get("title", "")
+        if not t.startswith(x.get("name", "?") + " eSIM: ") or len(t) > 70:
+            fail(f"{where}: title must start '<name> eSIM: ' (the answer) and be 70 characters or less: {t!r}")
+        if len(x.get("faq", [])) != 2:
+            fail(f"{where}: needs 2 questions in the data (the page adds the answer and the carrier lock: 4 in all)")
+        if not x.get("facts") or not x.get("rows"):
+            fail(f"{where}: needs facts and rows")
+            continue
+        ids = list(x["answer"]["sources"]) + [i for f in x["facts"] + x["faq"] for i in f["sources"]]
+        ids += [i for r in x["rows"] for i in r["sources"] + [cd["source"] for cd in r["codes"] if cd.get("source")]]
+        if x.get("abroad_note"):
+            ids += x["abroad_note"]["sources"]
+        for i in dict.fromkeys(ids):
+            if i not in src:
+                fail(f"{where}: unknown source {i}")
+            elif not src[i]["url"].startswith(EXACT_DOMAINS[brand]):
+                fail(f"{where}: source {i} is not a {brand} page ({src[i]['url']})")
+        texts = [x["title"], x["answer"]["text"]] + [f["text"] for f in x["facts"]] + [f["q"] + " " + f["a"] for f in x["faq"]] \
+            + [r.get("sim", "") + " " + r["region"] for r in x["rows"]] + ([x["abroad_note"]["text"]] if x.get("abroad_note") else [])
+        for tx in texts:
+            if "!" in tx:
+                fail(f"{where}: exclamation mark in {tx[:50]}…")
+            if brand == "apple" and re.search(r"Mobile (?:data|Service)", tx, flags=re.I):
+                fail(f"{where}: iPhone text must say Cellular: {tx[:50]}…")
+        pcodes = {cd["code"]: cd for cd in row.get("codes", [])}
+        for r in x["rows"]:
+            if r.get("esim") not in EXACT_ESIM:
+                fail(f"{where}: bad esim value {r.get('esim')!r}")
+            if not r.get("sources"):
+                fail(f"{where}: row {r.get('region')} without a source")
+            for cd in r["codes"]:
+                if not re.fullmatch(EXACT_CODE[brand], cd.get("code", "")):
+                    fail(f"{where}: {cd.get('code')!r} is not a {brand} model number")
+            if brand == "samsung":
+                for cd in r["codes"]:
+                    u = src.get(cd.get("source"), {}).get("url", "").lower()
+                    if not cd.get("page") or cd["code"][:7].lower() not in u:
+                        fail(f"{where}: {cd['code']} needs the Samsung shop page that names it")
+                if r["esim"] not in ("listed", "unlisted"):
+                    fail(f"{where}: Samsung rows say listed or unlisted (Samsung's list names regions)")
+            else:
+                if not r.get("sim"):
+                    fail(f"{where}: row {r['region']} has no SIM setup")
+                for cd in r["codes"]:
+                    pc = pcodes.get(cd["code"])
+                    if not pc:
+                        fail(f"{where}: {cd['code']} is not in the {p['slug']} table")
+                    elif pc["region"] != r["region"] or (pc.get("esim") == "no") != (r["esim"] == "no"):
+                        fail(f"{where}: {cd['code']} region or eSIM differs from the {p['slug']} table")
+        if brand != "samsung":
+            mine = [cd["code"] for r in x["rows"] for cd in r["codes"]]
+            if sorted(mine) != sorted(pcodes):
+                fail(f"{where}: model numbers {sorted(mine)} differ from the {p['slug']} table {sorted(pcodes)}")
+        elif row["esim"] == "depends" and row.get("note"):
+            for r in x["rows"]:
+                if r["esim"] == "listed" and r["region"] not in row["note"] and not r.get("model"):
+                    fail(f"{where}: {r['region']} listed, but the {p['slug']} table says: {row['note']}")
+
+        live = bool(p["publish_at"]) and (review or (p["publish_at"] <= today and x["publish_at"] <= today))
+        url = f"/phones/{s}/"
+        f = D / "phones" / s / "index.html"
+        line_page = D / "phones" / p["slug"] / "index.html"
+        lt = line_page.read_text(encoding="utf-8") if line_page.exists() else ""
+        llms = (D / "llms.txt").read_text(encoding="utf-8")
+        full = (D / "llms-full.txt").read_text(encoding="utf-8")
+        if not live:
+            if f.exists() or url in locs:
+                fail(f"{where}: built or in the sitemap before {x['publish_at']}")
+            if f'href="{url}"' in lt or url in llms + full:
+                fail(f"{where}: linked before {x['publish_at']}")
+            continue
+        if not f.exists():
+            fail(f"{where}: page missing (publish date {x['publish_at']})")
+            continue
+        rel = f"phones/{s}/index.html"
+        t = f.read_text(encoding="utf-8")
+        if url not in locs:
+            fail(f"{rel}: not in the sitemap")
+        if f"<h1>{html.escape(x['title'])}</h1>" not in t:
+            fail(f"{rel}: h1 is not the title (the answer)")
+        if not html.unescape(re.search(r"<title>(.*?)</title>", t).group(1)).startswith(x["title"]):
+            fail(f"{rel}: <title> is not the answer")
+        art = re.search(r'<article class="exact">(.*?)</article>', t, flags=re.S)
+        if not art:
+            fail(f"{rel}: no <article class=\"exact\">")
+            continue
+        words = len(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>.*?</sup>", "", art.group(1), flags=re.S))).split())
+        if not EXACT_WORDS[0] <= words <= EXACT_WORDS[1]:
+            fail(f"{rel}: {words} words (want {EXACT_WORDS[0]} to {EXACT_WORDS[1]})")
+        tb = re.search(r'<div class="mt x1"><table>(.*?)</table></div>', t, flags=re.S)
+        trs = re.findall(r"<tr>(.*?)</tr>", tb.group(1), flags=re.S) if tb else []
+        if len(trs) - 1 != len(x["rows"]):
+            fail(f"{rel}: table has {len(trs) - 1} rows, data has {len(x['rows'])}")
+        for tr in trs[1:]:
+            if any("data-l=" not in cell for cell in re.findall(r"<t[hd] [^>]*>", tr)):
+                fail(f"{rel}: table cell without data-l (it would not stack on a phone)")
+                break
+        for r in x["rows"]:
+            for cd in r["codes"]:
+                if not tb or f"<code>{cd['code']}</code>" not in tb.group(1):
+                    fail(f"{rel}: model number {cd['code']} not in the table")
+        lds = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, flags=re.S)]
+        faq = [j for j in lds if j.get("@type") == "FAQPage"]
+        if not faq or len(faq[0]["mainEntity"]) != 4 or t.count("<details>") != 4:
+            fail(f"{rel}: needs 4 questions, in the FAQ data and on the page")
+        bc = [j for j in lds if j.get("@type") == "BreadcrumbList"]
+        if not bc or [i["item"] for i in bc[0]["itemListElement"]][-2:] != [f"https://esim.win/phones/{p['slug']}/", "https://esim.win" + url]:
+            fail(f"{rel}: breadcrumb must end with the line page, then this page")
+        for need, why in [("<h2>Check yours in 30 seconds</h2>", "how to check"), ("<h2>Questions</h2>", "questions"),
+                          ("<h2>Sources</h2>", "sources"), (", read ", "dated sources"), (f'href="/phones/{p["slug"]}/"', "link to its line page")]:
+            if need not in t:
+                fail(f"{rel}: missing {why}")
+        if p["verdict"] != "no" and "<h2>Use it abroad</h2>" not in t:
+            fail(f"{rel}: missing use abroad")
+        for i in set(re.findall(r'href="#src-([^"]+)"', t)):
+            if f'id="src-{i}"' not in t:
+                fail(f"{rel}: citation #{i} has no source entry")
+        for i in re.findall(r'id="src-([^"]+)"', t):
+            if i in src and not src[i]["url"].startswith(EXACT_DOMAINS[brand]):
+                fail(f"{rel}: cites {i}, not a {brand} page")
+        if "!" in re.sub(r"<!doctype html>|<!--.*?-->|<script.*?</script>", "", t, flags=re.S | re.I):
+            fail(f"{rel}: exclamation mark in the page")
+        if t.count('class="partner"') != 1:
+            fail(f"{rel}: needs exactly one partner box")
+        if FREEZE[0] <= x["publish_at"] < FREEZE[1] and FROZEN.search(t):
+            fail(f"{rel}: published {x['publish_at']}, links the Turkey, Egypt or Albania page (new links frozen until {FREEZE[1]})")
+        # links both ways
+        if f'href="{url}"' not in lt:
+            fail(f"phones/{p['slug']}/index.html: does not link its exact model {url}")
+        hub = D / "phones" / brand / "index.html"
+        if hub.exists() and f'href="{url}"' not in hub.read_text(encoding="utf-8"):
+            fail(f"phones/{brand}/index.html: does not link {url}")
+        if f'href="{url}"' not in (D / "phones/index.html").read_text(encoding="utf-8"):
+            fail(f"phones/index.html: does not link {url}")
+        if f"https://esim.win{url}" not in llms or f"### {x['name']}\nPage: https://esim.win{url}" not in full:
+            fail(f"llms files: no entry for {url}")
+
+
+GUIDE_BRANDS = {"apple", "samsung", "google", "microsoft", "other", None}  # build.py Build.MAKER, null = plain section
+POPULAR = {"europe", "turkey", "egypt"}                                     # build.py Build.POPULAR
+# No new links to these esimgenius.ai pages from pages first published 2026-12-04 to 2026-12-14
+# (a measurement on them ends 14 Dec). Guides in that window set partner_also without them.
+FROZEN = re.compile(r'href="https://esimgenius\.ai/(?:[a-z]{2}/)?(?:turkey|egypt|albania)(?:/unlimited)?[/?"]')
+FREEZE = ("2026-12-04", "2026-12-15")
 GUIDE_BANNED = [r"always work", r"always fix", r"guarantee", r"refund", r"price", r"cost", r"[$€£]\s?\d", r"\d\s?(?:USD|EUR|GBP)\b",
                 r"eSIM Genius", r"support team", r"customer (?:support|service)", r"live chat"]
 
@@ -475,6 +752,17 @@ def check_guides(D, locs, review, today=None):
         makers = [x for x in g["sections"] if x.get("brand") in ("apple", "samsung", "google") and x["steps"]]
         if len({x["brand"] for x in makers}) < 2:
             fail(f"guide {s}: steps for fewer than two phone makers")
+        for sec in g["sections"]:
+            if sec.get("brand") not in GUIDE_BRANDS:
+                fail(f"guide {s}/{sec.get('id')}: unknown brand {sec.get('brand')!r} (build.py MAKER)")
+            if "jump" in sec and not (isinstance(sec["jump"], str) and sec["jump"].strip() and sec.get("brand")):
+                fail(f"guide {s}/{sec.get('id')}: 'jump' must be a label on a maker section")
+        makers += [x for x in g["sections"] if x.get("brand") == "microsoft" and x["steps"]]
+        also = g.get("partner_also")
+        if also is not None and (not isinstance(also, list) or not set(also) <= POPULAR):
+            fail(f"guide {s}: partner_also must be a list from {sorted(POPULAR)}")
+        if FREEZE[0] <= g.get("publish_at", "") < FREEZE[1] and (also is None or set(also) & {"turkey", "egypt"}):
+            fail(f"guide {s}: published {g['publish_at']}, its partner box may not link Turkey or Egypt before {FREEZE[1]}")
         items = [g["short"]] + [x for sec in g["sections"] for x in sec["steps"] + sec["notes"]] + \
                 [{"t": f["q"] + " " + f["a"], "s": f["s"]} for f in g["faq"]]
         for x in items:
@@ -539,6 +827,13 @@ def check_guides(D, locs, review, today=None):
             fail(f"{rel}: no BreadcrumbList")
         if t.count('class="partner"') != 1:
             fail(f"{rel}: needs exactly one partner box")
+        box = re.search(r'<aside class="partner".*?</aside>', t, flags=re.S)
+        if box and g.get("partner_also") is not None:
+            slugs = re.findall(r'href="https://esimgenius\.ai/([a-z-]*)\?ref=', box.group(0))
+            if not set(slugs) <= {"destinations"} | set(g["partner_also"]):
+                fail(f"{rel}: partner box links {sorted(set(slugs))}, data/guides.json allows {g['partner_also']}")
+        if FREEZE[0] <= g["publish_at"] < FREEZE[1] and FROZEN.search(t):
+            fail(f"{rel}: links the Turkey, Egypt or Albania page (new links frozen until {FREEZE[1]})")
         if "<h2>Sources</h2>" not in t or ", read " not in t:
             fail(f"{rel}: no dated sources")
         for i in set(re.findall(r'href="#src-([^"]+)"', t)):
@@ -581,6 +876,140 @@ def check_guides(D, locs, review, today=None):
     for g in guides:
         if g not in live and f"/guides/{g['slug']}/" in llms + full:
             fail(f"llms files name the guide {g['slug']} before its publish date")
+
+
+def check_embed(D, locs):
+    """W4 embeddable checker: /embed/ page with the code, the frame embed/checker.html, framing headers."""
+    page, frame = D / "embed/index.html", D / FRAME
+    if not page.exists() or not frame.exists():
+        fail("embed/index.html or embed/checker.html missing")
+        return
+    t, f = page.read_text(encoding="utf-8"), frame.read_text(encoding="utf-8")
+    if "/embed/" not in locs:
+        fail("/embed/ missing from the sitemap")
+    if "/embed/checker" in locs or "/embed/checker.html" in locs:
+        fail("the embed frame is in the sitemap")
+    code = re.search(r'<code id="snippet"[^>]*>(.*?)</code>', t, flags=re.S)
+    if not code:
+        fail("embed/index.html: no copy-paste snippet")
+    else:
+        snip = html.unescape(code.group(1))
+        for need in ['<iframe src="https://esim.win/embed/checker"', 'sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"',
+                     'title="', 'height="', 'loading="lazy"']:
+            if need not in snip:
+                fail(f"embed snippet lacks {need!r}")
+        if "<script" in snip or "esimgenius" in snip:
+            fail("embed snippet must be a plain iframe (no script, no partner link)")
+    if 'src="/embed/checker.html"' not in t or 'id="copy"' not in t:
+        fail("embed/index.html: no live preview or no Copy button")
+    if 'class="partner"' in t:
+        fail("embed/index.html: no partner box on the embed page")
+    # the frame
+    if 'name="robots" content="noindex,indexifembedded"' not in f:
+        fail("embed frame: needs robots noindex,indexifembedded")
+    if not re.search(r'<p class="credit"><span>Phone check by <a href="https://esim\.win/">eSIM\.win</a></span>', f):
+        fail("embed frame: credit line 'Phone check by eSIM.win' with a link is missing")
+    if '<base target="_blank">' not in f:
+        fail("embed frame: links must open in a new tab (<base target=\"_blank\">)")
+    for bad, why in [("esimgenius", "partner link"), ('class="partner"', "partner box"), ("style=", "inline style (blocked by its CSP)"),
+                     (" onsubmit=", "inline handler (blocked by its CSP)"), (" onclick=", "inline handler (blocked by its CSP)")]:
+        if bad in f:
+            fail(f"embed frame: {why}")
+    for m in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", f):
+        fail(f"embed frame: inline script {m} (blocked by its CSP)")
+    for u in re.findall(r'(?:href|src)="(https?://[^"]+)"', f):
+        if not u.startswith("https://esim.win/"):
+            fail(f"embed frame: outside URL {u}")
+    for need in ['id="phone"', 'id="verdict"', 'id="steps"']:
+        if need not in f:
+            fail(f"embed frame: {need} missing (the checker needs it)")
+    js = [D / a.lstrip("/") for a in re.findall(r'(?:src|href)="(/assets/[^"]+)"', f)]
+    if not any(re.search(r"/checker\.[0-9a-f]{10}\.js$", str(x)) for x in js):
+        fail("embed frame does not load the shared checker.js")
+    home = (D / "index.html").read_text(encoding="utf-8")
+    home_js = re.search(r'src="(/assets/checker\.[0-9a-f]{10}\.js)"', home)
+    if home_js and f'src="{home_js.group(1)}"' not in f:
+        fail("embed frame and home page load different checker.js files (same verdict data required)")
+    for x in js:
+        body = x.read_text(encoding="utf-8")
+        for w in ["document.cookie", "localStorage", "sessionStorage", "indexedDB", "fetch(", "XMLHttpRequest", "sendBeacon", "WebSocket"]:
+            if w in body:
+                fail(f"{x.name}: {w} (the frame promises no cookies, no tracking, nothing sent)")
+    hd = (D / "_headers").read_text()
+    for path in ("/embed/checker", "/embed/checker.html"):
+        blk = re.search(r"^" + re.escape(path) + r"\n((?:  .*\n)+)", hd, flags=re.M)
+        if not blk or "frame-ancestors *" not in blk.group(1) or "default-src 'none'" not in blk.group(1):
+            fail(f"_headers: {path} needs a CSP with default-src 'none' and frame-ancestors *")
+    if re.search(r"X-Frame-Options", hd, flags=re.I):
+        fail("_headers sets X-Frame-Options: the embed frame could not be framed")
+    if "https://esim.win/embed/" not in (D / "llms.txt").read_text(encoding="utf-8"):
+        fail("llms.txt does not list the embed page")
+
+
+def check_this_phone(D):
+    """"Check this phone" on the home page: Samsung model-number list, the panel, methodology table, JS tests."""
+    try:
+        codes = json.loads((ROOT / "data/model-codes.json").read_text(encoding="utf-8"))["samsung"]
+    except (OSError, ValueError, KeyError) as ex:
+        fail(f"data/model-codes.json unreadable ({ex})")
+        return
+    stems = [c.get("stem", "") for c in codes]
+    if len(set(stems)) != len(stems):
+        fail("data/model-codes.json: duplicate stems")
+    for c in codes:
+        st = c.get("stem", "")
+        if not re.fullmatch(r"[A-Z]\d{3}", st):
+            fail(f"model-codes: bad stem {st!r}")
+        if not c.get("name", "").startswith("Galaxy "):
+            fail(f"model-codes {st}: name should start with 'Galaxy ': {c.get('name')!r}")
+        u = c.get("url", "")
+        if not u.startswith("https://www.samsung.com/") or f"sm-{st.lower()}" not in u:
+            fail(f"model-codes {st}: source must be a samsung.com page naming the model number: {u}")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c.get("read", "")):
+            fail(f"model-codes {st}: no read date")
+        if not c.get("codes") or any(not x.startswith(f"SM-{st}") for x in c["codes"]):
+            fail(f"model-codes {st}: codes seen on the page must start with SM-{st}")
+        if not c.get("page"):
+            fail(f"model-codes {st}: no page label")
+    home = (D / "index.html").read_text(encoding="utf-8")
+    for need in ['id="thisphone"', 'id="test"']:
+        if need not in home:
+            fail(f"index.html: {need} missing (Check this phone)")
+    m = re.search(r'src="(/assets/checker\.[0-9a-f]{10}\.js)"', home)
+    js = (D / m.group(1).lstrip("/")).read_text(encoding="utf-8") if m else ""
+    for c in codes:
+        if f'"{c["stem"]}":' not in js:
+            fail(f"checker.js lacks the Samsung model number {c['stem']}")
+    meth = (D / "methodology/index.html").read_text(encoding="utf-8")
+    if 'id="this-phone"' not in meth or 'href="/methodology/samsung-model-numbers/"' not in meth:
+        fail("methodology: no 'Check this phone' section (#this-phone) linking the Samsung model numbers")
+    sp = D / "methodology/samsung-model-numbers/index.html"
+    if not sp.exists():
+        fail("methodology/samsung-model-numbers/ missing")
+        return
+    st = sp.read_text(encoding="utf-8")
+    for c in codes:
+        row = re.search(r"<tr><th scope=\"row\" data-l=\"Model number\"><code>SM-" + c["stem"] + r"…</code></th><td[^>]*>(.*?)</td><td[^>]*><a href=\"([^\"]+)\"", st)
+        if not row or html.unescape(row.group(1)) != c["name"] or html.unescape(row.group(2)) != c["url"]:
+            fail(f"samsung-model-numbers: row for SM-{c['stem']} missing or not matching data/model-codes.json")
+    if not (ROOT / "tests/checker.test.mjs").exists():
+        fail("tests/checker.test.mjs missing")
+        return
+    import os
+    import shutil
+    node = shutil.which("node")
+    ver = subprocess.run([node, "--version"], capture_output=True, text=True).stdout.strip() if node else ""
+    vm_ = re.match(r"v(\d+)\.(\d+)", ver)
+    if not vm_ or (int(vm_.group(1)), int(vm_.group(2))) < (20, 10):
+        warn(f"node 20.10 or newer not found ({ver or 'none'}): tests/checker.test.mjs not run")
+        return
+    r = subprocess.run([node, "--test", "--test-concurrency=2", str(ROOT / "tests/checker.test.mjs")],
+                       capture_output=True, text=True, env={**os.environ, "ESIMWIN_DIR": str(D)}, timeout=120)
+    if r.returncode != 0:
+        lines = [l for l in (r.stdout + r.stderr).splitlines() if re.search(r"not ok|error|expected|actual", l, flags=re.I)]
+        fail("tests/checker.test.mjs failed:\n" + "\n".join(lines[:25]))
+    else:
+        print("node tests: " + (re.search(r"# pass \d+", r.stdout).group(0) if re.search(r"# pass \d+", r.stdout) else "ok"))
 
 
 def smoke(D, urls):

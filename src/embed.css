@@ -1,0 +1,31 @@
+/* eSIM.win embeddable checker (/embed/checker) and the /embed/ page. Tokens come from site.css. */
+/* The frame: one card that fills the iframe, credit line pinned to the bottom */
+.w{min-height:100vh;display:flex;flex-direction:column;padding:1rem 1.1rem .9rem;border:1px solid var(--rule);border-radius:var(--r)}
+.w h1{font-size:clamp(1.45rem,5.5vw,1.85rem);margin:0}
+.w .check{margin-top:.8rem}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.w .field input{font-size:1.08rem;padding:.8rem 0}
+.w .tries{margin-top:.6rem}
+.w .sim{margin:1rem 0 .4rem}
+.w .sim .word{font-size:clamp(2.2rem,10vw,3rem)}
+.w .sim.idle .word{font-size:1.6rem}
+.wsteps{border-bottom:0;padding:.4rem 0 .2rem}
+.wsteps summary{font:700 1.05rem/1.3 var(--display)}
+.wsteps ol.steps{margin-top:.8rem;font-size:.94rem}
+.credit{margin:auto 0 0;padding-top:.7rem;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1rem;font-size:.82rem;color:var(--muted)}
+.credit a{color:var(--ink);font-weight:700}
+
+/* The /embed/ page: live preview, colour choice, the code */
+.demo{margin:1.6rem 0 0}
+.demo iframe{display:block;width:100%;max-width:640px;border:0;border-radius:var(--r);background:var(--paper)}
+.theme{border:0;padding:0;margin:0 0 .9rem;display:flex;flex-wrap:wrap;gap:.45rem}
+.theme legend{float:left;width:100%;font-weight:600;margin:0 0 .45rem;padding:0}
+.theme label{display:inline-flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:.3rem .85rem;font-size:.9rem;cursor:pointer}
+.theme label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.theme input{margin:0;accent-color:var(--chip-deep)}
+/* The snippet is the thing you slot into your page, so it gets the SIM card's cut corner */
+.snip pre{margin:0 0 .8rem;padding:1rem calc(var(--cut) + .4rem) 1rem 1.1rem;background:var(--card);color:var(--ink);
+  border-radius:var(--r) 0 var(--r) var(--r);clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%);
+  font:500 .84rem/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.snip code{font:inherit}
+.snip .hint{display:inline-block;margin:0 0 0 .8rem}

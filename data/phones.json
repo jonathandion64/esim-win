@@ -1,5 +1,5 @@
 {
- "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page.",
+ "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page. maker = key into brand_info for a one-brand line of the Other brands group (its maker pages, use-abroad steps and limits). exact = one page per exact phone model (kind \"model\", plan W2): line = the model line's slug, row = the model's name in that line's models[] table; rows = model numbers and regions from the maker's own pages.",
  "verdict_source": "esimgenius lib/device-compat.ts @ origin/main, read 2026-12-03",
  "verdict_list_reviewed": "2026-09-11",
  "launch_date": "2026-12-03",
@@ -133,6 +133,441 @@
   "google-fix": {
    "title": "Fix mobile connectivity issues (Pixel Phone Help)",
    "url": "https://support.google.com/pixelphone/answer/14116080?hl=en",
+   "read": "2026-12-03"
+  },
+  "apple-roam": {
+   "title": "About cellular data roaming options for your iPhone and iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/109037",
+   "read": "2026-12-03"
+  },
+  "apple-android": {
+   "title": "Transfer your eSIM from Android to iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/123878",
+   "read": "2026-12-03"
+  },
+  "apple-erase": {
+   "title": "How to erase an eSIM on your iPhone or iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/102421",
+   "read": "2026-12-03"
+  },
+  "apple-sell": {
+   "title": "What to do before you sell, give away, or trade in your iPhone or iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/109511",
+   "read": "2026-12-03"
+  },
+  "apple-ipad-esim": {
+   "title": "Set up eSIM on iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/119592",
+   "read": "2026-12-03"
+  },
+  "apple-ipad-carriers": {
+   "title": "Find wireless carriers and worldwide service providers that offer eSIM service on iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/119577",
+   "read": "2026-12-03"
+  },
+  "apple-watch-cell": {
+   "title": "Set up cellular on Apple Watch (Apple Support)",
+   "url": "https://support.apple.com/en-us/119601",
+   "read": "2026-12-03"
+  },
+  "apple-watch-dual": {
+   "title": "Use Dual SIM with Apple Watch GPS + Cellular models (Apple Support)",
+   "url": "https://support.apple.com/en-us/102359",
+   "read": "2026-12-03"
+  },
+  "apple-hotspot": {
+   "title": "Connect to the Personal Hotspot of an iPhone or iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/111785",
+   "read": "2026-12-03"
+  },
+  "samsung-roam": {
+   "title": "How do I turn international data roaming on or off on my Samsung Galaxy device? (Samsung UK support, updated 5 Jun 2026)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/",
+   "read": "2026-12-03"
+  },
+  "samsung-esim-max": {
+   "title": "What is the maximum number of eSIM profiles for my Galaxy device? (Samsung Gulf support, updated 2 Jun 2025)",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/what-is-the-maximum-number-of-esim-profiles-for-my-galaxy-device/",
+   "read": "2026-12-03"
+  },
+  "samsung-esim-active": {
+   "title": "How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026)",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/",
+   "read": "2026-12-03"
+  },
+  "samsung-sim-types": {
+   "title": "Dual SIM phones: how to configure pSIM and eSIM devices (Samsung US)",
+   "url": "https://www.samsung.com/us/smartphones/dual-sim-psim-esim-phones/",
+   "read": "2026-12-03"
+  },
+  "samsung-model": {
+   "title": "How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026)",
+   "url": "https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/",
+   "read": "2026-12-03"
+  },
+  "samsung-hotspot": {
+   "title": "How to use and configure a Mobile Hotspot on your Galaxy phone (Samsung New Zealand support, updated 11 Nov 2021)",
+   "url": "https://www.samsung.com/nz/support/mobile-devices/how-to-use-and-configure-a-mobile-hotspot-on-your-galaxy-phone/",
+   "read": "2026-12-03"
+  },
+  "google-network": {
+   "title": "Connect to mobile networks on a Pixel phone (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/2926415?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-transfer": {
+   "title": "Transfer a SIM to a new phone (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16115951?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-esim-about": {
+   "title": "Learn more about eSIMs (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16115741?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-hotspot": {
+   "title": "Share a mobile connection by hotspot or tethering on Android (Android Help)",
+   "url": "https://support.google.com/android/answer/9059108?hl=en",
+   "read": "2026-12-03"
+  },
+  "chromebook-esim": {
+   "title": "Set up an eSIM or SIM for mobile data (Chromebook Help)",
+   "url": "https://support.google.com/chromebook/answer/10963534?hl=en",
+   "read": "2026-12-03"
+  },
+  "chromebook-mobile": {
+   "title": "Connect to a mobile data network (Chromebook Help)",
+   "url": "https://support.google.com/chromebook/answer/1059122?hl=en",
+   "read": "2026-12-03"
+  },
+  "ms-esim": {
+   "title": "Use an eSIM to get a cellular data connection on your Windows PC (Microsoft Support)",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-an-esim-to-get-a-cellular-data-connection-on-your-windows-pc",
+   "read": "2026-12-03"
+  },
+  "ms-cellular": {
+   "title": "Cellular settings in Windows (Microsoft Support)",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/cellular-settings-in-windows",
+   "read": "2026-12-03"
+  },
+  "xiaomi-esim": {
+   "title": "Carriers which support eSIM on your Xiaomi smartphone/smartwatch (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/esim/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-count": {
+   "title": "How many eSIM cards can be added to Xiaomi phones? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-535492/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-15": {
+   "title": "Does the Xiaomi 15 support eSIM card? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-541782/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-15u": {
+   "title": "Does the Xiaomi 15 Ultra support eSIM card? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-541849/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-15t": {
+   "title": "Xiaomi 15T FAQ (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-607966/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-17u": {
+   "title": "Xiaomi 17 Ultra FAQ (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-667490/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-data": {
+   "title": "How to set the default SIM card for mobile data on the Xiaomi 14T? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-513140/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-roam": {
+   "title": "How to manage advanced settings? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/article/KA-36297/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-add": {
+   "title": "How to add an eSIM card from Settings? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/article/KA-36300/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-apply": {
+   "title": "How to apply for an eSIM card? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/article/KA-36305/",
+   "read": "2026-12-03"
+  },
+  "xiaomi-eid": {
+   "title": "How to check EID on the Xiaomi 14T Pro? (Xiaomi Global support)",
+   "url": "https://www.mi.com/global/support/faq/details/KA-503634/",
+   "read": "2026-12-03"
+  },
+  "honor-esim": {
+   "title": "HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026)",
+   "url": "https://www.honor.com/global/tech/honor-esim/",
+   "read": "2026-12-03"
+  },
+  "honor-esim-guide": {
+   "title": "eSIM (HONOR Global support)",
+   "url": "https://www.honor.com/global/support/content/en-us15873146/",
+   "read": "2026-12-03"
+  },
+  "honor-dual": {
+   "title": "Configure Dual SIM Settings (HONOR Malaysia support)",
+   "url": "https://www.honor.com/my/support/content/en-us15832339/",
+   "read": "2026-12-03"
+  },
+  "honor-data": {
+   "title": "Unable to access the Internet using mobile data (HONOR Malaysia support)",
+   "url": "https://www.honor.com/my/support/content/en-us00409919/",
+   "read": "2026-12-03"
+  },
+  "vivo-list": {
+   "title": "Which vivo phones support eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
+   "read": "2026-12-03"
+  },
+  "vivo-dual": {
+   "title": "Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777",
+   "read": "2026-12-03"
+  },
+  "vivo-add": {
+   "title": "How to activate eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772",
+   "read": "2026-12-03"
+  },
+  "vivo-what": {
+   "title": "What is eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72770",
+   "read": "2026-12-03"
+  },
+  "vivo-transfer": {
+   "title": "How to transfer eSIM? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72776",
+   "read": "2026-12-03"
+  },
+  "vivo-carriers": {
+   "title": "What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3": {
+   "title": "Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-4b": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (4b), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-4a": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3a-pro": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (3a) Pro, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/33045821782545-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3a": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-3a-lite": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (3a) Lite, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-cmf-2-pro": {
+   "title": "Does the Phone support eSIM? (CMF by Nothing Phone 2 Pro, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-2a-plus": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (2a) Plus, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185287909649-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-2a": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (2a), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/22960579440913-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-2": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (2), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185123585809-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-phone-1": {
+   "title": "Does the Phone support eSIM? (Nothing Phone (1), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185106413457-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-cmf-1": {
+   "title": "Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM",
+   "read": "2026-12-03"
+  },
+  "nothing-data": {
+   "title": "How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2",
+   "read": "2026-12-03"
+  },
+  "nothing-roam": {
+   "title": "What is data roaming? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming",
+   "read": "2026-12-03"
+  },
+  "nothing-dual": {
+   "title": "How does dual SIM work? (Nothing Phone (3), Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work",
+   "read": "2026-12-03"
+  },
+  "apple-spec-17e": {
+   "url": "https://support.apple.com/en-us/126470",
+   "title": "iPhone 17e - Tech Specs (Apple Support, US)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-17e-uk": {
+   "url": "https://support.apple.com/en-gb/126470",
+   "title": "iPhone 17e - Tech Specs (Apple Support UK)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-air": {
+   "url": "https://support.apple.com/en-us/125092",
+   "title": "iPhone Air - Tech Specs (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-duo": {
+   "url": "https://support.apple.com/en-us/148588",
+   "title": "iPhone Duo - Tech Specs (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-se3": {
+   "url": "https://support.apple.com/en-us/111866",
+   "title": "iPhone SE (3rd generation) - Tech Specs (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "ss-a165f-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-grey-128gb-sm-a165fzabeub/",
+   "title": "Galaxy A16 4G, SM-A165F (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a166b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166bzkdeub/",
+   "title": "Galaxy A16 5G, SM-A166B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a166w-ca": {
+   "url": "https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166wzkaxac/",
+   "title": "Galaxy A16 5G, SM-A166W (Samsung Canada shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a266b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a26-5g-mint-256gb-sm-a266blgceub/",
+   "title": "Galaxy A26 5G, SM-A266B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a266u-us": {
+   "url": "https://www.samsung.com/us/smartphones/galaxy-a26/buy/galaxy-a26-5g-black-128gb-sku-sm-a266uzkaxaa/",
+   "title": "Galaxy A26 5G, SM-A266U1 (Samsung US shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a366b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-lime-256gb-sm-a366blggeub/",
+   "title": "Galaxy A36 5G, SM-A366B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a366u-us": {
+   "url": "https://www.samsung.com/us/smartphones/galaxy-a36/buy/galaxy-a36-5g-128gb-unlocked-sku-sm-a366ulvaxaa/",
+   "title": "Galaxy A36 5G, SM-A366U1 (Samsung US shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a366w-ca": {
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366wzkaxac/",
+   "title": "Galaxy A36 5G, SM-A366W (Samsung Canada shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a356b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356bzkbeub/",
+   "title": "Galaxy A35 5G, SM-A356B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a356w-ca": {
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a35-5g-sm-a356wzkaxac/",
+   "title": "Galaxy A35 5G, SM-A356W (Samsung Canada shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a356n-kr": {
+   "url": "https://www.samsung.com/sec/smartphones/galaxy-a35-5g-a356/SM-A356NZKWKOO/",
+   "title": "Galaxy A35 5G, SM-A356N (Samsung Korea shop, in Korean)",
+   "read": "2026-12-03"
+  },
+  "ss-a556b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a55-5g-awesome-iceblue-128gb-sm-a556blbaeub/",
+   "title": "Galaxy A55 5G, SM-A556B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a566b-uk": {
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a56-5g-awesome-pink-256gb-sm-a566bliceub/",
+   "title": "Galaxy A56 5G, SM-A566B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a566w-ca": {
+   "url": "https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566wzkaxac/",
+   "title": "Galaxy A56 5G, SM-A566W (Samsung Canada shop)",
+   "read": "2026-12-03"
+  },
+  "ss-s711b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s23-fe-mint-128gb-sm-s711blgdeub/",
+   "title": "Galaxy S23 FE, SM-S711B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-s711n-kr": {
+   "url": "https://www.samsung.com/sec/smartphones/galaxy-s23-fe-5g-s711/SM-S711NZAWKOD/",
+   "title": "Galaxy S23 FE, SM-S711N (Samsung Korea shop, in Korean)",
+   "read": "2026-12-03"
+  },
+  "ss-s721b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-fe-blue-128gb-sm-s721blbdeub/",
+   "title": "Galaxy S24 FE, SM-S721B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-s721w-ca": {
+   "url": "https://www.samsung.com/ca/smartphones/galaxy-s/galaxy-s24-fe-blue-256gb-sm-s721wlbexac/",
+   "title": "Galaxy S24 FE, SM-S721W (Samsung Canada shop)",
+   "read": "2026-12-03"
+  },
+  "ss-s721n-kr": {
+   "url": "https://www.samsung.com/sec/smartphones/galaxy-s24-fe-s721/SM-S721NZKWKOO/",
+   "title": "Galaxy S24 FE, SM-S721N (Samsung Korea shop, in Korean)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-xr": {
+   "url": "https://support.apple.com/en-us/111868",
+   "title": "iPhone XR - Technical Specifications (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "apple-spec-se2": {
+   "url": "https://support.apple.com/en-us/111882",
+   "title": "iPhone SE (2nd generation) - Tech Specs (Apple Support)",
+   "read": "2026-12-03"
+  },
+  "ss-a546b-uk": {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a54-5g-green-128gb-sm-a546blgceub/",
+   "title": "Galaxy A54 5G, SM-A546B (Samsung UK shop)",
+   "read": "2026-12-03"
+  },
+  "ss-a546w-ca": {
+   "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a54-5g-awesome-graphite-128gb-sm-a546wzkbxac/",
+   "title": "Galaxy A54 5G, SM-A546W (Samsung Canada shop)",
    "read": "2026-12-03"
   }
  },
@@ -4096,11 +4531,322 @@
    "slug": "xiaomi",
    "name": "Xiaomi phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "Xiaomi's eSIM page lists 32 phones with eSIM, each with the carriers that support it, country by country.",
+     "sources": [
+      "xiaomi-esim"
+     ]
+    }
+   ],
+   "sources": [
+    "xiaomi-esim"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-27",
-   "list_order": 31
+   "publish_at": "2026-12-04",
+   "list_order": 31,
+   "maker": "xiaomi",
+   "verdict_note": "Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.",
+   "models": [
+    {
+     "name": "Xiaomi 18 Pro Max",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 54 countries and regions."
+    },
+    {
+     "name": "Xiaomi 18 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 51 countries and regions."
+    },
+    {
+     "name": "POCO X8s",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 41 countries and regions."
+    },
+    {
+     "name": "POCO F9 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "POCO F9 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 52 countries and regions."
+    },
+    {
+     "name": "Redmi Note 17 Pro Max",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 61 countries and regions."
+    },
+    {
+     "name": "Redmi Note 17 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 62 countries and regions."
+    },
+    {
+     "name": "Xiaomi 17",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 56 countries and regions."
+    },
+    {
+     "name": "Xiaomi 17 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-17u"
+     ],
+     "dual": "nano SIM + eSIM, or 2 eSIMs",
+     "note": "eSIM carriers listed in 51 countries and regions. Xiaomi: the Leica Version supports either dual eSIM or single eSIM."
+    },
+    {
+     "name": "Xiaomi 17T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 64 countries and regions."
+    },
+    {
+     "name": "Xiaomi 17T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 64 countries and regions."
+    },
+    {
+     "name": "Redmi Note 15 Pro+ 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 55 countries and regions."
+    },
+    {
+     "name": "Redmi Note 15 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 58 countries and regions."
+    },
+    {
+     "name": "POCO F8 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "POCO F8 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 54 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15t"
+     ],
+     "dual": "nano SIM + eSIM, or 2 eSIMs",
+     "note": "eSIM carriers listed in 56 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 57 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15u"
+     ],
+     "dual": "2 eSIMs (up to 10 stored)",
+     "note": "eSIM carriers listed in 39 countries and regions."
+    },
+    {
+     "name": "Xiaomi 15",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15"
+     ],
+     "dual": "2 eSIMs (up to 10 stored)",
+     "note": "eSIM carriers listed in 45 countries and regions."
+    },
+    {
+     "name": "Redmi Note 14 Pro+ 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 53 countries and regions."
+    },
+    {
+     "name": "Redmi Note 14 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "Xiaomi 14T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-count"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions. Xiaomi: takes an eSIM in either SIM slot."
+    },
+    {
+     "name": "Xiaomi 14T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-count"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions. Xiaomi: takes an eSIM in either SIM slot."
+    },
+    {
+     "name": "Xiaomi 14",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 59 countries and regions."
+    },
+    {
+     "name": "Redmi Note 13 Pro+ 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 60 countries and regions."
+    },
+    {
+     "name": "Redmi Note 13 Pro 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 60 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 50 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 59 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 27 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 29 countries and regions."
+    },
+    {
+     "name": "Xiaomi 13 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 29 countries and regions."
+    },
+    {
+     "name": "Xiaomi 12T Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "xiaomi-esim"
+     ],
+     "note": "eSIM carriers listed in 44 countries and regions."
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4111,7 +4857,7 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-01-29",
+   "publish_at": null,
    "list_order": 32
   },
   {
@@ -4640,7 +5386,7 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-06",
+   "publish_at": null,
    "list_order": 34
   },
   {
@@ -4652,20 +5398,146 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-08",
+   "publish_at": null,
    "list_order": 33
   },
   {
    "brand": "other",
    "line": "Nothing Phone (2) or newer",
    "slug": "nothing-phone",
-   "name": "Nothing Phone",
+   "name": "Nothing phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "Nothing's support centre answers the eSIM question phone by phone: the Phone (3) has eSIM, 6 phones have it only in versions sold in Japan, 5 have none.",
+     "sources": [
+      "nothing-phone-4b",
+      "nothing-phone-4a",
+      "nothing-phone-3",
+      "nothing-phone-3a-pro",
+      "nothing-phone-3a",
+      "nothing-phone-3a-lite",
+      "nothing-cmf-2-pro",
+      "nothing-phone-2a-plus",
+      "nothing-phone-2a",
+      "nothing-phone-2",
+      "nothing-phone-1",
+      "nothing-cmf-1"
+     ]
+    }
+   ],
+   "sources": [
+    "nothing-phone-3"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-10",
-   "list_order": 35
+   "publish_at": "2026-12-04",
+   "list_order": 35,
+   "maker": "nothing",
+   "verdict_note": "Nothing says the Phone (3) supports eSIM. Of the other Nothing and CMF phones with an eSIM answer on its support centre, 6 have eSIM only in the versions sold in Japan and 5 have none, including the Phone (2).",
+   "models": [
+    {
+     "name": "Nothing Phone (4b)",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-4b"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (4a)",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-4a"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (3)",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "nothing-phone-3"
+     ]
+    },
+    {
+     "name": "Nothing Phone (3a) Pro",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-3a-pro"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (3a)",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-3a"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (3a) Lite",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-phone-3a-lite"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "CMF Phone 2 Pro",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-cmf-2-pro"
+     ],
+     "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (2a) Plus",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-2a-plus"
+     ]
+    },
+    {
+     "name": "Nothing Phone (2a)",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-2a"
+     ]
+    },
+    {
+     "name": "Nothing Phone (2)",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-2"
+     ]
+    },
+    {
+     "name": "Nothing Phone (1)",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-phone-1"
+     ]
+    },
+    {
+     "name": "CMF Phone 1",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "nothing-cmf-1"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4673,11 +5545,208 @@
    "slug": "honor",
    "name": "Honor phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "Honor's eSIM page lists 23 phones with eSIM and, country by country, the carriers that support eSIM.",
+     "sources": [
+      "honor-esim"
+     ]
+    }
+   ],
+   "sources": [
+    "honor-esim"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-12",
-   "list_order": 36
+   "publish_at": "2026-12-04",
+   "list_order": 36,
+   "maker": "honor",
+   "verdict_note": "Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. Honor adds that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.",
+   "models": [
+    {
+     "name": "Honor Magic8 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic7 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic6 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic5 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic4 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic V5",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic V3",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic V2",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic Vs",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 600 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 600",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 400 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 400",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 200 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 200",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 90",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic8 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor Magic7 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 600 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor 400 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor X9d",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor X9c",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "name": "Honor X8c",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-esim"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4688,20 +5757,299 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-14",
+   "publish_at": null,
    "list_order": 37
   },
   {
    "brand": "other",
    "line": "Vivo X90 or newer",
    "slug": "vivo",
-   "name": "Vivo X phones",
+   "name": "vivo phones",
    "verdict": "maybe",
-   "facts": [],
-   "sources": [],
+   "facts": [
+    {
+     "text": "vivo's eSIM list names 32 phones; on 10 of them vivo supports eSIM only in some regions.",
+     "sources": [
+      "vivo-list"
+     ]
+    }
+   ],
+   "sources": [
+    "vivo-list"
+   ],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-16",
-   "list_order": 38
+   "publish_at": "2026-12-04",
+   "list_order": 38,
+   "maker": "vivo",
+   "verdict_note": "vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions. Find yours in the table, then test it with the steps below.",
+   "models": [
+    {
+     "name": "vivo X500 E",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X500",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X500 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X500 Pro Max",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X Fold6",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300 Ultra",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200T",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X300 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X Fold5",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200 FE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X200 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X100 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo X90 Pro",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V80",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V80 Lite 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V70 FE",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V70",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V60",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in the Middle East and Africa, vivo says."
+    },
+    {
+     "name": "vivo V60 Lite 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V50",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in some regions, vivo says."
+    },
+    {
+     "name": "vivo V50e",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe, vivo says."
+    },
+    {
+     "name": "vivo V50 Lite 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe, vivo says."
+    },
+    {
+     "name": "vivo V40",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe and Latin America, vivo says."
+    },
+    {
+     "name": "vivo V40 SE",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V40 SE 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V40 Lite",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "name": "vivo V29 Lite 5G",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe, vivo says."
+    },
+    {
+     "name": "vivo V29",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "vivo-list"
+     ],
+     "note": "eSIM only in Europe and Latin America, vivo says."
+    },
+    {
+     "name": "vivo Y31 5G",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "vivo-list"
+     ]
+    }
+   ]
   },
   {
    "brand": "other",
@@ -4712,7 +6060,7 @@
    "facts": [],
    "sources": [],
    "checked": "2026-12-03",
-   "publish_at": "2027-02-18",
+   "publish_at": null,
    "list_order": 39
   },
   {
@@ -5182,6 +6530,2323 @@
      "google-dual"
     ]
    }
+  },
+  "xiaomi": {
+   "name": "Xiaomi",
+   "codes_note": {
+    "text": "The phones on Xiaomi's eSIM page, as Xiaomi names them (Xiaomi, Redmi and POCO), each with the number of countries and regions where Xiaomi lists carriers that support its eSIM. For a phone that is not here, use the test below.",
+    "sources": [
+     "xiaomi-esim"
+    ]
+   },
+   "eid": {
+    "text": "on the Xiaomi 14T Pro, Settings → About phone → Detailed info and specs → Status → EID",
+    "sources": [
+     "xiaomi-eid"
+    ]
+   },
+   "add": {
+    "text": "on the Xiaomi 15, Settings → Mobile networks → Turn on eSIM → Manage SIM → Add eSIM",
+    "sources": [
+     "xiaomi-15"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: on the Xiaomi 15, Settings → Mobile networks → Turn on eSIM → Manage SIM → Add eSIM. Xiaomi's general article names the menu Settings → SIM cards & mobile networks → Manage eSIM → Add mobile plan.",
+     "sources": [
+      "xiaomi-15",
+      "xiaomi-add"
+     ]
+    },
+    {
+     "text": "Use it for data: on the Xiaomi 14T, Settings → Mobile networks, choose the travel eSIM under Data SIM and turn on Mobile data. Xiaomi says the SIM used for data stays the default until you select another.",
+     "sources": [
+      "xiaomi-data"
+     ]
+    },
+    {
+     "text": "Turn on Data roaming: Settings → SIM cards & mobile networks → Advanced settings → Data roaming.",
+     "sources": [
+      "xiaomi-roam"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Xiaomi lists eSIM support carrier by carrier, country by country, and says eSIM availability may vary depending on country, region and carrier.",
+     "sources": [
+      "xiaomi-esim",
+      "xiaomi-15t"
+     ]
+    },
+    {
+     "text": "On some phones, Xiaomi says, the eSIM and SIM 2 can't be used at the same time: with two SIM cards inserted, the eSIM can't be activated until SIM 2 is turned off.",
+     "sources": [
+      "xiaomi-add"
+     ]
+    },
+    {
+     "text": "Some models can use only one eSIM at a time, even with several added.",
+     "sources": [
+      "xiaomi-apply"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Xiaomi says the eSIM generally takes the second SIM slot, next to the SIM in the first, and that some models, such as the Xiaomi 15, 15 Ultra, 14T and 14T Pro, take an eSIM in either slot. On some phones the eSIM can't run next to a second physical SIM.",
+    "sources": [
+     "xiaomi-count",
+     "xiaomi-add"
+    ]
+   },
+   "store": {
+    "text": "Xiaomi says each SIM slot can hold up to 5 eSIMs, depending on the memory each one uses. The Xiaomi 15 and 15 Ultra store up to 10 and use two at once.",
+    "sources": [
+     "xiaomi-count",
+     "xiaomi-15",
+     "xiaomi-15u"
+    ]
+   },
+   "find": {
+    "q": "Where do I find the phone's EID?",
+    "text": "Xiaomi's general article: Settings → SIM cards & mobile networks, turn on Use eSIM, then Manage eSIM → View device EID. On the Xiaomi 14T Pro: Settings → About phone → Detailed info and specs → Status → EID.",
+    "sources": [
+     "xiaomi-apply",
+     "xiaomi-eid"
+    ]
+   }
+  },
+  "honor": {
+   "name": "Honor",
+   "codes_note": {
+    "text": "The phones on Honor's eSIM page, as Honor names them. For a phone that is not here, use the test below.",
+    "sources": [
+     "honor-esim"
+    ]
+   },
+   "eid": {
+    "text": "Settings → About phone → EID",
+    "sources": [
+     "honor-esim-guide"
+    ]
+   },
+   "add": {
+    "text": "Settings → Mobile network → SIM management → Add eSIM",
+    "sources": [
+     "honor-esim"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: Settings → Mobile network → SIM management → Add eSIM.",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "Use it for data and keep your home SIM for calls: in Settings → Mobile network → SIM management, set the travel eSIM as the default mobile data SIM and your home SIM as the default calling SIM.",
+     "sources": [
+      "honor-dual"
+     ]
+    },
+    {
+     "text": "Turn on data roaming: swipe down from the status bar, touch and hold Mobile data, and turn on Data roaming.",
+     "sources": [
+      "honor-data"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Depending on the country the phone comes from, eSIM may not be supported even on a model Honor lists.",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "eSIM service may vary depending on the country and carrier.",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "Only one eSIM can be used at a time.",
+     "sources": [
+      "honor-esim-guide"
+     ]
+    },
+    {
+     "text": "With a physical SIM in the SIM 2 slot, the phone asks you to turn SIM 2 off when you add an eSIM.",
+     "sources": [
+      "honor-esim-guide"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "On dual SIM Honor phones, yes. The eSIM takes the place of SIM 2, and in Settings → Mobile network → SIM management you set one SIM as the default for mobile data and the other as the default for calls.",
+    "sources": [
+     "honor-esim-guide",
+     "honor-dual"
+    ]
+   },
+   "store": {
+    "text": "Several, up to the capacity of the phone's eSIM chip. Only one eSIM can be used at a time.",
+    "sources": [
+     "honor-esim-guide"
+    ]
+   },
+   "find": {
+    "q": "Where do I find the phone's EID?",
+    "text": "Honor says the EID is on the box the phone came in, or in Settings → About phone → EID.",
+    "sources": [
+     "honor-esim"
+    ]
+   }
+  },
+  "vivo": {
+   "name": "vivo",
+   "codes_note": {
+    "text": "The phones on vivo's eSIM list, with the regions vivo gives. For a phone that is not here, use the test below.",
+    "sources": [
+     "vivo-list"
+    ]
+   },
+   "add": {
+    "text": "Settings → Network & internet → SIM card & mobile network, then Add next to eSIM",
+    "sources": [
+     "vivo-add"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Add the travel eSIM: Settings → Network & internet → SIM card & mobile network, tap Add next to eSIM and scan the QR code.",
+     "sources": [
+      "vivo-add"
+     ]
+    },
+    {
+     "text": "Keep your home SIM in SIM 1: vivo phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. In the same menu you choose the physical card or the eSIM for the second line.",
+     "sources": [
+      "vivo-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "On 10 of the models on its list, vivo supports eSIM only in some regions, for example Europe only: see the table.",
+     "sources": [
+      "vivo-list"
+     ]
+    },
+    {
+     "text": "SIM 1, SIM 2 and an eSIM can't run at the same time.",
+     "sources": [
+      "vivo-dual"
+     ]
+    },
+    {
+     "text": "vivo's carrier lists add that eSIM availability may vary depending on country, region and carrier.",
+     "sources": [
+      "vivo-carriers"
+     ]
+    },
+    {
+     "text": "To move an eSIM to another phone, vivo says to contact the carrier.",
+     "sources": [
+      "vivo-transfer"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Yes, with one physical SIM: vivo phones run SIM 1 with SIM 2 or SIM 1 with an eSIM, not all three at once.",
+    "sources": [
+     "vivo-dual"
+    ]
+   },
+   "store": {
+    "text": "vivo says the eSIM chip can store several eSIM numbers and switch between them, and that you can download several eSIMs while two SIM cards are inserted.",
+    "sources": [
+     "vivo-what",
+     "vivo-dual"
+    ]
+   }
+  },
+  "nothing": {
+   "name": "Nothing",
+   "codes_note": {
+    "text": "Every Nothing and CMF phone with an eSIM answer on Nothing's support centre, as Nothing names them.",
+    "sources": [
+     "nothing-phone-4b",
+     "nothing-phone-4a",
+     "nothing-phone-3",
+     "nothing-phone-3a-pro",
+     "nothing-phone-3a",
+     "nothing-phone-3a-lite",
+     "nothing-cmf-2-pro",
+     "nothing-phone-2a-plus",
+     "nothing-phone-2a",
+     "nothing-phone-2",
+     "nothing-phone-1",
+     "nothing-cmf-1"
+    ]
+   },
+   "abroad": [
+    {
+     "text": "Use the travel eSIM for data: Settings → Network & internet → Internet, choose the SIM and turn Mobile data on.",
+     "sources": [
+      "nothing-data"
+     ]
+    },
+    {
+     "text": "Turn on roaming for it: Settings → Network & internet → SIMs → Roaming.",
+     "sources": [
+      "nothing-roam"
+     ]
+    },
+    {
+     "text": "Keep your home SIM for calls and texts: with dual SIM, both numbers stay on standby at the same time.",
+     "sources": [
+      "nothing-dual"
+     ]
+    }
+   ],
+   "limits": [
+    {
+     "text": "Several phones support eSIM only in the versions sold in Japan (6 in the table).",
+     "sources": [
+      "nothing-phone-4b",
+      "nothing-phone-4a",
+      "nothing-phone-3a-pro",
+      "nothing-phone-3a",
+      "nothing-phone-3a-lite",
+      "nothing-cmf-2-pro"
+     ]
+    },
+    {
+     "text": "Dual SIM Dual Standby: both numbers stay on standby, but the phone can't make a call or use data on both at the same time.",
+     "sources": [
+      "nothing-dual"
+     ]
+    }
+   ],
+   "dual": {
+    "text": "Yes on its dual SIM phones: Nothing says both numbers stay on standby at the same time. You pick which SIM uses data in Settings → Network & internet → Internet.",
+    "sources": [
+     "nothing-dual",
+     "nothing-data"
+    ]
+   }
   }
- }
+ },
+ "exact": [
+  {
+   "kind": "model",
+   "slug": "galaxy-a16",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A16 5G",
+   "name": "Galaxy A16",
+   "title": "Galaxy A16 eSIM: only the A16 5G sold in North America",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A16 5G for North America only, for example the Canadian model SM-A166W. The Galaxy A16 5G sold in Europe (SM-A166B) and the Galaxy A16 without 5G (SM-A165F) are not on it.",
+    "sources": [
+     "samsung-list",
+     "ss-a166w-ca",
+     "ss-a166b-uk",
+     "ss-a165f-uk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "North America",
+     "model": "Galaxy A16 5G",
+     "codes": [
+      {
+       "code": "SM-A166W",
+       "page": "Samsung Canada",
+       "source": "ss-a166w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Europe and other regions",
+     "model": "Galaxy A16 5G",
+     "codes": [
+      {
+       "code": "SM-A166B",
+       "page": "Samsung UK",
+       "source": "ss-a166b-uk"
+      }
+     ],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Any region",
+     "model": "Galaxy A16 (4G)",
+     "codes": [
+      {
+       "code": "SM-A165F",
+       "page": "Samsung UK",
+       "source": "ss-a165f-uk"
+      }
+     ],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A16 5G with the note “Only North America”. It does not name the Galaxy A16 without 5G.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "I bought my Galaxy A16 5G in Europe. Does it have eSIM?",
+     "a": "Samsung's eSIM list names the A16 5G for North America only, so a European A16 5G, such as SM-A166B on Samsung UK's shop, is not on it. The 30-second test settles it: if Settings → About phone → Status shows an EID, the phone has eSIM.",
+     "sources": [
+      "samsung-list",
+      "ss-a166b-uk",
+      "samsung-esim"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a26-5g",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A26",
+   "name": "Galaxy A26 5G",
+   "title": "Galaxy A26 5G eSIM: Samsung lists North America only",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A26 with the note “Only North America”. That covers the US model, SM-A266U1 on Samsung US. The A26 5G sold in Europe, SM-A266B on Samsung UK, is not on the list.",
+    "sources": [
+     "samsung-list",
+     "ss-a266u-us",
+     "ss-a266b-uk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-A266U1",
+       "page": "Samsung US",
+       "source": "ss-a266u-us"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A266B",
+       "page": "Samsung UK",
+       "source": "ss-a266b-uk"
+      }
+     ],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A26 with the note “Only North America”.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the European Galaxy A26 5G have eSIM?",
+     "a": "It is not on Samsung's eSIM list, which names the A26 for North America only. To be sure about your own phone, open Settings → About phone → Status: if an EID is listed, it has eSIM.",
+     "sources": [
+      "samsung-list",
+      "samsung-esim"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a36-5g",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A36",
+   "name": "Galaxy A36 5G",
+   "title": "Galaxy A36 5G eSIM: yes in Europe, North America and Korea",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A36 for Europe, North America and Korea only. Model numbers on Samsung's own shops: SM-A366B in the UK, SM-A366U1 in the US and SM-A366W in Canada. An A36 sold anywhere else is not on the list.",
+    "sources": [
+     "samsung-list",
+     "ss-a366b-uk",
+     "ss-a366u-us",
+     "ss-a366w-ca"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A366B",
+       "page": "Samsung UK",
+       "source": "ss-a366b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-A366U1",
+       "page": "Samsung US",
+       "source": "ss-a366u-us"
+      },
+      {
+       "code": "SM-A366W",
+       "page": "Samsung Canada",
+       "source": "ss-a366w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Korea",
+     "codes": [],
+     "codes_text": "Not found on Samsung Korea's shop",
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A36 with the note “Only Europe, North America, Korea”.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My Galaxy A36 5G is from another country. Does it have eSIM?",
+     "a": "Samsung's list doesn't name the A36 outside Europe, North America and Korea, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID.",
+     "sources": [
+      "samsung-list",
+      "samsung-esim"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a56-5g",
+   "line": "galaxy-a54-a55-a56",
+   "row": "Galaxy A56",
+   "name": "Galaxy A56 5G",
+   "title": "Galaxy A56 5G eSIM: yes, on Samsung's list with no region limit",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A56 with no region note, unlike the A36 or A26. Model numbers on Samsung's own shops: SM-A566B in the UK and SM-A566W in Canada. Samsung still warns that eSIM can depend on the country the phone comes from, so test yours.",
+    "sources": [
+     "samsung-list",
+     "ss-a566b-uk",
+     "ss-a566w-ca"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A566B",
+       "page": "Samsung UK",
+       "source": "ss-a566b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-A566W",
+       "page": "Samsung Canada",
+       "source": "ss-a566w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A56 and the A55 with no region note. The A54 next to them carries the note “Only Europe, North America, Korea, Japan”.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why is the verdict Check and not Yes?",
+     "a": "Our verdicts come from the compatibility list of our partner eSIM Genius, which rates the Galaxy A54, A55 and A56 line as Check because eSIM varies by version. Samsung's own list names the A56 with no region limit, but Samsung warns that eSIM may not be supported on a listed phone, depending on the country of origin.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a35-5g",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A35",
+   "name": "Galaxy A35 5G",
+   "title": "Galaxy A35 5G eSIM: yes in Europe, North America and Korea",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A35 for Europe, North America and Korea only. Model numbers on Samsung's own shops: SM-A356B in the UK, SM-A356W in Canada and SM-A356N in Korea. An A35 sold anywhere else is not on the list.",
+    "sources": [
+     "samsung-list",
+     "ss-a356b-uk",
+     "ss-a356w-ca",
+     "ss-a356n-kr"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A356B",
+       "page": "Samsung UK",
+       "source": "ss-a356b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-A356W",
+       "page": "Samsung Canada",
+       "source": "ss-a356w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Korea",
+     "codes": [
+      {
+       "code": "SM-A356N",
+       "page": "Samsung Korea",
+       "source": "ss-a356n-kr"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A35 with the note “Only Europe, North America, Korea”.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My Galaxy A35 5G is from another country. Does it have eSIM?",
+     "a": "Samsung's list doesn't name the A35 outside Europe, North America and Korea, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID.",
+     "sources": [
+      "samsung-list",
+      "samsung-esim"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a55-5g",
+   "line": "galaxy-a54-a55-a56",
+   "row": "Galaxy A55",
+   "name": "Galaxy A55 5G",
+   "title": "Galaxy A55 5G eSIM: yes, on Samsung's list with no region limit",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A55 with no region note, unlike the A35 or A54. On Samsung UK's shop its model number is SM-A556B. Samsung still warns that eSIM can depend on the country the phone comes from, so test yours.",
+    "sources": [
+     "samsung-list",
+     "ss-a556b-uk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A556B",
+       "page": "Samsung UK",
+       "source": "ss-a556b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A55 and the A56 with no region note. The A54 next to them carries the note “Only Europe, North America, Korea, Japan”, and the A35 “Only Europe, North America, Korea”.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why is the verdict Check and not Yes?",
+     "a": "Our verdicts come from the compatibility list of our partner eSIM Genius, which rates the Galaxy A54, A55 and A56 line as Check because eSIM varies by version. Samsung's own list names the A55 with no region limit, but Samsung warns that eSIM may not be supported on a listed phone, depending on the country of origin.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-s23-fe",
+   "line": "galaxy-s23",
+   "row": "Galaxy S23 FE",
+   "name": "Galaxy S23 FE",
+   "title": "Galaxy S23 FE eSIM: yes, it is on Samsung's eSIM list",
+   "answer": {
+    "text": "Yes. Samsung's eSIM list names the Galaxy S23 FE with no region note. Model numbers on Samsung's own shops: SM-S711B in the UK and SM-S711N in Korea. Samsung adds that eSIM can depend on the country the phone comes from: the 30-second test settles it.",
+    "sources": [
+     "samsung-list",
+     "ss-s711b-uk",
+     "ss-s711n-kr"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-S711B",
+       "page": "Samsung UK",
+       "source": "ss-s711b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Korea",
+     "codes": [
+      {
+       "code": "SM-S711N",
+       "page": "Samsung Korea",
+       "source": "ss-s711n-kr"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S26 FE, S25 FE, S24 FE and S23 FE, with no region note.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which Galaxy FE phones are on Samsung's eSIM list?",
+     "a": "Samsung lists the Galaxy S26 FE, S25 FE, S24 FE and S23 FE. The Galaxy S20 FE and S21 FE are not on its current list.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-s24-fe",
+   "line": "galaxy-s24",
+   "row": "Galaxy S24 FE",
+   "name": "Galaxy S24 FE",
+   "title": "Galaxy S24 FE eSIM: yes, it is on Samsung's eSIM list",
+   "answer": {
+    "text": "Yes. Samsung's eSIM list names the Galaxy S24 FE with no region note. Model numbers on Samsung's own shops: SM-S721B in the UK, SM-S721W in Canada and SM-S721N in Korea. Samsung adds that eSIM can depend on the country the phone comes from: the 30-second test settles it.",
+    "sources": [
+     "samsung-list",
+     "ss-s721b-uk",
+     "ss-s721w-ca",
+     "ss-s721n-kr"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-S721B",
+       "page": "Samsung UK",
+       "source": "ss-s721b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-S721W",
+       "page": "Samsung Canada",
+       "source": "ss-s721w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Korea",
+     "codes": [
+      {
+       "code": "SM-S721N",
+       "page": "Samsung Korea",
+       "source": "ss-s721n-kr"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the Galaxy S26 FE, S25 FE, S24 FE and S23 FE, with no region note.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which Galaxy FE phones are on Samsung's eSIM list?",
+     "a": "Samsung lists the Galaxy S26 FE, S25 FE, S24 FE and S23 FE. The Galaxy S20 FE and S21 FE are not on its current list.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-17e",
+   "line": "iphone-17",
+   "row": "iPhone 17e",
+   "name": "iPhone 17e",
+   "title": "iPhone 17e eSIM: yes, in every version, China included",
+   "answer": {
+    "text": "Yes, in all three versions, including A3635, sold in China mainland, which Apple names among the iPhones with eSIM there. The A3575 version has no SIM tray and takes eSIM only; the other two also take a nano-SIM.",
+    "sources": [
+     "apple-models",
+     "apple-china"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A3575"
+      }
+     ],
+     "region": "United States, Puerto Rico, Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-17e"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3634"
+      }
+     ],
+     "region": "other countries and regions",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM. Dual eSIM support.",
+     "sources": [
+      "apple-models",
+      "apple-spec-17e-uk"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3635"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "yes",
+     "sim": "eSIM or nano-SIM. Up to two eSIMs.",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's US tech specs: Dual eSIM, two active eSIMs, stores eight or more eSIMs, not compatible with physical SIM cards.",
+     "sources": [
+      "apple-spec-17e"
+     ]
+    },
+    {
+     "text": "Apple's UK tech specs: Dual SIM (nano-SIM and eSIM), with Dual eSIM support. Apple adds that eSIM may be disabled on an iPhone bought from some providers.",
+     "sources": [
+      "apple-spec-17e-uk"
+     ]
+    },
+    {
+     "text": "In China mainland, the iPhone 17e is one of five iPhones that support eSIM. It activates by eSIM or a physical nano-SIM and stores up to two eSIMs.",
+     "sources": [
+      "apple-china"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the iPhone 17e have a SIM card slot?",
+     "a": "It depends where it was sold. Apple says the iPhone 17e sold in the US, Puerto Rico, Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, the United Arab Emirates and the U.S. Virgin Islands has no SIM tray. Elsewhere it has a SIM tray for a nano-SIM.",
+     "sources": [
+      "apple-models"
+     ]
+    },
+    {
+     "q": "Can I keep my home line and add a travel eSIM?",
+     "a": "Yes. The iPhone 17e runs two lines at once: two eSIMs, or a nano-SIM and an eSIM on the versions with a SIM tray. Apple's US specs say it stores eight or more eSIMs; the China mainland version stores up to two.",
+     "sources": [
+      "apple-spec-17e",
+      "apple-spec-17e-uk",
+      "apple-china"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "Bought in China mainland? Apple says you can add a local carrier's eSIM when you travel outside China mainland, with Location Services on. With two eSIMs already on the phone, you delete one first, and getting it back means a visit to your carrier's store.",
+    "sources": [
+     "apple-china"
+    ]
+   },
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-air",
+   "line": "iphone-17",
+   "row": "iPhone Air",
+   "name": "iPhone Air",
+   "title": "iPhone Air eSIM: yes, and only eSIM, no SIM tray",
+   "answer": {
+    "text": "Yes, and only eSIM. Apple says iPhone Air has no SIM tray and is not compatible with physical SIM cards, in every version, including A3518 sold in China mainland. It runs two eSIMs at once.",
+    "sources": [
+     "apple-models",
+     "apple-spec-air",
+     "apple-china"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A3260"
+      }
+     ],
+     "region": "United States, Puerto Rico, Bahrain, Canada, Guam, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-air"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3516"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-air"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3517"
+      }
+     ],
+     "region": "other countries and regions",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-air"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3518"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "yes",
+     "sim": "eSIM only. Up to two eSIMs.",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs: Dual eSIM, two active eSIMs, stores eight or more eSIMs, not compatible with physical SIM cards.",
+     "sources": [
+      "apple-spec-air"
+     ]
+    },
+    {
+     "text": "In China mainland, iPhone Air is one of five iPhones that support eSIM. It activates by eSIM only and stores up to two eSIMs.",
+     "sources": [
+      "apple-china"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I put a physical SIM card in the iPhone Air?",
+     "a": "No. Apple says iPhone Air has no SIM tray and is not compatible with physical SIM cards. Your home line has to be an eSIM too, from a carrier that supports eSIM.",
+     "sources": [
+      "apple-models",
+      "apple-spec-air"
+     ]
+    },
+    {
+     "q": "Can I keep my home line and add a travel eSIM?",
+     "a": "Yes. Apple lists two active eSIMs on iPhone Air, so your home eSIM and a travel eSIM can run side by side. Apple adds that an iPhone uses one cellular data network at a time: pick the travel line for Cellular Data.",
+     "sources": [
+      "apple-spec-air",
+      "apple-dual",
+      "apple-travel"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "Bought in China mainland? Apple says you can add a local carrier's eSIM when you travel outside China mainland, with Location Services on. With two eSIMs already on the phone, you delete one first, and getting it back means a visit to your carrier's store.",
+    "sources": [
+     "apple-china"
+    ]
+   },
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-duo",
+   "line": "iphone-18",
+   "row": "iPhone Duo",
+   "name": "iPhone Duo",
+   "title": "iPhone Duo eSIM: yes, and only eSIM, no SIM tray",
+   "answer": {
+    "text": "Yes, and only eSIM. Apple says iPhone Duo has no SIM tray and is not compatible with physical SIM cards, in every version, including A3721 sold in China mainland. It runs two eSIMs at once.",
+    "sources": [
+     "apple-models",
+     "apple-spec-duo",
+     "apple-china"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A3447"
+      }
+     ],
+     "region": "United States, Puerto Rico",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-duo"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3719"
+      }
+     ],
+     "region": "Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-duo"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3720"
+      }
+     ],
+     "region": "other countries and regions",
+     "esim": "yes",
+     "sim": "eSIM only, no SIM tray. Two eSIMs at once.",
+     "sources": [
+      "apple-models",
+      "apple-spec-duo"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A3721"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "yes",
+     "sim": "eSIM only. Up to two eSIMs.",
+     "sources": [
+      "apple-models",
+      "apple-china"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs: Dual eSIM, two active eSIMs, stores eight or more eSIMs, not compatible with physical SIM cards.",
+     "sources": [
+      "apple-spec-duo"
+     ]
+    },
+    {
+     "text": "In China mainland, iPhone Duo is one of five iPhones that support eSIM. It activates by eSIM only and stores up to two eSIMs.",
+     "sources": [
+      "apple-china"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I put a physical SIM card in the iPhone Duo?",
+     "a": "No. Apple says iPhone Duo has no SIM tray and is not compatible with physical SIM cards. Your home line has to be an eSIM too, from a carrier that supports eSIM.",
+     "sources": [
+      "apple-models",
+      "apple-spec-duo"
+     ]
+    },
+    {
+     "q": "Can I keep my home line and add a travel eSIM?",
+     "a": "Yes. Apple lists two active eSIMs on iPhone Duo, so your home eSIM and a travel eSIM can run side by side. Apple adds that an iPhone uses one cellular data network at a time: pick the travel line for Cellular Data.",
+     "sources": [
+      "apple-spec-duo",
+      "apple-dual",
+      "apple-travel"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "Bought in China mainland? Apple says you can add a local carrier's eSIM when you travel outside China mainland, with Location Services on. With two eSIMs already on the phone, you delete one first, and getting it back means a visit to your carrier's store.",
+    "sources": [
+     "apple-china"
+    ]
+   },
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-se-3rd-generation",
+   "line": "iphone-se",
+   "row": "iPhone SE (3rd generation)",
+   "name": "iPhone SE (3rd generation)",
+   "title": "iPhone SE (3rd generation) eSIM: yes, except the China model",
+   "answer": {
+    "text": "Yes, in every version except A2785, sold in China. The 2022 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them.",
+    "sources": [
+     "apple-models",
+     "apple-spec-se3",
+     "apple-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A2595"
+      }
+     ],
+     "region": "United States, Canada, Puerto Rico, U.S. Virgin Islands, Guam, Mexico, Saudi Arabia",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se3"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2782"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se3"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2784"
+      }
+     ],
+     "region": "Russia, Armenia, Belarus, Kazakhstan, Kyrgyzstan",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se3"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2783"
+      }
+     ],
+     "region": "other countries and regions",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se3"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2785"
+      }
+     ],
+     "region": "China",
+     "esim": "no",
+     "sim": "Nano-SIM. Not on Apple's list of iPhones with eSIM in China mainland.",
+     "sources": [
+      "apple-models",
+      "apple-dual"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs for iPhone SE (3rd generation): Dual SIM (nano-SIM and eSIM), with Dual eSIM support.",
+     "sources": [
+      "apple-spec-se3"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, Apple sends owners of the iPhone SE (2nd and 3rd generation) to its page on Dual SIM with an eSIM, not to its two nano-SIM page.",
+     "sources": [
+      "apple-nano"
+     ]
+    },
+    {
+     "text": "In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which iPhone SE is the 3rd generation?",
+     "a": "The 2022 model. Its model numbers are A2595, A2782, A2783, A2784 and A2785. To read yours, open Settings → General → About and tap the part number next to Model Number. The 2020 iPhone SE (2nd generation) has other numbers: A2275, A2296 and A2298.",
+     "sources": [
+      "apple-models",
+      "apple-modelnum"
+     ]
+    },
+    {
+     "q": "Can it use two eSIMs at once?",
+     "a": "Apple's tech specs list Dual eSIM support for the iPhone SE (3rd generation), next to Dual SIM with a nano-SIM and an eSIM. Apple says an iPhone uses one cellular data network at a time.",
+     "sources": [
+      "apple-spec-se3",
+      "apple-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "pixel-7a",
+   "line": "pixel-6-7",
+   "row": "Pixel 7a",
+   "name": "Pixel 7a",
+   "title": "Pixel 7a eSIM: yes, every version, with a nano SIM slot",
+   "answer": {
+    "text": "Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 7a, and eSIM under each of its four model codes. Two eSIMs can run at once if your carrier allows it.",
+    "sources": [
+     "google-specs",
+     "google-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "GWKK3"
+      }
+     ],
+     "region": "5G Sub-6 version",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GHL1X"
+      }
+     ],
+     "region": "5G Sub-6 version",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G0DZQ"
+      }
+     ],
+     "region": "5G mmWave version",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G82U8"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "On the Pixel 8, Pixel 8 Pro and earlier phones, such as the 7a, while you are on a call on one SIM, calls to the other SIM go to voicemail.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can the Pixel 7a use two eSIMs at once?",
+     "a": "Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "pixel-8a",
+   "line": "pixel-8",
+   "row": "Pixel 8a",
+   "name": "Pixel 8a",
+   "title": "Pixel 8a eSIM: yes, every version, with a nano SIM slot",
+   "answer": {
+    "text": "Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 8a, and eSIM under each of its four model codes. Two eSIMs can run at once if your carrier allows it.",
+    "sources": [
+     "google-specs",
+     "google-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "GKV4X"
+      }
+     ],
+     "region": "North America",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G8HHN"
+      }
+     ],
+     "region": "5G mmWave version",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G6GPR"
+      }
+     ],
+     "region": "rest of world",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G576D"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "From the Pixel 8a on, both SIMs can take calls: on a call on one SIM, you can place or answer a call on the other, and the first call goes on hold. Google says this needs mobile data on for both SIMs, automatic data switching for the second SIM, and Wi-Fi calling from the second SIM's carrier.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I take calls on both SIMs?",
+     "a": "Yes, from the Pixel 8a on. Google says you can place or answer a call on the second SIM while the first is on a call, which goes on hold. Mobile data must be on for both SIMs, automatic data switching on for the second SIM, and its carrier must support Wi-Fi calling.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "pixel-9a",
+   "line": "pixel-9",
+   "row": "Pixel 9a",
+   "name": "Pixel 9a",
+   "title": "Pixel 9a eSIM: yes, every version, with a nano SIM slot",
+   "answer": {
+    "text": "Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 9a, and eSIM under each of its three model codes. Two eSIMs can run at once if your carrier allows it.",
+    "sources": [
+     "google-specs",
+     "google-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "GXQ96"
+      }
+     ],
+     "region": "US",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GTF7P"
+      }
+     ],
+     "region": "rest of world",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G3Y12"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "From the Pixel 8a on, both SIMs can take calls: on a call on one SIM, you can place or answer a call on the other, and the first call goes on hold. Google says this needs mobile data on for both SIMs, automatic data switching for the second SIM, and Wi-Fi calling from the second SIM's carrier.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can the Pixel 9a use two eSIMs at once?",
+     "a": "Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "pixel-10a",
+   "line": "pixel-10",
+   "row": "Pixel 10a",
+   "name": "Pixel 10a",
+   "title": "Pixel 10a eSIM: yes, in all three versions Google lists",
+   "answer": {
+    "text": "Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 10a, with one SIM line for all three model codes, unlike the US Pixel 10, 10 Pro and 10 Pro XL, which take eSIM only.",
+    "sources": [
+     "google-specs"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "GE1GQ"
+      }
+     ],
+     "region": "US",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GV0BP"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G4H7L"
+      }
+     ],
+     "region": "rest of world",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google's dual SIM page says that in the US, Pixel 10 and later phones, except the Pixel 10 Pro Fold, can only use an eSIM. The Pixel 10a spec sheet lists a nano SIM and an eSIM: if you rely on a physical SIM, check the SIM tray of a US Pixel 10a before you travel.",
+     "sources": [
+      "google-dual",
+      "google-specs"
+     ]
+    },
+    {
+     "text": "Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can the Pixel 10a use two eSIMs at once?",
+     "a": "Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a54-5g",
+   "line": "galaxy-a54-a55-a56",
+   "row": "Galaxy A54",
+   "name": "Galaxy A54 5G",
+   "title": "Galaxy A54 5G eSIM: yes in Europe, North America, Korea and Japan",
+   "answer": {
+    "text": "Samsung's eSIM list names the Galaxy A54 for Europe, North America, Korea and Japan only. Model numbers on Samsung's own shops: SM-A546B in the UK and SM-A546W in Canada. An A54 sold anywhere else is not on the list.",
+    "sources": [
+     "samsung-list",
+     "ss-a546b-uk",
+     "ss-a546w-ca"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Europe",
+     "codes": [
+      {
+       "code": "SM-A546B",
+       "page": "Samsung UK",
+       "source": "ss-a546b-uk"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "North America",
+     "codes": [
+      {
+       "code": "SM-A546W",
+       "page": "Samsung Canada",
+       "source": "ss-a546w-ca"
+      }
+     ],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Korea",
+     "codes": [],
+     "codes_text": "Not found on Samsung Korea's shop",
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "listed",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Other countries and regions",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A54 with the note “Only Europe, North America, Korea, Japan”. The A55 and A56 next to it carry no region note.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My Galaxy A54 5G is from another country. Does it have eSIM?",
+     "a": "Samsung's list doesn't name the A54 outside Europe, North America, Korea and Japan, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID.",
+     "sources": [
+      "samsung-list",
+      "samsung-esim"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-xr",
+   "line": "iphone-xr-xs",
+   "row": "iPhone XR",
+   "name": "iPhone XR",
+   "title": "iPhone XR eSIM: yes, except China mainland, Hong Kong and Macao",
+   "answer": {
+    "text": "Yes, except the XR bought in China mainland, Hong Kong or Macao, which Apple lists with two nano-SIM cards; its China mainland model number is A2108. Apple's eSIM page asks for an iPhone XS, iPhone XS Max, iPhone XR or later, and the XR's tech specs give Dual SIM with a nano-SIM and an eSIM.",
+    "sources": [
+     "apple-nano",
+     "apple-models",
+     "apple-esim",
+     "apple-spec-xr"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A1984"
+      }
+     ],
+     "region": "",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2105"
+      }
+     ],
+     "region": "",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2106"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2107"
+      }
+     ],
+     "region": "",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2108"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "no",
+     "sim": "Two nano-SIM cards",
+     "sources": [
+      "apple-models",
+      "apple-nano"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs: Dual SIM (nano-SIM and eSIM). Apple adds that eSIM is not supported in all regions.",
+     "sources": [
+      "apple-spec-xr"
+     ]
+    },
+    {
+     "text": "Apple's two nano-SIM page lists the iPhone XR among the models with Dual SIM with two nano-SIM cards when bought in China mainland, Hong Kong or Macao.",
+     "sources": [
+      "apple-nano"
+     ]
+    },
+    {
+     "text": "Apple gives a region for two XR model numbers only: A2106 (Japan) and A2108 (China mainland).",
+     "sources": [
+      "apple-models"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "My iPhone XR is from Hong Kong. Does it have eSIM?",
+     "a": "Apple lists the iPhone XR bought in China mainland, Hong Kong or Macao among the models with Dual SIM with two nano-SIM cards, so it may have no eSIM. Check yours: open Settings → General → About and scroll down. If an EID is listed, it has eSIM.",
+     "sources": [
+      "apple-nano",
+      "apple-eid"
+     ]
+    },
+    {
+     "q": "Can the iPhone XR use two eSIMs at once?",
+     "a": "Apple's tech specs for the XR give Dual SIM with a nano-SIM and an eSIM. Dual SIM with two eSIMs is a feature Apple lists for iPhone 13 models and later.",
+     "sources": [
+      "apple-spec-xr",
+      "apple-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "iphone-se-2nd-generation",
+   "line": "iphone-se",
+   "row": "iPhone SE (2nd generation)",
+   "name": "iPhone SE (2nd generation)",
+   "title": "iPhone SE (2nd generation) eSIM: yes, except the China model",
+   "answer": {
+    "text": "Yes, in every version except A2298, sold in China mainland. The 2020 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them.",
+    "sources": [
+     "apple-models",
+     "apple-spec-se2",
+     "apple-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "A2275"
+      }
+     ],
+     "region": "Canada, United States",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se2"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2296"
+      }
+     ],
+     "region": "other countries and regions",
+     "esim": "yes",
+     "sim": "Nano-SIM and eSIM",
+     "sources": [
+      "apple-models",
+      "apple-spec-se2"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "A2298"
+      }
+     ],
+     "region": "China mainland",
+     "esim": "no",
+     "sim": "Nano-SIM. Not on Apple's list of iPhones with eSIM in China mainland.",
+     "sources": [
+      "apple-models",
+      "apple-dual"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Apple's tech specs for iPhone SE (2nd generation): Dual SIM (nano-SIM and eSIM). Apple adds that eSIM is not supported in all regions.",
+     "sources": [
+      "apple-spec-se2"
+     ]
+    },
+    {
+     "text": "In Hong Kong and Macao, Apple sends owners of the iPhone SE (2nd and 3rd generation) to its page on Dual SIM with an eSIM, not to its two nano-SIM page.",
+     "sources": [
+      "apple-nano"
+     ]
+    },
+    {
+     "text": "In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM.",
+     "sources": [
+      "apple-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which iPhone SE is the 2nd generation?",
+     "a": "The 2020 model. Its model numbers are A2275, A2296 and A2298. To read yours, open Settings → General → About and tap the part number next to Model Number. The 2022 iPhone SE (3rd generation) has other numbers: A2595, A2782, A2783, A2784 and A2785.",
+     "sources": [
+      "apple-models",
+      "apple-modelnum"
+     ]
+    },
+    {
+     "q": "Can it use two eSIMs at once?",
+     "a": "Apple's tech specs for the iPhone SE (2nd generation) give Dual SIM with a nano-SIM and an eSIM. Dual SIM with two eSIMs is a feature Apple lists for iPhone 13 models and later.",
+     "sources": [
+      "apple-spec-se2",
+      "apple-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "pixel-6a",
+   "line": "pixel-6-7",
+   "row": "Pixel 6a",
+   "name": "Pixel 6a",
+   "title": "Pixel 6a eSIM: yes, every version, one eSIM next to a nano SIM",
+   "answer": {
+    "text": "Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 6a, and eSIM under each of its four model codes. Google says two eSIMs at once need a Pixel 7 or later, so the 6a runs one eSIM next to a nano SIM.",
+    "sources": [
+     "google-specs",
+     "google-dual"
+    ]
+   },
+   "rows": [
+    {
+     "codes": [
+      {
+       "code": "GX7AS"
+      }
+     ],
+     "region": "US, Canada, Taiwan, Singapore, India",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "G1AZG"
+      }
+     ],
+     "region": "UK, Germany, Ireland, France, Spain, Italy, Australia, Denmark, Norway, Sweden, Netherlands",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GB62Z"
+      }
+     ],
+     "region": "Verizon",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    },
+    {
+     "codes": [
+      {
+       "code": "GB17L"
+      }
+     ],
+     "region": "Japan",
+     "esim": "yes",
+     "sim": "Nano SIM and eSIM",
+     "sources": [
+      "google-specs"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "text": "On the Pixel 8, Pixel 8 Pro and earlier phones, such as the 6a, while you are on a call on one SIM, calls to the other SIM go to voicemail.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can the Pixel 6a use two eSIMs at once?",
+     "a": "No. Google says two eSIM profiles at once need a Pixel 7, Pixel 7 Pro or later phone. The 6a runs a nano SIM and an eSIM side by side.",
+     "sources": [
+      "google-dual"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data.",
+     "sources": [
+      "google-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-03",
+   "publish_at": "2026-12-04"
+  }
+ ]
 }

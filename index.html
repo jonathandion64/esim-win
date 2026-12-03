@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.4cc260ed2c.css">
+<link rel="stylesheet" href="/assets/site.a5448e0f09.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"eSIM.win","url":"https://esim.win/","description":"Free checker: does your phone support eSIM?"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Arty Digital Ltd","url":"https://esim.win/","logo":"https://esim.win/favicon-512.png"}</script>
 </head>
 <body>
@@ -30,7 +30,8 @@
 <p class="eyebrow">Phone eSIM checker · list checked 3 Dec 2026</p>
 <h1>Does my phone support eSIM?</h1>
 <p class="lede">Type your phone's name. You get the answer, the reason, and a 30-second test to confirm it on the phone itself.</p>
-<form class="check" role="search" onsubmit="return false">
+<div id="thisphone" class="tp" aria-live="polite" hidden></div>
+<form class="check" role="search">
 <label for="phone">Your phone</label>
 <div class="field"><input id="phone" name="phone" type="text" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. iPhone 13, Galaxy A54, Pixel 7a" maxlength="60"></div>
 <p class="hint">Runs on this page. Nothing you type is sent anywhere.</p>
@@ -38,7 +39,7 @@
 </form>
 <div id="verdict" class="sim idle" aria-live="polite"><span class="word">Type a phone</span><p class="meta">The answer shows here as you type.</p></div>
 <noscript><p class="note">The checker needs JavaScript. The <a href="/phones/">full eSIM phone list</a> works without it.</p></noscript>
-<h2>Check it on the phone in 30 seconds</h2>
+<h2 id="test">Check it on the phone in 30 seconds</h2>
 <div id="steps"><ol class="steps"><li>Look for an <b>EID</b> in Settings: on iPhone <span class="path">Settings → General → About</span>, on Samsung <span class="path">Settings → About phone → Status</span>, on Pixel <span class="path">Settings → About phone → SIM status</span>. If an EID is listed, the phone has eSIM. <a href="/guides/find-eid/">Where to find the EID</a>.</li><li>No EID? Open Settings and look for an option to add an eSIM in the SIM or mobile network section. If there is one, the phone has eSIM.</li><li>Make sure the phone is carrier-unlocked. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them.</li></ol></div>
 <h2>Browse by brand</h2>
 <ul class="brands"><li><a href="/phones/#apple">Apple iPhone<span>12 model lines</span></a></li><li><a href="/phones/#samsung">Samsung Galaxy<span>12 model lines</span></a></li><li><a href="/phones/#google">Google Pixel<span>7 model lines</span></a></li><li><a href="/phones/#other">Other brands<span>11 model lines</span></a></li></ul>
@@ -53,9 +54,9 @@
 </aside>
 </div></main>
 <footer><div class="wrap">
-<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/guides/">Guides</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/legal">Legal</a></nav>
+<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/guides/">Guides</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/embed/">Embed the checker</a><a href="/legal">Legal</a></nav>
 <p>eSIM.win is run by Arty Digital Ltd and is an affiliate partner of eSIM Genius. Links marked “Partner link” may earn us a commission. This site sets no cookies of its own.</p>
 </div></footer>
-<script src="/assets/checker.1a8b4ddfee.js" defer></script>
+<script src="/assets/checker.559fc794ac.js" defer></script>
 </body>
 </html>

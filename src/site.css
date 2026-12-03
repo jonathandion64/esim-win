@@ -59,6 +59,22 @@ kbd{background:var(--card);border:1px solid var(--rule);border-bottom-width:2px;
 .tries button{font:inherit;font-size:.9rem;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
 .tries button:hover{border-color:var(--ink)}
 
+/* "Check this phone": shaped like a SIM tray, pin hole and all. Filled in by checker.js. */
+.tp{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem;margin:1.4rem 0 0;padding:.85rem 1rem .85rem 2.7rem;background:var(--card);border:1px solid var(--rule);border-radius:1.6rem}
+.tp[hidden]{display:none}
+.tp::before{content:"";position:absolute;left:1.05rem;top:50%;width:.62rem;height:.62rem;margin-top:-.31rem;border-radius:50%;border:2px solid var(--muted);background:var(--paper)}
+.tp-t{flex:1 1 15rem;min-width:0}
+.tp-eye{font:600 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .35rem}
+.tp-name{font:700 1.4rem/1.15 var(--display);margin:0}
+.tp-code{font-size:.84rem;color:var(--muted);margin:.25rem 0 0}
+.tp-code a{color:var(--muted)}
+.tp-txt{font-size:.93rem;margin:0}
+.tp-btn{flex:none;font:700 .95rem/1 var(--body);color:var(--paper);background:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:.7rem 1.15rem;cursor:pointer}
+.tp-btn.alt{color:var(--ink);background:transparent}
+.tp-btn:hover{opacity:.9}
+.tp .path{background:var(--paper)}
+@media (max-width:30rem){.tp{border-radius:var(--r);padding-left:2.5rem}.tp::before{top:.95rem;margin-top:0}.tp-btn{width:100%}}
+
 /* Signature: the verdict is a SIM card. Cut corner, gold chip, one big word. */
 .sim{position:relative;margin:1.4rem 0;padding:1.3rem 1.3rem 1.2rem;background:var(--v-bg,var(--card));color:var(--ink);
   clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%);border-radius:var(--r) 0 var(--r) var(--r)}
@@ -74,6 +90,7 @@ kbd{background:var(--card);border:1px solid var(--rule);border-bottom-width:2px;
 .sim p{max-width:34rem}
 .sim .meta{font-size:.82rem;color:var(--muted);margin:0}
 .sim a.more{font-weight:600}
+.sim .mnote{font-size:.93rem;border-left:3px solid var(--v);padding-left:.75rem}
 .sim.idle{--v-bg:var(--card);border:1px dashed var(--rule)}
 .sim.idle .word{color:var(--muted);font-size:2rem}
 @media (prefers-reduced-motion:no-preference){.sim.pop{animation:pop .22s ease-out}@keyframes pop{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}}
