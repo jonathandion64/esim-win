@@ -70,7 +70,8 @@ class Build:
         self.src = self.data["sources"]
         self.checked = max(p["checked"] for p in self.data["phones"])
         for p in self.data["phones"]:
-            p["live"] = bool(p["slug"]) and (review or p["publish_at"] <= today.isoformat())
+            # publish_at null = listed on /phones/ only, never built (not even in the review build)
+            p["live"] = bool(p["slug"]) and bool(p["publish_at"]) and (review or p["publish_at"] <= today.isoformat())
             p["url"] = f"/phones/{p['slug']}/" if p["live"] else None
         self.guides = load("guides.json")["guides"]
         self.codes = load("model-codes.json")
@@ -169,6 +170,12 @@ class Build:
         return f'<nav class="crumbs" aria-label="Breadcrumb">{h}</nav>', ld
 
     POPULAR = {"europe": "Europe", "turkey": "Turkey", "egypt": "Egypt"}
+    # Pages first published in this window add no new link to the Turkey and Egypt pages
+    # (a measurement on them ends 14 Dec); check.py FREEZE holds the same dates.
+    FREEZE = ("2026-12-04", "2026-12-15")
+
+    def popular_for(self, published):
+        return ["europe"] if published and self.FREEZE[0] <= published < self.FREEZE[1] else None
 
     def partner(self, path, target="destinations", also=None):
         """One labelled partner box per page. Anchor text varies, mostly the brand name.
@@ -212,6 +219,26 @@ class Build:
                 if key and f["text"].startswith("To add an eSIM") and key in f["text"]:
                     return f
         return None
+
+    def maker_info(self, p):
+        """brand_info for a line: its maker's entry for a one-brand line of Other brands
+        (p["maker"], e.g. "xiaomi"), else the brand's (apple, samsung, google)."""
+        return self.data["brand_info"].get(p.get("maker") or p["brand"], {})
+
+    def maker_steps(self, bi):
+        """The 30-second check with the maker's own menu names (one-brand lines of Other brands)."""
+        c = self.cite
+        s = []
+        if bi.get("eid"):
+            s.append(f'<li>Look for the <b>EID</b>: {self.pathify(bi["eid"]["text"])}. If an EID is listed, the phone has eSIM.{c(bi["eid"]["sources"])}</li>')
+        if bi.get("add"):
+            lead = "No EID? Look for the eSIM option" if bi.get("eid") else "Look for the eSIM option"
+            s.append(f'<li>{lead}: {self.pathify(bi["add"]["text"])}. If the option is there, the phone has eSIM.{c(bi["add"]["sources"])}</li>')
+        if not s:
+            s.append("<li>Find your model in the table above. Then open Settings and look for an option to add an eSIM in the "
+                     "SIM or mobile network section. If there is one, the phone has eSIM.</li>")
+        s.append("<li>Make sure the phone is carrier-unlocked. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them.</li>")
+        return '<ol class="steps">' + "".join(s) + "</ol>"
 
     def steps(self, brand, with_cites=True):
         c = (lambda ids: self.cite(ids)) if with_cites else (lambda ids: "")
@@ -353,9 +380,10 @@ class Build:
     def model_ids(self, p):
         """Every source id a line's page cites, in a stable order."""
         ids = list(p["sources"])
-        bi = self.data["brand_info"].get(p["brand"], {})
+        bi = self.maker_info(p)
         groups = [p.get("models", [])] + [[x] for x in p["facts"]] + [p.get("limits", [])]
-        groups += [bi.get("abroad", []), bi.get("limits", []), [bi[k] for k in ("codes_note", "dual", "store", "find", "first") if k in bi]]
+        groups += [bi.get("abroad", []), bi.get("limits", []),
+                   [bi[k] for k in ("codes_note", "eid", "add", "dual", "store", "find", "first") if k in bi]]
         for g in groups:
             for x in g:
                 ids += [s for s in x["sources"] if s not in ids]
@@ -401,10 +429,17 @@ class Build:
         if len(title) > 70:
             title = f"{Q} {tail.split(':')[0]}"
         brand = p["brand"]
-        bi = self.data["brand_info"].get(brand, {})
+        bi = self.maker_info(p)
+        # A one-brand line of Other brands with the maker's own list: the page is that brand's list
+        maker = bi.get("name") if p.get("maker") and p.get("models") else None
+        if maker:
+            Q = f"Which {maker} phones support eSIM?"
+            title = f"{Q} Full model list"
+            title = f"{title} | eSIM.win" if len(title) < 58 else title
         srcs = self.model_ids(p)
         # Sources the 30-second steps cite: the brand's EID page, or all three makers' for other brands
-        step_ids = {"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}.get(
+        # (a maker's own pages for a one-brand line: already in model_ids through brand_info)
+        step_ids = [] if maker else {"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}.get(
             brand, ["apple-eid", "samsung-esim", "google-ids"])
         srcs += [s for s in step_ids if s not in srcs]
         pf = self.path_fact(brand)
@@ -426,13 +461,16 @@ class Build:
         counts = {}
         for m in models:
             counts[m["esim"]] = counts.get(m["esim"], 0) + 1
-        summary = ", ".join(f"{n} {self.ESIM_WORD[k][0].lower()}" for k, n in counts.items())
+        items = list(counts.items())
+        if maker:  # yes first, no last
+            items.sort(key=lambda kv: ["yes", "depends", "listed", "unlisted", "no"].index(kv[0]))
+        summary = ", ".join(f"{n} {self.ESIM_WORD[k][0].lower()}" for k, n in items)
         cn = bi.get("codes_note")
         table_html = ""
         if models:
             msrc = list(dict.fromkeys(s for m in models for s in m["sources"]))
             table_html = (f'<h2 id="models">Model by model</h2><p class="hint">{len(models)} model{"s" if len(models) > 1 else ""}: {e(summary)}.{self.cite(msrc)}'
-                          + (f" {e(cn['text'])}{self.cite(cn['sources'])}" if cn else "") + "</p>"
+                          + (f" {e(cn['text'])}{self.cite([s for s in cn['sources'] if s not in msrc])}" if cn else "") + "</p>"
                           + self.model_table(models))
         facts = [f for f in p["facts"] if not f["text"].startswith(("To add an eSIM", "The EID"))]
         abroad_html = ""
@@ -457,12 +495,22 @@ class Build:
         faq = [(Q, verdict_text, [])]
         if bi.get("find") and models:
             faq.append((bi["find"].get("q", "How do I find which model I have?"), e(bi["find"]["text"]), bi["find"]["sources"]))
-        faq.append(("How do I check my exact phone for eSIM?",
-                    {"apple": "Open Settings → General → About and scroll down. If an EID is listed, the phone has eSIM.",
-                     "samsung": "Open Settings → About phone → Status. If an EID is listed, the phone has eSIM.",
-                     "google": "Open Settings → About phone → SIM status. If an EID is listed, the phone has eSIM."}.get(
-                        brand, "Look for an EID in Settings → About phone. If an EID is listed, the phone has eSIM."),
-                    {"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}.get(brand, [])))
+        if maker:
+            if bi.get("eid"):
+                chk = (f"Look for the EID: {e(bi['eid']['text'])}. If an EID is listed, the phone has eSIM.", bi["eid"]["sources"])
+            elif bi.get("add"):
+                chk = (f"Look for the eSIM option: {e(bi['add']['text'])}. If the option is there, the phone has eSIM.", bi["add"]["sources"])
+            else:
+                chk = (f"Find your model in the table, from {e(maker)}'s own pages. Then open Settings and look for an option "
+                       "to add an eSIM in the SIM or mobile network section: if there is one, the phone has eSIM.", [])
+            faq.append(("How do I check my exact phone for eSIM?",) + chk)
+        else:
+            faq.append(("How do I check my exact phone for eSIM?",
+                        {"apple": "Open Settings → General → About and scroll down. If an EID is listed, the phone has eSIM.",
+                         "samsung": "Open Settings → About phone → Status. If an EID is listed, the phone has eSIM.",
+                         "google": "Open Settings → About phone → SIM status. If an EID is listed, the phone has eSIM."}.get(
+                            brand, "Look for an EID in Settings → About phone. If an EID is listed, the phone has eSIM."),
+                        {"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}.get(brand, [])))
         if v != "no":
             if bi.get("dual"):
                 faq.append(("Can I keep my home SIM and add a travel eSIM?", e(bi["dual"]["text"]), bi["dual"]["sources"]))
@@ -474,7 +522,19 @@ class Build:
                         + (" ".join(e(f["text"]) for f in lock) if lock else "If you got it from a carrier, ask them whether it is unlocked."),
                         sum((f["sources"] for f in lock), [])))
             dep = [m for m in models if m["esim"] != "yes" and m.get("note")]
-            if v == "maybe" and dep:
+            if v == "maybe" and dep and maker:
+                # One sentence per note, all the models it applies to (a maker's own list)
+                by = {}
+                for m in dep:
+                    by.setdefault(m["note"], []).append(m)
+                parts = []
+                for note, ms in by.items():
+                    names = [x["name"] for x in ms]
+                    who = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+                    parts.append(e(f"{who}: {note}"))
+                faq.append(("Why does it depend on the version?", " ".join(parts),
+                            list(dict.fromkeys(s for m in dep for s in m["sources"]))))
+            elif v == "maybe" and dep:
                 faq.append(("Why does it depend on the version?",
                             " ".join(e(f"{m['name']}: {m['note']}") for m in dep[:3]), sum((m["sources"] for m in dep[:3]), [])))
         else:
@@ -490,7 +550,7 @@ class Build:
         related.sort(key=lambda x: abs(x["list_order"] - p["list_order"]))
         rel_html = ""
         if related:
-            rel_html = "<h2>Related models</h2><ul class=\"models\">" + "".join(
+            rel_html = f"<h2>{'Other brands' if brand == 'other' else 'Related models'}</h2><ul class=\"models\">" + "".join(
                 f'<li><a href="{x["url"]}">{e(x["line"])}</a><span class="pill {x["verdict"]}">{WORD[x["verdict"]]}</span></li>'
                 for x in related[:4]) + "</ul>"
         hub = HUBS.get(brand)
@@ -508,13 +568,13 @@ class Build:
 </div>
 {table_html}
 <h2>Check {'yours' if plural else 'it'} in 30 seconds</h2>
-{self.steps(brand)}
+{self.maker_steps(bi) if maker else self.steps(brand)}
 {abroad_html}
 {limits_html}
 {faq_html}
 {rel_html}
 <p>Another phone? <a href="/">Use the checker</a> or see the <a href="/phones/">full list</a>.{hub_line}</p>
-{self.partner(p['url'], target=target)}
+{self.partner(p['url'], target=target, also=self.popular_for(p["publish_at"]))}
 {sources_html}"""
         strip = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(s))).strip()
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -523,6 +583,9 @@ class Build:
         desc = {"yes": f"Yes, {name} supports eSIM. Model by model with model numbers, the 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
                 "maybe": f"{name}: eSIM depends on the version. Model-by-model list from the maker, a 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
                 "no": f"No, {name} has no eSIM. The models, what it means for travel, and how to confirm it. Checked {nice_date(p['checked'])}."}[v]
+        if maker:
+            desc = (f"Which {maker} phones support eSIM? Model by model from {maker}'s own pages, a 30-second test on the "
+                    f"phone and how to use a travel eSIM abroad. Checked {nice_date(p['checked'])}.")
         desc = desc[0].upper() + desc[1:]
         self.page(p["url"], title, desc, body, current="/phones/", jsonld=[bl, faq_ld],
                   lastmod=max(p["checked"], p["publish_at"] or p["checked"]), css=["phones.css"])
@@ -530,7 +593,9 @@ class Build:
     def pathify(self, text):
         """Wrap 'Settings → … → …' runs in the path style."""
         t = e(text)
-        return re.sub(r"(Settings(?: → [A-Z][^→.,:]*?)+)(?=[.,:]|, then| and|$)", r'<span class="path">\1</span>', t)
+        # " and" ends a path only when no further "→" follows before the next stop, so a menu
+        # name such as "Detailed info and specs" (Xiaomi) stays inside the path.
+        return re.sub(r"(Settings(?: → [A-Z][^→.,:]*?)+)(?=[.,:]| \(|, then| and(?![^.,:]*→)|$)", r'<span class="path">\1</span>', t)
 
     # ----------------------------------------------------------------------- #
     def brand_hub(self, brand):
@@ -1287,7 +1352,7 @@ def reschedule(launch):
     path = ROOT / "data" / "phones.json"
     d = json.loads(path.read_text(encoding="utf-8"))
     first = launch + dt.timedelta(days=3)
-    order = sorted((p for p in d["phones"] if p["slug"]), key=lambda p: p["publish_at"])
+    order = sorted((p for p in d["phones"] if p["slug"] and p["publish_at"]), key=lambda p: p["publish_at"])
     for i, p in enumerate(order):
         p["publish_at"] = (first + dt.timedelta(days=2 * i)).isoformat()
     d["launch_date"] = launch.isoformat()
