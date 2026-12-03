@@ -73,6 +73,13 @@ class Build:
             # publish_at null = listed on /phones/ only, never built (not even in the review build)
             p["live"] = bool(p["slug"]) and bool(p["publish_at"]) and (review or p["publish_at"] <= today.isoformat())
             p["url"] = f"/phones/{p['slug']}/" if p["live"] else None
+        self.line_by_slug = {p["slug"]: p for p in self.data["phones"] if p["slug"]}
+        # Exact-model pages (kind "model", plan W2): live once their date has come AND their line page is live
+        self.exact = self.data.get("exact", [])
+        for x in self.exact:
+            parent = self.line_by_slug.get(x["line"])
+            x["live"] = bool(parent and parent["url"]) and (review or x["publish_at"] <= today.isoformat())
+            x["url"] = f"/phones/{x['slug']}/" if x["live"] else None
         self.guides = load("guides.json")["guides"]
         self.codes = load("model-codes.json")
         for g in self.guides:
@@ -266,15 +273,17 @@ class Build:
 
     # ----------------------------------------------------------------------- #
     def model_index(self):
-        """[model name, index into lines, note] for every row of the maker tables, so the
-        checker can resolve an exact model name ("Galaxy S23 FE") to its line. The mainland
-        China line is left out: its rows repeat the regular iPhone names."""
+        """[model name, index into lines, note(, url of the model's own page)] for every row of the
+        maker tables, so the checker can resolve an exact model name ("Galaxy S23 FE") to its line,
+        and link the model's own page once it is live. The mainland China line is left out: its rows
+        repeat the regular iPhone names."""
         idx = []
         for i, p in enumerate(self.data["phones"]):
             if p["slug"] == "iphone-mainland-china":
                 continue
+            own = {x["row"]: x["url"] for x in self.exact_for(p)} if p["url"] else {}
             for m in p.get("models", []):
-                idx.append([m["name"], i, m.get("note", "")])
+                idx.append([m["name"], i, m.get("note", "")] + ([own[m["name"]]] if m["name"] in own else []))
         return idx
 
     def home(self):
@@ -354,9 +363,12 @@ class Build:
             )
             hub = (f'<p class="hint"><a href="/phones/{HUBS[b]}/">Every {BRAND_SHORT[b]} model with model numbers</a></p>'
                    if b in HUBS else "")
-            groups.append(f'<h2 id="{BRAND_ANCHOR[b]}">{e(self.data["brands"][b])}</h2>{hub}<ul class="models">{li}</ul>')
+            singles = [x for p in rows for x in self.exact_for(p)]
+            one = ('<p class="singles"><span>One page per model</span>'
+                   + "".join(f'<a href="{x["url"]}">{e(x["name"])}</a>' for x in singles) + "</p>") if singles else ""
+            groups.append(f'<h2 id="{BRAND_ANCHOR[b]}">{e(self.data["brands"][b])}</h2>{hub}<ul class="models">{li}</ul>{one}')
         cr, ld = self.crumbs([("eSIM phones", "/phones/")])
-        live = [p["publish_at"] for p in self.data["phones"] if p["url"]]
+        live = [p["publish_at"] for p in self.data["phones"] if p["url"]] + [x["publish_at"] for x in self.exact if x["url"]]
         lastmod = max([self.site["content_updated"]] + ([max(live)] if live and not self.review else []))
         body = f"""{cr}
 <p class="eyebrow">Checked {nice_date(self.checked)}</p>
@@ -368,7 +380,7 @@ class Build:
 {self.partner("/phones/")}"""
         self.page("/phones/", "eSIM compatible phones: full list by brand | eSIM.win",
                   "Which phones support eSIM? Every iPhone, Samsung Galaxy, Google Pixel and other model line with a clear yes, no or check-your-version verdict.",
-                  body, current="/phones/", jsonld=[ld], lastmod=lastmod)
+                  body, current="/phones/", jsonld=[ld], lastmod=lastmod, css=["phones.css"])
 
     # ----------------------------------------------------------------------- #
     # Model pages, version 2: verdict, model-by-model table, 30-second check,
@@ -467,11 +479,15 @@ class Build:
         summary = ", ".join(f"{n} {self.ESIM_WORD[k][0].lower()}" for k, n in items)
         cn = bi.get("codes_note")
         table_html = ""
+        singles = self.exact_for(p)
         if models:
             msrc = list(dict.fromkeys(s for m in models for s in m["sources"]))
             table_html = (f'<h2 id="models">Model by model</h2><p class="hint">{len(models)} model{"s" if len(models) > 1 else ""}: {e(summary)}.{self.cite(msrc)}'
                           + (f" {e(cn['text'])}{self.cite([s for s in cn['sources'] if s not in msrc])}" if cn else "") + "</p>"
-                          + self.model_table(models))
+                          + self.model_table(models, link={x["row"]: x["url"] for x in singles}))
+            if singles:
+                table_html += ('<p class="singles"><span>One page per model</span>'
+                               + "".join(f'<a href="{x["url"]}">{e(x["name"])}</a>' for x in singles) + "</p>")
         facts = [f for f in p["facts"] if not f["text"].startswith(("To add an eSIM", "The EID"))]
         abroad_html = ""
         if v != "no" and bi.get("abroad"):
@@ -588,7 +604,178 @@ class Build:
                     f"phone and how to use a travel eSIM abroad. Checked {nice_date(p['checked'])}.")
         desc = desc[0].upper() + desc[1:]
         self.page(p["url"], title, desc, body, current="/phones/", jsonld=[bl, faq_ld],
-                  lastmod=max(p["checked"], p["publish_at"] or p["checked"]), css=["phones.css"])
+                  lastmod=max([p["checked"], p["publish_at"] or p["checked"]] + [x["publish_at"] for x in singles]),
+                  css=["phones.css"])
+
+    # ----------------------------------------------------------------------- #
+    # Exact-model pages (plan W2): one phone, URL /phones/<slug>/, the title is
+    # the answer. Verdict word = the line's verdict (eSIM Genius list); every
+    # other fact (model numbers, regions, SIM setup) from the maker's pages.
+    # ----------------------------------------------------------------------- #
+    EXACT_ESIM = {"yes": ("Yes", "yes"), "no": ("No", "no"), "listed": ("Listed", "yes"), "unlisted": ("Not listed", "maybe")}
+    FIND_STEP = {
+        "apple": ('Find your model number: open <span class="path">Settings → General → About</span> and tap the part number '
+                  'next to Model Number. The model number, an A and four digits, appears. Find it in the table above.', ["apple-modelnum"]),
+        "samsung": ('Find your model number: open <span class="path">Settings → About phone</span>. Samsung shows it there with the '
+                    'IMEI and serial number; on older software, tap Status first. Compare it with the table above.', ["samsung-model"]),
+        "google": ('Check which Pixel you have: open <span class="path">Settings → About phone</span> and scroll to Model.', ["google-model"]),
+    }
+    MAKER_NAME = {"apple": "Apple", "samsung": "Samsung", "google": "Google"}
+
+    def exact_for(self, p):
+        """Live exact-model pages of a line, in data order."""
+        return [x for x in self.exact if x["line"] == p["slug"] and x["url"]]
+
+    def exact_ids(self, x):
+        """Every source id an exact-model page cites, in reading order."""
+        p = self.line_by_slug[x["line"]]
+        brand = p["brand"]
+        bi = self.maker_info(p)
+        ids = []
+
+        def add(lst):
+            ids.extend(s for s in lst if s not in ids)
+        add(x["answer"]["sources"])
+        for r in x["rows"]:
+            add([c["source"] for c in r["codes"] if c.get("source")])
+            add(r["sources"])
+        for f in x["facts"]:
+            add(f["sources"])
+        add(self.FIND_STEP[brand][1])
+        add({"apple": ["apple-eid"], "samsung": ["samsung-esim"], "google": ["google-ids"]}[brand])
+        pf = self.path_fact(brand)
+        if pf:
+            add(pf["sources"])
+        for s in bi.get("abroad", []):
+            add(s["sources"])
+        if x.get("abroad_note"):
+            add(x["abroad_note"]["sources"])
+        for f in x["faq"]:
+            add(f["sources"])
+        add([s for f in p["facts"] if "unlock" in f["text"] for s in f["sources"]])
+        return ids
+
+    def exact_faq(self, x):
+        """The page's 4 questions: the answer, two from the data, the carrier lock."""
+        p = self.line_by_slug[x["line"]]
+        lock = [f for f in p["facts"] if "unlock" in f["text"]]
+        return ([(f"Does the {x['name']} support eSIM?", e(x["answer"]["text"]), x["answer"]["sources"])]
+                + [(f["q"], e(f["a"]), f["sources"]) for f in x["faq"]]
+                + [("Does the phone need to be unlocked?",
+                    "Yes. A phone locked to one carrier can't use another provider's eSIM. "
+                    + (" ".join(e(f["text"]) for f in lock) if lock else "If you got it from a carrier, ask them whether it is unlocked."),
+                    sum((f["sources"] for f in lock), []))])
+
+    def exact_table(self, x):
+        """Model numbers and regions. Samsung's list names regions, not model numbers, so its rows are
+        regions with the model numbers read on Samsung's shop there; Apple and Google rows are model numbers."""
+        c = self.cite
+        by_region = any(cd.get("page") for r in x["rows"] for cd in r["codes"])
+        where = "Version" if self.line_by_slug[x["line"]]["brand"] == "google" else "Sold in"
+        rows = []
+        for r in x["rows"]:
+            w, cls = self.EXACT_ESIM[r["esim"]]
+            pill = f'<span class="pill {cls}">{w}</span>{c(r["sources"])}'
+            if by_region:
+                sub = f'<small>{e(r["model"])}</small>' if r.get("model") else ""
+                codes = ('<ul class="codes">' + "".join(
+                    f'<li><code>{e(cd["code"])}</code> {e(cd["page"])}{c([cd["source"]])}</li>' for cd in r["codes"]) + "</ul>"
+                         if r["codes"] else f'<span class="soon">{e(r.get("codes_text", "Not checked"))}</span>')
+                rows.append(f'<tr><th scope="row" data-l="Sold in">{e(r["region"])}{sub}</th>'
+                            f'<td data-l="Model numbers">{codes}</td><td data-l="eSIM list">{pill}</td></tr>')
+            else:
+                code = " ".join(f'<code>{e(cd["code"])}</code>' for cd in r["codes"])
+                rows.append(f'<tr><th scope="row" data-l="Model number">{code}</th><td data-l="{where}">{e(r["region"])}</td>'
+                            f'<td data-l="eSIM">{pill}</td><td data-l="SIM">{e(r["sim"])}</td></tr>')
+        if by_region:
+            head = ('<th scope="col">Sold in</th><th scope="col">Model numbers on Samsung\'s shops</th>'
+                    '<th scope="col">Samsung\'s eSIM list</th>')
+        else:
+            head = f'<th scope="col">Model number</th><th scope="col">{where}</th><th scope="col">eSIM</th><th scope="col">SIM</th>'
+        return f'<div class="mt x1"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+    def exact_plate(self, x):
+        """What to look for, at a glance: the model numbers (Apple, Google) or the regions Samsung lists."""
+        if any(cd.get("page") for r in x["rows"] for cd in r["codes"]):
+            regs = [r["region"] for r in x["rows"] if r["esim"] == "listed"]
+            lab = "On Samsung's eSIM list"
+            chips = "".join(f"<li>{e(g)}</li>" for g in regs)
+        else:
+            lab = "Model numbers"
+            chips = "".join(
+                (f'<li class="x"><code>{e(cd["code"])}</code> no eSIM</li>' if r["esim"] == "no" else f'<li><code>{e(cd["code"])}</code></li>')
+                for r in x["rows"] for cd in r["codes"])
+        return f'<div class="plate"><span>{lab}</span><ul>{chips}</ul></div>'
+
+    def exact_page(self, x):
+        p = self.line_by_slug[x["line"]]
+        brand = p["brand"]
+        bi = self.maker_info(p)
+        maker = self.MAKER_NAME[brand]
+        v = p["verdict"]
+        name = x["name"]
+        sources_html = self.source_list(self.exact_ids(x))  # sets citation numbers
+        c = self.cite
+        intro = {"apple": f"Apple's model numbers for the {e(name)}, where Apple says each is sold, and the SIM setup Apple gives.",
+                 "google": f"Google's model codes for the {e(name)}, with the version label Google gives, and the SIM setup on its spec sheet.",
+                 "samsung": f"Where Samsung's eSIM list names the {e(name)}, with the model numbers we read on Samsung's own shop in that region. "
+                            "Samsung's list names regions, not model numbers."}[brand]
+        facts = "".join(f"<li>{e(f['text'])}{c(f['sources'])}</li>" for f in x["facts"])
+        find, find_src = self.FIND_STEP[brand]
+        steps = self.steps(brand)
+        steps = steps.replace('<ol class="steps">', f'<ol class="steps"><li>{find}{c(find_src)}</li>', 1)
+        abroad = "".join(f"<li>{self.pathify(s['text'])}{c(s['sources'])}</li>" for s in bi.get("abroad", []))
+        note = x.get("abroad_note")
+        abroad_html = (f'<h2>Use it abroad</h2><ol class="steps">{abroad}</ol>'
+                       + (f'<p class="note">{e(note["text"])}{c(note["sources"])}</p>' if note else "")) if v != "no" else ""
+        faq = self.exact_faq(x)
+        faq_html = "<h2>Questions</h2>" + "".join(
+            f"<details><summary>{e(q_)}</summary><p>{self.pathify_plain(a)}{c(list(dict.fromkeys(s)))}</p></details>" for q_, a, s in faq)
+        sib = [y for y in self.exact if y["url"] and y is not x and self.line_by_slug[y["line"]]["brand"] == brand]
+        sib.sort(key=lambda y: (y["line"] != x["line"], abs(self.line_by_slug[y["line"]]["list_order"] - p["list_order"])))
+        more = "".join(f'<li><a href="{y["url"]}">{e(y["name"])}</a>'
+                       f'<span class="pill {self.line_by_slug[y["line"]]["verdict"]}">{WORD[self.line_by_slug[y["line"]]["verdict"]]}</span></li>'
+                       for y in sib[:5])
+        hub = HUBS.get(brand)
+        cr, bl = self.crumbs([("eSIM phones", "/phones/"), (self.data["brands"][brand], f"/phones/{hub}/" if hub else "/phones/"),
+                              (p["line"], p["url"]), (name, x["url"])])
+        body = f"""{cr}
+<article class="exact">
+<p class="eyebrow">One model · {maker} pages read {nice_date(x["checked"])}</p>
+<h1>{e(x["title"])}</h1>
+<div class="sim" data-v="{v}">
+<span class="word">{WORD[v]}</span>
+<p class="line">{e(name)}</p>
+<p>{e(x["answer"]["text"])}{c(x["answer"]["sources"])}</p>
+{self.exact_plate(x)}
+<p class="meta">Checked {nice_date(x["checked"])} · verdict of the <a href="{p["url"]}">{e(p["line"])}</a> line</p>
+</div>
+<h2 id="codes">Model numbers and regions</h2>
+<p class="hint">{intro}</p>
+{self.exact_table(x)}
+<ul class="facts">{facts}</ul>
+<h2>Check yours in 30 seconds</h2>
+{steps}
+{abroad_html}
+{faq_html}
+</article>
+<h2>Other models</h2>
+<p>The whole line, model by model: <a href="{p["url"]}">{e(p["line"])}</a>.{f' Every {BRAND_SHORT[brand]} model on one page: <a href="/phones/{hub}/">the full {BRAND_SHORT[brand]} table</a>.' if hub else ""}</p>
+{f'<ul class="models">{more}</ul>' if more else ""}
+<p>Another phone? <a href="/">Use the checker</a> or see the <a href="/phones/">full list</a>.</p>
+{self.partner(x["url"], target="" if brand == "apple" else "destinations", also=self.popular_for(x["publish_at"]))}
+{sources_html}"""
+        strip = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(s))).strip()
+        faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
+        title = x["title"]
+        desc = f"{title}. {maker}'s model numbers by region, a 30-second check on the phone, and use abroad."
+        self.page(x["url"], f"{title} | eSIM.win" if len(title) <= 55 else title, desc, body, current="/phones/",
+                  jsonld=[bl, faq_ld], lastmod=max(x["checked"], x["publish_at"]), css=["phones.css"])
+
+    def pathify_plain(self, escaped):
+        """Wrap 'Settings → …' runs in an already escaped answer in the path style."""
+        return re.sub(r"(Settings(?: → [A-Z][^→.,:]*?)+)(?=[.,:]| \(|, then| and(?![^.,:]*→)|$)", r'<span class="path">\1</span>', escaped)
 
     def pathify(self, text):
         """Wrap 'Settings → … → …' runs in the path style."""
@@ -605,10 +792,14 @@ class Build:
         if brand == "apple":
             lines = [p for p in lines if p["slug"] != "iphone-mainland-china"]
         models, link = [], {}
+        singles = {}
         for p in lines:
+            singles.update({x["row"]: x for x in self.exact_for(p)})
             for m in p["models"]:
                 models.append(m)
-                if p["url"]:
+                if m["name"] in singles and singles[m["name"]]["line"] == p["slug"]:
+                    link[m["name"]] = singles[m["name"]]["url"]  # the model's own page
+                elif p["url"]:
                     link[m["name"]] = p["url"]
         ids = []
         for m in models:
@@ -648,6 +839,7 @@ class Build:
 <h2>Questions</h2>
 {"".join(f"<details><summary>{e(q_)}</summary><p>{a}{self.cite(s)}</p></details>" for q_, a, s in faq)}
 {f'<h2>Model pages</h2><p>{line_links}</p>' if line_links else ''}
+{('<p class="singles"><span>One page per model</span>' + "".join(f'<a href="{x["url"]}">{e(x["name"])}</a>' for x in singles.values()) + '</p>') if singles else ''}
 <p>Another phone? <a href="/">Use the checker</a> or see the <a href="/phones/">full list</a>.</p>
 {self.partner(f"/phones/{slug}/", target="" if brand == "apple" else "destinations")}
 {sources_html}"""
@@ -656,7 +848,8 @@ class Build:
             {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
         self.page(f"/phones/{slug}/", f"{title} | eSIM.win" if len(title) < 58 else title,
                   f"Every {short} phone with its eSIM support, model by model{' and model number' if brand != 'samsung' else ''}, from the maker's own pages. Checked {nice_date(self.checked)}.",
-                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=self.checked, css=["phones.css"])
+                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=max([self.checked] + [x["publish_at"] for x in singles.values()]),
+                  css=["phones.css"])
 
     # ----------------------------------------------------------------------- #
     # Guides (W3): /guides/<slug>/ and the hub /guides/. Text and sources in
@@ -1155,6 +1348,8 @@ Verdicts follow the eSIM compatibility list of our partner eSIM Genius ({SITE}/m
                     lines.append("Sources:")
                     lines += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']}" + (f" (read {self.src[i]['read']})" if self.src[i].get("read") else "") for i in ids]
                 out.append("\n".join(lines) + "\n")
+        if self.exact_text():
+            out.append(self.exact_text())
         out.append(self.guides_text())
         out.append(f"""## Travel data calculator ({SITE}/data-calculator/)
 Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attachment 300 KB (AT&T Data Calculator, https://www.att.com/support/pages/data-calculator/); video calls about 540 MB an hour and internet voice calls about 72 MB an hour (Zoom system requirements, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748); video streaming up to 0.3, 0.7, 1 or 3 GB an hour by quality (Netflix Help Center, https://help.netflix.com/en/node/87).
@@ -1164,6 +1359,31 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 - {SITE}{DATA_JSON}
 """)
         self.write("llms-full.txt", "\n".join(out))
+
+    def exact_text(self):
+        xs = [x for x in self.exact if x["url"]]
+        if not xs:
+            return ""
+        out = ["## Single models\n"]
+        for x in xs:
+            p = self.line_by_slug[x["line"]]
+            ids = self.exact_ids(x)
+            num = {i: n + 1 for n, i in enumerate(ids)}
+            ref = lambda s_: " " + "".join(f"[{num[i]}]" for i in s_) if s_ else ""
+            L = [f"### {x['name']}", f"Page: {SITE}{x['url']}. Verdict of the {p['line']} line: {WORD[p['verdict']]}. Checked {x['checked']}.",
+                 f"{x['title']}. {x['answer']['text']}{ref(x['answer']['sources'])}",
+                 "Model numbers and regions (sold in | model numbers | eSIM | SIM):"]
+            for r in x["rows"]:
+                cs = "; ".join(cd["code"] + (f" ({cd['page']})" if cd.get("page") else "") for cd in r["codes"]) or r.get("codes_text", "not checked")
+                L.append(f"- {r['region']}" + (f" ({r['model']})" if r.get("model") else "") + f" | {cs} | {self.EXACT_ESIM[r['esim']][0]}"
+                         + (f" | {r['sim']}" if r.get("sim") else "") + ref(r["sources"] + [cd["source"] for cd in r["codes"] if cd.get("source")]))
+            L += [f"- {f['text']}{ref(f['sources'])}" for f in x["facts"]]
+            L.append("Questions:")
+            L += [f"Q: {q_} A: {re.sub(r'<[^>]+>', '', html.unescape(a))}{ref(list(dict.fromkeys(s_)))}" for q_, a, s_ in self.exact_faq(x)]
+            L.append("Sources:")
+            L += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']} (read {self.src[i]['read']})" for i in ids]
+            out.append("\n".join(L) + "\n")
+        return "\n".join(out)
 
     def guides_text(self):
         out = ["## Guides\n"]
@@ -1197,6 +1417,8 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
         lines = "\n".join(f"- [{p['line']}]({SITE}{p['url']}): {WORD[p['verdict']]}" for p in live)
         glines = "\n".join(f"- [{g['h1']}]({SITE}{g['url']}): {g['desc']}" for g in sorted(self.guides, key=lambda g: g["publish_at"]) if g["url"])
         allv = "\n".join(f"- {p['line']}: {WORD[p['verdict']]}" for p in sorted(self.data["phones"], key=lambda p: (BRAND_ORDER.index(p["brand"]), p["list_order"])))
+        xs = [x for x in self.exact if x["url"]]
+        xlines = ("\n## Single-model pages\n" + "\n".join(f"- [{x['title']}]({SITE}{x['url']})" for x in xs) + "\n") if xs else ""
         self.write("llms.txt", f"""# eSIM.win
 
 > Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked {self.checked}.
@@ -1221,7 +1443,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 
 ## Phone pages
 {lines if lines else "- (first model pages are published soon)"}
-
+{xlines}
 ## Guides
 {glines if glines else "- (first guides are published soon)"}
 
@@ -1296,7 +1518,7 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
             for f in ad.iterdir():
                 if f.name not in keep_assets:
                     f.unlink()
-        live = {p["slug"] for p in self.data["phones"] if p["url"]} | set(HUBS.values())
+        live = {p["slug"] for p in self.data["phones"] if p["url"]} | set(HUBS.values()) | {x["slug"] for x in self.exact if x["url"]}
         pd = self.out / "phones"
         if pd.exists():
             for d in pd.iterdir():
@@ -1329,6 +1551,9 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
         for p in self.data["phones"]:
             if p["url"]:
                 self.model(p)
+        for x in self.exact:
+            if x["url"]:
+                self.exact_page(x)
         self.guides_hub()
         for g in self.guides:
             if g["url"]:
@@ -1344,8 +1569,9 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
         self.extras()
         self.clean()
         n = sum(1 for p in self.data["phones"] if p["url"])
+        nx = sum(1 for x in self.exact if x["url"])
         ng = sum(1 for g in self.guides if g["url"])
-        print(f"built {self.out} ({n} model pages, {ng} guides live, today={self.today})")
+        print(f"built {self.out} ({n} model pages, {nx} single-model pages, {ng} guides live, today={self.today})")
 
 
 def reschedule(launch):

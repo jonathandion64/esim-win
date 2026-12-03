@@ -21,3 +21,17 @@
   .mt tbody tr>*:last-child{border-bottom:0}
   .mt td[data-l]::before{content:attr(data-l);display:block;font:600 .68rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
 }
+/* Exact-model pages: the model numbers (or Samsung's regions) to look for, set like the text etched on a SIM tray */
+.plate{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .6rem;margin:.2rem 0 .9rem;max-width:34rem}
+.plate>span{font:600 .68rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.plate ul{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:0;padding:0}
+.plate li{font:600 .84rem/1 var(--mono);color:var(--ink);background:var(--card);border:1px solid var(--rule);border-color:color-mix(in srgb,var(--v) 45%,var(--rule));border-radius:5px;padding:.32rem .45rem}
+.plate li code{font:inherit;background:none;border:0;padding:0}
+.plate li.x{color:var(--no);border-style:dashed;font-weight:500;font-size:.78rem}
+.plate li.x code{font-weight:700;font-size:.84rem;text-decoration:line-through;text-decoration-thickness:1px}
+.mt.x1 tbody th code{font:700 .95rem/1.2 var(--mono);letter-spacing:.02em}
+/* Links to the one-model pages, under a line's table, on a brand hub and on /phones/ */
+.singles{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem;margin:.2rem 0 1.4rem}
+.singles span{font:600 .7rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:.2rem}
+.singles a{font-size:.88rem;padding:.3rem .55rem;border:1px solid var(--rule);border-radius:6px;background:var(--card);text-decoration:none}
+.singles a:hover,.singles a:focus-visible{border-color:var(--link)}

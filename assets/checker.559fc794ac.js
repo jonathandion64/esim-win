@@ -22,7 +22,7 @@
   }
   var byModel = {};
   (D.models || []).forEach(function (m) {
-    var rec = {name: m[0], line: D.lines[m[1]], note: m[2] || ""}, k = mkey(m[0]);
+    var rec = {name: m[0], line: D.lines[m[1]], note: m[2] || "", url: m[3] || ""}, k = mkey(m[0]);
     if (!byModel[k]) byModel[k] = rec;
     if (!/ 5g$/.test(k) && !byModel[k + " 5g"]) byModel[k + " 5g"] = rec;
   });
@@ -188,7 +188,9 @@
       html = '<span class="word">' + WORD[m.verdict] + '</span><p class="line">Matched: ' +
         (m.code ? esc(m.codeName) + " (" + m.code + "…), " : "") + esc(m.line.line) + '</p><p>' + D.reason[m.verdict] + '</p>';
       if (m.model && m.model.note) html += '<p class="mnote">' + esc(m.model.name) + ": " + esc(stop(m.model.note)) + "</p>";
-      if (m.line.url) html += '<p><a class="more" href="' + m.line.url + '">Full answer for ' + esc(m.line.name) + '</a></p>';
+      /* An exact model with its own page links that page; otherwise the line's page */
+      if (m.model && m.model.url) html += '<p><a class="more" href="' + m.model.url + '">Full answer for ' + esc(m.model.name) + '</a></p>';
+      else if (m.line.url) html += '<p><a class="more" href="' + m.line.url + '">Full answer for ' + esc(m.line.name) + '</a></p>';
     } else if (m.brand) {
       html = '<span class="word">Check</span><p class="line">' + esc(m.brand.name) + '</p><p>' + D.reason.brand + '</p>';
       if (m.brand.url) html += '<p><a class="more" href="' + m.brand.url + '">More on ' + esc(m.brand.name) + '</a></p>';
