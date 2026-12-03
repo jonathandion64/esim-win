@@ -4,6 +4,7 @@
     python3 check.py              check the live build in the repo root
     python3 check.py --dir _review   check the full review build (python3 build.py --all)
     python3 check.py --no-serve   skip the local http.server smoke run
+    python3 check.py --today 2026-12-14   after python3 build.py --today 2026-12-14
 
 Exit code 1 on any FAIL. WARN lines do not fail the run.
 """
@@ -57,6 +58,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default=".")
     ap.add_argument("--no-serve", action="store_true")
+    ap.add_argument("--today", help="YYYY-MM-DD, as given to build.py --today (default: today UTC)")
     a = ap.parse_args()
     D = (ROOT / a.dir).resolve()
     review = D != ROOT
@@ -169,9 +171,12 @@ def main():
     check_ai_files(D)
     check_indexnow(D)
     check_model_pages(D, locs)
+    check_guides(D, locs, review, a.today)
     for p in gen:
         if 'href="/data/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "data/index.html":
             fail(f"{p.relative_to(D).as_posix()}: footer lacks the Open data link")
+        if not re.search(r'<nav aria-label="Main">.*?<a href="/guides/"', p.read_text(encoding="utf-8")):
+            fail(f"{p.relative_to(D).as_posix()}: header lacks the Guides link")
     for f in (ROOT / "data").glob("*.json"):
         banned_in(f.read_text(), f"data/{f.name}")
     if "Sitemap: https://esim.win/sitemap.xml" not in (D / "robots.txt").read_text():
@@ -435,6 +440,149 @@ def check_model_pages(D, locs):
             fail(f"{rel}: brand hub not in the sitemap")
         if f'href="/phones/{b}/"' not in (D / "phones/index.html").read_text(encoding="utf-8"):
             fail(f"/phones/ does not link the {b} brand hub")
+
+
+GUIDE_BANNED = [r"always work", r"always fix", r"guarantee", r"refund", r"price", r"cost", r"[$€£]\s?\d", r"\d\s?(?:USD|EUR|GBP)\b",
+                r"eSIM Genius", r"support team", r"customer (?:support|service)", r"live chat"]
+
+
+def check_guides(D, locs, review, today=None):
+    """W3 guides: data/guides.json rules, /guides/<slug>/ pages, the /guides/ hub, llms files."""
+    import datetime as dt
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    src = phones["sources"]
+    try:
+        guides = json.loads((ROOT / "data/guides.json").read_text(encoding="utf-8"))["guides"]
+    except (OSError, ValueError, KeyError) as ex:
+        fail(f"data/guides.json unreadable ({ex})")
+        return
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    slugs = [g.get("slug", "") for g in guides]
+    if len(set(slugs)) != len(slugs):
+        fail("data/guides.json: duplicate slugs")
+    words = lambda s: re.sub(r"\*\*|\[|\]\([^)]*\)", "", s)
+    for g in guides:
+        s = g.get("slug", "")
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", s):
+            fail(f"guide slug {s!r} is not lowercase-hyphen")
+        for k in ("publish_at", "checked"):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", g.get(k) or ""):
+                fail(f"guide {s}: {k} is not a date")
+        if len(g.get("title", "")) > 75:
+            fail(f"guide {s}: title over 75 characters")
+        if not 50 <= len(g.get("desc", "")) <= 170:
+            fail(f"guide {s}: description should be 50 to 170 characters")
+        if not 4 <= len(g.get("faq", [])) <= 6:
+            fail(f"guide {s}: {len(g.get('faq', []))} questions (want 4 to 6)")
+        makers = [x for x in g["sections"] if x.get("brand") in ("apple", "samsung", "google") and x["steps"]]
+        if len({x["brand"] for x in makers}) < 2:
+            fail(f"guide {s}: steps for fewer than two phone makers")
+        items = [g["short"]] + [x for sec in g["sections"] for x in sec["steps"] + sec["notes"]] + \
+                [{"t": f["q"] + " " + f["a"], "s": f["s"]} for f in g["faq"]]
+        for x in items:
+            for i in x["s"]:
+                if i not in src:
+                    fail(f"guide {s}: unknown source {i}")
+        for sec in makers:
+            for x in sec["steps"]:
+                if not x["s"]:
+                    fail(f"guide {s}/{sec['id']}: maker step without a maker source: {x['t'][:50]}")
+        for x in items + [{"t": g["title"] + " " + g["h1"] + " " + g["desc"] + " " + g["lede"]}]:
+            txt = words(x["t"])
+            for rx in GUIDE_BANNED:
+                if re.search(rx, txt, flags=re.I):
+                    fail(f"guide {s}: {rx!r} in {txt[:60]}…")
+            if "!" in txt:
+                fail(f"guide {s}: exclamation mark in {txt[:60]}…")
+            if "Mobile data" in txt and "iPhone" in txt and "Cellular" not in txt:
+                fail(f"guide {s}: iPhone text without Cellular wording: {txt[:60]}…")
+
+        live = review or g["publish_at"] <= today
+        f = D / "guides" / s / "index.html"
+        url = f"/guides/{s}/"
+        if not live:
+            if f.exists():
+                fail(f"guide {s} is built before its publish date {g['publish_at']}")
+            if url in locs:
+                fail(f"guide {s} is in the sitemap before its publish date")
+            continue
+        if not f.exists():
+            fail(f"guide {s}: page missing (publish date {g['publish_at']})")
+            continue
+        rel = f"guides/{s}/index.html"
+        t = f.read_text(encoding="utf-8")
+        if url not in locs:
+            fail(f"{rel}: not in the sitemap")
+        art = re.search(r'<article class="guide">(.*?)</article>', t, flags=re.S)
+        if not art:
+            fail(f"{rel}: no <article class=\"guide\">")
+            continue
+        body = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>.*?</sup>", "", art.group(1), flags=re.S)))
+        n = len(body.split())
+        if not 600 <= n <= 900:
+            fail(f"{rel}: {n} words in the guide (want 600 to 900)")
+        lds = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, flags=re.S)]
+        faq = [j for j in lds if j.get("@type") == "FAQPage"]
+        artl = [j for j in lds if j.get("@type") == "Article"]
+        if not faq:
+            fail(f"{rel}: no FAQPage JSON-LD")
+        else:
+            qs = faq[0]["mainEntity"]
+            if len(qs) != len(g["faq"]) or t.count("<details>") != len(qs):
+                fail(f"{rel}: FAQ data, visible questions and data/guides.json differ")
+            for q in qs:
+                if not q.get("name") or not q.get("acceptedAnswer", {}).get("text") or "**" in q["acceptedAnswer"]["text"]:
+                    fail(f"{rel}: FAQ entry empty or with raw markup")
+        if not artl:
+            fail(f"{rel}: no Article JSON-LD")
+        elif artl[0].get("datePublished") != g["publish_at"] or not artl[0].get("dateModified"):
+            fail(f"{rel}: Article JSON-LD dates wrong")
+        if "BreadcrumbList" not in t:
+            fail(f"{rel}: no BreadcrumbList")
+        if t.count('class="partner"') != 1:
+            fail(f"{rel}: needs exactly one partner box")
+        if "<h2>Sources</h2>" not in t or ", read " not in t:
+            fail(f"{rel}: no dated sources")
+        for i in set(re.findall(r'href="#src-([^"]+)"', t)):
+            if f'id="src-{i}"' not in t:
+                fail(f"{rel}: citation #{i} has no source entry")
+        for i in re.findall(r'id="src-([^"]+)"', t):
+            if i not in src:
+                fail(f"{rel}: cites unknown source {i}")
+        if "**" in t or re.search(r"\]\(/", t):
+            fail(f"{rel}: raw markup left in the page")
+        if "!" in re.sub(r"<!doctype html>|<!--.*?-->|<script.*?</script>", "", t, flags=re.S | re.I):
+            fail(f"{rel}: exclamation mark in the page")
+        for rx in GUIDE_BANNED:
+            if re.search(rx, body, flags=re.I):
+                fail(f"{rel}: {rx!r} in the guide text")
+
+    hub = D / "guides/index.html"
+    if not hub.exists():
+        fail("guides/index.html (guides hub) missing")
+        return
+    if "/guides/" not in locs:
+        fail("/guides/ missing from the sitemap")
+    ht = hub.read_text(encoding="utf-8")
+    live = [g for g in guides if review or g["publish_at"] <= today]
+    for g in guides:
+        linked = f'href="/guides/{g["slug"]}/"' in ht
+        if (g in live) != linked:
+            fail(f"guides hub: {g['slug']} {'not linked' if g in live else 'linked before its publish date'}")
+    il = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', ht, flags=re.S)]
+    il = [j for j in il if j.get("@type") == "ItemList"]
+    if not il or len(il[0]["itemListElement"]) != len(live):
+        fail("guides hub: ItemList JSON-LD does not match the live guides")
+    llms = (D / "llms.txt").read_text(encoding="utf-8")
+    full = (D / "llms-full.txt").read_text(encoding="utf-8")
+    for g in live:
+        if f"https://esim.win/guides/{g['slug']}/" not in llms:
+            fail(f"llms.txt does not list the guide {g['slug']}")
+        if f"### {g['h1']}" not in full:
+            fail(f"llms-full.txt has no text for the guide {g['slug']}")
+    for g in guides:
+        if g not in live and f"/guides/{g['slug']}/" in llms + full:
+            fail(f"llms files name the guide {g['slug']} before its publish date")
 
 
 def smoke(D, urls):
