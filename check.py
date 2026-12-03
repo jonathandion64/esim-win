@@ -595,7 +595,7 @@ def check_exact(D, locs, review, today=None):
         for tx in texts:
             if "!" in tx:
                 fail(f"{where}: exclamation mark in {tx[:50]}…")
-            if brand == "apple" and re.search(r"Mobile (?:data|Service)", tx):
+            if brand == "apple" and re.search(r"Mobile (?:data|Service)", tx, flags=re.I):
                 fail(f"{where}: iPhone text must say Cellular: {tx[:50]}…")
         pcodes = {cd["code"]: cd for cd in row.get("codes", [])}
         for r in x["rows"]:
