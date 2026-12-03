@@ -22,3 +22,13 @@ Facts we looked for on the phone makers' own pages and did not find, so they are
 - Data Roaming steps for a travel eSIM: Apple's travel page tells you to choose the travel line for Cellular Data; it does not give a Data Roaming step, so the site does not either.
 - Region of some older model numbers (iPhone XS, XS Max, XR, X, 8, 8 Plus, 7, 7 Plus and older): Apple lists them without a region except Japan or China mainland. Shown without a region.
 - Whether the iPhone XS, iPhone 12 mini, iPhone 13 mini and iPhone SE versions sold in Hong Kong and Macao have eSIM: Apple's nano-SIM page points owners of these models in Hong Kong or Macao to the eSIM page, but Apple lists no separate Hong Kong model number. Not shown as a separate row.
+
+## Guides (read 2026-12-03)
+- That dialling *#06# shows the EID: no Apple, Samsung or Google page we read says so (Samsung's IMEI pages say *#06# shows the IMEI; Apple's and Google's ID pages don't mention the code). The guides give only the Settings paths. Note: the shared 30-second check on the home page and model pages still says *#06# shows an EID; that wording predates the guides and is flagged to the planner.
+- A Settings screen that shows the carrier-lock status on a Samsung Galaxy or a Google Pixel: none on the Samsung or Google pages read (carrier pages such as AT&T's describe one, but they are not the maker). The carrier-lock guide gives the Settings check for iPhone only.
+- Whether a carrier lock hides the "Add eSIM" option on Android: no maker page says so either way. Not claimed.
+- Whether resetting network settings removes a downloaded eSIM: no Apple, Samsung or Google page read says either way. Not claimed.
+- Which iPhone models and countries can activate an eSIM without Wi-Fi: Apple says "some eSIM-only models in some countries" without a list. Shown as Apple says it.
+- Flight mode, SIM toggle or eSIM-specific troubleshooting steps for Galaxy phones: Samsung's official mobile-data page has none (only Samsung Community posts, which are not maker guidance). The Galaxy steps use the official page only.
+- Menu names for other Android makers (Xiaomi, OnePlus, Motorola, Oppo, Nothing, Honor, Sony, Vivo, Huawei): not researched for guides 1 to 4; the guides send readers to their maker's support site.
+- Google's steps to refresh the SIM status after a lock is removed (a dial code on the Pixel page): not copied, as the page frames it for one carrier case only; the guides link the page instead.

@@ -94,6 +94,46 @@
    "title": "Find your device serial number & model (Google Store Help)",
    "url": "https://support.google.com/store/answer/3333000?hl=en",
    "read": "2026-12-03"
+  },
+  "apple-unlock": {
+   "title": "How to unlock your iPhone for use with a different carrier (Apple Support)",
+   "url": "https://support.apple.com/en-us/109316",
+   "read": "2026-12-03"
+  },
+  "apple-esim-help": {
+   "title": "If you can't set up an eSIM on your iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/102478",
+   "read": "2026-12-03"
+  },
+  "apple-activate": {
+   "title": "If you can't activate your iPhone or iPad (Wi-Fi + Cellular) (Apple Support)",
+   "url": "https://support.apple.com/en-us/109326",
+   "read": "2026-12-03"
+  },
+  "samsung-lock": {
+   "title": "Why is my Galaxy phone network locked? (Samsung Gulf support, updated 17 Jun 2026)",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/what-to-do-if-galaxy-phone-has-network-lock-issue",
+   "read": "2026-12-03"
+  },
+  "samsung-data": {
+   "title": "How to troubleshoot mobile data issues (Samsung UK support, updated 5 Oct 2026)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-troubleshoot-mobile-data-issues/",
+   "read": "2026-12-03"
+  },
+  "google-unlock": {
+   "title": "Use your Pixel phone with any mobile carrier (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/7107188?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-esim-setup": {
+   "title": "Set up a new eSIM (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16115470?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-fix": {
+   "title": "Fix mobile connectivity issues (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/14116080?hl=en",
+   "read": "2026-12-03"
   }
  },
  "phones": [
