@@ -134,6 +134,121 @@
    "title": "Fix mobile connectivity issues (Pixel Phone Help)",
    "url": "https://support.google.com/pixelphone/answer/14116080?hl=en",
    "read": "2026-12-03"
+  },
+  "apple-roam": {
+   "title": "About cellular data roaming options for your iPhone and iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/109037",
+   "read": "2026-12-03"
+  },
+  "apple-android": {
+   "title": "Transfer your eSIM from Android to iPhone (Apple Support)",
+   "url": "https://support.apple.com/en-us/123878",
+   "read": "2026-12-03"
+  },
+  "apple-erase": {
+   "title": "How to erase an eSIM on your iPhone or iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/102421",
+   "read": "2026-12-03"
+  },
+  "apple-sell": {
+   "title": "What to do before you sell, give away, or trade in your iPhone or iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/109511",
+   "read": "2026-12-03"
+  },
+  "apple-ipad-esim": {
+   "title": "Set up eSIM on iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/119592",
+   "read": "2026-12-03"
+  },
+  "apple-ipad-carriers": {
+   "title": "Find wireless carriers and worldwide service providers that offer eSIM service on iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/119577",
+   "read": "2026-12-03"
+  },
+  "apple-watch-cell": {
+   "title": "Set up cellular on Apple Watch (Apple Support)",
+   "url": "https://support.apple.com/en-us/119601",
+   "read": "2026-12-03"
+  },
+  "apple-watch-dual": {
+   "title": "Use Dual SIM with Apple Watch GPS + Cellular models (Apple Support)",
+   "url": "https://support.apple.com/en-us/102359",
+   "read": "2026-12-03"
+  },
+  "apple-hotspot": {
+   "title": "Connect to the Personal Hotspot of an iPhone or iPad (Apple Support)",
+   "url": "https://support.apple.com/en-us/111785",
+   "read": "2026-12-03"
+  },
+  "samsung-roam": {
+   "title": "How do I turn international data roaming on or off on my Samsung Galaxy device? (Samsung UK support, updated 5 Jun 2026)",
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/",
+   "read": "2026-12-03"
+  },
+  "samsung-esim-max": {
+   "title": "What is the maximum number of eSIM profiles for my Galaxy device? (Samsung Gulf support, updated 2 Jun 2025)",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/what-is-the-maximum-number-of-esim-profiles-for-my-galaxy-device/",
+   "read": "2026-12-03"
+  },
+  "samsung-esim-active": {
+   "title": "How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026)",
+   "url": "https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/",
+   "read": "2026-12-03"
+  },
+  "samsung-sim-types": {
+   "title": "Dual SIM phones: how to configure pSIM and eSIM devices (Samsung US)",
+   "url": "https://www.samsung.com/us/smartphones/dual-sim-psim-esim-phones/",
+   "read": "2026-12-03"
+  },
+  "samsung-model": {
+   "title": "How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026)",
+   "url": "https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/",
+   "read": "2026-12-03"
+  },
+  "samsung-hotspot": {
+   "title": "How to use and configure a Mobile Hotspot on your Galaxy phone (Samsung New Zealand support, updated 11 Nov 2021)",
+   "url": "https://www.samsung.com/nz/support/mobile-devices/how-to-use-and-configure-a-mobile-hotspot-on-your-galaxy-phone/",
+   "read": "2026-12-03"
+  },
+  "google-network": {
+   "title": "Connect to mobile networks on a Pixel phone (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/2926415?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-transfer": {
+   "title": "Transfer a SIM to a new phone (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16115951?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-esim-about": {
+   "title": "Learn more about eSIMs (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/16115741?hl=en",
+   "read": "2026-12-03"
+  },
+  "google-hotspot": {
+   "title": "Share a mobile connection by hotspot or tethering on Android (Android Help)",
+   "url": "https://support.google.com/android/answer/9059108?hl=en",
+   "read": "2026-12-03"
+  },
+  "chromebook-esim": {
+   "title": "Set up an eSIM or SIM for mobile data (Chromebook Help)",
+   "url": "https://support.google.com/chromebook/answer/10963534?hl=en",
+   "read": "2026-12-03"
+  },
+  "chromebook-mobile": {
+   "title": "Connect to a mobile data network (Chromebook Help)",
+   "url": "https://support.google.com/chromebook/answer/1059122?hl=en",
+   "read": "2026-12-03"
+  },
+  "ms-esim": {
+   "title": "Use an eSIM to get a cellular data connection on your Windows PC (Microsoft Support)",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-an-esim-to-get-a-cellular-data-connection-on-your-windows-pc",
+   "read": "2026-12-03"
+  },
+  "ms-cellular": {
+   "title": "Cellular settings in Windows (Microsoft Support)",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/cellular-settings-in-windows",
+   "read": "2026-12-03"
   }
  },
  "phones": [
