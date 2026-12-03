@@ -447,6 +447,12 @@ def check_model_pages(D, locs):
             fail(f"/phones/ does not link the {b} brand hub")
 
 
+GUIDE_BRANDS = {"apple", "samsung", "google", "microsoft", "other", None}  # build.py Build.MAKER, null = plain section
+POPULAR = {"europe", "turkey", "egypt"}                                     # build.py Build.POPULAR
+# No new links to these esimgenius.ai pages from pages first published 2026-12-04 to 2026-12-14
+# (a measurement on them ends 14 Dec). Guides in that window set partner_also without them.
+FROZEN = re.compile(r'href="https://esimgenius\.ai/(?:[a-z]{2}/)?(?:turkey|egypt|albania)(?:/unlimited)?[/?"]')
+FREEZE = ("2026-12-04", "2026-12-15")
 GUIDE_BANNED = [r"always work", r"always fix", r"guarantee", r"refund", r"price", r"cost", r"[$€£]\s?\d", r"\d\s?(?:USD|EUR|GBP)\b",
                 r"eSIM Genius", r"support team", r"customer (?:support|service)", r"live chat"]
 
@@ -482,6 +488,17 @@ def check_guides(D, locs, review, today=None):
         makers = [x for x in g["sections"] if x.get("brand") in ("apple", "samsung", "google") and x["steps"]]
         if len({x["brand"] for x in makers}) < 2:
             fail(f"guide {s}: steps for fewer than two phone makers")
+        for sec in g["sections"]:
+            if sec.get("brand") not in GUIDE_BRANDS:
+                fail(f"guide {s}/{sec.get('id')}: unknown brand {sec.get('brand')!r} (build.py MAKER)")
+            if "jump" in sec and not (isinstance(sec["jump"], str) and sec["jump"].strip() and sec.get("brand")):
+                fail(f"guide {s}/{sec.get('id')}: 'jump' must be a label on a maker section")
+        makers += [x for x in g["sections"] if x.get("brand") == "microsoft" and x["steps"]]
+        also = g.get("partner_also")
+        if also is not None and (not isinstance(also, list) or not set(also) <= POPULAR):
+            fail(f"guide {s}: partner_also must be a list from {sorted(POPULAR)}")
+        if FREEZE[0] <= g.get("publish_at", "") < FREEZE[1] and (also is None or set(also) & {"turkey", "egypt"}):
+            fail(f"guide {s}: published {g['publish_at']}, its partner box may not link Turkey or Egypt before {FREEZE[1]}")
         items = [g["short"]] + [x for sec in g["sections"] for x in sec["steps"] + sec["notes"]] + \
                 [{"t": f["q"] + " " + f["a"], "s": f["s"]} for f in g["faq"]]
         for x in items:
@@ -546,6 +563,13 @@ def check_guides(D, locs, review, today=None):
             fail(f"{rel}: no BreadcrumbList")
         if t.count('class="partner"') != 1:
             fail(f"{rel}: needs exactly one partner box")
+        box = re.search(r'<aside class="partner".*?</aside>', t, flags=re.S)
+        if box and g.get("partner_also") is not None:
+            slugs = re.findall(r'href="https://esimgenius\.ai/([a-z-]*)\?ref=', box.group(0))
+            if not set(slugs) <= {"destinations"} | set(g["partner_also"]):
+                fail(f"{rel}: partner box links {sorted(set(slugs))}, data/guides.json allows {g['partner_also']}")
+        if FREEZE[0] <= g["publish_at"] < FREEZE[1] and FROZEN.search(t):
+            fail(f"{rel}: links the Turkey, Egypt or Albania page (new links frozen until {FREEZE[1]})")
         if "<h2>Sources</h2>" not in t or ", read " not in t:
             fail(f"{rel}: no dated sources")
         for i in set(re.findall(r'href="#src-([^"]+)"', t)):

@@ -8,7 +8,7 @@
 - [Which iPhones support eSIM](https://esim.win/phones/apple/): every iPhone with Apple's model numbers
 - [Which Samsung Galaxy phones support eSIM](https://esim.win/phones/samsung/): every Galaxy model on Samsung's list
 - [Which Pixel phones support eSIM](https://esim.win/phones/google/): every Pixel with Google's model codes
-- [eSIM guides](https://esim.win/guides/): EID, carrier lock and setup problems, with the makers' menu names
+- [eSIM guides](https://esim.win/guides/): EID, carrier lock, setup problems, two lines abroad and moving an eSIM, with the makers' menu names
 - [Travel data calculator](https://esim.win/data-calculator/): GB needed for a trip
 - [How we check](https://esim.win/methodology/): sources and recheck policy
 - [Open eSIM phone list](https://esim.win/data/): the full list to download, CC BY 4.0

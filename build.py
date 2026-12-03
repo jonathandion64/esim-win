@@ -168,21 +168,26 @@ class Build:
         }
         return f'<nav class="crumbs" aria-label="Breadcrumb">{h}</nav>', ld
 
-    def partner(self, path, target="destinations"):
-        """One labelled partner box per page. Anchor text varies, mostly the brand name."""
+    POPULAR = {"europe": "Europe", "turkey": "Turkey", "egypt": "Egypt"}
+
+    def partner(self, path, target="destinations", also=None):
+        """One labelled partner box per page. Anchor text varies, mostly the brand name.
+        also: slugs for the "Popular" line (default Europe, Turkey, Egypt; [] = no line). Guides
+        published from 4 Dec give ["europe"]: no new links to the Turkey and Egypt pages before
+        15 Dec (a measurement on those pages ends 14 Dec; see check.py)."""
         anchors = ["eSIM Genius", "Visit eSIM Genius", "See eSIM Genius destinations", "eSIM Genius travel eSIMs"]
         a = anchors[int(hashlib.md5(path.encode()).hexdigest(), 16) % len(anchors)]
         url = f"{SHOP}/{target}{REF}" if target else f"{SHOP}/{REF}"
         also = " · ".join(
-            f'<a href="{SHOP}/{s}{REF}" rel="sponsored noopener">{n}</a>'
-            for s, n in [("europe", "Europe"), ("turkey", "Turkey"), ("egypt", "Egypt")]
+            f'<a href="{SHOP}/{s}{REF}" rel="sponsored noopener">{self.POPULAR[s]}</a>'
+            for s in (["europe", "turkey", "egypt"] if also is None else also)
         )
         return f"""<aside class="partner" aria-label="Partner link">
 <span class="tag">Partner link</span>
 <h2>Phone ready? Get a travel eSIM</h2>
 <p>Our partner eSIM Genius sells data eSIMs for trips abroad. If you buy through this link, eSIM.win may earn a commission at no extra cost to you.</p>
 <a class="btn" href="{url}" rel="sponsored noopener">{a}</a>
-<p class="also">Popular: {also}</p>
+{f'<p class="also">Popular: {also}</p>' if also else ""}
 </aside>"""
 
     def cite(self, ids):
@@ -593,7 +598,8 @@ class Build:
     # data/guides.json; every step cites a maker page from data/phones.json.
     # ----------------------------------------------------------------------- #
     MAKER = {"apple": ("Apple", "Menus as Apple names them"), "samsung": ("Samsung", "Menus as Samsung names them"),
-             "google": ("Google", "Menus as Google names them"), "other": ("Other", "No maker menus published here")}
+             "google": ("Google", "Menus as Google names them"), "microsoft": ("Microsoft", "Menus as Microsoft names them"),
+             "other": ("Other", "No maker menus published here")}
 
     def fmt(self, text):
         """**label** = on-screen label, [text](/path) = internal link, 'Settings → …' = menu path."""
@@ -604,7 +610,7 @@ class Build:
         t = re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)",
                    lambda m: m.group(1) if m.group(2).startswith("/guides/") and m.group(2) not in live
                    else f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
-        return re.sub(r"(Settings(?: → [A-Z][^→.,:<(]*?)+)(?=[.,:)]| \(|, then| and| or|$)", r'<span class="path">\1</span>', t)
+        return re.sub(r"(Settings(?: → (?:[A-Z]|eSIM)[^→.,:<(]*?)+)(?=[.,:)]| \(|, then| and| or|$)", r'<span class="path">\1</span>', t)
 
     @staticmethod
     def plain(text):
@@ -621,9 +627,10 @@ class Build:
     def guide(self, g):
         sources_html = self.source_list(self.guide_ids(g), verdicts=False)  # sets citation numbers
         c = lambda x: self.cite(list(dict.fromkeys(x["s"])))
-        jump = [(s["id"], self.MAKER[s["brand"]][0] if s["brand"] in ("apple", "samsung", "google") else s["h2"])
+        jump = [(s["id"], s.get("jump") or (self.MAKER[s["brand"]][0] if s["brand"] in ("apple", "samsung", "google", "microsoft") else s["h2"]))
                 for s in g["sections"] if s["brand"]]
-        jump_html = ('<nav class="jump" aria-label="Jump to your phone"><span>Jump to</span>'
+        what = "device" if any(s.get("jump") for s in g["sections"]) else "phone"
+        jump_html = (f'<nav class="jump" aria-label="Jump to your {what}"><span>Jump to</span>'
                      + "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in jump) + "</nav>") if len(jump) > 1 else ""
         secs = []
         for s in g["sections"]:
@@ -654,7 +661,7 @@ class Build:
 </article>
 {more}
 <p>Is your phone on the list? <a href="/">Use the eSIM checker</a> or see <a href="/phones/">every eSIM phone</a>.</p>
-{self.partner(g["url"])}
+{self.partner(g["url"], also=g.get("partner_also"))}
 {sources_html}"""
         strip = lambda s: re.sub(r"\s+", " ", self.plain(s)).strip()
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -678,7 +685,7 @@ class Build:
         body = f"""{cr}
 <p class="eyebrow">{len(live)} guide{"s" if len(live) != 1 else ""} · steps from the phone makers' own pages</p>
 <h1>eSIM guides</h1>
-<p class="lede">Short how-tos for the questions that come before a travel eSIM: does the phone take one, is it locked, and what to do when setup stalls. Each step uses the menu names Apple, Samsung and Google print, with the page we read.</p>
+<p class="lede">Short how-tos for the phone side of a travel eSIM: does the phone take one, is it locked, what to do when setup stalls, and how it runs next to your home SIM. Each step uses the menu names the makers print, with the page we read.</p>
 <ul class="glist">{cards}</ul>
 <p>Looking for one phone? <a href="/">Use the eSIM checker</a> or see <a href="/phones/">every eSIM phone</a>.</p>
 {self.partner("/guides/")}"""
@@ -686,8 +693,8 @@ class Build:
             {"@type": "ListItem", "position": n + 1, "url": SITE + g["url"], "name": g["h1"]}
             for n, g in enumerate(sorted(live, key=lambda g: g["publish_at"]))]}
         lastmod = max([self.site["content_updated"]] + [max(g["checked"], g["publish_at"]) for g in live])
-        self.page("/guides/", "eSIM guides: EID, carrier lock, setup problems | eSIM.win",
-                  "How to find your EID, check a carrier lock and get past eSIM setup errors on iPhone, Samsung Galaxy and Google Pixel, with the makers' menu names.",
+        self.page("/guides/", "eSIM guides: EID, carrier lock, setup, dual SIM | eSIM.win",
+                  "How-tos for the phone side of a travel eSIM: find the EID, check a carrier lock, fix setup errors, use two lines and move an eSIM, with the makers' menu names.",
                   body, current="/guides/", jsonld=[bl, items], lastmod=lastmod, css=["guides.css"])
 
     # ----------------------------------------------------------------------- #
@@ -1135,7 +1142,7 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
 - [Which iPhones support eSIM]({SITE}/phones/apple/): every iPhone with Apple's model numbers
 - [Which Samsung Galaxy phones support eSIM]({SITE}/phones/samsung/): every Galaxy model on Samsung's list
 - [Which Pixel phones support eSIM]({SITE}/phones/google/): every Pixel with Google's model codes
-- [eSIM guides]({SITE}/guides/): EID, carrier lock and setup problems, with the makers' menu names
+- [eSIM guides]({SITE}/guides/): EID, carrier lock, setup problems, two lines abroad and moving an eSIM, with the makers' menu names
 - [Travel data calculator]({SITE}/data-calculator/): GB needed for a trip
 - [How we check]({SITE}/methodology/): sources and recheck policy
 - [Open eSIM phone list]({SITE}/data/): the full list to download, CC BY 4.0
