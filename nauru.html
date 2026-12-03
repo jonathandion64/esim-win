@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="robots" content="noindex,follow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nauru eSIM Data Plans | From $48.90 | esim.win</title>
   <meta name="description" content="Buy prepaid Nauru eSIM data plans. Instant activation, no roaming fees. Best eSIM deals from $48.90.">
@@ -15,29 +16,6 @@
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/favicon-192.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-
-  <!-- Google tag (gtag.js) — GA4 + Google Ads share the same gtag.js loader. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FWN5WTYV2V"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-FWN5WTYV2V', {
-      linker: {
-        accept_incoming: true,
-        domains: ['esim.win', 'simoptions.com', 'www.simoptions.com', 'esimgenius.ai']
-      }
-    });
-    gtag('config', 'AW-17177131534');
-  </script>
-
-  <!-- Meta Pixel -->
-  <script>
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '760209431780849');
-    fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=760209431780849&ev=PageView&noscript=1"/></noscript>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -239,8 +217,8 @@
         <a href="/"      class="hover:text-white transition-colors">Home</a>
         <a href="#plans" class="hover:text-white transition-colors">Plans</a>
         <a href="#faq"   class="hover:text-white transition-colors">FAQ</a>
-        <a href="/europe"     class="hover:text-white transition-colors">Europe eSIM</a>
-        <a href="/best-esim" class="hover:text-white transition-colors">Best eSIM</a>
+        <a href="/"     class="hover:text-white transition-colors">Europe eSIM</a>
+        <a href="/phones/" class="hover:text-white transition-colors">Best eSIM</a>
         <a href="https://ai.esim.win/" class="text-brand-400 hover:text-white transition-colors">Win — AI eSIM Advisor</a>
       </div>
       <div class="border-t border-gray-800 pt-6 text-xs text-gray-500 space-y-1.5">
@@ -290,25 +268,7 @@
       catch (_e) {}
       return 'evt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 11);
     }
-    function _metaTrack(name, data) {
-      var eid = _metaEventId();
-      try {
-        if (typeof fbq === 'function') fbq('track', name, data || {}, { eventID: eid });
-      } catch (_e) { /* never break the UI */ }
-      try {
-        fetch('/api/meta-events', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            event_name: name,
-            event_id: eid,
-            event_source_url: location.href,
-            custom_data: data
-          }),
-          keepalive: true
-        }).catch(function() { /* network blip — pixel side already fired */ });
-      } catch (_e) {}
-    }
+    function _metaTrack(name, data) { /* tracking removed 2026-12 */ }
 
     // Mirror the head's auto-fired PageView with an eventID + CAPI so the
     // server side has a dedup partner. Meta consolidates by event_id.
