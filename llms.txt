@@ -7,7 +7,13 @@
 - [eSIM compatible phones](https://esim.win/phones/): every model line with its verdict
 - [Travel data calculator](https://esim.win/data-calculator/): GB needed for a trip
 - [How we check](https://esim.win/methodology/): sources and recheck policy
+- [Open eSIM phone list](https://esim.win/data/): the full list to download, CC BY 4.0
 - [About](https://esim.win/about/)
+
+## Data and full text
+- [Full text for AI assistants](https://esim.win/llms-full.txt): every verdict, fact and source in plain text
+- [eSIM phone list, JSON](https://esim.win/data/esim-win-phones.json): brand, model line, verdict, checked date, sources (CC BY 4.0)
+- [eSIM phone list, CSV](https://esim.win/data/esim-win-phones.csv): the same list as a spreadsheet file (CC BY 4.0)
 
 ## Phone pages
 - (first model pages are published soon)

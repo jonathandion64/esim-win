@@ -8,6 +8,7 @@
 Exit code 1 on any FAIL. WARN lines do not fail the run.
 """
 import argparse
+import csv
 import html
 import json
 import re
@@ -162,8 +163,14 @@ def main():
     for loc in locs:
         if not resolves(loc):
             fail(f"sitemap URL does not resolve: {loc}")
-    for f in ["llms.txt", "robots.txt"]:
+    for f in ["llms.txt", "llms-full.txt", "robots.txt"]:
         banned_in((D / f).read_text(), f)
+    check_open_data(D, locs, resolves)
+    check_ai_files(D)
+    check_indexnow(D)
+    for p in gen:
+        if 'href="/data/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "data/index.html":
+            fail(f"{p.relative_to(D).as_posix()}: footer lacks the Open data link")
     for f in (ROOT / "data").glob("*.json"):
         banned_in(f.read_text(), f"data/{f.name}")
     if "Sitemap: https://esim.win/sitemap.xml" not in (D / "robots.txt").read_text():
@@ -187,6 +194,130 @@ def main():
     sys.exit(1 if fails else 0)
 
 
+def check_open_data(D, locs, resolves):
+    """W4 open phone list: /data/ page, JSON + CSV downloads, Dataset JSON-LD."""
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    known = {s["url"] for s in phones["sources"].values()}
+    n = len(phones["phones"])
+    page = D / "data/index.html"
+    if not page.exists():
+        fail("data/index.html (open phone list page) missing")
+        return
+    t = page.read_text(encoding="utf-8")
+    if "/data/" not in locs:
+        fail("/data/ missing from the sitemap")
+    ds = [j for j in (json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, flags=re.S))
+          if j.get("@type") == "Dataset"]
+    if not ds:
+        fail("data/index.html: no Dataset JSON-LD")
+    else:
+        d = ds[0]
+        if d.get("license") != "https://creativecommons.org/licenses/by/4.0/":
+            fail("Dataset JSON-LD: licence is not CC BY 4.0")
+        if len(d.get("description", "")) < 50:
+            fail("Dataset JSON-LD: description under 50 characters")
+        for dl in d.get("distribution", []):
+            u = dl.get("contentUrl", "")
+            if not u.startswith("https://esim.win/") or not (D / u.replace("https://esim.win/", "")).exists():
+                fail(f"Dataset JSON-LD: download {u} does not exist in the build")
+    for need, what in [("CC BY 4.0", "licence"), ("How to cite", "how-to-cite line"),
+                       ('href="/data/esim-win-phones.csv"', "CSV link"), ('href="/data/esim-win-phones.json"', "JSON link")]:
+        if need not in t:
+            fail(f"data/index.html: missing {what}")
+    try:
+        doc = json.loads((D / "data/esim-win-phones.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as ex:
+        fail(f"data/esim-win-phones.json: unreadable ({ex})")
+        return
+    rows = doc.get("phones", [])
+    if len(rows) != n:
+        fail(f"esim-win-phones.json has {len(rows)} lines, data/phones.json has {n}")
+    if doc.get("license") != "CC BY 4.0" or "esim.win/data/" not in doc.get("how_to_cite", ""):
+        fail("esim-win-phones.json: licence or how_to_cite missing")
+    for r in rows:
+        if set(r) != {"brand", "model_line", "verdict", "checked", "page", "sources"}:
+            fail(f"esim-win-phones.json: unexpected fields for {r.get('model_line')}: {sorted(r)}")
+        if r.get("verdict") not in ("yes", "check", "no"):
+            fail(f"esim-win-phones.json: bad verdict for {r.get('model_line')}")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r.get("checked", "")):
+            fail(f"esim-win-phones.json: bad checked date for {r.get('model_line')}")
+        for u in r.get("sources", []):
+            if u not in known:
+                fail(f"esim-win-phones.json: source {u} is not a maker page from data/phones.json")
+        if r.get("page") and not resolves(r["page"].replace("https://esim.win", "")):
+            fail(f"esim-win-phones.json: page {r['page']} does not exist")
+    with open(D / "data/esim-win-phones.csv", newline="", encoding="utf-8") as fh:
+        csv_rows = list(csv.reader(fh))
+    if csv_rows[0] != ["brand", "model_line", "verdict", "checked", "page", "source_urls"]:
+        fail(f"esim-win-phones.csv: header is {csv_rows[0]}")
+    if [r[:5] for r in csv_rows[1:]] != [[r["brand"], r["model_line"], r["verdict"], r["checked"], r["page"]] for r in rows]:
+        fail("esim-win-phones.csv and esim-win-phones.json differ")
+
+
+def check_ai_files(D):
+    """W4 llms-full.txt, llms.txt links, robots.txt AI comment."""
+    phones = json.loads((ROOT / "data/phones.json").read_text())
+    full = (D / "llms-full.txt").read_text(encoding="utf-8") if (D / "llms-full.txt").exists() else ""
+    if not full:
+        fail("llms-full.txt missing or empty")
+    word = {"yes": "Yes", "maybe": "Check", "no": "No"}
+    for p in phones["phones"]:
+        if f"### {p['line']}\nVerdict: {word[p['verdict']]}." not in full:
+            fail(f"llms-full.txt: no verdict for {p['line']}")
+        for f in p["facts"]:
+            if f["text"] not in full:
+                fail(f"llms-full.txt: fact missing for {p['line']}: {f['text'][:50]}")
+    used = {i for p in phones["phones"] for i in p["sources"] + [s for f in p["facts"] for s in f["sources"]]}
+    for i in sorted(used):
+        if phones["sources"][i]["url"] not in full:
+            fail(f"llms-full.txt: source {phones['sources'][i]['url']} missing")
+    llms = (D / "llms.txt").read_text(encoding="utf-8")
+    for need in ["https://esim.win/data/", "https://esim.win/llms-full.txt",
+                 "https://esim.win/data/esim-win-phones.json", "https://esim.win/data/esim-win-phones.csv"]:
+        if need not in llms:
+            fail(f"llms.txt does not list {need}")
+    robots = (D / "robots.txt").read_text()
+    if not re.search(r"^Allow: /$", robots, flags=re.M):
+        fail("robots.txt lost its 'Allow: /' line")
+    if not re.search(r"^#.*AI assistants may read and quote", robots, flags=re.M):
+        fail("robots.txt lacks the AI assistants comment line")
+    if re.search(r"^Disallow:\s*/", robots, flags=re.M):
+        fail("robots.txt disallows something")
+
+
+def check_indexnow(D):
+    """W6 IndexNow: key file at the root, ping step in the daily Action that cannot fail the publish."""
+    key = json.loads((ROOT / "data/site.json").read_text()).get("indexnow_key", "")
+    if not re.fullmatch(r"[a-f0-9]{32}", key):
+        fail("data/site.json indexnow_key is not a 32-character hex key")
+        return
+    kf = D / f"{key}.txt"
+    if not kf.exists() or kf.read_text().strip() != key:
+        fail(f"IndexNow key file {key}.txt missing or wrong")
+    others = [f.name for f in D.glob("*.txt") if re.fullmatch(r"[a-f0-9]{32}\.txt", f.name) and f.name != f"{key}.txt"]
+    if others:
+        fail(f"stale IndexNow key files: {others}")
+    wf = (ROOT / ".github/workflows/publish.yml").read_text()
+    step = re.search(r"- name: Ping IndexNow\n(.*?)(?=\n      - name:|\Z)", wf, flags=re.S)
+    if not step:
+        fail("publish.yml has no 'Ping IndexNow' step")
+    else:
+        st = step.group(1)
+        if "continue-on-error: true" not in st:
+            fail("publish.yml: the IndexNow step can fail the publish (no continue-on-error)")
+        if "indexnow.py" not in st or "steps.push.outputs.pushed == 'true'" not in st:
+            fail("publish.yml: the IndexNow step must run indexnow.py only after a push")
+    if re.search(r"uses: (?!actions/checkout@|actions/setup-python@)", wf):
+        fail("publish.yml uses a third-party action")
+    sys.path.insert(0, str(ROOT))
+    import indexnow
+    old = "<url><loc>https://esim.win/a/</loc><lastmod>2026-12-01</lastmod></url><url><loc>https://esim.win/b/</loc><lastmod>2026-12-01</lastmod></url>"
+    new = old.replace("b/</loc><lastmod>2026-12-01", "b/</loc><lastmod>2026-12-06") + \
+        "<url><loc>https://esim.win/c/</loc><lastmod>2026-12-06</lastmod></url>"
+    if indexnow.changed(old, new) != ["https://esim.win/b/", "https://esim.win/c/"]:
+        fail(f"indexnow.changed() picked {indexnow.changed(old, new)}")
+
+
 def smoke(D, urls):
     s = socket.socket()
     s.bind(("127.0.0.1", 0))
@@ -204,7 +335,11 @@ def smoke(D, urls):
                 time.sleep(0.1)
         # http.server has no clean URLs: /legal is served from /legal.html
         paths = [u if (u.endswith("/") or u.endswith(".txt") or u.endswith(".xml")) else u + ".html" for u in urls]
-        paths += ["/robots.txt", "/llms.txt", "/sitemap.xml", "/404.html"]
+        paths += ["/robots.txt", "/llms.txt", "/llms-full.txt", "/sitemap.xml", "/404.html",
+                  "/data/esim-win-phones.json", "/data/esim-win-phones.csv"]
+        key = json.loads((ROOT / "data/site.json").read_text()).get("indexnow_key")
+        if key:
+            paths.append(f"/{key}.txt")
         for u in paths:
             try:
                 r = urllib.request.urlopen(base + u, timeout=5)

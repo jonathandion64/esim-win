@@ -1,0 +1,43 @@
+brand,model_line,verdict,checked,page,source_urls
+Apple,iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer),yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 17 / 17 Pro / iPhone Air / 17e,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 16 / 16 Pro / 16e,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 15 / 15 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 14 / 14 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 13 / 13 mini / 13 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 12 / 12 mini / 12 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone 11 / 11 Pro,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone SE (2020 or 2022),yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone XS / XS Max / XR,yes,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037 https://support.apple.com/en-us/118669
+Apple,iPhone bought in mainland China,check,2026-12-03,,https://support.apple.com/en-us/109317 https://support.apple.com/en-us/108037
+Apple,iPhone X / 8 or older,no,2026-12-03,,https://support.apple.com/en-us/118669
+Samsung,Galaxy S26 series (or newer),yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S25 series / S25 Edge,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S24 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S23 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S22 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S21 series,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S20 series / Note20,yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy Z Flip / Z Fold (any),yes,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S20 FE / S21 FE,check,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy A54 / A55 / A56,check,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Other Galaxy A / M series,check,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Samsung,Galaxy S10 or older,no,2026-12-03,,https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/
+Google,Pixel 10 series (or newer),yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
+Google,Pixel 9 / 9 Pro / 9a,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
+Google,Pixel 8 / 8 Pro / 8a,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
+Google,Pixel 6 / 7 series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en https://support.google.com/pixelphone/answer/7158570?hl=en
+Google,Pixel 4 / 5 series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en
+Google,Pixel 3 / 3a series,yes,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en
+Google,Pixel 2 or older,no,2026-12-03,,https://support.google.com/pixelphone/answer/9449293?hl=en
+Other,Xiaomi 13T / 14 / 15 series (or newer),check,2026-12-03,,
+Other,OnePlus 11 or newer,check,2026-12-03,,
+Other,Oppo Find X3 or newer,check,2026-12-03,,
+Other,Motorola Razr / Edge (2022+),check,2026-12-03,,
+Other,Nothing Phone (2) or newer,check,2026-12-03,,
+Other,Honor Magic5 / 90 or newer,check,2026-12-03,,
+Other,Sony Xperia 1 IV or newer,check,2026-12-03,,
+Other,Vivo X90 or newer,check,2026-12-03,,
+Other,Huawei P40 or newer,check,2026-12-03,,
+Other,Another recent phone (2021+),check,2026-12-03,,
+Other,A phone from 2018 or earlier,no,2026-12-03,,

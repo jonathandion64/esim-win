@@ -1,0 +1,440 @@
+{
+ "name": "eSIM phone compatibility list",
+ "publisher": "eSIM.win (Arty Digital Ltd)",
+ "url": "https://esim.win/data/",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 3 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
+ "checked": "2026-12-03",
+ "verdicts": {
+  "yes": "eSIM in essentially all retail versions of the line",
+  "check": "depends on the exact version, for example the country of sale: test the phone",
+  "no": "no eSIM hardware"
+ },
+ "note": "Any phone must also be carrier-unlocked to use another provider's eSIM. Methodology: https://esim.win/methodology/",
+ "phones": [
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer)",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 17 / 17 Pro / iPhone Air / 17e",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 16 / 16 Pro / 16e",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 15 / 15 Pro",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 14 / 14 Pro",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 13 / 13 mini / 13 Pro",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 12 / 12 mini / 12 Pro",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone 11 / 11 Pro",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone SE (2020 or 2022)",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone XS / XS Max / XR",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037",
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone bought in mainland China",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/109317",
+    "https://support.apple.com/en-us/108037"
+   ]
+  },
+  {
+   "brand": "Apple",
+   "model_line": "iPhone X / 8 or older",
+   "verdict": "no",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.apple.com/en-us/118669"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S26 series (or newer)",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S25 series / S25 Edge",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S24 series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S23 series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S22 series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S21 series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S20 series / Note20",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy Z Flip / Z Fold (any)",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S20 FE / S21 FE",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy A54 / A55 / A56",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Other Galaxy A / M series",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Samsung",
+   "model_line": "Galaxy S10 or older",
+   "verdict": "no",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 10 series (or newer)",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 9 / 9 Pro / 9a",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 8 / 8 Pro / 8a",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 6 / 7 series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 4 / 5 series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 3 / 3a series",
+   "verdict": "yes",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en"
+   ]
+  },
+  {
+   "brand": "Google",
+   "model_line": "Pixel 2 or older",
+   "verdict": "no",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": [
+    "https://support.google.com/pixelphone/answer/9449293?hl=en"
+   ]
+  },
+  {
+   "brand": "Other",
+   "model_line": "Xiaomi 13T / 14 / 15 series (or newer)",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "OnePlus 11 or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Oppo Find X3 or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Motorola Razr / Edge (2022+)",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Nothing Phone (2) or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Honor Magic5 / 90 or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Sony Xperia 1 IV or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Vivo X90 or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Huawei P40 or newer",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "Another recent phone (2021+)",
+   "verdict": "check",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  },
+  {
+   "brand": "Other",
+   "model_line": "A phone from 2018 or earlier",
+   "verdict": "no",
+   "checked": "2026-12-03",
+   "page": "",
+   "sources": []
+  }
+ ]
+}

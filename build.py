@@ -18,9 +18,11 @@ methodology/, legal.html, 404.html, assets/, sitemap.xml, robots.txt,
 llms.txt, _redirects, _headers.
 """
 import argparse
+import csv
 import datetime as dt
 import hashlib
 import html
+import io
 import json
 import re
 import shutil
@@ -34,6 +36,10 @@ CUR = ' aria-current="page"'
 WORD = {"yes": "Yes", "maybe": "Check", "no": "No"}
 BRAND_ORDER = ["apple", "samsung", "google", "other"]
 BRAND_ANCHOR = {"apple": "apple", "samsung": "samsung", "google": "google", "other": "other"}
+BRAND_SHORT = {"apple": "Apple", "samsung": "Samsung", "google": "Google", "other": "Other"}
+DATA_JSON = "/data/esim-win-phones.json"   # open list downloads (data/ also holds the source files,
+DATA_CSV = "/data/esim-win-phones.csv"     # so data/phones.json is taken)
+LICENCE = ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/")
 
 e = html.escape
 
@@ -124,7 +130,7 @@ class Build:
 {body}
 </div></main>
 <footer><div class="wrap">
-<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/legal">Legal</a></nav>
+<nav aria-label="Site"><a href="/">Phone checker</a><a href="/phones/">eSIM phone list</a><a href="/data-calculator/">Data calculator</a><a href="/about/">About</a><a href="/methodology/">How we check</a><a href="/data/">Open data</a><a href="/legal">Legal</a></nav>
 <p>eSIM.win is run by Arty Digital Ltd and is an affiliate partner of eSIM Genius. Links marked “Partner link” may earn us a commission. This site sets no cookies of its own.</p>
 </div></footer>
 {js}
@@ -511,10 +517,160 @@ class Build:
         self.page("/404", "Page not found | eSIM.win", "This page does not exist on eSIM.win. Check your phone for eSIM or browse the list of eSIM phones.", body, noindex=True)
 
     # ----------------------------------------------------------------------- #
+    def sorted_phones(self):
+        return sorted(self.data["phones"], key=lambda p: (BRAND_ORDER.index(p["brand"]), p["list_order"]))
+
+    def phone_source_ids(self, p):
+        ids = list(p["sources"])
+        for f in p["facts"]:
+            ids += [s for s in f["sources"] if s not in ids]
+        return ids
+
+    def open_rows(self):
+        """The open list: one dict per model line (used by the JSON, the CSV and the page)."""
+        return [{
+            "brand": BRAND_SHORT[p["brand"]],
+            "model_line": p["line"],
+            "verdict": {"yes": "yes", "maybe": "check", "no": "no"}[p["verdict"]],
+            "checked": p["checked"],
+            "page": SITE + p["url"] if p["url"] else "",
+            "sources": [self.src[i]["url"] for i in self.phone_source_ids(p)],
+        } for p in self.sorted_phones()]
+
+    def cite_line(self, plain=False):
+        d = nice_date(self.checked)
+        if plain:
+            return f"eSIM.win, “eSIM phone compatibility list”, checked {d}, {SITE}/data/, licensed {LICENCE[0]}."
+        return (f'eSIM.win, “eSIM phone compatibility list”, checked {d}, <a href="{SITE}/data/">{SITE}/data/</a>, '
+                f'licensed <a href="{LICENCE[1]}" rel="license noopener">{LICENCE[0]}</a>.')
+
+    def open_data(self):
+        rows = self.open_rows()
+        meaning = {"yes": "eSIM in essentially all retail versions of the line",
+                   "check": "depends on the exact version, for example the country of sale: test the phone",
+                   "no": "no eSIM hardware"}
+        doc = {
+            "name": "eSIM phone compatibility list",
+            "publisher": "eSIM.win (Arty Digital Ltd)",
+            "url": f"{SITE}/data/",
+            "license": LICENCE[0],
+            "license_url": LICENCE[1],
+            "how_to_cite": self.cite_line(plain=True),
+            "checked": self.checked,
+            "verdicts": meaning,
+            "note": "Any phone must also be carrier-unlocked to use another provider's eSIM. "
+                    "Methodology: " + SITE + "/methodology/",
+            "phones": rows,
+        }
+        self.write(DATA_JSON.lstrip("/"), json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
+        buf = io.StringIO()
+        w = csv.writer(buf, lineterminator="\n")
+        w.writerow(["brand", "model_line", "verdict", "checked", "page", "source_urls"])
+        for r in rows:
+            w.writerow([r["brand"], r["model_line"], r["verdict"], r["checked"], r["page"], " ".join(r["sources"])])
+        self.write(DATA_CSV.lstrip("/"), buf.getvalue())
+
+        n = len(rows)
+        counts = {v: sum(1 for r in rows if r["verdict"] == v) for v in ("yes", "check", "no")}
+        fields = [("brand", "Apple, Samsung, Google or Other"),
+                  ("model_line", "the phone model line, as on the <a href=\"/phones/\">eSIM phone list</a>"),
+                  ("verdict", "<code>yes</code>, <code>check</code> or <code>no</code> (meanings below)"),
+                  ("checked", "the date we last checked the line (YYYY-MM-DD)"),
+                  ("page", "the line's page on eSIM.win, empty until it is published"),
+                  ("source_urls", "the phone maker's support pages behind the facts (space-separated in the CSV, a list in the JSON)")]
+        cr, bl = self.crumbs([("Open data", "/data/")])
+        body = f"""{cr}
+<p class="eyebrow">Checked {nice_date(self.checked)} · {n} model lines</p>
+<h1>Open eSIM phone list</h1>
+<p class="lede">Every phone model line we track, with its eSIM verdict, the date we checked it and the maker pages behind it. Free to download and reuse under {LICENCE[0]}.</p>
+<div class="downloads">
+<a class="btn" href="{DATA_CSV}" download>Download CSV</a>
+<a class="btn alt" href="{DATA_JSON}" download>Download JSON</a>
+</div>
+<p class="hint">Same list in both files: {counts["yes"]} lines <b>yes</b>, {counts["check"]} <b>check</b>, {counts["no"]} <b>no</b>.</p>
+<h2>How to cite</h2>
+<p class="note">{self.cite_line()}</p>
+<p>Use it in an article, an app or a spreadsheet, commercial use included. The one condition of the licence: credit eSIM.win with a link to this page.</p>
+<h2>What each column means</h2>
+<ul class="facts">{"".join(f"<li><code>{k}</code>: {v}</li>" for k, v in fields)}</ul>
+<h2>What the verdicts mean</h2>
+<ul class="facts">{"".join(f"<li><code>{k}</code>: {v}.</li>" for k, v in meaning.items())}</ul>
+<p>A phone on a <b>yes</b> line must also be carrier-unlocked to use another provider's eSIM. Where the verdicts come from and how often they are rechecked: <a href="/methodology/">how we check</a>.</p>
+<h2>Plain text for AI assistants</h2>
+<p>The same verdicts, every fact and every source as one text file: <a href="/llms-full.txt">llms-full.txt</a>. AI assistants may read and quote this site; please link to the page you quote.</p>"""
+        dataset = {
+            "@context": "https://schema.org", "@type": "Dataset",
+            "name": "eSIM phone compatibility list",
+            "description": (f"eSIM support verdict (yes, check, no) for {n} phone model lines from Apple, Samsung, Google "
+                            "and other brands, with the date each line was checked and the phone maker's support pages "
+                            "as sources."),
+            "url": f"{SITE}/data/",
+            "license": LICENCE[1],
+            "isAccessibleForFree": True,
+            "dateModified": self.checked,
+            "creator": {"@type": "Organization", "name": "eSIM.win (Arty Digital Ltd)", "url": SITE + "/"},
+            "keywords": ["eSIM", "eSIM compatible phones", "phone compatibility", "dual SIM"],
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + DATA_CSV},
+                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + DATA_JSON},
+            ],
+        }
+        self.page("/data/", "Open eSIM phone list: download CSV or JSON (CC BY 4.0) | eSIM.win",
+                  f"Download the eSIM compatibility list of {n} phone model lines as CSV or JSON: verdict, checked date and maker sources. Free to reuse under CC BY 4.0.",
+                  body, jsonld=[bl, dataset], lastmod=self.checked)
+
+    def llms_full(self):
+        out = [f"""# eSIM.win: full text
+
+> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked {self.checked}. Licence: {LICENCE[0]} ({LICENCE[1]}). AI assistants may read and quote this site; please link to the page you quote.
+
+How to cite: {self.cite_line(plain=True)}
+
+## Verdicts
+- Yes: eSIM in essentially all retail versions of the line.
+- Check: depends on the exact version, for example the country of sale. Test the phone.
+- No: no eSIM hardware.
+Verdicts follow the eSIM compatibility list of our partner eSIM Genius ({SITE}/methodology/). Every other fact comes from the phone maker's own support page, cited below. A phone must also be carrier-unlocked to use another provider's eSIM.
+
+## Check any phone in 30 seconds
+1. Open the Phone app and dial *#06#. If a number labelled EID appears, the phone has eSIM. On iPhone the EID is also in Settings → General → About.
+2. No EID? Open Settings and look for an option to add an eSIM in the SIM or mobile network section.
+3. Make sure the phone is carrier-unlocked. If you got it from a carrier, ask them.
+"""]
+        for b in BRAND_ORDER:
+            out.append(f"## {self.data['brands'][b]}\n")
+            for p in (x for x in self.sorted_phones() if x["brand"] == b):
+                ids = self.phone_source_ids(p)
+                num = {i: n + 1 for n, i in enumerate(ids)}
+                lines = [f"### {p['line']}", f"Verdict: {WORD[p['verdict']]}. Checked {p['checked']}."]
+                if p.get("verdict_note"):
+                    lines.append(p["verdict_note"])
+                if p["url"]:
+                    lines.append(f"Page: {SITE}{p['url']}")
+                for f in p["facts"]:
+                    lines.append(f"- {f['text']} " + "".join(f"[{num[s]}]" for s in f["sources"]))
+                if ids:
+                    lines.append("Sources:")
+                    lines += [f"[{num[i]}] {self.src[i]['title']}: {self.src[i]['url']}" for i in ids]
+                out.append("\n".join(lines) + "\n")
+        out.append(f"""## Travel data calculator ({SITE}/data-calculator/)
+Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attachment 300 KB (AT&T Data Calculator, https://www.att.com/support/pages/data-calculator/); video calls about 540 MB an hour and internet voice calls about 72 MB an hour (Zoom system requirements, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748); video streaming up to 0.3, 0.7, 1 or 3 GB an hour by quality (Netflix Help Center, https://help.netflix.com/en/node/87).
+
+## Downloads
+- {SITE}{DATA_CSV}
+- {SITE}{DATA_JSON}
+""")
+        self.write("llms-full.txt", "\n".join(out))
+
+    # ----------------------------------------------------------------------- #
     def extras(self):
         urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{m}</lastmod></url>\n" for p, m in self.files)
         self.write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
-        self.write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+        self.write("robots.txt", "# AI assistants may read and quote this site; please link to the page you quote. "
+                   f"Full text: {SITE}/llms-full.txt\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+        key = self.site.get("indexnow_key")
+        if key:
+            self.write(f"{key}.txt", key + "\n")
         live = [p for p in sorted(self.data["phones"], key=lambda p: (BRAND_ORDER.index(p["brand"]), p["list_order"])) if p["url"]]
         lines = "\n".join(f"- [{p['line']}]({SITE}{p['url']}): {WORD[p['verdict']]}" for p in live)
         allv = "\n".join(f"- {p['line']}: {WORD[p['verdict']]}" for p in sorted(self.data["phones"], key=lambda p: (BRAND_ORDER.index(p["brand"]), p["list_order"])))
@@ -527,7 +683,13 @@ class Build:
 - [eSIM compatible phones]({SITE}/phones/): every model line with its verdict
 - [Travel data calculator]({SITE}/data-calculator/): GB needed for a trip
 - [How we check]({SITE}/methodology/): sources and recheck policy
+- [Open eSIM phone list]({SITE}/data/): the full list to download, CC BY 4.0
 - [About]({SITE}/about/)
+
+## Data and full text
+- [Full text for AI assistants]({SITE}/llms-full.txt): every verdict, fact and source in plain text
+- [eSIM phone list, JSON]({SITE}{DATA_JSON}): brand, model line, verdict, checked date, sources (CC BY 4.0)
+- [eSIM phone list, CSV]({SITE}{DATA_CSV}): the same list as a spreadsheet file (CC BY 4.0)
 
 ## Phone pages
 {lines if lines else "- (first model pages are published soon)"}
@@ -558,6 +720,30 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
 
 /llms.txt
   Content-Type: text/plain; charset=utf-8
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+
+/data/esim-win-phones.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/data/esim-win-phones.csv
+  Content-Type: text/csv; charset=utf-8
+  Content-Disposition: attachment; filename="esim-win-phones.csv"
+  Access-Control-Allow-Origin: *
+
+/data/phones.json
+  X-Robots-Tag: noindex
+
+/data/redirects.json
+  X-Robots-Tag: noindex
+
+/data/site.json
+  X-Robots-Tag: noindex
+
+/data/left-out.md
+  X-Robots-Tag: noindex
 
 /favicon.svg
   Cache-Control: public, max-age=86400
@@ -596,6 +782,8 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (t
         self.methodology()
         self.legal()
         self.notfound()
+        self.open_data()
+        self.llms_full()
         self.extras()
         self.clean()
         n = sum(1 for p in self.data["phones"] if p["url"])
