@@ -617,6 +617,7 @@ Sources:
 ### Xiaomi 13T / 14 / 15 series (or newer)
 Verdict: Check. Checked 2026-12-03.
 Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.
+Page: https://esim.win/phones/xiaomi/
 - Xiaomi's eSIM page lists 32 phones with eSIM, each with the carriers that support it, country by country. [1]
 Models (name | model numbers | eSIM | at once):
 - Xiaomi 18 Pro Max | - | Yes | - | eSIM carriers listed in 54 countries and regions. [1]
@@ -671,6 +672,7 @@ Verdict: Check. Checked 2026-12-03.
 ### Nothing Phone (2) or newer
 Verdict: Check. Checked 2026-12-03.
 Nothing says the Phone (3) supports eSIM. Of the other Nothing and CMF phones with an eSIM answer on its support centre, 6 have eSIM only in the versions sold in Japan and 5 have none, including the Phone (2).
+Page: https://esim.win/phones/nothing-phone/
 - Nothing's support centre answers the eSIM question phone by phone: the Phone (3) has eSIM, 6 phones have it only in versions sold in Japan, 5 have none. [2][3][1][4][5][6][7][8][9][10][11][12]
 Models (name | model numbers | eSIM | at once):
 - Nothing Phone (4b) | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [2]
@@ -702,6 +704,7 @@ Sources:
 ### Honor Magic5 / 90 or newer
 Verdict: Check. Checked 2026-12-03.
 Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. Honor adds that, depending on the country the phone comes from, eSIM may not be supported even on a listed model.
+Page: https://esim.win/phones/honor/
 - Honor's eSIM page lists 23 phones with eSIM and, country by country, the carriers that support eSIM. [1]
 Models (name | model numbers | eSIM | at once):
 - Honor Magic8 Pro | - | Yes | - [1]
@@ -736,6 +739,7 @@ Verdict: Check. Checked 2026-12-03.
 ### Vivo X90 or newer
 Verdict: Check. Checked 2026-12-03.
 vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions. Find yours in the table, then test it with the steps below.
+Page: https://esim.win/phones/vivo/
 - vivo's eSIM list names 32 phones; on 10 of them vivo supports eSIM only in some regions. [1]
 Models (name | model numbers | eSIM | at once):
 - vivo X500 E | - | Yes | - [1]
@@ -781,6 +785,471 @@ Verdict: Check. Checked 2026-12-03.
 
 ### A phone from 2018 or earlier
 Verdict: No. Checked 2026-12-03.
+
+## Single models
+
+### Galaxy A16
+Page: https://esim.win/phones/galaxy-a16/. Verdict of the Other Galaxy A / M series line: Check. Checked 2026-12-03.
+Galaxy A16 eSIM: only the A16 5G sold in North America. Samsung's eSIM list names the Galaxy A16 5G for North America only, for example the Canadian model SM-A166W. The Galaxy A16 5G sold in Europe (SM-A166B) and the Galaxy A16 without 5G (SM-A165F) are not on it. [1][2][3][4]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- North America (Galaxy A16 5G) | SM-A166W (Samsung Canada) | Listed [1][2]
+- Europe and other regions (Galaxy A16 5G) | SM-A166B (Samsung UK) | Not listed [1][3]
+- Any region (Galaxy A16 (4G)) | SM-A165F (Samsung UK) | Not listed [1][4]
+- Samsung's eSIM list names the A16 5G with the note “Only North America”. It does not name the Galaxy A16 without 5G. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A16 support eSIM? A: Samsung's eSIM list names the Galaxy A16 5G for North America only, for example the Canadian model SM-A166W. The Galaxy A16 5G sold in Europe (SM-A166B) and the Galaxy A16 without 5G (SM-A165F) are not on it. [1][2][3][4]
+Q: I bought my Galaxy A16 5G in Europe. Does it have eSIM? A: Samsung's eSIM list names the A16 5G for North America only, so a European A16 5G, such as SM-A166B on Samsung UK's shop, is not on it. The 30-second test settles it: if Settings → About phone → Status shows an EID, the phone has eSIM. [1][3][6]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A16 5G, SM-A166W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166wzkaxac/ (read 2026-12-03)
+[3] Galaxy A16 5G, SM-A166B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166bzkdeub/ (read 2026-12-03)
+[4] Galaxy A16 4G, SM-A165F (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-grey-128gb-sm-a165fzabeub/ (read 2026-12-03)
+[5] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[6] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[7] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy A26 5G
+Page: https://esim.win/phones/galaxy-a26-5g/. Verdict of the Other Galaxy A / M series line: Check. Checked 2026-12-03.
+Galaxy A26 5G eSIM: Samsung lists North America only. Samsung's eSIM list names the Galaxy A26 with the note “Only North America”. That covers the US model, SM-A266U1 on Samsung US. The A26 5G sold in Europe, SM-A266B on Samsung UK, is not on the list. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- North America | SM-A266U1 (Samsung US) | Listed [1][2]
+- Europe | SM-A266B (Samsung UK) | Not listed [1][3]
+- Other countries and regions | not checked | Not listed [1]
+- Samsung's eSIM list names the A26 with the note “Only North America”. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A26 5G support eSIM? A: Samsung's eSIM list names the Galaxy A26 with the note “Only North America”. That covers the US model, SM-A266U1 on Samsung US. The A26 5G sold in Europe, SM-A266B on Samsung UK, is not on the list. [1][2][3]
+Q: Does the European Galaxy A26 5G have eSIM? A: It is not on Samsung's eSIM list, which names the A26 for North America only. To be sure about your own phone, open Settings → About phone → Status: if an EID is listed, it has eSIM. [1][5]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A26 5G, SM-A266U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a26/buy/galaxy-a26-5g-black-128gb-sku-sm-a266uzkaxaa/ (read 2026-12-03)
+[3] Galaxy A26 5G, SM-A266B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a26-5g-mint-256gb-sm-a266blgceub/ (read 2026-12-03)
+[4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[5] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[6] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy A36 5G
+Page: https://esim.win/phones/galaxy-a36-5g/. Verdict of the Other Galaxy A / M series line: Check. Checked 2026-12-03.
+Galaxy A36 5G eSIM: yes in Europe, North America and Korea. Samsung's eSIM list names the Galaxy A36 for Europe, North America and Korea only. Model numbers on Samsung's own shops: SM-A366B in the UK, SM-A366U1 in the US and SM-A366W in Canada. An A36 sold anywhere else is not on the list. [1][2][3][4]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-A366B (Samsung UK) | Listed [1][2]
+- North America | SM-A366U1 (Samsung US); SM-A366W (Samsung Canada) | Listed [1][3][4]
+- Korea | Not found on Samsung Korea's shop | Listed [1]
+- Other countries and regions | not checked | Not listed [1]
+- Samsung's eSIM list names the A36 with the note “Only Europe, North America, Korea”. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A36 5G support eSIM? A: Samsung's eSIM list names the Galaxy A36 for Europe, North America and Korea only. Model numbers on Samsung's own shops: SM-A366B in the UK, SM-A366U1 in the US and SM-A366W in Canada. An A36 sold anywhere else is not on the list. [1][2][3][4]
+Q: My Galaxy A36 5G is from another country. Does it have eSIM? A: Samsung's list doesn't name the A36 outside Europe, North America and Korea, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID. [1][6]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A36 5G, SM-A366B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-lime-256gb-sm-a366blggeub/ (read 2026-12-03)
+[3] Galaxy A36 5G, SM-A366U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a36/buy/galaxy-a36-5g-128gb-unlocked-sku-sm-a366ulvaxaa/ (read 2026-12-03)
+[4] Galaxy A36 5G, SM-A366W (Samsung Canada shop): https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366wzkaxac/ (read 2026-12-03)
+[5] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[6] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[7] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy A56 5G
+Page: https://esim.win/phones/galaxy-a56-5g/. Verdict of the Galaxy A54 / A55 / A56 line: Check. Checked 2026-12-03.
+Galaxy A56 5G eSIM: yes, on Samsung's list with no region limit. Samsung's eSIM list names the Galaxy A56 with no region note, unlike the A36 or A26. Model numbers on Samsung's own shops: SM-A566B in the UK and SM-A566W in Canada. Samsung still warns that eSIM can depend on the country the phone comes from, so test yours. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-A566B (Samsung UK) | Listed [1][2]
+- North America | SM-A566W (Samsung Canada) | Listed [1][3]
+- Other countries and regions | not checked | Listed [1]
+- Samsung's eSIM list names the A56 and the A55 with no region note. The A54 next to them carries the note “Only Europe, North America, Korea, Japan”. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A56 5G support eSIM? A: Samsung's eSIM list names the Galaxy A56 with no region note, unlike the A36 or A26. Model numbers on Samsung's own shops: SM-A566B in the UK and SM-A566W in Canada. Samsung still warns that eSIM can depend on the country the phone comes from, so test yours. [1][2][3]
+Q: Why is the verdict Check and not Yes? A: Our verdicts come from the compatibility list of our partner eSIM Genius, which rates the Galaxy A54, A55 and A56 line as Check because eSIM varies by version. Samsung's own list names the A56 with no region limit, but Samsung warns that eSIM may not be supported on a listed phone, depending on the country of origin. [1]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A56 5G, SM-A566B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a56-5g-awesome-pink-256gb-sm-a566bliceub/ (read 2026-12-03)
+[3] Galaxy A56 5G, SM-A566W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566wzkaxac/ (read 2026-12-03)
+[4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[5] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[6] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy A35 5G
+Page: https://esim.win/phones/galaxy-a35-5g/. Verdict of the Other Galaxy A / M series line: Check. Checked 2026-12-03.
+Galaxy A35 5G eSIM: yes in Europe, North America and Korea. Samsung's eSIM list names the Galaxy A35 for Europe, North America and Korea only. Model numbers on Samsung's own shops: SM-A356B in the UK, SM-A356W in Canada and SM-A356N in Korea. An A35 sold anywhere else is not on the list. [1][2][3][4]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-A356B (Samsung UK) | Listed [1][2]
+- North America | SM-A356W (Samsung Canada) | Listed [1][3]
+- Korea | SM-A356N (Samsung Korea) | Listed [1][4]
+- Other countries and regions | not checked | Not listed [1]
+- Samsung's eSIM list names the A35 with the note “Only Europe, North America, Korea”. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A35 5G support eSIM? A: Samsung's eSIM list names the Galaxy A35 for Europe, North America and Korea only. Model numbers on Samsung's own shops: SM-A356B in the UK, SM-A356W in Canada and SM-A356N in Korea. An A35 sold anywhere else is not on the list. [1][2][3][4]
+Q: My Galaxy A35 5G is from another country. Does it have eSIM? A: Samsung's list doesn't name the A35 outside Europe, North America and Korea, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID. [1][6]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A35 5G, SM-A356B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356bzkbeub/ (read 2026-12-03)
+[3] Galaxy A35 5G, SM-A356W (Samsung Canada shop): https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a35-5g-sm-a356wzkaxac/ (read 2026-12-03)
+[4] Galaxy A35 5G, SM-A356N (Samsung Korea shop, in Korean): https://www.samsung.com/sec/smartphones/galaxy-a35-5g-a356/SM-A356NZKWKOO/ (read 2026-12-03)
+[5] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[6] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[7] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy A55 5G
+Page: https://esim.win/phones/galaxy-a55-5g/. Verdict of the Galaxy A54 / A55 / A56 line: Check. Checked 2026-12-03.
+Galaxy A55 5G eSIM: yes, on Samsung's list with no region limit. Samsung's eSIM list names the Galaxy A55 with no region note, unlike the A35 or A54. On Samsung UK's shop its model number is SM-A556B. Samsung still warns that eSIM can depend on the country the phone comes from, so test yours. [1][2]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-A556B (Samsung UK) | Listed [1][2]
+- Other countries and regions | not checked | Listed [1]
+- Samsung's eSIM list names the A55 and the A56 with no region note. The A54 next to them carries the note “Only Europe, North America, Korea, Japan”, and the A35 “Only Europe, North America, Korea”. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A55 5G support eSIM? A: Samsung's eSIM list names the Galaxy A55 with no region note, unlike the A35 or A54. On Samsung UK's shop its model number is SM-A556B. Samsung still warns that eSIM can depend on the country the phone comes from, so test yours. [1][2]
+Q: Why is the verdict Check and not Yes? A: Our verdicts come from the compatibility list of our partner eSIM Genius, which rates the Galaxy A54, A55 and A56 line as Check because eSIM varies by version. Samsung's own list names the A55 with no region limit, but Samsung warns that eSIM may not be supported on a listed phone, depending on the country of origin. [1]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [5]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A55 5G, SM-A556B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a55-5g-awesome-iceblue-128gb-sm-a556blbaeub/ (read 2026-12-03)
+[3] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[4] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[5] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy S23 FE
+Page: https://esim.win/phones/galaxy-s23-fe/. Verdict of the Galaxy S23 series line: Yes. Checked 2026-12-03.
+Galaxy S23 FE eSIM: yes, it is on Samsung's eSIM list. Yes. Samsung's eSIM list names the Galaxy S23 FE with no region note. Model numbers on Samsung's own shops: SM-S711B in the UK and SM-S711N in Korea. Samsung adds that eSIM can depend on the country the phone comes from: the 30-second test settles it. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-S711B (Samsung UK) | Listed [1][2]
+- Korea | SM-S711N (Samsung Korea) | Listed [1][3]
+- Other countries and regions | not checked | Listed [1]
+- Samsung's eSIM list names the Galaxy S26 FE, S25 FE, S24 FE and S23 FE, with no region note. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy S23 FE support eSIM? A: Yes. Samsung's eSIM list names the Galaxy S23 FE with no region note. Model numbers on Samsung's own shops: SM-S711B in the UK and SM-S711N in Korea. Samsung adds that eSIM can depend on the country the phone comes from: the 30-second test settles it. [1][2][3]
+Q: Which Galaxy FE phones are on Samsung's eSIM list? A: Samsung lists the Galaxy S26 FE, S25 FE, S24 FE and S23 FE. The Galaxy S20 FE and S21 FE are not on its current list. [1]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy S23 FE, SM-S711B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s23-fe-mint-128gb-sm-s711blgdeub/ (read 2026-12-03)
+[3] Galaxy S23 FE, SM-S711N (Samsung Korea shop, in Korean): https://www.samsung.com/sec/smartphones/galaxy-s23-fe-5g-s711/SM-S711NZAWKOD/ (read 2026-12-03)
+[4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[5] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[6] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Galaxy S24 FE
+Page: https://esim.win/phones/galaxy-s24-fe/. Verdict of the Galaxy S24 series line: Yes. Checked 2026-12-03.
+Galaxy S24 FE eSIM: yes, it is on Samsung's eSIM list. Yes. Samsung's eSIM list names the Galaxy S24 FE with no region note. Model numbers on Samsung's own shops: SM-S721B in the UK, SM-S721W in Canada and SM-S721N in Korea. Samsung adds that eSIM can depend on the country the phone comes from: the 30-second test settles it. [1][2][3][4]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-S721B (Samsung UK) | Listed [1][2]
+- North America | SM-S721W (Samsung Canada) | Listed [1][3]
+- Korea | SM-S721N (Samsung Korea) | Listed [1][4]
+- Other countries and regions | not checked | Listed [1]
+- Samsung's eSIM list names the Galaxy S26 FE, S25 FE, S24 FE and S23 FE, with no region note. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy S24 FE support eSIM? A: Yes. Samsung's eSIM list names the Galaxy S24 FE with no region note. Model numbers on Samsung's own shops: SM-S721B in the UK, SM-S721W in Canada and SM-S721N in Korea. Samsung adds that eSIM can depend on the country the phone comes from: the 30-second test settles it. [1][2][3][4]
+Q: Which Galaxy FE phones are on Samsung's eSIM list? A: Samsung lists the Galaxy S26 FE, S25 FE, S24 FE and S23 FE. The Galaxy S20 FE and S21 FE are not on its current list. [1]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy S24 FE, SM-S721B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-fe-blue-128gb-sm-s721blbdeub/ (read 2026-12-03)
+[3] Galaxy S24 FE, SM-S721W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-s/galaxy-s24-fe-blue-256gb-sm-s721wlbexac/ (read 2026-12-03)
+[4] Galaxy S24 FE, SM-S721N (Samsung Korea shop, in Korean): https://www.samsung.com/sec/smartphones/galaxy-s24-fe-s721/SM-S721NZKWKOO/ (read 2026-12-03)
+[5] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[6] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[7] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### iPhone 17e
+Page: https://esim.win/phones/iphone-17e/. Verdict of the iPhone 17 / 17 Pro / iPhone Air / 17e line: Yes. Checked 2026-12-03.
+iPhone 17e eSIM: yes, in every version, China included. Yes, in all three versions, including A3635, sold in China mainland, which Apple names among the iPhones with eSIM there. The A3575 version has no SIM tray and takes eSIM only; the other two also take a nano-SIM. [1][2]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- United States, Puerto Rico, Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands | A3575 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][3]
+- other countries and regions | A3634 | Yes | Nano-SIM and eSIM. Dual eSIM support. [1][4]
+- China mainland | A3635 | Yes | eSIM or nano-SIM. Up to two eSIMs. [1][2]
+- Apple's US tech specs: Dual eSIM, two active eSIMs, stores eight or more eSIMs, not compatible with physical SIM cards. [3]
+- Apple's UK tech specs: Dual SIM (nano-SIM and eSIM), with Dual eSIM support. Apple adds that eSIM may be disabled on an iPhone bought from some providers. [4]
+- In China mainland, the iPhone 17e is one of five iPhones that support eSIM. It activates by eSIM or a physical nano-SIM and stores up to two eSIMs. [2]
+Questions:
+Q: Does the iPhone 17e support eSIM? A: Yes, in all three versions, including A3635, sold in China mainland, which Apple names among the iPhones with eSIM there. The A3575 version has no SIM tray and takes eSIM only; the other two also take a nano-SIM. [1][2]
+Q: Does the iPhone 17e have a SIM card slot? A: It depends where it was sold. Apple says the iPhone 17e sold in the US, Puerto Rico, Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, the United Arab Emirates and the U.S. Virgin Islands has no SIM tray. Elsewhere it has a SIM tray for a nano-SIM. [1]
+Q: Can I keep my home line and add a travel eSIM? A: Yes. The iPhone 17e runs two lines at once: two eSIMs, or a nano-SIM and an eSIM on the versions with a SIM tray. Apple's US specs say it stores eight or more eSIMs; the China mainland version stores up to two. [3][4][2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [9]
+Sources:
+[1] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[2] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[3] iPhone 17e - Tech Specs (Apple Support, US): https://support.apple.com/en-us/126470 (read 2026-12-03)
+[4] iPhone 17e - Tech Specs (Apple Support UK): https://support.apple.com/en-gb/126470 (read 2026-12-03)
+[5] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[6] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[7] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[8] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[9] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+
+### iPhone Air
+Page: https://esim.win/phones/iphone-air/. Verdict of the iPhone 17 / 17 Pro / iPhone Air / 17e line: Yes. Checked 2026-12-03.
+iPhone Air eSIM: yes, and only eSIM, no SIM tray. Yes, and only eSIM. Apple says iPhone Air has no SIM tray and is not compatible with physical SIM cards, in every version, including A3518 sold in China mainland. It runs two eSIMs at once. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- United States, Puerto Rico, Bahrain, Canada, Guam, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands | A3260 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][2]
+- Japan | A3516 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][2]
+- other countries and regions | A3517 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][2]
+- China mainland | A3518 | Yes | eSIM only. Up to two eSIMs. [1][3]
+- Apple's tech specs: Dual eSIM, two active eSIMs, stores eight or more eSIMs, not compatible with physical SIM cards. [2]
+- In China mainland, iPhone Air is one of five iPhones that support eSIM. It activates by eSIM only and stores up to two eSIMs. [3]
+Questions:
+Q: Does the iPhone Air support eSIM? A: Yes, and only eSIM. Apple says iPhone Air has no SIM tray and is not compatible with physical SIM cards, in every version, including A3518 sold in China mainland. It runs two eSIMs at once. [1][2][3]
+Q: Can I put a physical SIM card in the iPhone Air? A: No. Apple says iPhone Air has no SIM tray and is not compatible with physical SIM cards. Your home line has to be an eSIM too, from a carrier that supports eSIM. [1][2]
+Q: Can I keep my home line and add a travel eSIM? A: Yes. Apple lists two active eSIMs on iPhone Air, so your home eSIM and a travel eSIM can run side by side. Apple adds that an iPhone uses one cellular data network at a time: pick the travel line for Cellular Data. [2][8][7]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [8]
+Sources:
+[1] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[2] iPhone Air - Tech Specs (Apple Support): https://support.apple.com/en-us/125092 (read 2026-12-03)
+[3] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[4] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[5] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[6] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[7] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[8] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+
+### iPhone Duo
+Page: https://esim.win/phones/iphone-duo/. Verdict of the iPhone 18 Pro / 18 Pro Max / iPhone Duo (or newer) line: Yes. Checked 2026-12-03.
+iPhone Duo eSIM: yes, and only eSIM, no SIM tray. Yes, and only eSIM. Apple says iPhone Duo has no SIM tray and is not compatible with physical SIM cards, in every version, including A3721 sold in China mainland. It runs two eSIMs at once. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- United States, Puerto Rico | A3447 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][2]
+- Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands | A3719 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][2]
+- other countries and regions | A3720 | Yes | eSIM only, no SIM tray. Two eSIMs at once. [1][2]
+- China mainland | A3721 | Yes | eSIM only. Up to two eSIMs. [1][3]
+- Apple's tech specs: Dual eSIM, two active eSIMs, stores eight or more eSIMs, not compatible with physical SIM cards. [2]
+- In China mainland, iPhone Duo is one of five iPhones that support eSIM. It activates by eSIM only and stores up to two eSIMs. [3]
+Questions:
+Q: Does the iPhone Duo support eSIM? A: Yes, and only eSIM. Apple says iPhone Duo has no SIM tray and is not compatible with physical SIM cards, in every version, including A3721 sold in China mainland. It runs two eSIMs at once. [1][2][3]
+Q: Can I put a physical SIM card in the iPhone Duo? A: No. Apple says iPhone Duo has no SIM tray and is not compatible with physical SIM cards. Your home line has to be an eSIM too, from a carrier that supports eSIM. [1][2]
+Q: Can I keep my home line and add a travel eSIM? A: Yes. Apple lists two active eSIMs on iPhone Duo, so your home eSIM and a travel eSIM can run side by side. Apple adds that an iPhone uses one cellular data network at a time: pick the travel line for Cellular Data. [2][8][7]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [8]
+Sources:
+[1] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[2] iPhone Duo - Tech Specs (Apple Support): https://support.apple.com/en-us/148588 (read 2026-12-03)
+[3] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[4] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[5] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[6] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[7] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[8] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+
+### iPhone SE (3rd generation)
+Page: https://esim.win/phones/iphone-se-3rd-generation/. Verdict of the iPhone SE (2020 or 2022) line: Yes. Checked 2026-12-03.
+iPhone SE (3rd generation) eSIM: yes, except the China model. Yes, in every version except A2785, sold in China. The 2022 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- United States, Canada, Puerto Rico, U.S. Virgin Islands, Guam, Mexico, Saudi Arabia | A2595 | Yes | Nano-SIM and eSIM [1][2]
+- Japan | A2782 | Yes | Nano-SIM and eSIM [1][2]
+- Russia, Armenia, Belarus, Kazakhstan, Kyrgyzstan | A2784 | Yes | Nano-SIM and eSIM [1][2]
+- other countries and regions | A2783 | Yes | Nano-SIM and eSIM [1][2]
+- China | A2785 | No | Nano-SIM. Not on Apple's list of iPhones with eSIM in China mainland. [1][3]
+- Apple's tech specs for iPhone SE (3rd generation): Dual SIM (nano-SIM and eSIM), with Dual eSIM support. [2]
+- In Hong Kong and Macao, Apple sends owners of the iPhone SE (2nd and 3rd generation) to its page on Dual SIM with an eSIM, not to its two nano-SIM page. [4]
+- In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM. [3]
+Questions:
+Q: Does the iPhone SE (3rd generation) support eSIM? A: Yes, in every version except A2785, sold in China. The 2022 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them. [1][2][3]
+Q: Which iPhone SE is the 3rd generation? A: The 2022 model. Its model numbers are A2595, A2782, A2783, A2784 and A2785. To read yours, open Settings → General → About and tap the part number next to Model Number. The 2020 iPhone SE (2nd generation) has other numbers: A2275, A2296 and A2298. [1][5]
+Q: Can it use two eSIMs at once? A: Apple's tech specs list Dual eSIM support for the iPhone SE (3rd generation), next to Dual SIM with a nano-SIM and an eSIM. Apple says an iPhone uses one cellular data network at a time. [2][3]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [3]
+Sources:
+[1] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[2] iPhone SE (3rd generation) - Tech Specs (Apple Support): https://support.apple.com/en-us/111866 (read 2026-12-03)
+[3] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[4] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
+[5] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[6] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[7] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[8] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+
+### Pixel 7a
+Page: https://esim.win/phones/pixel-7a/. Verdict of the Pixel 6 / 7 series line: Yes. Checked 2026-12-03.
+Pixel 7a eSIM: yes, every version, with a nano SIM slot. Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 7a, and eSIM under each of its four model codes. Two eSIMs can run at once if your carrier allows it. [1][2]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- 5G Sub-6 version | GWKK3 | Yes | Nano SIM and eSIM [1]
+- 5G Sub-6 version | GHL1X | Yes | Nano SIM and eSIM [1]
+- 5G mmWave version | G0DZQ | Yes | Nano SIM and eSIM [1]
+- Japan | G82U8 | Yes | Nano SIM and eSIM [1]
+- Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it. [2]
+- On the Pixel 8, Pixel 8 Pro and earlier phones, such as the 7a, while you are on a call on one SIM, calls to the other SIM go to voicemail. [2]
+Questions:
+Q: Does the Pixel 7a support eSIM? A: Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 7a, and eSIM under each of its four model codes. Two eSIMs can run at once if your carrier allows it. [1][2]
+Q: Can the Pixel 7a use two eSIMs at once? A: Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM. [2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data. [2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[2] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
+[4] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
+
+### Pixel 8a
+Page: https://esim.win/phones/pixel-8a/. Verdict of the Pixel 8 / 8 Pro / 8a line: Yes. Checked 2026-12-03.
+Pixel 8a eSIM: yes, every version, with a nano SIM slot. Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 8a, and eSIM under each of its four model codes. Two eSIMs can run at once if your carrier allows it. [1][2]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- North America | GKV4X | Yes | Nano SIM and eSIM [1]
+- 5G mmWave version | G8HHN | Yes | Nano SIM and eSIM [1]
+- rest of world | G6GPR | Yes | Nano SIM and eSIM [1]
+- Japan | G576D | Yes | Nano SIM and eSIM [1]
+- Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it. [2]
+- From the Pixel 8a on, both SIMs can take calls: on a call on one SIM, you can place or answer a call on the other, and the first call goes on hold. Google says this needs mobile data on for both SIMs, automatic data switching for the second SIM, and Wi-Fi calling from the second SIM's carrier. [2]
+Questions:
+Q: Does the Pixel 8a support eSIM? A: Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 8a, and eSIM under each of its four model codes. Two eSIMs can run at once if your carrier allows it. [1][2]
+Q: Can I take calls on both SIMs? A: Yes, from the Pixel 8a on. Google says you can place or answer a call on the second SIM while the first is on a call, which goes on hold. Mobile data must be on for both SIMs, automatic data switching on for the second SIM, and its carrier must support Wi-Fi calling. [2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data. [2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[2] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
+[4] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
+
+### Pixel 9a
+Page: https://esim.win/phones/pixel-9a/. Verdict of the Pixel 9 / 9 Pro / 9a line: Yes. Checked 2026-12-03.
+Pixel 9a eSIM: yes, every version, with a nano SIM slot. Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 9a, and eSIM under each of its three model codes. Two eSIMs can run at once if your carrier allows it. [1][2]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- US | GXQ96 | Yes | Nano SIM and eSIM [1]
+- rest of world | GTF7P | Yes | Nano SIM and eSIM [1]
+- Japan | G3Y12 | Yes | Nano SIM and eSIM [1]
+- Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it. [2]
+- From the Pixel 8a on, both SIMs can take calls: on a call on one SIM, you can place or answer a call on the other, and the first call goes on hold. Google says this needs mobile data on for both SIMs, automatic data switching for the second SIM, and Wi-Fi calling from the second SIM's carrier. [2]
+Questions:
+Q: Does the Pixel 9a support eSIM? A: Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 9a, and eSIM under each of its three model codes. Two eSIMs can run at once if your carrier allows it. [1][2]
+Q: Can the Pixel 9a use two eSIMs at once? A: Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM. [2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data. [2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[2] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
+[4] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
+
+### Pixel 10a
+Page: https://esim.win/phones/pixel-10a/. Verdict of the Pixel 10 series (or newer) line: Yes. Checked 2026-12-03.
+Pixel 10a eSIM: yes, in all three versions Google lists. Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 10a, with one SIM line for all three model codes, unlike the US Pixel 10, 10 Pro and 10 Pro XL, which take eSIM only. [1]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- US | GE1GQ | Yes | Nano SIM and eSIM [1]
+- Japan | GV0BP | Yes | Nano SIM and eSIM [1]
+- rest of world | G4H7L | Yes | Nano SIM and eSIM [1]
+- Google's dual SIM page says that in the US, Pixel 10 and later phones, except the Pixel 10 Pro Fold, can only use an eSIM. The Pixel 10a spec sheet lists a nano SIM and an eSIM: if you rely on a physical SIM, check the SIM tray of a US Pixel 10a before you travel. [2][1]
+- Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it. [2]
+Questions:
+Q: Does the Pixel 10a support eSIM? A: Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 10a, with one SIM line for all three model codes, unlike the US Pixel 10, 10 Pro and 10 Pro XL, which take eSIM only. [1]
+Q: Can the Pixel 10a use two eSIMs at once? A: Yes, if your carrier allows it. Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone; based on the device and carrier, you have either two eSIMs or one eSIM and one physical SIM. [2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data. [2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[2] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
+[4] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
+
+### Galaxy A54 5G
+Page: https://esim.win/phones/galaxy-a54-5g/. Verdict of the Galaxy A54 / A55 / A56 line: Check. Checked 2026-12-03.
+Galaxy A54 5G eSIM: yes in Europe, North America, Korea and Japan. Samsung's eSIM list names the Galaxy A54 for Europe, North America, Korea and Japan only. Model numbers on Samsung's own shops: SM-A546B in the UK and SM-A546W in Canada. An A54 sold anywhere else is not on the list. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Europe | SM-A546B (Samsung UK) | Listed [1][2]
+- North America | SM-A546W (Samsung Canada) | Listed [1][3]
+- Korea | Not found on Samsung Korea's shop | Listed [1]
+- Japan | not checked | Listed [1]
+- Other countries and regions | not checked | Not listed [1]
+- Samsung's eSIM list names the A54 with the note “Only Europe, North America, Korea, Japan”. The A55 and A56 next to it carry no region note. [1]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A54 5G support eSIM? A: Samsung's eSIM list names the Galaxy A54 for Europe, North America, Korea and Japan only. Model numbers on Samsung's own shops: SM-A546B in the UK and SM-A546W in Canada. An A54 sold anywhere else is not on the list. [1][2][3]
+Q: My Galaxy A54 5G is from another country. Does it have eSIM? A: Samsung's list doesn't name the A54 outside Europe, North America, Korea and Japan, and Samsung says even a listed phone may lack eSIM depending on the country of origin. The test settles it: open Settings → About phone → Status and look for an EID. [1][5]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy A54 5G, SM-A546B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a54-5g-green-128gb-sm-a546blgceub/ (read 2026-12-03)
+[3] Galaxy A54 5G, SM-A546W (Samsung Canada shop): https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a54-5g-awesome-graphite-128gb-sm-a546wzkbxac/ (read 2026-12-03)
+[4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[5] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[6] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### iPhone XR
+Page: https://esim.win/phones/iphone-xr/. Verdict of the iPhone XS / XS Max / XR line: Yes. Checked 2026-12-03.
+iPhone XR eSIM: yes, except China mainland, Hong Kong and Macao. Yes, except the XR bought in China mainland, Hong Kong or Macao, which Apple lists with two nano-SIM cards; its China mainland model number is A2108. Apple's eSIM page asks for an iPhone XS, iPhone XS Max, iPhone XR or later, and the XR's tech specs give Dual SIM with a nano-SIM and an eSIM. [1][2][3][4]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- no region given | A1984 | Yes | Nano-SIM and eSIM [2][4]
+- no region given | A2105 | Yes | Nano-SIM and eSIM [2][4]
+- Japan | A2106 | Yes | Nano-SIM and eSIM [2][4]
+- no region given | A2107 | Yes | Nano-SIM and eSIM [2][4]
+- China mainland | A2108 | No | Two nano-SIM cards [2][1]
+- Apple's tech specs: Dual SIM (nano-SIM and eSIM). Apple adds that eSIM is not supported in all regions. [4]
+- Apple's two nano-SIM page lists the iPhone XR among the models with Dual SIM with two nano-SIM cards when bought in China mainland, Hong Kong or Macao. [1]
+- Apple gives a region for two XR model numbers only: A2106 (Japan) and A2108 (China mainland). [2]
+Questions:
+Q: Does the iPhone XR support eSIM? A: Yes, except the XR bought in China mainland, Hong Kong or Macao, which Apple lists with two nano-SIM cards; its China mainland model number is A2108. Apple's eSIM page asks for an iPhone XS, iPhone XS Max, iPhone XR or later, and the XR's tech specs give Dual SIM with a nano-SIM and an eSIM. [1][2][3][4]
+Q: My iPhone XR is from Hong Kong. Does it have eSIM? A: Apple lists the iPhone XR bought in China mainland, Hong Kong or Macao among the models with Dual SIM with two nano-SIM cards, so it may have no eSIM. Check yours: open Settings → General → About and scroll down. If an EID is listed, it has eSIM. [1][6]
+Q: Can the iPhone XR use two eSIMs at once? A: Apple's tech specs for the XR give Dual SIM with a nano-SIM and an eSIM. Dual SIM with two eSIMs is a feature Apple lists for iPhone 13 models and later. [4][8]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [8]
+Sources:
+[1] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
+[2] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[3] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[4] iPhone XR - Technical Specifications (Apple Support): https://support.apple.com/en-us/111868 (read 2026-12-03)
+[5] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[6] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[7] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[8] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+
+### iPhone SE (2nd generation)
+Page: https://esim.win/phones/iphone-se-2nd-generation/. Verdict of the iPhone SE (2020 or 2022) line: Yes. Checked 2026-12-03.
+iPhone SE (2nd generation) eSIM: yes, except the China model. Yes, in every version except A2298, sold in China mainland. The 2020 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them. [1][2][3]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- Canada, United States | A2275 | Yes | Nano-SIM and eSIM [1][2]
+- other countries and regions | A2296 | Yes | Nano-SIM and eSIM [1][2]
+- China mainland | A2298 | No | Nano-SIM. Not on Apple's list of iPhones with eSIM in China mainland. [1][3]
+- Apple's tech specs for iPhone SE (2nd generation): Dual SIM (nano-SIM and eSIM). Apple adds that eSIM is not supported in all regions. [2]
+- In Hong Kong and Macao, Apple sends owners of the iPhone SE (2nd and 3rd generation) to its page on Dual SIM with an eSIM, not to its two nano-SIM page. [4]
+- In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM. [3]
+Questions:
+Q: Does the iPhone SE (2nd generation) support eSIM? A: Yes, in every version except A2298, sold in China mainland. The 2020 iPhone SE has a nano-SIM tray and an eSIM. In China mainland, Apple says only five newer iPhones support eSIM, and the SE is not one of them. [1][2][3]
+Q: Which iPhone SE is the 2nd generation? A: The 2020 model. Its model numbers are A2275, A2296 and A2298. To read yours, open Settings → General → About and tap the part number next to Model Number. The 2022 iPhone SE (3rd generation) has other numbers: A2595, A2782, A2783, A2784 and A2785. [1][5]
+Q: Can it use two eSIMs at once? A: Apple's tech specs for the iPhone SE (2nd generation) give Dual SIM with a nano-SIM and an eSIM. Dual SIM with two eSIMs is a feature Apple lists for iPhone 13 models and later. [2][3]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [3]
+Sources:
+[1] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[2] iPhone SE (2nd generation) - Tech Specs (Apple Support): https://support.apple.com/en-us/111882 (read 2026-12-03)
+[3] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[4] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
+[5] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[6] Find the serial number or IMEI on your iPhone (Apple Support): https://support.apple.com/en-us/108037 (read 2026-12-03)
+[7] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[8] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+
+### Pixel 6a
+Page: https://esim.win/phones/pixel-6a/. Verdict of the Pixel 6 / 7 series line: Yes. Checked 2026-12-03.
+Pixel 6a eSIM: yes, every version, one eSIM next to a nano SIM. Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 6a, and eSIM under each of its four model codes. Google says two eSIMs at once need a Pixel 7 or later, so the 6a runs one eSIM next to a nano SIM. [1][2]
+Model numbers and regions (sold in | model numbers | eSIM | SIM):
+- US, Canada, Taiwan, Singapore, India | GX7AS | Yes | Nano SIM and eSIM [1]
+- UK, Germany, Ireland, France, Spain, Italy, Australia, Denmark, Norway, Sweden, Netherlands | G1AZG | Yes | Nano SIM and eSIM [1]
+- Verizon | GB62Z | Yes | Nano SIM and eSIM [1]
+- Japan | GB17L | Yes | Nano SIM and eSIM [1]
+- Google says two eSIM profiles can run at once on a Pixel 7, Pixel 7 Pro or later phone, if your carrier allows it. [2]
+- On the Pixel 8, Pixel 8 Pro and earlier phones, such as the 6a, while you are on a call on one SIM, calls to the other SIM go to voicemail. [2]
+Questions:
+Q: Does the Pixel 6a support eSIM? A: Yes. Google's spec sheet lists Dual SIM, a single nano SIM and an eSIM, for the Pixel 6a, and eSIM under each of its four model codes. Google says two eSIMs at once need a Pixel 7 or later, so the 6a runs one eSIM next to a nano SIM. [1][2]
+Q: Can the Pixel 6a use two eSIMs at once? A: No. Google says two eSIM profiles at once need a Pixel 7, Pixel 7 Pro or later phone. The 6a runs a nano SIM and an eSIM side by side. [2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Google says a Pixel 3a or later takes one physical SIM and one eSIM. Under “Your primary SIMs” you choose the SIM for mobile data, calls and texts; only one SIM can be the default for data. [2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[2] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
+[4] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
 
 ## Guides
 
@@ -948,6 +1417,243 @@ Sources:
 [7] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
 [8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
 [9] Set up a new eSIM (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115470?hl=en (read 2026-12-03)
+
+### Home SIM plus travel eSIM: use two lines without paying for data roaming
+Page: https://esim.win/guides/home-sim-and-travel-esim/. Published 2026-12-04, maker pages read 2026-12-03.
+In short: Make the travel eSIM the line for data, turn on Data Roaming for that line if its provider asks, and keep the home line on for calls and texts with its data roaming off. Apple warns you might still pay roaming fees on the home line, so ask your home carrier how it bills calls and texts abroad. [1][2][3][4]
+Before you go:
+- The phone must take two lines. Apple lists Dual SIM with an eSIM on iPhone XS, XS Max, XR and later. Google says a Pixel 3a or later can use one physical SIM and one eSIM. Samsung keeps a list of the Galaxy models with eSIM. Check yours in the eSIM checker. [5][6][7]
+- It must be unlocked. Apple says that to use two carriers, your carrier must unlock your iPhone, or both plans must come from the same carrier. See how to check a carrier lock. [5]
+- Google's advice to avoid roaming charges: use a prepaid eSIM and activate it when you arrive at your destination. [8]
+iPhone:
+1. Open Settings → Cellular → Cellular Data and select the travel line. Apple says one number at a time can use cellular data. [5]
+2. Back in Settings → Cellular, tap the travel number, then Cellular Data Options, and turn on Data Roaming and any other setting its provider suggests. [2]
+3. Tap your home number, then Cellular Data Options, and turn Data Roaming off. [2]
+4. Keep the home line turned on. Apple says that if you keep both lines on, the capabilities of your primary line keep working. [1]
+- With iOS 26 and later, a Turn On Travel eSIM notification can appear when you arrive. Choose Travel eSIM and Current eSIM to keep both: Apple says the travel eSIM is then used for data, and you might still incur roaming fees from your home eSIM. [1]
+- Apple says that with Allow Cellular Data Switching on, the iPhone uses cellular data from both plans depending on coverage. Leave it off if all data should stay on the travel line. [5]
+Samsung Galaxy:
+1. Open Settings → Connections → SIM manager (on some Galaxy phones: SIM card manager). [7][9]
+2. Tap Mobile data and pick the travel eSIM. Tap Calls and Text Messages and pick your home SIM. [9]
+3. Open Settings → Connections → Mobile Networks and turn on Data Roaming. Samsung says this lets the phone use mobile internet abroad. [3]
+- Samsung warns that your provider may charge extra for data roaming, which is why data goes to the travel eSIM. If the Data Roaming switch is greyed out, Samsung says to check that Mobile data is on. [3]
+Google Pixel:
+1. Open Settings → Network & internet → SIMs. [6]
+2. Under “Your primary SIMs”, tap Mobile data and choose the travel eSIM. Set Calls and Texts to your home SIM. [6]
+3. Tap the travel SIM and turn on Roaming. Google says it lets the phone send data over other carriers' networks when you leave your carrier's area. [10][4]
+4. Tap your home SIM and check that Roaming is off. [10][4]
+- Google says only one SIM can be the default for data, and that dual SIM and eSIM work with some carriers only. [6]
+Back home:
+- With iOS 26 and later, Apple says the iPhone turns off the travel eSIM and turns your home SIM back on when you return, depending on your country or region. If it doesn't, open Settings → Cellular, make sure Turn On this Line is on for your home line, and turn off travel lines you no longer use. [1]
+- On a Galaxy, switch Mobile data back to the home SIM in SIM manager. On a Pixel, do it under “Your primary SIMs”, and turn off Use this SIM for the travel SIM to switch it off without deleting it. [9][6]
+Questions:
+Q: Will I still get calls and texts on my home number? A: Yes, if the home line stays on. Apple says the capabilities of your primary line keep working when both lines are on, and Samsung says two active SIMs both receive calls and messages. [1][9]
+Q: Can calls on my home line abroad still count as roaming? A: They can. Apple says you might still incur roaming fees from your home eSIM when both lines are on. Ask your home carrier how it bills calls and texts abroad. [1]
+Q: Do I need Data Roaming on for the travel eSIM? A: Follow its provider's instructions. Apple's steps for a line used abroad are to turn on Data Roaming and the other settings the carrier suggests. [2]
+Q: Do iMessage and FaceTime keep my home number? A: Apple says that if you use only the travel eSIM, FaceTime and iMessage continue to work on your home line. [1]
+Q: Can both lines use mobile data at the same time? A: No. Apple says one number at a time can use cellular data, and Google says only one SIM can be the default for data. [5][6]
+Sources:
+[1] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[2] About cellular data roaming options for your iPhone and iPad (Apple Support): https://support.apple.com/en-us/109037 (read 2026-12-03)
+[3] How do I turn international data roaming on or off on my Samsung Galaxy device? (Samsung UK support, updated 5 Jun 2026): https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/ (read 2026-12-03)
+[4] Connect to mobile networks on a Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/2926415?hl=en (read 2026-12-03)
+[5] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[6] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[7] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[8] Learn more about eSIMs (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115741?hl=en (read 2026-12-03)
+[9] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+[10] Fix mobile connectivity issues (Pixel Phone Help): https://support.google.com/pixelphone/answer/14116080?hl=en (read 2026-12-03)
+
+### Moving an eSIM to a new phone: what moves and what does not
+Page: https://esim.win/guides/move-esim-to-new-phone/. Published 2026-12-04, maker pages read 2026-12-03.
+In short: iPhone, Galaxy and Pixel can each move an eSIM from the old phone in Settings, if the carrier supports it. The line moves: the old phone's SIM stops working. Without a transfer, the carrier issues a new eSIM. Don't delete an eSIM you still need: Apple says an erased eSIM means getting a new one from the carrier. [1][2][3][4]
+What moves, and what does not:
+- The line moves, it isn't copied. Apple says the plan on the new iPhone deactivates the previous SIM when it activates. After a transfer from Android, the SIM on the Android phone deactivates. [1][5]
+- Only with a carrier that supports it. Apple's eSIM Quick Transfer works if your carrier supports it. Samsung lists the carriers that may allow its transfer, and Google says that, depending on your carrier, it may happen during setup. [1][2][3]
+- A deleted eSIM doesn't come back by itself. Apple says that if you erase an eSIM, you need to contact your carrier to get a new one. Google's Chromebook help adds that some eSIM profiles can only be installed on one device. [4][6]
+To a new iPhone:
+1. Sign in to both iPhones with your Apple Account, keep them close with Bluetooth on, and update both to iOS 18.4 or later. [1]
+2. On the new iPhone, open Settings → Cellular and tap Set Up Cellular or Add eSIM. [1]
+3. Choose the plan to transfer. If no list of numbers appears, tap Transfer From Nearby iPhone. [1]
+4. On the old iPhone, tap Transfer, or enter the code the new iPhone shows. Wait for the plan to activate. [1]
+- With iOS 26 or later, Apple says you can transfer more than one phone number. [1]
+- From Android: with iOS 26 and later, some carriers and phone makers support Settings → Cellular → Add eSIM → Transfer from Android (iPhone 11 or later, Android 16 or later). If yours don't, Apple says to contact your carrier. [5]
+To a Samsung Galaxy:
+1. Check that the new Galaxy is unlocked: Samsung says the transfer needs it. [2]
+2. On the new phone, open Settings → Connections → SIM manager and tap Add eSIM. [2]
+3. Tap Transfer SIM from Galaxy/Android phone, or Transfer SIM from iPhone. [2]
+4. From an Android phone, tap Transfer on the old phone and enter the 6-digit code the new one shows. From an iPhone, scan the QR code on the Galaxy with the iPhone and choose the number. [2]
+- Carrier not on Samsung's list for this eSIM Instant Transfer? Samsung says to contact your network carrier. [2]
+To a Google Pixel:
+1. For an automatic transfer, Google asks for Android 12 or later on both phones, the current Google Play services and a screen lock. [3]
+2. During setup, keep the other phone near, choose the SIM to transfer, and tap Transfer, then Activate. [3]
+3. After setup: Settings → Network & internet → SIMs → Add SIM → Transfer SIM from another device. [3]
+- Google says your existing phone or eSIM can still work if the transfer fails. Try again, and contact your carrier if it keeps failing. [3]
+Before the old phone leaves your hands:
+- iPhone: Apple says to erase the eSIM once its plan is on another device, or before you sell, trade in or give the phone away: Settings → Cellular, then Delete eSIM, or tap the plan and Delete Plan. Apple also says not to erase an eSIM to fix a problem unless your carrier tells you to. [4]
+- Galaxy: Settings → Connections → SIM card manager, select the plan, switch it off and tap Remove. Samsung says removing a plan doesn't affect your contract with the network provider. [7]
+- Pixel: Settings → Network & internet → Mobile network, select the eSIM and tap Erase eSIM. [8]
+Questions:
+Q: Does my eSIM move to a new phone by itself? A: Only if the carrier supports it. Apple's eSIM Quick Transfer, Samsung's eSIM Instant Transfer and Google's SIM transfer all depend on the carrier. Otherwise the carrier sets up a new eSIM. [1][2][3]
+Q: Can I move an eSIM from Android to iPhone? A: With iOS 26 and later, some carriers and phone makers support it in the iPhone's Settings. If yours don't, Apple says to contact your carrier. [5]
+Q: Can I reinstall a deleted eSIM from the same QR code? A: Don't count on it. Apple says that after you erase an eSIM you need a new one from your carrier, and Google says some eSIM profiles can only be installed on one device. [4][6]
+Q: Should I erase the eSIM before selling my phone? A: Yes. Apple says to erase it when you sell, trade in or give away the device, and to choose to erase the device and the eSIM profile when asked. [4][9]
+Sources:
+[1] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[2] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[3] Transfer a SIM to a new phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115951?hl=en (read 2026-12-03)
+[4] How to erase an eSIM on your iPhone or iPad (Apple Support): https://support.apple.com/en-us/102421 (read 2026-12-03)
+[5] Transfer your eSIM from Android to iPhone (Apple Support): https://support.apple.com/en-us/123878 (read 2026-12-03)
+[6] Set up an eSIM or SIM for mobile data (Chromebook Help): https://support.google.com/chromebook/answer/10963534?hl=en (read 2026-12-03)
+[7] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[8] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[9] What to do before you sell, give away, or trade in your iPhone or iPad (Apple Support): https://support.apple.com/en-us/109511 (read 2026-12-03)
+
+### Phone bought abroad: does it have eSIM?
+Page: https://esim.win/guides/phone-bought-abroad-esim/. Published 2026-12-04, maker pages read 2026-12-03.
+In short: Read the model number in Settings (iPhone: General → About; Galaxy and Pixel: About phone) and compare it with the maker's list. The makers name the versions that differ: iPhones from China mainland, Hong Kong and Macao, some Galaxy A models, and eSIM-only US iPhones and Pixels. Then look for an EID and check the carrier lock. [1][2][3][4][5][6][7]
+iPhone:
+1. Open Settings → General → About. To the right of Model Number is a part number: tap it to show the model number (Apple's look like A3287). [1][6]
+2. Find that number in Apple's list of iPhone models, which names the countries or regions for each one, or in our iPhone table. [6]
+- Apple says certain iPhone models bought in China mainland, Hong Kong or Macao have Dual SIM with two nano-SIM cards. In China mainland, only iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17e and iPhone Air support eSIM. [4][8]
+- An eSIM iPhone bought in China mainland can add a travel eSIM outside China mainland, with location services on. Apple says eSIMs from other carriers can't be installed while you are in China mainland, and the phone holds up to two eSIMs. [8]
+- Apple's model list shows no SIM tray on US models from the iPhone 14 on, and on iPhone 17 and iPhone 18 Pro models from the US, Canada, Japan, Mexico and several Gulf countries, among others. iPhone Air and iPhone Duo have no SIM tray anywhere. [6]
+- Apple says an unlocked eSIM-only iPhone can be activated with carriers all over the world, and to check its cellular band support for the country. It also says an eSIM from a China mainland carrier can't be used on an iPhone bought outside China mainland. [9]
+Samsung Galaxy:
+1. Open Settings → About phone. Samsung shows the model number there with the IMEI and the serial number. On older software, tap Status first. [2]
+2. Find the model in Samsung's eSIM list or in our Samsung table, and read any region note next to it. [5]
+- Samsung lists some models for some regions only: for example the Galaxy A36 for Europe, North America and Korea, the A26 for North America and the A25 5G for Japan. [5]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even on a model it lists. [5]
+- Samsung says the model number varies with the release year, the colour, the carrier and other factors, so two phones with the same name can carry different numbers. [2]
+Google Pixel:
+1. Open Settings → About phone and scroll to Model. [3]
+2. Compare it with the codes in Google's spec sheet, which lists separate codes for some versions, such as Japan, or use our Pixel table. [10]
+- Google says a Pixel 3a bought in Japan can't have two SIMs. [11]
+- Google's spec sheet gives the US versions of the Pixel 10, 10 Pro and 10 Pro XL and of the Pixel 11, 11 Pro and 11 Pro XL two eSIMs and no nano SIM. The versions for the rest of the world take one nano SIM and one eSIM. [10]
+Then check the phone itself:
+- Look for an EID in Settings. If one is listed, the phone has eSIM: see where each maker puts it.
+- A phone sold by a carrier may be locked to it. Google says a phone bought from a carrier could be SIM-locked for up to 2 years. See how to check a carrier lock. [12]
+Questions:
+Q: Does an iPhone from Hong Kong have eSIM? A: It depends on the model. Apple lists the iPhone XR, XS Max and the iPhone 11 to 16 models from Hong Kong and Macao with two nano-SIM cards, except the mini models and the 16e. For those and for the iPhone XS, SE (2nd and 3rd generation), Air, Duo and the iPhone 17 and 18 Pro models, Apple points owners in Hong Kong and Macao to its eSIM page. [4]
+Q: Does a US iPhone work abroad? A: Apple says an unlocked eSIM-only iPhone can be activated with carriers all over the world, and to check its cellular band support for the country. US models from the iPhone 14 on have no SIM tray. [9][6]
+Q: Is a Galaxy from another country the same phone? A: Not always. Samsung lists some models with eSIM for some regions only, and says eSIM may not be supported depending on the country of origin, even on a model it lists. [5]
+Q: Can an iPhone from China mainland use a travel eSIM? A: If it is one of the models that support eSIM there, yes, outside China mainland and with location services on. Apple says eSIMs from carriers outside China mainland can't be installed while you are there. [8]
+Sources:
+[1] Find the model number of your iPhone, iPad, or iPod touch (Apple Support): https://support.apple.com/en-us/106343 (read 2026-12-03)
+[2] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
+[4] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
+[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[6] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
+[7] Learn more about eSIMs (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115741?hl=en (read 2026-12-03)
+[8] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[9] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[10] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[11] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[12] Use your Pixel phone with any mobile carrier (Pixel Phone Help): https://support.google.com/pixelphone/answer/7107188?hl=en (read 2026-12-03)
+
+### How many eSIMs can a phone hold, and how many work at once
+Page: https://esim.win/guides/how-many-esims/. Published 2026-12-04, maker pages read 2026-12-03.
+In short: iPhone: eight or more stored, two lines at once (two eSIMs on iPhone 13 and later). Galaxy: up to 20 eSIM profiles, fewer if they are large, and on most models one eSIM active at a time, next to a physical SIM. Pixel: one physical SIM and one eSIM, or two eSIMs at once on Pixel 7 and later if the carrier allows. [1][2][3][4][5]
+iPhone:
+1. Open Settings → Cellular and tap a plan to manage it. [2]
+2. Use Turn On this Line to switch a stored line on or off. [6]
+3. Choose which line carries data in Settings → Cellular → Cellular Data. [2]
+- Apple says an iPhone can manage up to eight or more eSIMs. [1]
+- Dual SIM works with a physical SIM and an eSIM, and iPhone 13 models and later also support two eSIMs. Both numbers make and receive calls; one number at a time uses cellular data. [2]
+- An eSIM iPhone bought in China mainland stores up to two eSIMs. With two installed, Apple says you have to delete one to add a travel eSIM abroad. [7]
+Samsung Galaxy:
+1. Open Settings → Connections → SIM manager (on some phones: SIM card manager). [8][9]
+2. Tap a SIM or eSIM plan and use its switch to turn it on or off. [9][10]
+3. Choose the SIM for Calls, Text Messages and Mobile data in the same menu. [9]
+- Samsung's Gulf support says a Galaxy can download up to 20 eSIM profiles, fewer if large profiles fill the eSIM chip's memory, and that this is not the number of eSIMs that can be open. [3]
+- Another Samsung Gulf page says only one eSIM can be active at a time on most Galaxy devices. Samsung's US page says eSIM phones also have space for one physical SIM. [4][11]
+- With two SIMs on, Samsung says you receive calls and messages on both, but while you are on a call on one, the other can't take a new call. [9]
+Google Pixel:
+1. Open Settings → Network & internet → SIMs to see your SIMs. [5]
+2. To add a second eSIM on a Pixel 7 or later, tap Add SIM and follow the instructions. [5]
+3. To switch a SIM off without deleting it: Settings → Network & internet → Mobile network, tap the SIM and turn off Use this SIM. [5]
+- Google says a Pixel 3a or later can use one physical SIM and one eSIM, and a Pixel 7 or later two eSIM profiles at once if the carrier allows it. Only one SIM can be the default for data. [5]
+- Google's spec sheet gives the US versions of the Pixel 10 and Pixel 11 phones, except the Pro Fold models and the 10a, two active eSIMs and room for 8 or more. [12]
+iPad, Apple Watch and Chromebook:
+- iPad: Apple says an eSIM iPad can manage eight or more eSIMs. [13]
+- Apple Watch: Apple says up to five cellular plans, but the watch connects to one at a time. [14]
+- Chromebook: Google says you can add up to 5 eSIM profiles. More in eSIM on iPad, Apple Watch and laptops. [15]
+What it means for a trip:
+- Two active lines are enough for the usual setup: the home line for calls and texts, the travel eSIM for data. See how to set up two lines.
+- Travel eSIMs from earlier trips can stay stored and switched off. Delete one only if you are sure: Apple says an erased eSIM means getting a new one from the carrier. [16]
+Questions:
+Q: How many eSIMs can an iPhone hold? A: Apple says eight or more. Two lines can be active at once. [1][2]
+Q: Can a Samsung Galaxy use two eSIMs at the same time? A: Samsung's Gulf support says only one eSIM can be active at a time on most Galaxy devices. The second line is then a physical SIM. [4][11]
+Q: Which Pixel phones can use two eSIMs at once? A: Google says a Pixel 7, Pixel 7 Pro or later, if your carrier allows it. [5]
+Q: Can two lines use mobile data at the same time? A: No. Apple says one number at a time can use cellular data, and Google says only one SIM can be the default for data. [2][5]
+Q: How many plans can an Apple Watch hold? A: Apple says up to five cellular plans, with the watch connected to one at a time. [14]
+Sources:
+[1] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
+[2] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
+[3] What is the maximum number of eSIM profiles for my Galaxy device? (Samsung Gulf support, updated 2 Jun 2025): https://www.samsung.com/ae/support/mobile-devices/what-is-the-maximum-number-of-esim-profiles-for-my-galaxy-device/ (read 2026-12-03)
+[4] How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026): https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/ (read 2026-12-03)
+[5] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
+[6] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
+[7] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
+[8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[9] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+[10] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[11] Dual SIM phones: how to configure pSIM and eSIM devices (Samsung US): https://www.samsung.com/us/smartphones/dual-sim-psim-esim-phones/ (read 2026-12-03)
+[12] Pixel phone hardware tech specs (Pixel Phone Help): https://support.google.com/pixelphone/answer/7158570?hl=en (read 2026-12-03)
+[13] Set up eSIM on iPad (Apple Support): https://support.apple.com/en-us/119592 (read 2026-12-03)
+[14] Use Dual SIM with Apple Watch GPS + Cellular models (Apple Support): https://support.apple.com/en-us/102359 (read 2026-12-03)
+[15] Set up an eSIM or SIM for mobile data (Chromebook Help): https://support.google.com/chromebook/answer/10963534?hl=en (read 2026-12-03)
+[16] How to erase an eSIM on your iPhone or iPad (Apple Support): https://support.apple.com/en-us/102421 (read 2026-12-03)
+
+### eSIM on iPad, Apple Watch and laptops for travel
+Page: https://esim.win/guides/esim-ipad-apple-watch-laptop/. Published 2026-12-04, maker pages read 2026-12-03.
+In short: Many iPad Wi-Fi + Cellular models take an eSIM. Apple Watch uses a plan from your iPhone's carrier, so a travel eSIM goes on the iPhone. A Windows PC with a Cellular page in Settings, or a Chromebook with Mobile data, can add an eSIM profile. Any other laptop can share your phone's data through its hotspot. [1][2][3][4][5]
+iPad:
+1. Check the model: only the Wi-Fi + Cellular iPads in Apple's list take an eSIM (see the first question below). [1]
+2. With a QR code from the provider: scan it with the Camera app, tap the Cellular Plan Detected notification, then Continue and Add Cellular Plan. [1]
+3. Abroad: Settings → Cellular Data, turn on Cellular Data, tap Cellular Data Options and turn on Data Roaming and any other setting the provider suggests. [6]
+- iPad Pro (M4), iPad Air (M2), iPad (A16), iPad mini (A17 Pro) and later models are eSIM-only, with no SIM tray, Apple says. [1]
+- If your iPad is unlocked, Apple says you can use eSIM plans from other carriers too. [7]
+Apple Watch:
+1. Ask your iPhone carrier to add the watch to your iPhone's roaming plan. Apple says not all carriers support international roaming on Apple Watch. [2]
+2. On the watch, open Settings → Cellular and turn on Data Roaming. [2]
+- Apple says your iPhone and Apple Watch must use the same carrier, and that prepaid accounts aren't currently supported. A prepaid travel eSIM from another provider belongs on the iPhone. [2]
+- Roaming needs watchOS 9.1 or later on a cellular Apple Watch Series 5 or later, SE or later, or Ultra or later. Cellular models come in regional versions: Apple says no single Apple Watch model supports every band used worldwide. [2]
+Windows laptops:
+1. Open Start → Settings → Network & internet. If a Cellular page is listed, the PC supports cellular connectivity. [3]
+2. Open Settings → Network & internet → Cellular → eSIM profiles and select Add profile. [3]
+3. Select Let me enter an activation code I have from my mobile operator, scan the QR code or type the code, then select Download. [3]
+4. Choose the profile under eSIM profiles and select Use. [3]
+- Microsoft says Data roaming options (Settings → Network & internet → Cellular) decides whether cellular data stays on outside your mobile operator's network. [8]
+Chromebooks:
+1. Select the time at the bottom right, then Settings. A Mobile data option under Network means the Chromebook can connect to a mobile network. [9]
+2. Connect to Wi-Fi, then select Mobile data and Add cellular. Scan for profiles, or choose Manually to scan the provider's QR code. [4]
+3. Abroad, turn on Allow mobile data roaming in the Mobile data settings. [9]
+- Google says eSIM needs ChromeOS version 92 or later, that a Chromebook holds up to 5 eSIM profiles, and that some eSIM profiles can only be installed on one device. [4]
+No eSIM in the laptop: use your phone's hotspot:
+- iPhone: Settings → Personal Hotspot (or Settings → Cellular → Personal Hotspot), then turn on Allow Others to Join. On a Mac, click Wi-Fi in the menu bar and choose the iPhone. [5]
+- Samsung Galaxy: Settings → Connections → Mobile Hotspot and Tethering, then the switch next to Mobile Hotspot. [10]
+- Pixel and other Android phones: swipe down from the top of the screen and tap Hotspot. [11]
+- The laptop then uses the phone's data line, so make the travel eSIM the data line first. Apple says Personal Hotspot needs a carrier that supports it, and Google says some carriers limit tethering. Google's Chromebook help also says using your phone's mobile data network with a Chromebook is not recommended. [5][11][9]
+Questions:
+Q: Which iPads take an eSIM? A: Apple lists the Wi-Fi + Cellular models of iPad Pro 11-inch (1st generation and later), iPad Pro 13-inch (3rd generation and later), iPad Air (3rd generation and later), iPad (7th generation and later) and iPad mini (5th generation and later). [1]
+Q: Can I put a travel eSIM on my Apple Watch? A: Apple says the iPhone and the watch must use the same carrier, and that prepaid accounts aren't currently supported. For roaming, the watch joins your iPhone carrier's roaming plan. [2]
+Q: How do I know if my Windows laptop takes an eSIM? A: Microsoft says to look for a Cellular page in Settings → Network & internet, and for eSIM in the Use this SIM for cellular data list. [3]
+Q: How many eSIM profiles does a Chromebook hold? A: Google says you can add up to 5 eSIM profiles. [4]
+Q: Can my laptop use my travel eSIM's data? A: Through the phone's hotspot, if the provider allows it. Apple says Personal Hotspot needs a carrier that supports it, and Google says some carriers limit tethering. [5][11]
+Sources:
+[1] Set up eSIM on iPad (Apple Support): https://support.apple.com/en-us/119592 (read 2026-12-03)
+[2] Set up cellular on Apple Watch (Apple Support): https://support.apple.com/en-us/119601 (read 2026-12-03)
+[3] Use an eSIM to get a cellular data connection on your Windows PC (Microsoft Support): https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-an-esim-to-get-a-cellular-data-connection-on-your-windows-pc (read 2026-12-03)
+[4] Set up an eSIM or SIM for mobile data (Chromebook Help): https://support.google.com/chromebook/answer/10963534?hl=en (read 2026-12-03)
+[5] Connect to the Personal Hotspot of an iPhone or iPad (Apple Support): https://support.apple.com/en-us/111785 (read 2026-12-03)
+[6] About cellular data roaming options for your iPhone and iPad (Apple Support): https://support.apple.com/en-us/109037 (read 2026-12-03)
+[7] Find wireless carriers and worldwide service providers that offer eSIM service on iPad (Apple Support): https://support.apple.com/en-us/119577 (read 2026-12-03)
+[8] Cellular settings in Windows (Microsoft Support): https://support.microsoft.com/en-us/windows/experience/connectivity-networking/cellular-settings-in-windows (read 2026-12-03)
+[9] Connect to a mobile data network (Chromebook Help): https://support.google.com/chromebook/answer/1059122?hl=en (read 2026-12-03)
+[10] How to use and configure a Mobile Hotspot on your Galaxy phone (Samsung New Zealand support, updated 11 Nov 2021): https://www.samsung.com/nz/support/mobile-devices/how-to-use-and-configure-a-mobile-hotspot-on-your-galaxy-phone/ (read 2026-12-03)
+[11] Share a mobile connection by hotspot or tethering on Android (Android Help): https://support.google.com/android/answer/9059108?hl=en (read 2026-12-03)
 
 ## Travel data calculator (https://esim.win/data-calculator/)
 Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attachment 300 KB (AT&T Data Calculator, https://www.att.com/support/pages/data-calculator/); video calls about 540 MB an hour and internet voice calls about 72 MB an hour (Zoom system requirements, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748); video streaming up to 0.3, 0.7, 1 or 3 GB an hour by quality (Netflix Help Center, https://help.netflix.com/en/node/87).

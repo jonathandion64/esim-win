@@ -388,7 +388,7 @@
    "model_line": "Xiaomi 13T / 14 / 15 series (or newer)",
    "verdict": "check",
    "checked": "2026-12-03",
-   "page": "",
+   "page": "https://esim.win/phones/xiaomi/",
    "sources": [
     "https://www.mi.com/global/support/esim/",
     "https://www.mi.com/global/support/faq/details/KA-667490/",
@@ -427,7 +427,7 @@
    "model_line": "Nothing Phone (2) or newer",
    "verdict": "check",
    "checked": "2026-12-03",
-   "page": "",
+   "page": "https://esim.win/phones/nothing-phone/",
    "sources": [
     "https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM",
     "https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM",
@@ -448,7 +448,7 @@
    "model_line": "Honor Magic5 / 90 or newer",
    "verdict": "check",
    "checked": "2026-12-03",
-   "page": "",
+   "page": "https://esim.win/phones/honor/",
    "sources": [
     "https://www.honor.com/global/tech/honor-esim/"
    ]
@@ -466,7 +466,7 @@
    "model_line": "Vivo X90 or newer",
    "verdict": "check",
    "checked": "2026-12-03",
-   "page": "",
+   "page": "https://esim.win/phones/vivo/",
    "sources": [
     "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771"
    ]

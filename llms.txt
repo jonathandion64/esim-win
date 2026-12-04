@@ -51,12 +51,43 @@
 - [Pixel 6 / 7 series](https://esim.win/phones/pixel-6-7/): Yes
 - [Pixel 4 / 5 series](https://esim.win/phones/pixel-4-5/): Yes
 - [Pixel 3 / 3a series](https://esim.win/phones/pixel-3-3a/): Yes
+- [Xiaomi 13T / 14 / 15 series (or newer)](https://esim.win/phones/xiaomi/): Check
+- [Nothing Phone (2) or newer](https://esim.win/phones/nothing-phone/): Check
+- [Honor Magic5 / 90 or newer](https://esim.win/phones/honor/): Check
+- [Vivo X90 or newer](https://esim.win/phones/vivo/): Check
+
+## Single-model pages
+- [Galaxy A16 eSIM: only the A16 5G sold in North America](https://esim.win/phones/galaxy-a16/)
+- [Galaxy A26 5G eSIM: Samsung lists North America only](https://esim.win/phones/galaxy-a26-5g/)
+- [Galaxy A36 5G eSIM: yes in Europe, North America and Korea](https://esim.win/phones/galaxy-a36-5g/)
+- [Galaxy A56 5G eSIM: yes, on Samsung's list with no region limit](https://esim.win/phones/galaxy-a56-5g/)
+- [Galaxy A35 5G eSIM: yes in Europe, North America and Korea](https://esim.win/phones/galaxy-a35-5g/)
+- [Galaxy A55 5G eSIM: yes, on Samsung's list with no region limit](https://esim.win/phones/galaxy-a55-5g/)
+- [Galaxy S23 FE eSIM: yes, it is on Samsung's eSIM list](https://esim.win/phones/galaxy-s23-fe/)
+- [Galaxy S24 FE eSIM: yes, it is on Samsung's eSIM list](https://esim.win/phones/galaxy-s24-fe/)
+- [iPhone 17e eSIM: yes, in every version, China included](https://esim.win/phones/iphone-17e/)
+- [iPhone Air eSIM: yes, and only eSIM, no SIM tray](https://esim.win/phones/iphone-air/)
+- [iPhone Duo eSIM: yes, and only eSIM, no SIM tray](https://esim.win/phones/iphone-duo/)
+- [iPhone SE (3rd generation) eSIM: yes, except the China model](https://esim.win/phones/iphone-se-3rd-generation/)
+- [Pixel 7a eSIM: yes, every version, with a nano SIM slot](https://esim.win/phones/pixel-7a/)
+- [Pixel 8a eSIM: yes, every version, with a nano SIM slot](https://esim.win/phones/pixel-8a/)
+- [Pixel 9a eSIM: yes, every version, with a nano SIM slot](https://esim.win/phones/pixel-9a/)
+- [Pixel 10a eSIM: yes, in all three versions Google lists](https://esim.win/phones/pixel-10a/)
+- [Galaxy A54 5G eSIM: yes in Europe, North America, Korea and Japan](https://esim.win/phones/galaxy-a54-5g/)
+- [iPhone XR eSIM: yes, except China mainland, Hong Kong and Macao](https://esim.win/phones/iphone-xr/)
+- [iPhone SE (2nd generation) eSIM: yes, except the China model](https://esim.win/phones/iphone-se-2nd-generation/)
+- [Pixel 6a eSIM: yes, every version, one eSIM next to a nano SIM](https://esim.win/phones/pixel-6a/)
 
 ## Guides
 - [How to find your EID on iPhone, Samsung and Pixel](https://esim.win/guides/find-eid/): Where Apple, Samsung and Google say the EID is: the exact Settings menus, the box, and when a carrier asks for it. Checked on the makers' pages.
 - [Is my phone carrier-locked? How to check, and what to ask your carrier](https://esim.win/guides/carrier-locked-phone/): A locked phone can't use another provider's eSIM. How to check on iPhone, what Samsung and Google say about locks, and the questions to ask your carrier.
 - [No “Add eSIM” option on Android: what it means](https://esim.win/guides/no-add-esim-option-android/): Where Samsung and Google put the option to add an eSIM, and what their own pages say when it is missing: the model, the country version, the carrier, the software.
 - [“eSIM not supported” or stuck on “Activating”: what to try](https://esim.win/guides/esim-not-supported-or-activating/): The steps Apple, Samsung and Google give when an eSIM won't set up or activate, with their exact menu names, and what to have ready for your carrier.
+- [Home SIM plus travel eSIM: use two lines without paying for data roaming](https://esim.win/guides/home-sim-and-travel-esim/): Keep your home number for calls and texts and put the data on a travel eSIM: the exact iPhone, Samsung and Pixel settings, and what can still count as roaming.
+- [Moving an eSIM to a new phone: what moves and what does not](https://esim.win/guides/move-esim-to-new-phone/): How iPhone, Samsung Galaxy and Pixel move an eSIM to a new phone, what stays behind, and why not to delete an eSIM you still need. Menu names from the makers' pages.
+- [Phone bought abroad: does it have eSIM?](https://esim.win/guides/phone-bought-abroad-esim/): The same phone can differ by country. Read the model number on iPhone, Samsung and Pixel, compare it with the maker's list, then check the EID and the carrier lock.
+- [How many eSIMs can a phone hold, and how many work at once](https://esim.win/guides/how-many-esims/): Stored and active are two different numbers. What Apple, Samsung and Google say for iPhone, Galaxy and Pixel, and for iPad, Apple Watch and Chromebook.
+- [eSIM on iPad, Apple Watch and laptops for travel](https://esim.win/guides/esim-ipad-apple-watch-laptop/): Which iPads take an eSIM, why Apple Watch follows your iPhone's carrier, and how to add an eSIM on a Windows laptop or a Chromebook, with the makers' menu names.
 
 ## Verdicts (42 lines)
 Yes = eSIM in essentially all retail versions. Check = depends on the version (look for an EID in Settings: an EID means eSIM). No = no eSIM hardware. Any phone must also be carrier-unlocked.
