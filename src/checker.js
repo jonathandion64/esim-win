@@ -186,7 +186,7 @@
     var m = match(q), html;
     if (m.line) {
       html = '<span class="word">' + WORD[m.verdict] + '</span><p class="line">Matched: ' +
-        (m.code ? esc(m.codeName) + " (" + m.code + "…), " : "") + esc(m.line.line) + '</p><p>' + D.reason[m.verdict] + '</p>';
+        (m.code ? esc(m.codeName) + " (" + m.code + "…), " : "") + esc(m.line.line) + '</p><p>' + (m.line.reason ? esc(m.line.reason) : D.reason[m.verdict]) + '</p>';
       if (m.model && m.model.note) html += '<p class="mnote">' + esc(m.model.name) + ": " + esc(stop(m.model.note)) + "</p>";
       /* An exact model with its own page links that page; otherwise the line's page */
       if (m.model && m.model.url) html += '<p><a class="more" href="' + m.model.url + '">Full answer for ' + esc(m.model.name) + '</a></p>';

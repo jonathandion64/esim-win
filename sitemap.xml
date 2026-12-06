@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://esim.win/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://esim.win/phones/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://esim.win/phones/apple/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://esim.win/phones/samsung/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://esim.win/phones/google/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://esim.win/phones/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://esim.win/phones/apple/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://esim.win/phones/samsung/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://esim.win/phones/google/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-a54-a55-a56/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-se/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-xr-xs/</loc><lastmod>2026-12-04</lastmod></url>
@@ -18,7 +18,7 @@
 <url><loc>https://esim.win/phones/iphone-x-8-older/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-s20-note20/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-s21/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://esim.win/phones/pixel-3-3a/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://esim.win/phones/pixel-3-3a/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://esim.win/phones/pixel-4-5/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-s10-older/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-14/</loc><lastmod>2026-12-03</lastmod></url>
@@ -27,6 +27,7 @@
 <url><loc>https://esim.win/phones/pixel-8/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-15/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-s23/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://esim.win/phones/pixel-2-older/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-16/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-s24/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/pixel-9/</loc><lastmod>2026-12-04</lastmod></url>
@@ -74,5 +75,5 @@
 <url><loc>https://esim.win/about/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/methodology/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/legal</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://esim.win/data/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://esim.win/data/</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>
