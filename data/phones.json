@@ -569,6 +569,11 @@
    "url": "https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a54-5g-awesome-graphite-128gb-sm-a546wzkbxac/",
    "title": "Galaxy A54 5G, SM-A546W (Samsung Canada shop)",
    "read": "2026-12-03"
+  },
+  "google-sim-esim": {
+   "title": "Get a SIM or eSIM & add it to your Pixel phone (Pixel Phone Help)",
+   "url": "https://support.google.com/pixelphone/answer/7086887?hl=en",
+   "read": "2026-12-06"
   }
  },
  "phones": [
@@ -2870,9 +2875,10 @@
     }
    ],
    "sources": [
-    "google-dual"
+    "google-dual",
+    "google-sim-esim"
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "publish_at": "2026-12-03",
    "list_order": 29,
    "models": [
@@ -2882,10 +2888,11 @@
      "esim": "depends",
      "sources": [
       "google-specs-old",
-      "google-dual"
+      "google-dual",
+      "google-sim-esim"
      ],
      "dual": "eSIM + nano-SIM",
-     "note": "Google: eSIM in select markets. Google lists eSIM for the North America and the Europe (incl. UK) and Asia Pacific versions, not for the Japan version."
+     "note": "Google: eSIM in select markets. Google's eSIM help says a Pixel 3a bought with Verizon service or in Japan doesn't work with eSIM."
     },
     {
      "name": "Pixel 3a XL",
@@ -2926,35 +2933,45 @@
      "esim": "depends",
      "sources": [
       "google-specs-old",
-      "google-dual"
+      "google-dual",
+      "google-sim-esim"
      ],
      "dual": "eSIM + nano-SIM",
-     "note": "Google: eSIM in select markets. Google lists eSIM for the Verizon, North America and UK, Europe and Asia Pacific versions, not for the Japan version (G020D, G020H)."
+     "note": "Google: eSIM in select markets. Google's eSIM help says a Pixel 3a bought with Verizon service (G020A, G020E) or in Japan (G020D, G020H) doesn't work with eSIM."
     },
     {
      "name": "Pixel 3",
      "codes": [],
      "esim": "depends",
      "sources": [
-      "google-specs-old"
+      "google-specs-old",
+      "google-sim-esim"
      ],
-     "note": "Google: eSIM in select markets, see your carrier."
+     "note": "Google's eSIM help: in the US and Canada, only a Pixel 3 bought from Sprint or Google Fi works with eSIM; one bought in Australia, Taiwan or Japan doesn't."
     },
     {
      "name": "Pixel 3 XL",
      "codes": [],
      "esim": "depends",
      "sources": [
-      "google-specs-old"
+      "google-specs-old",
+      "google-sim-esim"
      ],
-     "note": "Google: eSIM in select markets, see your carrier."
+     "note": "Google's eSIM help: in the US and Canada, only a Pixel 3 bought from Sprint or Google Fi works with eSIM; one bought in Australia, Taiwan or Japan doesn't."
     }
    ],
    "limits": [
     {
-     "text": "A Pixel 3a bought in Japan can't have two SIMs.",
+     "text": "A Pixel 3a bought with Verizon service or in Japan doesn't work with eSIM, and one bought in Japan can't have two SIMs.",
      "sources": [
+      "google-sim-esim",
       "google-dual"
+     ]
+    },
+    {
+     "text": "A Pixel 3 works with eSIM only if it was bought from Sprint or Google Fi (US and Canada), and not if it was bought in Australia, Taiwan or Japan.",
+     "sources": [
+      "google-sim-esim"
      ]
     },
     {
@@ -4019,6 +4036,18 @@
    "verdict": "no",
    "facts": [
     {
+     "text": "Google's eSIM help says only a Pixel 2 bought with Google Fi service works with eSIM.",
+     "sources": [
+      "google-sim-esim"
+     ]
+    },
+    {
+     "text": "Google's eSIM help says the first Pixel (2016) can't use eSIM.",
+     "sources": [
+      "google-sim-esim"
+     ]
+    },
+    {
      "text": "Google's dual SIM help starts at the Pixel 3a.",
      "sources": [
       "google-dual"
@@ -4026,10 +4055,11 @@
     }
    ],
    "sources": [
+    "google-sim-esim",
     "google-dual"
    ],
-   "checked": "2026-12-03",
-   "publish_at": "2027-01-19",
+   "checked": "2026-12-06",
+   "publish_at": "2026-12-06",
    "list_order": 30,
    "models": [
     {
@@ -4038,9 +4068,10 @@
      "esim": "listed",
      "sources": [
       "google-specs-old",
+      "google-sim-esim",
       "google-dual"
      ],
-     "note": "Google's spec sheet lists eSIM. Google's dual SIM help starts at the Pixel 3a."
+     "note": "Google's spec sheet lists eSIM, but Google's eSIM help says only phones bought with Google Fi service work with it."
     },
     {
      "name": "Pixel 2 XL",
@@ -4048,29 +4079,35 @@
      "esim": "listed",
      "sources": [
       "google-specs-old",
+      "google-sim-esim",
       "google-dual"
      ],
-     "note": "Google's spec sheet lists eSIM. Google's dual SIM help starts at the Pixel 3a."
+     "note": "Google's spec sheet lists eSIM, but Google's eSIM help says only phones bought with Google Fi service work with it."
     },
     {
      "name": "Pixel",
      "codes": [],
      "esim": "unlisted",
      "sources": [
-      "google-specs-old"
+      "google-specs-old",
+      "google-sim-esim"
      ],
-     "note": "Google's spec sheet lists a nano SIM slot and no eSIM."
+     "note": "Google's spec sheet lists a nano SIM slot and no eSIM; Google's eSIM help says no Pixel (2016) works with eSIM."
     },
     {
      "name": "Pixel XL",
      "codes": [],
      "esim": "unlisted",
      "sources": [
-      "google-specs-old"
+      "google-specs-old",
+      "google-sim-esim"
      ],
-     "note": "Google's spec sheet lists a nano SIM slot and no eSIM."
+     "note": "Google's spec sheet lists a nano SIM slot and no eSIM; Google's eSIM help says no Pixel (2016) works with eSIM."
     }
-   ]
+   ],
+   "verdict_note": "No for a travel eSIM. The Pixel 2 and 2 XL have eSIM, but Google says it works only on phones bought with Google Fi service. The first Pixel (2016) has no eSIM.",
+   "reason": "Not for a travel eSIM: Google says eSIM on the Pixel 2 works only on phones bought with Google Fi service, and the first Pixel has none. You'd need a physical SIM instead.",
+   "desc": "No travel eSIM on the Pixel 2 and older: Google says the Pixel 2's eSIM works only with Google Fi. The models and how to confirm."
   },
   {
    "brand": "apple",

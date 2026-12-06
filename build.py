@@ -296,7 +296,8 @@ class Build:
             "unknown": "We can't place this model on our list, so we won't guess. The steps below tell you for sure.",
         }
         lines = [
-            {"line": p["line"], "verdict": p["verdict"], "name": p["name"], "url": p["url"]} for p in self.data["phones"]
+            {"line": p["line"], "verdict": p["verdict"], "name": p["name"], "url": p["url"],
+             **({"reason": p["reason"]} if p.get("reason") else {})} for p in self.data["phones"]
         ]
         D = {
             "lines": lines,
@@ -599,6 +600,8 @@ class Build:
         desc = {"yes": f"Yes, {name} supports eSIM. Model by model with model numbers, the 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
                 "maybe": f"{name}: eSIM depends on the version. Model-by-model list from the maker, a 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
                 "no": f"No, {name} has no eSIM. The models, what it means for travel, and how to confirm it. Checked {nice_date(p['checked'])}."}[v]
+        if p.get("desc"):  # a line whose No/Yes needs a qualifier the generic sentence would get wrong
+            desc = f"{p['desc']} Checked {nice_date(p['checked'])}."
         if maker:
             desc = (f"Which {maker} phones support eSIM? Model by model from {maker}'s own pages, a 30-second test on the "
                     f"phone and how to use a travel eSIM abroad. Checked {nice_date(p['checked'])}.")

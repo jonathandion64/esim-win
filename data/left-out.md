@@ -13,7 +13,7 @@ Facts we looked for on the phone makers' own pages and did not find, so they are
 ## Google
 - Model codes for Pixel 3, Pixel 3 XL and Pixel 3a: not on Google's spec pages (the Pixel 3a XL section lists G020A to G020H; we do not split them between 3a and 3a XL).
 - Region of some model codes (Pixel 6, 6 Pro, 7, 7 Pro, 7a, 8 Pro, 8a): Google labels them by network version (5G Sub-6, 5G mmWave) or Japan, not by country. Shown as Google labels them.
-- Pixel 2 and 2 XL: Google's earlier-models spec page lists eSIM, but Google's dual SIM help starts at the Pixel 3a, and our verdict list says No for the line. The pixel-2-older page is held at its old date until this is settled (see the planner report).
+- Pixel 2 and 2 XL: SETTLED 2026-12-06. Google's spec page lists eSIM, but Google's eSIM help (support.google.com/pixelphone/answer/7086887) says only a Pixel 2 bought with Google Fi service works with eSIM, so the No verdict stands; the pixel-2-older page cites it and went live 2026-12-06.
 - Pixel Fold (2023): Google lists it with dual SIM (nano SIM and eSIM), codes G9FPL and GOB96 (Japan), but no line on the site covers it. Not shown.
 - Where Settings shows the G-code: Google's store help names only Settings → About phone → Model.
 - Data Roaming steps for a travel eSIM: not on the Google page read.

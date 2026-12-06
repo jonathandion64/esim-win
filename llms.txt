@@ -1,6 +1,6 @@
 # eSIM.win
 
-> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-03.
+> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-06.
 
 ## Pages
 - [Phone eSIM checker](https://esim.win/): type a phone model, get the verdict
@@ -51,6 +51,7 @@
 - [Pixel 6 / 7 series](https://esim.win/phones/pixel-6-7/): Yes
 - [Pixel 4 / 5 series](https://esim.win/phones/pixel-4-5/): Yes
 - [Pixel 3 / 3a series](https://esim.win/phones/pixel-3-3a/): Yes
+- [Pixel 2 or older](https://esim.win/phones/pixel-2-older/): No
 - [Xiaomi 13T / 14 / 15 series (or newer)](https://esim.win/phones/xiaomi/): Check
 - [Nothing Phone (2) or newer](https://esim.win/phones/nothing-phone/): Check
 - [Honor Magic5 / 90 or newer](https://esim.win/phones/honor/): Check

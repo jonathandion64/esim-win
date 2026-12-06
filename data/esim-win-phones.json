@@ -4,8 +4,8 @@
  "url": "https://esim.win/data/",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
- "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 3 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
- "checked": "2026-12-03",
+ "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 6 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
+ "checked": "2026-12-06",
  "verdicts": {
   "yes": "eSIM in essentially all retail versions of the line",
   "check": "depends on the exact version, for example the country of sale: test the phone",
@@ -365,10 +365,11 @@
    "brand": "Google",
    "model_line": "Pixel 3 / 3a series",
    "verdict": "yes",
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "page": "https://esim.win/phones/pixel-3-3a/",
    "sources": [
     "https://support.google.com/pixelphone/answer/9449293?hl=en",
+    "https://support.google.com/pixelphone/answer/7086887?hl=en",
     "https://support.google.com/pixelphone/answer/16043605?hl=en"
    ]
   },
@@ -376,9 +377,10 @@
    "brand": "Google",
    "model_line": "Pixel 2 or older",
    "verdict": "no",
-   "checked": "2026-12-03",
-   "page": "",
+   "checked": "2026-12-06",
+   "page": "https://esim.win/phones/pixel-2-older/",
    "sources": [
+    "https://support.google.com/pixelphone/answer/7086887?hl=en",
     "https://support.google.com/pixelphone/answer/9449293?hl=en",
     "https://support.google.com/pixelphone/answer/16043605?hl=en"
    ]
