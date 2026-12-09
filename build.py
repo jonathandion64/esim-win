@@ -1414,8 +1414,10 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
     def extras(self):
         urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{m}</lastmod></url>\n" for p, m in self.files)
         self.write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+        # The same URLs as plain text (one per line): a second, simpler sitemap for crawlers.
+        self.write("sitemap.txt", "".join(f"{SITE}{p}\n" for p, _ in self.files))
         self.write("robots.txt", "# AI assistants may read and quote this site; please link to the page you quote. "
-                   f"Full text: {SITE}/llms-full.txt\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+                   f"Full text: {SITE}/llms-full.txt\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap.txt\n")
         key = self.site.get("indexnow_key")
         if key:
             self.write(f"{key}.txt", key + "\n")
@@ -1472,6 +1474,9 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
 
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
+
+/sitemap.txt
+  Content-Type: text/plain; charset=utf-8
 
 /robots.txt
   Content-Type: text/plain; charset=utf-8
