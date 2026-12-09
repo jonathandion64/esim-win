@@ -190,6 +190,13 @@ def main():
         banned_in(f.read_text(), f"data/{f.name}")
     if "Sitemap: https://esim.win/sitemap.xml" not in (D / "robots.txt").read_text():
         fail("robots.txt lacks the sitemap line")
+    if "Sitemap: https://esim.win/sitemap.txt" not in (D / "robots.txt").read_text():
+        fail("robots.txt lacks the sitemap.txt line")
+    txt = (D / "sitemap.txt").read_text().splitlines() if (D / "sitemap.txt").exists() else None
+    if txt is None:
+        fail("sitemap.txt is missing")
+    elif txt != ["https://esim.win" + u for u in locs]:
+        fail("sitemap.txt does not list the same URLs, in the same order, as sitemap.xml")
     if (ROOT / "functions").exists():
         fail("functions/ still exists (meta-events)")
 
@@ -1029,7 +1036,7 @@ def smoke(D, urls):
                 time.sleep(0.1)
         # http.server has no clean URLs: /legal is served from /legal.html
         paths = [u if (u.endswith("/") or u.endswith(".txt") or u.endswith(".xml")) else u + ".html" for u in urls]
-        paths += ["/robots.txt", "/llms.txt", "/llms-full.txt", "/sitemap.xml", "/404.html",
+        paths += ["/robots.txt", "/llms.txt", "/llms-full.txt", "/sitemap.xml", "/sitemap.txt", "/404.html",
                   "/data/esim-win-phones.json", "/data/esim-win-phones.csv"]
         key = json.loads((ROOT / "data/site.json").read_text()).get("indexnow_key")
         if key:
