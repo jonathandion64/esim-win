@@ -69,23 +69,28 @@ Plan W2: one page per exact phone, only where the maker's own pages settle it. 2
 - Where a Pixel shows its G-code in Settings: still not on Google's pages (Settings → About phone → Model shows the name). The Pixel pages ask readers to check which Pixel they have, not to match the code.
 - Newest models of the generic brands: no exact page. Nothing's support centre answered every request with a browser check (HTTP 403) on 3 Dec, so its eSIM answers for the Phone (3), (4a) and (4b) could not be read again. Xiaomi's and vivo's per-model eSIM answers (carriers by country) load through a script after the page opens and were not readable as pages. Honor publishes one brand-wide list with no per-model regions or model numbers, so a one-model page would add nothing to the Honor page.
 
-## Generic brands (read 2026-12-03)
+## Generic brands (read 2026-12-03, re-read 2026-12-22)
 Plan W1: a brand line of "Other brands" gets a page only when the maker publishes its own list of eSIM models. Pages from 4 Dec: Xiaomi, Honor, vivo and Nothing. Held (publish_at null, listed on /phones/ without a page): OnePlus, Motorola, Oppo, Sony and Huawei, for the reasons below.
 
 ### OnePlus
 - Held: no list. No page on oneplus.com or service.oneplus.com lists the OnePlus models with eSIM (searched both, 3 Dec). OnePlus's eSIM how-to article ("How to add an eSIM card", service.oneplus.com) loads its text in a script we could not read.
+- Re-read 2026-12-22: still no list. Spec pages give eSIM per model and per region: oneplus.com/uk lists eSIM for the OnePlus 11, 12, 13 and Open, and "eSIM: Not supported" for the 12R; oneplus.in says "Not supported" for the OnePlus 12. The OnePlus 15 shows "Dual eSIM" only on the Hong Kong product page, delivered by a software update. oneplus.com/us now shows a support-only notice. Held: no maker list, and the answer changes by region.
 
 ### Motorola
 - Held: no list. Motorola's eSIM page (motorola.com/us/en/motorola-esim) answers "Which Motorola devices can use eSIM?" with a Settings check ("Settings > Mobile Network > Add eSIM. If you see this option, your device is eSIM compatible"), not a list. Its carrier compatibility page has no eSIM column.
+- Re-read 2026-12-22: still no list we could read. Motorola Japan spec pages (motorola.co.jp) list nanoSIM/eSIM for the Japanese versions of the razr 60, razr 60 ultra, razr 50, razr fold, edge 60, edge 60 pro, edge 70 fusion, motorola signature, moto g66j 5G and moto g37j. The US, EMEA, APAC and India support sites refused our requests (HTTP 403) and the product pages load their specs in a script, so no page for other regions could be read. Held.
 
 ### Oppo
 - Held: no list. Oppo gives eSIM per model on each spec page (oppo.com/en: Find X9 "eSIM: Supported", A7 Pro 5G "eSIM: Unsupported"), but no Oppo support or spec page lists the models with eSIM. Oppo's support FAQ "What is OPPO's eSIM" loads its text in a script we could not read.
+- Re-read 2026-12-22: still no list (support.oppo.com has no eSIM page). Spec pages say eSIM for the Find X10 Pro Max, Find N6, N5, N3, Find X9 Pro, X9, X8 Pro, X8, Reno16 Pro, Reno15 Pro, Reno14 Pro and Reno14; Oppo India says "eSIM is not supported" for the Reno16c 5G. The Reno13 Pro (CPH2697) shows eSIM on oppo.com/en but not on oppo.com/uk. Held: no maker list, and the answer can change by market.
 
 ### Sony
 - Held: Japan only. Sony's Japanese SIM-free spec page (sony.jp/xperia/spec/simfree.html) lists nanoSIM/eSIM dual SIM for the SIM-free Xperia 1 VIII, 1 VII, 1 VI, 10 VIII, 10 VII, 10 VI, 1 V, 5 V and 10 V sold in Japan; it says the 1 VIII can use nano SIM + eSIM or eSIM + eSIM, and the 10 VIII nano SIM + eSIM. Sony's global and European sites (sony.com, sony.co.uk) refused our requests (HTTP 403), so no Sony page for other regions, setup or use abroad could be read. A page would cover Japanese versions only; revisit when a Sony global page can be read.
+- Re-read 2026-12-22: Sony's English Help Guides (helpguide.sony.net) are readable and give eSIM per model number: the Xperia 1 VIII (XQ-GE54/XQ-GE74) and 10 VIII (XQ-GH54/XQ-GH74) support eSIM; for the 1 VII, 10 VII, 1 VI and 10 VI the XQ-..54 versions support it and the XQ-..72 versions do not; for the 1 V, 5 V, 10 V, 1 IV, 5 IV and 10 IV eSIM is "XQ-..54 only". The Help Guides do not say in which countries each model number is sold, and the Sony support articles on sony.com and sony.co.uk still refuse our requests (HTTP 403). Held for now: no single list, and no Sony page maps model numbers to regions.
 
 ### Huawei
 - Held: no global list. Huawei's eSIM how-to ("Activate eSIM on your phone", consumer.huawei.com UK and Singapore) carries an "Applicable products" tag (Pura 90s Pro Max, Pura 70 Pro, Pura 80 Pro, Mate 40 Pro, Pura 80 Ultra; Singapore adds Mate X7) and says the feature may vary by device, carrier, country and region; it is not presented as the list of eSIM models. The only model list found (Huawei China, "华为手机eSIM问题汇总") covers eSIMs from mainland Chinese carriers only.
+- Re-read 2026-12-22: the same "Applicable products" list (Pura 90s Pro Max, Pura 70 Pro, Pura 80 Pro, Mate 40 Pro, Pura 80 Ultra, Mate X7) shows on the Sri Lanka, New Zealand and UAE versions of the article, with "This feature is only available in some countries and regions." Global spec pages (consumer.huawei.com/en) say eSIM for the Pura 80 Pro, Pura 80 Ultra, Mate X7, Pura X Max and Pura 90s Pro Max, each with "eSIM availability may vary depending on country and carrier"; the Pura 70, Pura 70 Ultra, Mate X6 and nova 14 Pro spec pages do not mention eSIM. Held: the list is a how-to tag, not a list of eSIM models.
 
 ### Xiaomi (page from 4 Dec)
 - Xiaomi Watch 2 Pro and Redmi Pad 2 Pro 5G are on Xiaomi's eSIM page but are not phones: not in the table.
