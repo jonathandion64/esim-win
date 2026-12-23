@@ -6163,7 +6163,7 @@
       },
       {
        "code": "A3713",
-       "region": "Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar",
+       "region": "Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, UAE, Oman, Kuwait, Bahrain, Qatar",
        "esim": "yes"
       },
       {
@@ -6195,7 +6195,7 @@
       },
       {
        "code": "A3716",
-       "region": "Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar",
+       "region": "Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, UAE, Oman, Kuwait, Bahrain, Qatar",
        "esim": "yes"
       },
       {
@@ -6418,7 +6418,7 @@
     ]
    },
    "store": {
-    "text": "Apple says an iPhone can manage up to eight or more eSIMs. Two can be in use at once on iPhone 13 and later.",
+    "text": "Apple says an iPhone can manage eight or more eSIMs. Two can be in use at once on iPhone 13 and later.",
     "sources": [
      "apple-esim",
      "apple-dual"

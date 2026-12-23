@@ -1063,10 +1063,10 @@ def check_languages(D, review, today=None):
                 if not re.match(r"https://esimgenius\.ai/%s(?:[/?]|$)" % code, u):
                     fail(f"{w}: partner link not in {code}: {u}")
             body = re.sub(r'<li id="src-.*?</li>|<code>.*?</code>|<a class="lang".*?</a>|<a [^>]*rel="noopener"[^>]*>.*?</a>', " ", t, flags=re.S)
-            left = [m.group(0) for m in re.finditer(r".{0,30}" + ENGLISH.pattern + r".{0,30}", visible(body), flags=re.I)]
+            left = [m.group(0) for m in re.finditer(r".{0,30}" + ENGLISH.pattern + r".{0,30}", re.sub(r"https?://\S+", " ", visible(body)), flags=re.I)]
             left = [s for s in left if "(" not in s and "„" not in s]   # an English menu name in brackets is on purpose
             if left:
-                warn(f"{w}: English left? …{left[0].strip()}…")
+                warn(f"{w}: English left? " + " | ".join(s.strip() for s in left[:4]))
         print(f"{code}: {n} translated pages checked")
 
 

@@ -50,10 +50,12 @@ def phone_names():
     names |= set(json.loads((ROOT / "data/model-codes.json").read_text(encoding="utf-8")).get("names", []))
     # Only real phone names: a line such as "iPhone bought in mainland China" has words to translate
     ok = re.compile(r"^(?:iPhone|Galaxy|Pixel|Xiaomi|Redmi|POCO|vivo|Vivo|HONOR|Honor|Nothing|CMF|Oppo|OnePlus|Motorola|Sony|Huawei|Note)\b")
-    word = re.compile(r"\b(?:bought|older|newer|any|series|line|generation|other|or|and|models?)\b", re.I)
+    # (page titles such as "iPhone 17e eSIM: yes, …" sit in the same fields: those are texts, not names)
+    word = re.compile(r"\b(?:bought|older|newer|any|series|line|generation|other|or|and|models?|eSIM)\b", re.I)
     return sorted((n for n in names if ok.match(n) and not word.search(n)), key=len, reverse=True)
 
 
+PHONES_OF = {"de": "{}-Handys"}   # "Honor phones" is a line name in our data
 NAMES = phone_names()
 MODEL = (r"(?:Samsung )?Galaxy (?:Z (?:Flip|Fold)\d?|Note ?\d+|XCover ?\w+|Tab \w+|[SAMFJ]\d+\w*\+?)(?: (?:5G|FE|Plus|Ultra|Edge|\d)\b)*"
          r"|iPhone (?:\d+e?|XS|XR|X|SE|Air|Duo)(?: (?:mini|Plus|Pro Max|Pro|Max))?|Pixel \d+a?(?: (?:Pro XL|Pro Fold|Pro|XL|Fold))?(?: 5G)?")
@@ -106,7 +108,7 @@ class Key:
         self.key = s
 
     def words(self):
-        return bool(re.search(r"[A-Za-z]{2}", html.unescape(TOKEN.sub(" ", self.key))))
+        return bool(re.search(r"[A-Za-z]{2}|\be\.g\.", html.unescape(TOKEN.sub(" ", self.key))))
 
     def fill(self, text, lang):
         def one(m):
@@ -114,6 +116,8 @@ class Key:
             if m.group(0).startswith("{d"):
                 d, mon, y = v.split()
                 return f"{d}. {MONTHS[lang][mon]} {y}"
+            if m.group(0).startswith("{p") and v.endswith(" phones"):
+                return PHONES_OF[lang].format(v[:-7])
             return v
         return TOKEN.sub(one, text)
 
@@ -408,7 +412,9 @@ def scripts_for(lang, base):
     data = script_strings(lang, data)
     exists = lang.exists
     for ln in data["lines"]:
-        ln["label"] = html.unescape(lang.text(html.escape(ln["line"]), "assets/checker.js", attr=True))
+        label = html.unescape(lang.text(html.escape(ln["line"]), "assets/checker.js", attr=True))
+        if label != ln["line"]:   # "line" itself is a lookup key and stays English
+            ln["label"] = label
         if ln.get("url"):
             ln["url"] = lang.url(ln["url"], exists)
     for m in data["models"]:
@@ -424,6 +430,8 @@ def scripts_for(lang, base):
             if a not in js:
                 raise SystemExit(f"{name}.js no longer contains: {a}")
             js = js.replace(a, b)
+        # German text is longer: comments and indentation go, so the page keeps its weight limit
+        js = re.sub(r"(?m)^[ \t]+", "", re.sub(r"(?ms)^[ \t]*/\*.*?\*/[ \t]*\n", "", js))
         f = f"assets/{name}.{lang.lang}.{hashlib.sha256(js.encode()).hexdigest()[:10]}.js"
         for old in (base / "assets").glob(f"{name}.{lang.lang}.*.js"):
             if old.name != Path(f).name:

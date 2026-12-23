@@ -28,8 +28,8 @@ Page: https://esim.win/phones/iphone-18/
 - To use two different carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier. [1]
 - iPhone Duo has no SIM tray: it works with eSIM only. [4]
 Models (name | model numbers | eSIM | at once):
-- iPhone 18 Pro | A3472 (USA, Puerto Rico); A3713 (Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar); A3715 (China mainland); A3714 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
-- iPhone 18 Pro Max | A3473 (USA, Puerto Rico); A3716 (Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, KSA, UAE, Oman, Kuwait, Bahrain, Qatar); A3718 (China mainland); A3717 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
+- iPhone 18 Pro | A3472 (USA, Puerto Rico); A3713 (Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, UAE, Oman, Kuwait, Bahrain, Qatar); A3715 (China mainland); A3714 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
+- iPhone 18 Pro Max | A3473 (USA, Puerto Rico); A3716 (Japan, Guam, USVI, Canada, Mexico, Saudi Arabia, UAE, Oman, Kuwait, Bahrain, Qatar); A3718 (China mainland); A3717 (other countries and regions) | Yes | 2 eSIMs, or eSIM + nano-SIM [4][5][1]
 - iPhone Duo | A3447 (United States, Puerto Rico); A3719 (Bahrain, Canada, Guam, Japan, Kuwait, Mexico, Oman, Qatar, Saudi Arabia, United Arab Emirates, and U.S. Virgin Islands); A3721 (China mainland); A3720 (other countries and regions) | Yes | 2 eSIMs (no SIM tray) [4][5][1]
 Sources:
 [1] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
@@ -1566,7 +1566,7 @@ iPhone:
 1. Open Settings → Cellular and tap a plan to manage it. [2]
 2. Use Turn On this Line to switch a stored line on or off. [6]
 3. Choose which line carries data in Settings → Cellular → Cellular Data. [2]
-- Apple says an iPhone can manage up to eight or more eSIMs. [1]
+- Apple says an iPhone can manage eight or more eSIMs. [1]
 - Dual SIM works with a physical SIM and an eSIM, and iPhone 13 models and later also support two eSIMs. Both numbers make and receive calls; one number at a time uses cellular data. [2]
 - An eSIM iPhone bought in China mainland stores up to two eSIMs. With two installed, Apple says you have to delete one to add a travel eSIM abroad. [7]
 Samsung Galaxy:
@@ -1577,7 +1577,7 @@ Samsung Galaxy:
 - Another Samsung Gulf page says only one eSIM can be active at a time on most Galaxy devices. Samsung's US page says eSIM phones also have space for one physical SIM. [4][11]
 - With two SIMs on, Samsung says you receive calls and messages on both, but while you are on a call on one, the other can't take a new call. [9]
 Google Pixel:
-1. Open Settings → Network & internet → SIMs to see your SIMs. [5]
+1. Open Settings → Network & internet → SIMs: your SIMs are listed there. [5]
 2. To add a second eSIM on a Pixel 7 or later, tap Add SIM and follow the instructions. [5]
 3. To switch a SIM off without deleting it: Settings → Network & internet → Mobile network, tap the SIM and turn off Use this SIM. [5]
 - Google says a Pixel 3a or later can use one physical SIM and one eSIM, and a Pixel 7 or later two eSIM profiles at once if the carrier allows it. Only one SIM can be the default for data. [5]

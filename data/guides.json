@@ -1538,7 +1538,7 @@
      ],
      "notes": [
       {
-       "t": "Apple says an iPhone can manage up to eight or more eSIMs.",
+       "t": "Apple says an iPhone can manage eight or more eSIMs.",
        "s": [
         "apple-esim"
        ]
@@ -1611,7 +1611,7 @@
      "h2": "Google Pixel",
      "steps": [
       {
-       "t": "Open Settings → Network & internet → SIMs to see your SIMs.",
+       "t": "Open Settings → Network & internet → SIMs: your SIMs are listed there.",
        "s": [
         "google-dual"
        ]
