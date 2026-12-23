@@ -13,6 +13,7 @@
                                      date, then one every 2 days; then exit
 
 Inputs: data/phones.json, data/guides.json, data/redirects.json, data/site.json, src/*.
+Translated copies (de/, …) come from translate.py + i18n/<language>.json.
 Outputs (live mode): index.html, phones/, guides/, data-calculator/, about/,
 methodology/, legal.html, 404.html, assets/, sitemap.xml, robots.txt,
 llms.txt, _redirects, _headers.
@@ -27,6 +28,8 @@ import json
 import re
 import shutil
 from pathlib import Path
+
+import translate
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://esim.win"
@@ -1577,8 +1580,13 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
         self.notfound()
         self.open_data()
         self.llms_full()
-        self.extras()
         self.clean()
+        for code, x in self.site.get("languages", {}).items():
+            if self.review or x["publish_at"] <= self.today.isoformat():
+                made = translate.build(code, self.out)
+                # a translated page changes when its English page does, never before the language went live
+                self.files += [(made[p], max(m, x["publish_at"])) for p, m in list(self.files) if p in made]
+        self.extras()
         n = sum(1 for p in self.data["phones"] if p["url"])
         nx = sum(1 for x in self.exact if x["url"])
         ng = sum(1 for g in self.guides if g["url"])

@@ -32,6 +32,7 @@ a:hover{text-decoration-thickness:2px}
   linear-gradient(var(--chip-deep),var(--chip-deep)) 0 50%/100% 1px no-repeat,var(--chip)}
 .top nav{display:flex;gap:1.1rem;font-size:.95rem}
 .top nav a{color:var(--ink);text-decoration:none}
+.top nav .lang{color:var(--muted);border-left:1px solid var(--rule);padding-left:1rem}
 .top nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--chip);text-decoration-thickness:3px}
 
 h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.01em;margin:0 0 .6rem}

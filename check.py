@@ -118,7 +118,7 @@ def main():
                 json.loads(m)
             except ValueError as ex:
                 fail(f"{rel}: JSON-LD does not parse ({ex})")
-        if "/phones/" in "/" + rel and rel != "phones/index.html" and "FAQPage" not in t:
+        if "/phones/" in "/" + rel and not rel.endswith("phones/index.html") and "FAQPage" not in t:
             fail(f"{rel}: model page without FAQPage JSON-LD")
         for href in re.findall(r'(?:href|src)="(/[^"]*)"', t):
             if not resolves(href):
@@ -127,9 +127,9 @@ def main():
             if f'id="{anchor}"' not in t:
                 fail(f"{rel}: missing anchor #{anchor}")
         for tag in re.findall(r'<a [^>]*href="https://esimgenius\.ai[^"]*"[^>]*>', t):
-            if rel != "about/index.html" and 'rel="sponsored' not in tag:
+            if not re.fullmatch(r"(?:[a-z]{2}/)?about/index\.html", rel) and 'rel="sponsored' not in tag:
                 fail(f"{rel}: partner link without rel=sponsored: {tag}")
-            if rel != "about/index.html" and "ref=PTCNMSOK" not in tag:
+            if not re.fullmatch(r"(?:[a-z]{2}/)?about/index\.html", rel) and "ref=PTCNMSOK" not in tag:
                 fail(f"{rel}: partner link without ref: {tag}")
         boxes = t.count('class="partner"')
         if boxes > 1:
@@ -177,6 +177,7 @@ def main():
     check_guides(D, locs, review, a.today)
     check_embed(D, locs)
     check_this_phone(D)
+    check_languages(D, review, a.today)
     for p in gen:
         if p.relative_to(D).as_posix() == FRAME:
             continue  # the embeddable checker has no site header or footer, see check_embed()
@@ -184,7 +185,7 @@ def main():
             fail(f"{p.relative_to(D).as_posix()}: footer lacks the Open data link")
         if 'href="/embed/"' not in p.read_text(encoding="utf-8") and p.relative_to(D).as_posix() != "embed/index.html":
             fail(f"{p.relative_to(D).as_posix()}: footer lacks the Embed the checker link")
-        if not re.search(r'<nav aria-label="Main">.*?<a href="/guides/"', p.read_text(encoding="utf-8")):
+        if not re.search(r'<nav aria-label="[^"]+">.*?<a href="(?:/[a-z]{2})?/guides/"', p.read_text(encoding="utf-8")):
             fail(f"{p.relative_to(D).as_posix()}: header lacks the Guides link")
     for f in (ROOT / "data").glob("*.json"):
         banned_in(f.read_text(), f"data/{f.name}")
@@ -1017,6 +1018,56 @@ def check_this_phone(D):
         fail("tests/checker.test.mjs failed:\n" + "\n".join(lines[:25]))
     else:
         print("node tests: " + (re.search(r"# pass \d+", r.stdout).group(0) if re.search(r"# pass \d+", r.stdout) else "ok"))
+
+
+ENGLISH = re.compile(r"\b(?:the|your|with|and|phones?|doesn't|isn't|which|from|this|that|are|has|says|lists?|sold|read)\b", re.I)
+
+
+def check_languages(D, review, today=None):
+    """Translated pages: complete set, right language tags both ways, no English left, links stay in the language."""
+    import datetime as dt
+    import translate
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    langs = json.loads((ROOT / "data/site.json").read_text()).get("languages", {})
+    for code, x in langs.items():
+        for m in translate.dictionary_errors(code):
+            fail(f"i18n/{code}.json: {m}")
+        live = review or x["publish_at"] <= today
+        if not live:
+            if (D / code).exists():
+                fail(f"/{code}/ exists before its launch date {x['publish_at']}")
+            continue
+        n = 0
+        for path, f in translate.paths_of(D).items():
+            en, g = f.read_text(encoding="utf-8"), D / code / path.lstrip("/") / "index.html"
+            if not g.exists():
+                (fail if review else warn)(f"{path}: no {code} page")
+                if 'hreflang="' in en:
+                    fail(f"{path}: hreflang to a {code} page that does not exist")
+                continue
+            n += 1
+            t, w = g.read_text(encoding="utf-8"), f"/{code}{path}"
+            alt = translate.alternates(path, [code])
+            if alt not in en or alt not in t:
+                fail(f"{w}: hreflang set missing on the {'English' if alt not in en else code} page")
+            for need in (f'<html lang="{code}">', f'<link rel="canonical" href="https://esim.win{w}">',
+                         f'<meta property="og:url" content="https://esim.win{w}">', f'href="{path}" hreflang="en"'):
+                if need not in t:
+                    fail(f"{w}: lacks {need}")
+            if f'href="{w}" hreflang="{code}"' not in en:
+                fail(f"{path}: header lacks the {code} link")
+            for u in re.findall(r'<a (?!class="lang")[^>]*?href="(/[^"#?]*)', t):
+                if not u.startswith(f"/{code}/") and (D / code / u.lstrip("/") / "index.html").exists():
+                    fail(f"{w}: links the English page {u}")
+            for u in re.findall(r'href="(https://esimgenius\.ai[^"]*)"', t):
+                if not re.match(r"https://esimgenius\.ai/%s(?:[/?]|$)" % code, u):
+                    fail(f"{w}: partner link not in {code}: {u}")
+            body = re.sub(r'<li id="src-.*?</li>|<code>.*?</code>|<a class="lang".*?</a>|<a [^>]*rel="noopener"[^>]*>.*?</a>', " ", t, flags=re.S)
+            left = [m.group(0) for m in re.finditer(r".{0,30}" + ENGLISH.pattern + r".{0,30}", visible(body), flags=re.I)]
+            left = [s for s in left if "(" not in s and "„" not in s]   # an English menu name in brackets is on purpose
+            if left:
+                warn(f"{w}: English left? …{left[0].strip()}…")
+        print(f"{code}: {n} translated pages checked")
 
 
 def smoke(D, urls):
