@@ -4,3 +4,4 @@
 _review/
 __pycache__/
 .DS_Store
+i18n/*.todo.json

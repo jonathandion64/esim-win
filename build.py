@@ -13,6 +13,7 @@
                                      date, then one every 2 days; then exit
 
 Inputs: data/phones.json, data/guides.json, data/redirects.json, data/site.json, src/*.
+Translated copies (de/, …) come from translate.py + i18n/<language>.json.
 Outputs (live mode): index.html, phones/, guides/, data-calculator/, about/,
 methodology/, legal.html, 404.html, assets/, sitemap.xml, robots.txt,
 llms.txt, _redirects, _headers.
@@ -27,6 +28,8 @@ import json
 import re
 import shutil
 from pathlib import Path
+
+import translate
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://esim.win"
@@ -597,9 +600,9 @@ class Build:
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
         nm = len(models)
-        desc = {"yes": f"Yes, {name} supports eSIM. Model by model with model numbers, the 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
+        desc = {"yes": f"Yes, {name} {'support' if plural else 'supports'} eSIM. Model by model with model numbers, the 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
                 "maybe": f"{name}: eSIM depends on the version. Model-by-model list from the maker, a 30-second test and use abroad. Checked {nice_date(p['checked'])}.",
-                "no": f"No, {name} has no eSIM. The models, what it means for travel, and how to confirm it. Checked {nice_date(p['checked'])}."}[v]
+                "no": f"No, {name} {'have' if plural else 'has'} no eSIM. The models, what it means for travel, and how to confirm it. Checked {nice_date(p['checked'])}."}[v]
         if p.get("desc"):  # a line whose No/Yes needs a qualifier the generic sentence would get wrong
             desc = f"{p['desc']} Checked {nice_date(p['checked'])}."
         if maker:
@@ -820,14 +823,20 @@ class Build:
         n = len(models)
         yes = sum(1 for m in models if m["esim"] == "yes")
         short = BRAND_SHORT[brand]
-        noun = {"apple": "iPhones", "samsung": "Galaxy phones", "google": "Pixel phones"}[brand]
         title = {"apple": "Which iPhones support eSIM? Full list with model numbers",
                  "samsung": "Which Samsung Galaxy phones support eSIM? Full list",
                  "google": "Which Pixel phones support eSIM? Full list with model codes"}[brand]
         h1 = title.split("?")[0] + "?"
         cn = bi["codes_note"]
         line_links = " · ".join(f'<a href="{p["url"]}">{e(p["line"])}</a>' for p in lines if p["url"])
-        faq = [(h1, f"{yes} of the {n} {noun} in the table support eSIM in every version listed. The table shows which models depend on the region or version, and which have no eSIM.", []),
+        # The count says what each maker's rows really say: an iPhone row can be "yes" and still hold a China version without eSIM.
+        part = sum(1 for m in models if m["esim"] == "yes" and any(c.get("esim") == "no" for c in m["codes"]))
+        dep = sum(1 for m in models if m["esim"] in ("depends", "listed"))
+        none = n - yes - dep
+        count = {"apple": f"{yes} of the {n} iPhones in the table have eSIM. {part} of those also exist in a version without it, sold in China mainland and often in Hong Kong and Macao: the table marks its model number “no eSIM”. The other {none} have no eSIM in any version.",
+                 "samsung": f"{yes} of the {n} Galaxy entries in the table are on Samsung's eSIM list without a region note, {dep} are listed for certain regions only, and {none} are not on the list. Samsung adds that eSIM can depend on the country the phone comes from.",
+                 "google": f"{yes} of the {n} Pixel phones in the table support eSIM in every version listed. {dep} older ones depend on where or from which carrier the phone was bought, and {none} have no eSIM."}[brand]
+        faq = [(h1, count, []),
                (bi["find"].get("q", "How do I find which model I have?"), e(bi["find"]["text"]), bi["find"]["sources"]),
                ("Can I keep my home SIM and add a travel eSIM?", e(bi["dual"]["text"]), bi["dual"]["sources"]),
                ("Does the phone need to be unlocked?", "Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.", [])]
@@ -854,7 +863,7 @@ class Build:
             {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
         self.page(f"/phones/{slug}/", f"{title} | eSIM.win" if len(title) < 58 else title,
                   f"Every {short} phone with its eSIM support, model by model{' and model number' if brand != 'samsung' else ''}, from the maker's own pages. Checked {nice_date(self.checked)}.",
-                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=max([self.checked] + [x["publish_at"] for x in singles.values()]),
+                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=max([self.checked, self.site.get("hubs_updated", "")] + [x["publish_at"] for x in singles.values()]),
                   css=["phones.css"])
 
     # ----------------------------------------------------------------------- #
@@ -1577,8 +1586,13 @@ Yes = eSIM in essentially all retail versions. Check = depends on the version (l
         self.notfound()
         self.open_data()
         self.llms_full()
-        self.extras()
         self.clean()
+        for code, x in self.site.get("languages", {}).items():
+            if self.review or x["publish_at"] <= self.today.isoformat():
+                made = translate.build(code, self.out)
+                # a translated page changes when its English page does, never before the language went live
+                self.files += [(made[p], max(m, x["publish_at"])) for p, m in list(self.files) if p in made]
+        self.extras()
         n = sum(1 for p in self.data["phones"] if p["url"])
         nx = sum(1 for x in self.exact if x["url"])
         ng = sum(1 for g in self.guides if g["url"])
