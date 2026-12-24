@@ -160,3 +160,25 @@ test("an exact model with its own page links that page, once the page is built",
   // A model without a page of its own still gets its line's page
   assert.equal(C.match("Galaxy S23 Ultra").model.url, "");
 });
+
+test("Nothing and CMF phones: the maker's answer for the exact model, however people type it", () => {
+  const cases = {
+    "Nothing Phone (3)": ["Nothing Phone (3)", "yes"],
+    "nothing phone 3": ["Nothing Phone (3)", "yes"],
+    "nothing 4b": ["Nothing Phone (4b)", "maybe"],
+    "Nothing Phone 4a": ["Nothing Phone (4a)", "maybe"],
+    "nothing phone 4a pro": ["Nothing Phone (4a) Pro", "yes"],
+    "Nothing 3a Pro": ["Nothing Phone (3a) Pro", "yes"],
+    "nothing phone 2": ["Nothing Phone (2)", "no"],
+    "cmf phone 2 pro": ["CMF Phone 2 Pro", "maybe"],
+    "CMF by Nothing Phone 1": ["CMF Phone 1", "no"],
+  };
+  for (const [typed, [name, verdict]] of Object.entries(cases)) {
+    const r = C.match(typed);
+    assert.equal(r.model && r.model.name, name, typed);
+    assert.equal(r.verdict, verdict, typed);
+    assert.equal(r.line.line, "Nothing Phone (2) or newer", typed);
+  }
+  assert.equal(C.match("nothing phone").brand.line, "Nothing Phone (2) or newer");
+  assert.match(C.match("nothing 4a pro").model.note, /except India/);
+});

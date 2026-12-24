@@ -49,7 +49,7 @@ def phone_names():
             names.add(m["name"])
     names |= set(json.loads((ROOT / "data/model-codes.json").read_text(encoding="utf-8")).get("names", []))
     # Only real phone names: a line such as "iPhone bought in mainland China" has words to translate
-    ok = re.compile(r"^(?:iPhone|Galaxy|Pixel|Xiaomi|Redmi|POCO|vivo|Vivo|HONOR|Honor|Nothing|CMF|Oppo|OnePlus|Motorola|Sony|Huawei|Note)\b")
+    ok = re.compile(r"^(?:Phone \(|Phone 2 Pro$|iPhone|Galaxy|Pixel|Xiaomi|Redmi|POCO|vivo|Vivo|HONOR|Honor|Nothing|CMF|Oppo|OnePlus|Motorola|Sony|Huawei|Note)\b")
     # (page titles such as "iPhone 17e eSIM: yes, …" sit in the same fields: those are texts, not names)
     word = re.compile(r"\b(?:bought|older|newer|any|series|line|generation|other|or|and|models?|eSIM)\b", re.I)
     return sorted((n for n in names if ok.match(n) and not word.search(n)), key=len, reverse=True)

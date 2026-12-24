@@ -373,7 +373,7 @@ def check_model_pages(D, locs):
             if p["publish_at"]:
                 per_day[p["publish_at"]] = per_day.get(p["publish_at"], 0) + 1
         for m in p.get("models", []):
-            if set(m) - {"name", "codes", "esim", "dual", "note", "sources"}:
+            if set(m) - {"name", "codes", "esim", "dual", "note", "sources"} - ({"verdict"} if p.get("maker") else set()):
                 fail(f"{p['slug']}/{m.get('name')}: unexpected fields {sorted(set(m))}")
             if m.get("esim") not in esims:
                 fail(f"{p['slug']}/{m.get('name')}: bad esim value {m.get('esim')!r}")
@@ -462,7 +462,15 @@ def check_model_pages(D, locs):
 # One-brand lines of "Other brands" (W1, generic brands): the maker's own eSIM list or no page.
 # maker key (data/phones.json "maker", brand_info key) -> the maker's own domain; every fact on the
 # page must come from it.
-MAKER_DOMAINS = {"xiaomi": "www.mi.com", "honor": "www.honor.com", "vivo": "www.vivo.com", "nothing": "support.nothing.tech"}
+MAKER_DOMAINS = {"xiaomi": ("www.mi.com",), "honor": ("www.honor.com",), "vivo": ("www.vivo.com",),
+                 # the support centre, and the shop with one product page per country (nothing.tech = UK)
+                 "nothing": ("support.nothing.tech",) + tuple(f"{c}nothing.tech" for c in ("", "us.", "de.", "au.", "in.", "jp.", "intl."))}
+
+
+def maker_page(url, doms):
+    return any(url.startswith(f"https://{d}/") for d in doms)
+
+
 GENERIC = {"xiaomi": "Xiaomi", "oneplus": "OnePlus", "motorola": "Motorola", "oppo": "Oppo", "nothing-phone": "Nothing",
            "honor": "Honor", "sony-xperia": "Sony", "vivo": "vivo", "huawei": "Huawei"}  # slug -> name in data/left-out.md
 
@@ -506,14 +514,19 @@ def check_maker_lines(D, locs, review, today=None):
         if not any(info.get(k) for k in ("dual", "store", "find")):
             fail(f"brand_info.{mk}: needs at least one of dual, store, find (the page's questions)")
         dom = MAKER_DOMAINS[mk]
+        for m in p["models"]:
+            if m.get("verdict") not in (None, {"yes": "yes", "no": "no", "depends": "yes"}.get(m["esim"])):
+                fail(f"{slug}: {m['name']}: verdict {m['verdict']!r} against eSIM {m['esim']!r}")
+            if m["esim"] == "depends" and m.get("verdict") and "except" not in m.get("note", ""):
+                fail(f"{slug}: {m['name']}: a Yes with a limit needs the exception in its note")
         ids = set(p["sources"]) | {i for m in p["models"] for i in m["sources"]} | {i for f in p["facts"] for i in f["sources"]}
         ids |= {i for x in info.get("abroad", []) + info.get("limits", []) for i in x["sources"]}
         ids |= {i for k in ("codes_note", "eid", "add", "dual", "store", "find") if k in info for i in info[k]["sources"]}
         for i in sorted(ids):
             if i not in src:
                 fail(f"{slug}: unknown source {i}")
-            elif not src[i]["url"].startswith(f"https://{dom}/"):
-                fail(f"{slug}: source {i} is not a {dom} page ({src[i]['url']})")
+            elif not maker_page(src[i]["url"], dom):
+                fail(f"{slug}: source {i} is not a {dom[0]} page ({src[i]['url']})")
         names = [m["name"] for m in p["models"]]
         if len(set(names)) != len(names):
             fail(f"{slug}: duplicate model names")
@@ -533,8 +546,8 @@ def check_maker_lines(D, locs, review, today=None):
         if f"<h1>Which {name} phones support eSIM?</h1>" not in t:
             fail(f"{rel}: h1 should be 'Which {name} phones support eSIM?'")
         for i in re.findall(r'id="src-([^"]+)"', t):
-            if i in src and not src[i]["url"].startswith(f"https://{dom}/"):
-                fail(f"{rel}: cites {i}, not a {dom} page")
+            if i in src and not maker_page(src[i]["url"], dom):
+                fail(f"{rel}: cites {i}, not a {dom[0]} page")
         if "<h2>Use it abroad</h2>" not in t:
             fail(f"{rel}: no 'Use it abroad' steps")
 
@@ -574,9 +587,11 @@ def check_exact(D, locs, review, today=None):
             fail(f"{where}: line {x.get('line')!r} missing or without a page")
             continue
         brand = p["brand"]
-        if brand not in EXACT_DOMAINS:
+        mk = p.get("maker")  # one-brand line of Other brands: rows by country of sale, no model numbers
+        if brand not in EXACT_DOMAINS and mk not in MAKER_DOMAINS:
             fail(f"{where}: no maker rules for brand {brand}")
             continue
+        own_page = (lambda u, d=MAKER_DOMAINS[mk]: maker_page(u, d)) if mk else (lambda u, d=EXACT_DOMAINS[brand]: u.startswith(d))
         row = next((m for m in p.get("models", []) if m["name"] == x.get("row")), None)
         if not row:
             fail(f"{where}: row {x.get('row')!r} is not in the models[] table of {p['slug']}")
@@ -596,8 +611,11 @@ def check_exact(D, locs, review, today=None):
         for i in dict.fromkeys(ids):
             if i not in src:
                 fail(f"{where}: unknown source {i}")
-            elif not src[i]["url"].startswith(EXACT_DOMAINS[brand]):
-                fail(f"{where}: source {i} is not a {brand} page ({src[i]['url']})")
+            elif not own_page(src[i]["url"]):
+                fail(f"{where}: source {i} is not a {mk or brand} page ({src[i]['url']})")
+        for r in x["rows"]:
+            if not r.get("sources"):
+                fail(f"{where}: row {r.get('region')} without a source")
         texts = [x["title"], x["answer"]["text"]] + [f["text"] for f in x["facts"]] + [f["q"] + " " + f["a"] for f in x["faq"]] \
             + [r.get("sim", "") + " " + r["region"] for r in x["rows"]] + ([x["abroad_note"]["text"]] if x.get("abroad_note") else [])
         for tx in texts:
@@ -606,7 +624,19 @@ def check_exact(D, locs, review, today=None):
             if brand == "apple" and re.search(r"Mobile (?:data|Service)", tx, flags=re.I):
                 fail(f"{where}: iPhone text must say Cellular: {tx[:50]}…")
         pcodes = {cd["code"]: cd for cd in row.get("codes", [])}
-        for r in x["rows"]:
+        if mk:
+            yes = [r["region"] for r in x["rows"] if r["esim"] == "yes"]
+            no = [r["region"] for r in x["rows"] if r["esim"] == "no"]
+            if any(r["esim"] not in ("yes", "no") or r["codes"] or not r.get("says") for r in x["rows"]):
+                fail(f"{where}: a row by country needs yes or no, the maker's words (says) and no model numbers")
+            note = row.get("note", "")
+            ok = {"yes": not no and row["esim"] == "yes" and not note,
+                  "maybe": yes == ["Japan"] and "only in the versions sold in Japan" in note}.get(x.get("verdict"), False)
+            if x.get("verdict") == "yes" and no:
+                ok = row["esim"] == "depends" and "every country except " + " and ".join(no) + "," in note
+            if not ok or row.get("verdict") != ("yes" if x["verdict"] == "yes" else None):
+                fail(f"{where}: verdict, countries and the {p['slug']} table disagree (yes: {yes}, no: {no}, table: {note!r})")
+        for r in () if mk else x["rows"]:
             if r.get("esim") not in EXACT_ESIM:
                 fail(f"{where}: bad esim value {r.get('esim')!r}")
             if not r.get("sources"):
@@ -630,7 +660,9 @@ def check_exact(D, locs, review, today=None):
                         fail(f"{where}: {cd['code']} is not in the {p['slug']} table")
                     elif pc["region"] != r["region"] or (pc.get("esim") == "no") != (r["esim"] == "no"):
                         fail(f"{where}: {cd['code']} region or eSIM differs from the {p['slug']} table")
-        if brand != "samsung":
+        if mk:
+            pass
+        elif brand != "samsung":
             mine = [cd["code"] for r in x["rows"] for cd in r["codes"]]
             if sorted(mine) != sorted(pcodes):
                 fail(f"{where}: model numbers {sorted(mine)} differ from the {p['slug']} table {sorted(pcodes)}")
@@ -699,8 +731,8 @@ def check_exact(D, locs, review, today=None):
             if f'id="src-{i}"' not in t:
                 fail(f"{rel}: citation #{i} has no source entry")
         for i in re.findall(r'id="src-([^"]+)"', t):
-            if i in src and not src[i]["url"].startswith(EXACT_DOMAINS[brand]):
-                fail(f"{rel}: cites {i}, not a {brand} page")
+            if i in src and not own_page(src[i]["url"]):
+                fail(f"{rel}: cites {i}, not a {mk or brand} page")
         if "!" in re.sub(r"<!doctype html>|<!--.*?-->|<script.*?</script>", "", t, flags=re.S | re.I):
             fail(f"{rel}: exclamation mark in the page")
         if t.count('class="partner"') != 1:
