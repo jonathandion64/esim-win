@@ -18,11 +18,13 @@
      there, so it resolves to that line. A name without "5G" also matches with
      it ("Galaxy A54" = "Galaxy A54 5G"); a name with "5G" matches only with it. */
   function mkey(s) {
-    return norm(String(s).replace(/\+/g, " plus ")).replace(/^(samsung|google|apple) /, "").replace(/^galaxy /, "");
+    /* Nothing writes "Phone (4b)", people write "nothing 4b": brackets and the word "phone" don't count */
+    return norm(String(s).replace(/\+/g, " plus ").replace(/[()]/g, " ")).replace(/^(samsung|google|apple) /, "").replace(/^galaxy /, "")
+      .replace(/^cmf by nothing /, "cmf ").replace(/^(nothing|cmf) phone /, "$1 ");
   }
   var byModel = {};
   (D.models || []).forEach(function (m) {
-    var rec = {name: m[0], line: D.lines[m[1]], note: m[2] || "", url: m[3] || ""}, k = mkey(m[0]);
+    var rec = {name: m[0], line: D.lines[m[1]], note: m[2] || "", url: m[3] || "", verdict: m[4] || ""}, k = mkey(m[0]);
     if (!byModel[k]) byModel[k] = rec;
     if (!/ 5g$/.test(k) && !byModel[k + " 5g"]) byModel[k + " 5g"] = rec;
   });
@@ -105,7 +107,7 @@
     var exact = byModel[mkey(input)];
     if (exact) {
       f = family(norm(exact.line.line));
-      return {family: f, line: exact.line, model: exact, brand: null, verdict: exact.line.verdict};
+      return {family: f, line: exact.line, model: exact, brand: null, verdict: exact.verdict || exact.line.verdict};
     }
     if (f === "apple") line = iphone(t);
     else if (f === "samsung") line = galaxy(t);
@@ -186,7 +188,8 @@
     var m = match(q), html;
     if (m.line) {
       html = '<span class="word">' + WORD[m.verdict] + '</span><p class="line">Matched: ' +
-        (m.code ? esc(m.codeName) + " (" + m.code + "…), " : "") + esc(m.line.line) + '</p><p>' + (m.line.reason ? esc(m.line.reason) : D.reason[m.verdict]) + '</p>';
+        (m.code ? esc(m.codeName) + " (" + m.code + "…), " : "") + esc(m.model && m.model.verdict ? m.model.name : m.line.line) + '</p><p>' +
+        (m.model && m.model.verdict ? D.reason["model_" + m.verdict] : m.line.reason ? esc(m.line.reason) : D.reason[m.verdict]) + '</p>';
       if (m.model && m.model.note) html += '<p class="mnote">' + esc(m.model.name) + ": " + esc(stop(m.model.note)) + "</p>";
       /* An exact model with its own page links that page; otherwise the line's page */
       if (m.model && m.model.url) html += '<p><a class="more" href="' + m.model.url + '">Full answer for ' + esc(m.model.name) + '</a></p>';

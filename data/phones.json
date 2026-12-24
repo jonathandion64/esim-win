@@ -1,5 +1,5 @@
 {
- "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page. maker = key into brand_info for a one-brand line of the Other brands group (its maker pages, use-abroad steps and limits). exact = one page per exact phone model (kind \"model\", plan W2): line = the model line's slug, row = the model's name in that line's models[] table; rows = model numbers and regions from the maker's own pages.",
+ "_about": "Verdicts copied from eSIM Genius lib/device-compat.ts (origin/main, last reviewed there 2026-09-11). Every fact cites a maker support page from 'sources'. publish_at = date the model page goes live (UTC); null = listed only, no page. maker = key into brand_info for a one-brand line of the Other brands group (its maker pages, use-abroad steps and limits). exact = one page per exact phone model (kind \"model\", plan W2): line = the model line's slug, row = the model's name in that line's models[] table; rows = model numbers and regions from the maker's own pages. An exact page of a one-brand line (maker) has rows by country of sale: esim yes/no and says = the words of the maker's page for that country (translated = our translation); its verdict field is the answer for that one phone. verdict in a models[] row = the checker's answer for that model when the maker settles it.",
  "verdict_source": "esimgenius lib/device-compat.ts @ origin/main, read 2026-12-03",
  "verdict_list_reviewed": "2026-09-11",
  "launch_date": "2026-12-03",
@@ -358,77 +358,77 @@
   "nothing-phone-3": {
    "title": "Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-4b": {
    "title": "Does the Phone support eSIM? (Nothing Phone (4b), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-4a": {
    "title": "Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-3a-pro": {
-   "title": "Does the Phone support eSIM? (Nothing Phone (3a) Pro, Nothing Support Centre)",
-   "url": "https://support.nothing.tech/hc/en-us/articles/33045821782545-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "title": "Nothing Phone (3a) Pro eSIM support (Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/33045821782545-Nothing-Phone-3a-Pro-eSIM-support",
+   "read": "2026-12-24"
   },
   "nothing-phone-3a": {
    "title": "Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-3a-lite": {
    "title": "Does the Phone support eSIM? (Nothing Phone (3a) Lite, Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-cmf-2-pro": {
    "title": "Does the Phone support eSIM? (CMF by Nothing Phone 2 Pro, Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-2a-plus": {
    "title": "Does the Phone support eSIM? (Nothing Phone (2a) Plus, Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/26185287909649-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-2a": {
    "title": "Does the Phone support eSIM? (Nothing Phone (2a), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/22960579440913-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-2": {
    "title": "Does the Phone support eSIM? (Nothing Phone (2), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/26185123585809-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-phone-1": {
    "title": "Does the Phone support eSIM? (Nothing Phone (1), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/26185106413457-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-cmf-1": {
    "title": "Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-data": {
    "title": "How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-roam": {
    "title": "What is data roaming? (Nothing Phone (3), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "nothing-dual": {
    "title": "How does dual SIM work? (Nothing Phone (3), Nothing Support Centre)",
    "url": "https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work",
-   "read": "2026-12-03"
+   "read": "2026-12-24"
   },
   "apple-spec-17e": {
    "url": "https://support.apple.com/en-us/126470",
@@ -574,6 +574,166 @@
    "title": "Get a SIM or eSIM & add it to your Pixel phone (Pixel Phone Help)",
    "url": "https://support.google.com/pixelphone/answer/7086887?hl=en",
    "read": "2026-12-06"
+  },
+  "nothing-phone-3a-pro-de": {
+   "title": "Unterstützt das Phone eSIM? (Nothing Phone (3a) Pro, Nothing Support Centre, German version)",
+   "url": "https://support.nothing.tech/hc/de/articles/33045821782545",
+   "read": "2026-12-24"
+  },
+  "nothing-dualset": {
+   "title": "How do I set up my dual SIM card for network / call / SMS? (Nothing Phone (3a) Pro, Nothing Support Centre)",
+   "url": "https://support.nothing.tech/hc/en-us/articles/33048426638097-How-do-I-set-up-my-dual-SIM-card-for-network-call-SMS",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4b-jp": {
+   "title": "Phone (4b): product page with tech specs (Nothing Japan)",
+   "url": "https://jp.nothing.tech/products/phone-4b",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4b-uk": {
+   "title": "Phone (4b): product page with tech specs (Nothing UK)",
+   "url": "https://nothing.tech/products/phone-4b",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4b-de": {
+   "title": "Phone (4b): product page with tech specs (Nothing Germany)",
+   "url": "https://de.nothing.tech/products/phone-4b",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4b-au": {
+   "title": "Phone (4b): product page with tech specs (Nothing Australia)",
+   "url": "https://au.nothing.tech/products/phone-4b",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4b-in": {
+   "title": "Phone (4b): product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/phone-4b",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-pro-us": {
+   "title": "Phone (4a) Pro: product page with tech specs (Nothing US)",
+   "url": "https://us.nothing.tech/products/phone-4a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-pro-uk": {
+   "title": "Phone (4a) Pro: product page with tech specs (Nothing UK)",
+   "url": "https://nothing.tech/products/phone-4a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-pro-de": {
+   "title": "Phone (4a) Pro: product page with tech specs (Nothing Germany)",
+   "url": "https://de.nothing.tech/products/phone-4a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-pro-au": {
+   "title": "Phone (4a) Pro: product page with tech specs (Nothing Australia)",
+   "url": "https://au.nothing.tech/products/phone-4a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-pro-in": {
+   "title": "Phone (4a) Pro: product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/phone-4a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-pro-jp": {
+   "title": "Phone (4a) Pro: product page with tech specs (Nothing Japan)",
+   "url": "https://jp.nothing.tech/products/phone-4a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-jp": {
+   "title": "Phone (4a): product page with tech specs (Nothing Japan)",
+   "url": "https://jp.nothing.tech/products/phone-4a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-uk": {
+   "title": "Phone (4a): product page with tech specs (Nothing UK)",
+   "url": "https://nothing.tech/products/phone-4a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-de": {
+   "title": "Phone (4a): product page with tech specs (Nothing Germany)",
+   "url": "https://de.nothing.tech/products/phone-4a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-au": {
+   "title": "Phone (4a): product page with tech specs (Nothing Australia)",
+   "url": "https://au.nothing.tech/products/phone-4a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-4a-in": {
+   "title": "Phone (4a): product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/phone-4a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3a-pro-in": {
+   "title": "Phone (3a) Pro: product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/phone-3a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3a-pro-au": {
+   "title": "Phone (3a) Pro: product page with tech specs (Nothing Australia)",
+   "url": "https://au.nothing.tech/products/phone-3a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3a-pro-intl": {
+   "title": "Phone (3a) Pro: product page with tech specs (Nothing international store)",
+   "url": "https://intl.nothing.tech/products/phone-3a-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3a-jp": {
+   "title": "Phone (3a): product page with tech specs (Nothing Japan)",
+   "url": "https://jp.nothing.tech/products/phone-3a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3a-in": {
+   "title": "Phone (3a): product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/phone-3a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3a-intl": {
+   "title": "Phone (3a): product page with tech specs (Nothing international store)",
+   "url": "https://intl.nothing.tech/products/phone-3a",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3-us": {
+   "title": "Phone (3): product page with tech specs (Nothing US)",
+   "url": "https://us.nothing.tech/products/phone-3",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3-uk": {
+   "title": "Phone (3): product page with tech specs (Nothing UK)",
+   "url": "https://nothing.tech/products/phone-3",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3-de": {
+   "title": "Phone (3): product page with tech specs (Nothing Germany)",
+   "url": "https://de.nothing.tech/products/phone-3",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3-au": {
+   "title": "Phone (3): product page with tech specs (Nothing Australia)",
+   "url": "https://au.nothing.tech/products/phone-3",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3-in": {
+   "title": "Phone (3): product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/phone-3",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-phone-3-jp": {
+   "title": "Phone (3): product page with tech specs (Nothing Japan)",
+   "url": "https://jp.nothing.tech/products/phone-3",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-cmf-phone-2-pro-in": {
+   "title": "CMF Phone 2 Pro: product page with tech specs (Nothing India)",
+   "url": "https://in.nothing.tech/products/cmf-phone-2-pro",
+   "read": "2026-12-24"
+  },
+  "nothing-spec-cmf-phone-2-pro-intl": {
+   "title": "CMF Phone 2 Pro: product page with tech specs (Nothing international store)",
+   "url": "https://intl.nothing.tech/products/cmf-phone-2-pro",
+   "read": "2026-12-24"
   }
  },
  "phones": [
@@ -5446,9 +5606,10 @@
    "verdict": "maybe",
    "facts": [
     {
-     "text": "Nothing's support centre answers the eSIM question phone by phone: the Phone (3) has eSIM, 6 phones have it only in versions sold in Japan, 5 have none.",
+     "text": "Nothing answers the eSIM question phone by phone: the Phone (3) has eSIM, the Phone (4a) Pro and Phone (3a) Pro have it everywhere except India, 5 phones have it only in versions sold in Japan, 5 have none.",
      "sources": [
       "nothing-phone-4b",
+      "nothing-spec-phone-4a-pro-uk",
       "nothing-phone-4a",
       "nothing-phone-3",
       "nothing-phone-3a-pro",
@@ -5466,11 +5627,11 @@
    "sources": [
     "nothing-phone-3"
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-24",
    "publish_at": "2026-12-04",
    "list_order": 35,
    "maker": "nothing",
-   "verdict_note": "Nothing says the Phone (3) supports eSIM. Of the other Nothing and CMF phones with an eSIM answer on its support centre, 6 have eSIM only in the versions sold in Japan and 5 have none, including the Phone (2).",
+   "verdict_note": "Nothing says the Phone (3) supports eSIM, and the Phone (4a) Pro and Phone (3a) Pro support it everywhere except India. 5 other Nothing and CMF phones have eSIM only in the versions sold in Japan, and 5 have none, including the Phone (2).",
    "models": [
     {
      "name": "Nothing Phone (4b)",
@@ -5480,6 +5641,16 @@
       "nothing-phone-4b"
      ],
      "note": "eSIM only in the versions sold in Japan, Nothing says."
+    },
+    {
+     "name": "Nothing Phone (4a) Pro",
+     "codes": [],
+     "esim": "depends",
+     "sources": [
+      "nothing-spec-phone-4a-pro-uk"
+     ],
+     "note": "eSIM in every country except India, Nothing says.",
+     "verdict": "yes"
     },
     {
      "name": "Nothing Phone (4a)",
@@ -5496,7 +5667,8 @@
      "esim": "yes",
      "sources": [
       "nothing-phone-3"
-     ]
+     ],
+     "verdict": "yes"
     },
     {
      "name": "Nothing Phone (3a) Pro",
@@ -5505,7 +5677,8 @@
      "sources": [
       "nothing-phone-3a-pro"
      ],
-     "note": "eSIM only in the versions sold in Japan, Nothing says."
+     "note": "eSIM in every country except India, Nothing says.",
+     "verdict": "yes"
     },
     {
      "name": "Nothing Phone (3a)",
@@ -5540,7 +5713,8 @@
      "esim": "no",
      "sources": [
       "nothing-phone-2a-plus"
-     ]
+     ],
+     "verdict": "no"
     },
     {
      "name": "Nothing Phone (2a)",
@@ -5548,7 +5722,8 @@
      "esim": "no",
      "sources": [
       "nothing-phone-2a"
-     ]
+     ],
+     "verdict": "no"
     },
     {
      "name": "Nothing Phone (2)",
@@ -5556,7 +5731,8 @@
      "esim": "no",
      "sources": [
       "nothing-phone-2"
-     ]
+     ],
+     "verdict": "no"
     },
     {
      "name": "Nothing Phone (1)",
@@ -5564,7 +5740,8 @@
      "esim": "no",
      "sources": [
       "nothing-phone-1"
-     ]
+     ],
+     "verdict": "no"
     },
     {
      "name": "CMF Phone 1",
@@ -5572,7 +5749,8 @@
      "esim": "no",
      "sources": [
       "nothing-cmf-1"
-     ]
+     ],
+     "verdict": "no"
     }
    ]
   },
@@ -6812,9 +6990,10 @@
   "nothing": {
    "name": "Nothing",
    "codes_note": {
-    "text": "Every Nothing and CMF phone with an eSIM answer on Nothing's support centre, as Nothing names them.",
+    "text": "Every Nothing and CMF phone with an eSIM answer on Nothing's support centre or product pages, as Nothing names them.",
     "sources": [
      "nothing-phone-4b",
+     "nothing-spec-phone-4a-pro-uk",
      "nothing-phone-4a",
      "nothing-phone-3",
      "nothing-phone-3a-pro",
@@ -6850,14 +7029,21 @@
    ],
    "limits": [
     {
-     "text": "Several phones support eSIM only in the versions sold in Japan (6 in the table).",
+     "text": "Several phones support eSIM only in the versions sold in Japan (5 in the table).",
      "sources": [
       "nothing-phone-4b",
       "nothing-phone-4a",
-      "nothing-phone-3a-pro",
       "nothing-phone-3a",
       "nothing-phone-3a-lite",
       "nothing-cmf-2-pro"
+     ]
+    },
+    {
+     "text": "The Phone (4a) Pro and Phone (3a) Pro sold in India have no eSIM. The Phone (3) sold in India does, by Nothing's Indian product page.",
+     "sources": [
+      "nothing-spec-phone-4a-pro-in",
+      "nothing-spec-phone-3a-pro-in",
+      "nothing-spec-phone-3-in"
      ]
     },
     {
@@ -6872,6 +7058,16 @@
     "sources": [
      "nothing-dual",
      "nothing-data"
+    ]
+   },
+   "find_step": {
+    "text": "Check where your phone was sold, for example on the receipt or the box: Nothing's answer goes by country. Compare it with the table above.",
+    "sources": []
+   },
+   "look_step": {
+    "text": "Look on the phone: if its SIM menu has an option to add an eSIM, the phone has eSIM. On Nothing phones the menu is Settings → Network & internet → SIMs.",
+    "sources": [
+     "nothing-roam"
     ]
    }
   }
@@ -8884,6 +9080,739 @@
    ],
    "checked": "2026-12-03",
    "publish_at": "2026-12-04"
+  },
+  {
+   "kind": "model",
+   "slug": "nothing-phone-4b",
+   "line": "nothing-phone",
+   "row": "Nothing Phone (4b)",
+   "name": "Nothing Phone (4b)",
+   "short": "Phone (4b)",
+   "verdict": "maybe",
+   "title": "Nothing Phone (4b) eSIM: only the version sold in Japan",
+   "answer": {
+    "text": "Only if it was sold in Japan. Nothing says the Phone (4b) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM.",
+    "sources": [
+     "nothing-phone-4b",
+     "nothing-spec-phone-4b-uk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "yes",
+     "says": "Supported (Japan only)",
+     "sources": [
+      "nothing-spec-phone-4b-jp"
+     ],
+     "translated": true
+    },
+    {
+     "region": "United Kingdom",
+     "codes": [],
+     "esim": "no",
+     "says": "Yes (Japan only)",
+     "sources": [
+      "nothing-spec-phone-4b-uk"
+     ]
+    },
+    {
+     "region": "Germany",
+     "codes": [],
+     "esim": "no",
+     "says": "Yes (Japan only)",
+     "sources": [
+      "nothing-spec-phone-4b-de"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Australia",
+     "codes": [],
+     "esim": "no",
+     "says": "Yes (Japan only)",
+     "sources": [
+      "nothing-spec-phone-4b-au"
+     ]
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "no",
+     "says": "Yes (Japan only)",
+     "sources": [
+      "nothing-spec-phone-4b-in"
+     ]
+    },
+    {
+     "region": "Every other country",
+     "codes": [],
+     "esim": "no",
+     "says": "supports eSIM only in versions sold in Japan",
+     "sources": [
+      "nothing-phone-4b"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "“Yes (Japan only)” on Nothing's own product pages is easy to misread: the yes counts for phones sold in Japan, not for every Phone (4b).",
+     "sources": [
+      "nothing-spec-phone-4b-uk"
+     ]
+    },
+    {
+     "text": "The phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-phone-4b-uk"
+     ]
+    },
+    {
+     "text": "If you are choosing a Nothing phone for travel eSIMs, the Phone (3) and, outside India, the Phone (4a) Pro have eSIM.",
+     "sources": [
+      "nothing-phone-3",
+      "nothing-spec-phone-4a-pro-uk"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for a Phone (4b) sold in Japan. With any other version, use a SIM card abroad: the phone is dual SIM, so your home SIM can stay in.",
+    "sources": [
+     "nothing-spec-phone-4b-uk"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Phone (4b) in Europe or India. Does it have eSIM?",
+     "a": "No. Nothing's British, German and Indian product pages all say eSIM is for Japan only, and its support centre gives the same answer.",
+     "sources": [
+      "nothing-spec-phone-4b-uk",
+      "nothing-spec-phone-4b-de",
+      "nothing-spec-phone-4b-in",
+      "nothing-phone-4b"
+     ]
+    },
+    {
+     "q": "Can I use a travel eSIM on a Phone (4b) from outside Japan?",
+     "a": "No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM.",
+     "sources": [
+      "nothing-phone-4b",
+      "nothing-spec-phone-4b-uk"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
+  },
+  {
+   "kind": "model",
+   "slug": "nothing-phone-4a-pro",
+   "line": "nothing-phone",
+   "row": "Nothing Phone (4a) Pro",
+   "name": "Nothing Phone (4a) Pro",
+   "short": "Phone (4a) Pro",
+   "verdict": "yes",
+   "title": "Nothing Phone (4a) Pro eSIM: yes, except the version sold in India",
+   "answer": {
+    "text": "Yes, unless it was sold in India. Nothing's product pages list eSIM on the Phone (4a) Pro with one exception: “Excluding India”.",
+    "sources": [
+     "nothing-spec-phone-4a-pro-uk",
+     "nothing-spec-phone-4a-pro-in"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United States",
+     "codes": [],
+     "esim": "yes",
+     "says": "Yes (Excluding India)",
+     "sources": [
+      "nothing-spec-phone-4a-pro-us"
+     ]
+    },
+    {
+     "region": "United Kingdom",
+     "codes": [],
+     "esim": "yes",
+     "says": "Yes (Excluding India)",
+     "sources": [
+      "nothing-spec-phone-4a-pro-uk"
+     ]
+    },
+    {
+     "region": "Germany",
+     "codes": [],
+     "esim": "yes",
+     "says": "Yes",
+     "sources": [
+      "nothing-spec-phone-4a-pro-de"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Australia",
+     "codes": [],
+     "esim": "yes",
+     "says": "Yes (Excluding India)",
+     "sources": [
+      "nothing-spec-phone-4a-pro-au"
+     ]
+    },
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "yes",
+     "says": "Supported",
+     "sources": [
+      "nothing-spec-phone-4a-pro-jp"
+     ],
+     "translated": true
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "no",
+     "says": "Yes (Excluding India)",
+     "sources": [
+      "nothing-spec-phone-4a-pro-in"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Don't mix it up with the Phone (4a) without Pro: that one has eSIM only in the version sold in Japan.",
+     "sources": [
+      "nothing-phone-4a"
+     ]
+    },
+    {
+     "text": "Next to the eSIM, the phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-phone-4a-pro-uk"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "I bought my Phone (4a) Pro in India. Does it have eSIM?",
+     "a": "No. Nothing's Indian product page lists eSIM as “Yes (Excluding India)”, so the version sold in India is the one without it. It is dual SIM with nano-SIM cards.",
+     "sources": [
+      "nothing-spec-phone-4a-pro-in"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Nothing says dual SIM keeps both numbers on standby, but the phone can't make a call or use data on both at the same time. Pick the SIM that uses data in Settings → Network & internet → Internet.",
+     "sources": [
+      "nothing-dual",
+      "nothing-data"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
+  },
+  {
+   "kind": "model",
+   "slug": "nothing-phone-4a",
+   "line": "nothing-phone",
+   "row": "Nothing Phone (4a)",
+   "name": "Nothing Phone (4a)",
+   "short": "Phone (4a)",
+   "verdict": "maybe",
+   "title": "Nothing Phone (4a) eSIM: only the version sold in Japan",
+   "answer": {
+    "text": "Only if it was sold in Japan. Nothing says the Phone (4a) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM.",
+    "sources": [
+     "nothing-phone-4a",
+     "nothing-spec-phone-4a-uk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "yes",
+     "says": "Supported (Japan only)",
+     "sources": [
+      "nothing-spec-phone-4a-jp"
+     ],
+     "translated": true
+    },
+    {
+     "region": "United Kingdom",
+     "codes": [],
+     "esim": "no",
+     "says": "No",
+     "sources": [
+      "nothing-spec-phone-4a-uk"
+     ]
+    },
+    {
+     "region": "Germany",
+     "codes": [],
+     "esim": "no",
+     "says": "No",
+     "sources": [
+      "nothing-spec-phone-4a-de"
+     ]
+    },
+    {
+     "region": "Australia",
+     "codes": [],
+     "esim": "no",
+     "says": "No",
+     "sources": [
+      "nothing-spec-phone-4a-au"
+     ]
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "no",
+     "says": "No",
+     "sources": [
+      "nothing-spec-phone-4a-in"
+     ]
+    },
+    {
+     "region": "Every other country",
+     "codes": [],
+     "esim": "no",
+     "says": "supports eSIM only in versions sold in Japan",
+     "sources": [
+      "nothing-phone-4a"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "The Phone (4a) Pro is different: Nothing lists eSIM on it everywhere except India.",
+     "sources": [
+      "nothing-spec-phone-4a-pro-uk"
+     ]
+    },
+    {
+     "text": "The phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-phone-4a-uk"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for a Phone (4a) sold in Japan. With any other version, use a SIM card abroad: the phone is dual SIM, so your home SIM can stay in.",
+    "sources": [
+     "nothing-spec-phone-4a-uk"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Phone (4a) in Europe or India. Does it have eSIM?",
+     "a": "No. Nothing's British, German and Indian product pages list eSIM as “No” for the Phone (4a). Only the version sold in Japan has it.",
+     "sources": [
+      "nothing-spec-phone-4a-uk",
+      "nothing-spec-phone-4a-de",
+      "nothing-spec-phone-4a-in",
+      "nothing-phone-4a"
+     ]
+    },
+    {
+     "q": "Can I use a travel eSIM on a Phone (4a) from outside Japan?",
+     "a": "No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM.",
+     "sources": [
+      "nothing-phone-4a",
+      "nothing-spec-phone-4a-uk"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
+  },
+  {
+   "kind": "model",
+   "slug": "nothing-phone-3a-pro",
+   "line": "nothing-phone",
+   "row": "Nothing Phone (3a) Pro",
+   "name": "Nothing Phone (3a) Pro",
+   "short": "Phone (3a) Pro",
+   "verdict": "yes",
+   "title": "Nothing Phone (3a) Pro eSIM: yes, except the version sold in India",
+   "answer": {
+    "text": "Yes, unless it was sold in India. Nothing says the Phone (3a) Pro supports eSIM in every country except India, where the phone needs a physical SIM card.",
+    "sources": [
+     "nothing-phone-3a-pro",
+     "nothing-spec-phone-3a-pro-in"
+    ]
+   },
+   "rows": [
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "no",
+     "says": "requires a physical SIM card",
+     "sources": [
+      "nothing-phone-3a-pro",
+      "nothing-spec-phone-3a-pro-in"
+     ]
+    },
+    {
+     "region": "Australia",
+     "codes": [],
+     "esim": "yes",
+     "says": "Yes (excluding India)",
+     "sources": [
+      "nothing-spec-phone-3a-pro-au"
+     ]
+    },
+    {
+     "region": "Every other country",
+     "codes": [],
+     "esim": "yes",
+     "says": "You can activate an eSIM if your mobile provider supports it on your plan",
+     "sources": [
+      "nothing-phone-3a-pro",
+      "nothing-spec-phone-3a-pro-intl"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "The answer changed in December 2026: when we read Nothing's support page on 3 Dec 2026, it still said eSIM was only in the versions sold in Japan, and the German version of that page still does.",
+     "sources": [
+      "nothing-phone-3a-pro",
+      "nothing-phone-3a-pro-de"
+     ]
+    },
+    {
+     "text": "Don't mix it up with the Phone (3a) without Pro: that one has eSIM only in the version sold in Japan.",
+     "sources": [
+      "nothing-phone-3a"
+     ]
+    },
+    {
+     "text": "Next to the eSIM, the phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-phone-3a-pro-intl"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "I bought my Phone (3a) Pro in India. Does it have eSIM?",
+     "a": "No. Nothing says the version sold in India requires a physical SIM card, and its Indian product page says “Yes (excluding India)”. It is dual SIM with nano-SIM cards.",
+     "sources": [
+      "nothing-phone-3a-pro",
+      "nothing-spec-phone-3a-pro-in"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Nothing says dual SIM keeps both numbers on standby, but the phone can't make a call or use data on both at the same time. Pick the SIM that uses data in Settings → Network & internet → Internet.",
+     "sources": [
+      "nothing-dual",
+      "nothing-data"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
+  },
+  {
+   "kind": "model",
+   "slug": "nothing-phone-3a",
+   "line": "nothing-phone",
+   "row": "Nothing Phone (3a)",
+   "name": "Nothing Phone (3a)",
+   "short": "Phone (3a)",
+   "verdict": "maybe",
+   "title": "Nothing Phone (3a) eSIM: only the version sold in Japan",
+   "answer": {
+    "text": "Only if it was sold in Japan. Nothing says the Phone (3a) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM.",
+    "sources": [
+     "nothing-phone-3a",
+     "nothing-spec-phone-3a-intl"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "yes",
+     "says": "Supported (Japan only)",
+     "sources": [
+      "nothing-spec-phone-3a-jp"
+     ],
+     "translated": true
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "no",
+     "says": "Japan only",
+     "sources": [
+      "nothing-spec-phone-3a-in"
+     ]
+    },
+    {
+     "region": "Every other country",
+     "codes": [],
+     "esim": "no",
+     "says": "supports eSIM only in versions sold in Japan",
+     "sources": [
+      "nothing-phone-3a",
+      "nothing-spec-phone-3a-intl"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "The Phone (3a) Pro is different: Nothing says it supports eSIM everywhere except India.",
+     "sources": [
+      "nothing-phone-3a-pro"
+     ]
+    },
+    {
+     "text": "The Phone (3a) Lite follows the same rule as the Phone (3a): eSIM only in the versions sold in Japan.",
+     "sources": [
+      "nothing-phone-3a-lite"
+     ]
+    },
+    {
+     "text": "The phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-phone-3a-intl"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for a Phone (3a) sold in Japan. With any other version, use a SIM card abroad: the phone is dual SIM, so your home SIM can stay in.",
+    "sources": [
+     "nothing-spec-phone-3a-intl"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Phone (3a) in Europe or India. Does it have eSIM?",
+     "a": "No. Nothing's Indian and international product pages both say “Japan only”, and its support centre gives the same answer.",
+     "sources": [
+      "nothing-spec-phone-3a-in",
+      "nothing-spec-phone-3a-intl",
+      "nothing-phone-3a"
+     ]
+    },
+    {
+     "q": "Can I use a travel eSIM on a Phone (3a) from outside Japan?",
+     "a": "No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM.",
+     "sources": [
+      "nothing-phone-3a",
+      "nothing-spec-phone-3a-intl"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
+  },
+  {
+   "kind": "model",
+   "slug": "nothing-phone-3",
+   "line": "nothing-phone",
+   "row": "Nothing Phone (3)",
+   "name": "Nothing Phone (3)",
+   "short": "Phone (3)",
+   "verdict": "yes",
+   "title": "Nothing Phone (3) eSIM: yes, and Nothing names no exception",
+   "answer": {
+    "text": "Yes. Nothing says the Phone (3) supports eSIM and names no exception, and its product pages in six countries list it, India and Japan included.",
+    "sources": [
+     "nothing-phone-3",
+     "nothing-spec-phone-3-in",
+     "nothing-spec-phone-3-jp"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United States",
+     "codes": [],
+     "esim": "yes",
+     "says": "Support",
+     "sources": [
+      "nothing-spec-phone-3-us"
+     ]
+    },
+    {
+     "region": "United Kingdom",
+     "codes": [],
+     "esim": "yes",
+     "says": "Support",
+     "sources": [
+      "nothing-spec-phone-3-uk"
+     ]
+    },
+    {
+     "region": "Germany",
+     "codes": [],
+     "esim": "yes",
+     "says": "Support",
+     "sources": [
+      "nothing-spec-phone-3-de"
+     ]
+    },
+    {
+     "region": "Australia",
+     "codes": [],
+     "esim": "yes",
+     "says": "Support",
+     "sources": [
+      "nothing-spec-phone-3-au"
+     ]
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "yes",
+     "says": "Support",
+     "sources": [
+      "nothing-spec-phone-3-in"
+     ]
+    },
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "yes",
+     "says": "Supported",
+     "sources": [
+      "nothing-spec-phone-3-jp"
+     ],
+     "translated": true
+    }
+   ],
+   "facts": [
+    {
+     "text": "Of the Nothing and CMF phones on our list, it is the only one with eSIM in every version.",
+     "sources": [
+      "nothing-phone-3",
+      "nothing-phone-3a-pro",
+      "nothing-spec-phone-4a-pro-uk"
+     ]
+    },
+    {
+     "text": "Next to the eSIM, the phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-phone-3-uk"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the Phone (3) sold in India have eSIM?",
+     "a": "Yes. Nothing's Indian product page lists eSIM for the Phone (3). The Phone (4a) Pro and Phone (3a) Pro have eSIM in other countries, but not in India.",
+     "sources": [
+      "nothing-spec-phone-3-in",
+      "nothing-spec-phone-4a-pro-in",
+      "nothing-spec-phone-3a-pro-in"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. Nothing says dual SIM keeps both numbers on standby, but the phone can't make a call or use data on both at the same time. Pick the SIM that uses data in Settings → Network & internet → Internet.",
+     "sources": [
+      "nothing-dual",
+      "nothing-data"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
+  },
+  {
+   "kind": "model",
+   "slug": "cmf-phone-2-pro",
+   "line": "nothing-phone",
+   "row": "CMF Phone 2 Pro",
+   "name": "CMF Phone 2 Pro",
+   "short": "Phone 2 Pro",
+   "verdict": "maybe",
+   "title": "CMF Phone 2 Pro eSIM: only the version sold in Japan",
+   "answer": {
+    "text": "Only if it was sold in Japan. Nothing says the Phone 2 Pro supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM.",
+    "sources": [
+     "nothing-cmf-2-pro",
+     "nothing-spec-cmf-phone-2-pro-intl"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Japan",
+     "codes": [],
+     "esim": "yes",
+     "says": "supports eSIM only in versions sold in Japan",
+     "sources": [
+      "nothing-cmf-2-pro"
+     ]
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "no",
+     "says": "Japan only",
+     "sources": [
+      "nothing-spec-cmf-phone-2-pro-in"
+     ]
+    },
+    {
+     "region": "Every other country",
+     "codes": [],
+     "esim": "no",
+     "says": "Japan only",
+     "sources": [
+      "nothing-spec-cmf-phone-2-pro-intl",
+      "nothing-cmf-2-pro"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "CMF is a Nothing brand, so the answer comes from Nothing's support centre. The older CMF Phone 1 has no eSIM in any version.",
+     "sources": [
+      "nothing-cmf-2-pro",
+      "nothing-cmf-1"
+     ]
+    },
+    {
+     "text": "The phone takes nano-SIM cards and is dual SIM.",
+     "sources": [
+      "nothing-spec-cmf-phone-2-pro-intl"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for a Phone 2 Pro sold in Japan. With any other version, use a SIM card abroad: the phone is dual SIM, so your home SIM can stay in.",
+    "sources": [
+     "nothing-spec-cmf-phone-2-pro-intl"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Phone 2 Pro in Europe or India. Does it have eSIM?",
+     "a": "No. Nothing's Indian and international product pages both say “Japan only”, and its support centre gives the same answer.",
+     "sources": [
+      "nothing-spec-cmf-phone-2-pro-in",
+      "nothing-spec-cmf-phone-2-pro-intl",
+      "nothing-cmf-2-pro"
+     ]
+    },
+    {
+     "q": "Can I use a travel eSIM on a Phone 2 Pro from outside Japan?",
+     "a": "No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM.",
+     "sources": [
+      "nothing-cmf-2-pro",
+      "nothing-spec-cmf-phone-2-pro-intl"
+     ]
+    }
+   ],
+   "checked": "2026-12-24",
+   "publish_at": "2026-12-24"
   }
  ]
 }

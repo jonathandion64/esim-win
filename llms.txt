@@ -1,6 +1,6 @@
 # eSIM.win
 
-> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-06.
+> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-24.
 
 ## Pages
 - [Phone eSIM checker](https://esim.win/): type a phone model, get the verdict
@@ -78,6 +78,13 @@
 - [iPhone XR eSIM: yes, except China mainland, Hong Kong and Macao](https://esim.win/phones/iphone-xr/)
 - [iPhone SE (2nd generation) eSIM: yes, except the China model](https://esim.win/phones/iphone-se-2nd-generation/)
 - [Pixel 6a eSIM: yes, every version, one eSIM next to a nano SIM](https://esim.win/phones/pixel-6a/)
+- [Nothing Phone (4b) eSIM: only the version sold in Japan](https://esim.win/phones/nothing-phone-4b/)
+- [Nothing Phone (4a) Pro eSIM: yes, except the version sold in India](https://esim.win/phones/nothing-phone-4a-pro/)
+- [Nothing Phone (4a) eSIM: only the version sold in Japan](https://esim.win/phones/nothing-phone-4a/)
+- [Nothing Phone (3a) Pro eSIM: yes, except the version sold in India](https://esim.win/phones/nothing-phone-3a-pro/)
+- [Nothing Phone (3a) eSIM: only the version sold in Japan](https://esim.win/phones/nothing-phone-3a/)
+- [Nothing Phone (3) eSIM: yes, and Nothing names no exception](https://esim.win/phones/nothing-phone-3/)
+- [CMF Phone 2 Pro eSIM: only the version sold in Japan](https://esim.win/phones/cmf-phone-2-pro/)
 
 ## Guides
 - [How to find your EID on iPhone, Samsung and Pixel](https://esim.win/guides/find-eid/): Where Apple, Samsung and Google say the EID is: the exact Settings menus, the box, and when a carrier asks for it. Checked on the makers' pages.

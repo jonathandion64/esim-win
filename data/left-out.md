@@ -67,7 +67,7 @@ Plan W2: one page per exact phone, only where the maker's own pages settle it. 2
 - iPhone XR bought in Hong Kong or Macao: Apple lists it with two nano-SIM cards but gives no separate model number for it. The page says so and sends readers to the EID test.
 - Pixel 10a in the US: Google's dual SIM page says US Pixel 10 and later phones, except the Pixel 10 Pro Fold, can only use an eSIM; the Pixel 10a spec sheet lists one nano SIM and one eSIM for all three model codes. The page gives both statements, each with its page.
 - Where a Pixel shows its G-code in Settings: still not on Google's pages (Settings → About phone → Model shows the name). The Pixel pages ask readers to check which Pixel they have, not to match the code.
-- Newest models of the generic brands: no exact page. Nothing's support centre answered every request with a browser check (HTTP 403) on 3 Dec, so its eSIM answers for the Phone (3), (4a) and (4b) could not be read again. Xiaomi's and vivo's per-model eSIM answers (carriers by country) load through a script after the page opens and were not readable as pages. Honor publishes one brand-wide list with no per-model regions or model numbers, so a one-model page would add nothing to the Honor page.
+- Newest models of the generic brands: exact pages for Nothing only (7 pages from 24 Dec 2026, read in a browser: support centre answers and the product page of each country store). Xiaomi's and vivo's per-model eSIM answers (carriers by country) load through a script after the page opens and were not readable as pages. Honor publishes one brand-wide list with no per-model regions or model numbers, so a one-model page would add nothing to the Honor page.
 
 ## Generic brands (read 2026-12-03, re-read 2026-12-22)
 Plan W1: a brand line of "Other brands" gets a page only when the maker publishes its own list of eSIM models. Pages from 4 Dec: Xiaomi, Honor, vivo and Nothing. Held (publish_at null, listed on /phones/ without a page): OnePlus, Motorola, Oppo, Sony and Huawei, for the reasons below.
@@ -111,6 +111,11 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - vivo's per-model carrier lists: not copied.
 
 ### Nothing (page from 4 Dec)
-- Nothing Phone (4a) Pro: no eSIM answer on Nothing's support centre: not in the table.
+- Re-read 2026-12-24 in a browser. Nothing changed its English support answer for the Phone (3a) Pro on 23 Dec 2026, from "only in versions sold in Japan" (read 3 Dec) to "all markets except India"; its product pages in India and Australia and on the international store say the same. The German, French, Spanish, Italian and Japanese versions of that support page still carry the old answer. Our table was wrong for that phone until this update.
+- Nothing Phone (4a) Pro: no eSIM answer on the support centre, but the product pages in the US, UK, Germany, Australia, India and Japan give one ("Yes (Excluding India)"): in the table since 24 Dec 2026.
+- Nothing Phone (3a) Pro and CMF Phone 2 Pro: no product page on Nothing Japan's shop (404). Japan is covered by the support centre's sentence.
+- Nothing Phone (3a) Lite: same answer as the Phone (3a), a row in the table and a line on the Phone (3a) page, no page of its own.
+- Model numbers and how a second eSIM or an eSIM plus a nano-SIM run together, per phone: not on the Nothing pages read (they say "Dual SIM").
+- Whether any Nothing phone sold in mainland China exists or has eSIM: no Nothing page read says so.
 - How to add an eSIM and where to find the EID: no Nothing support page found. The 30-second check sends readers to the table, then to Settings.
 - CMF watches: not phones.

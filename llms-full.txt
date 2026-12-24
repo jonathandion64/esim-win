@@ -1,8 +1,8 @@
 # eSIM.win: full text
 
-> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-06. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
+> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-24. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
 
-How to cite: eSIM.win, “eSIM phone compatibility list”, checked 6 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
+How to cite: eSIM.win, “eSIM phone compatibility list”, checked 24 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
 
 ## Verdicts
 - Yes: eSIM in essentially all retail versions of the line.
@@ -677,36 +677,38 @@ Verdict: Check. Checked 2026-12-03.
 Verdict: Check. Checked 2026-12-03.
 
 ### Nothing Phone (2) or newer
-Verdict: Check. Checked 2026-12-03.
-Nothing says the Phone (3) supports eSIM. Of the other Nothing and CMF phones with an eSIM answer on its support centre, 6 have eSIM only in the versions sold in Japan and 5 have none, including the Phone (2).
+Verdict: Check. Checked 2026-12-24.
+Nothing says the Phone (3) supports eSIM, and the Phone (4a) Pro and Phone (3a) Pro support it everywhere except India. 5 other Nothing and CMF phones have eSIM only in the versions sold in Japan, and 5 have none, including the Phone (2).
 Page: https://esim.win/phones/nothing-phone/
-- Nothing's support centre answers the eSIM question phone by phone: the Phone (3) has eSIM, 6 phones have it only in versions sold in Japan, 5 have none. [2][3][1][4][5][6][7][8][9][10][11][12]
+- Nothing answers the eSIM question phone by phone: the Phone (3) has eSIM, the Phone (4a) Pro and Phone (3a) Pro have it everywhere except India, 5 phones have it only in versions sold in Japan, 5 have none. [2][3][4][1][5][6][7][8][9][10][11][12][13]
 Models (name | model numbers | eSIM | at once):
 - Nothing Phone (4b) | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [2]
-- Nothing Phone (4a) | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [3]
+- Nothing Phone (4a) Pro | - | Depends | - | eSIM in every country except India, Nothing says. [3]
+- Nothing Phone (4a) | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [4]
 - Nothing Phone (3) | - | Yes | - [1]
-- Nothing Phone (3a) Pro | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [4]
-- Nothing Phone (3a) | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [5]
-- Nothing Phone (3a) Lite | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [6]
-- CMF Phone 2 Pro | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [7]
-- Nothing Phone (2a) Plus | - | No | - [8]
-- Nothing Phone (2a) | - | No | - [9]
-- Nothing Phone (2) | - | No | - [10]
-- Nothing Phone (1) | - | No | - [11]
-- CMF Phone 1 | - | No | - [12]
+- Nothing Phone (3a) Pro | - | Depends | - | eSIM in every country except India, Nothing says. [5]
+- Nothing Phone (3a) | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [6]
+- Nothing Phone (3a) Lite | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [7]
+- CMF Phone 2 Pro | - | Depends | - | eSIM only in the versions sold in Japan, Nothing says. [8]
+- Nothing Phone (2a) Plus | - | No | - [9]
+- Nothing Phone (2a) | - | No | - [10]
+- Nothing Phone (2) | - | No | - [11]
+- Nothing Phone (1) | - | No | - [12]
+- CMF Phone 1 | - | No | - [13]
 Sources:
-[1] Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM (read 2026-12-03)
-[2] Does the Phone support eSIM? (Nothing Phone (4b), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM (read 2026-12-03)
-[3] Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM (read 2026-12-03)
-[4] Does the Phone support eSIM? (Nothing Phone (3a) Pro, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33045821782545-Does-the-Phone-support-eSIM (read 2026-12-03)
-[5] Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM (read 2026-12-03)
-[6] Does the Phone support eSIM? (Nothing Phone (3a) Lite, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM (read 2026-12-03)
-[7] Does the Phone support eSIM? (CMF by Nothing Phone 2 Pro, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM (read 2026-12-03)
-[8] Does the Phone support eSIM? (Nothing Phone (2a) Plus, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185287909649-Does-the-Phone-support-eSIM (read 2026-12-03)
-[9] Does the Phone support eSIM? (Nothing Phone (2a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/22960579440913-Does-the-Phone-support-eSIM (read 2026-12-03)
-[10] Does the Phone support eSIM? (Nothing Phone (2), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185123585809-Does-the-Phone-support-eSIM (read 2026-12-03)
-[11] Does the Phone support eSIM? (Nothing Phone (1), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185106413457-Does-the-Phone-support-eSIM (read 2026-12-03)
-[12] Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM (read 2026-12-03)
+[1] Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM (read 2026-12-24)
+[2] Does the Phone support eSIM? (Nothing Phone (4b), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM (read 2026-12-24)
+[3] Phone (4a) Pro: product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[4] Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM (read 2026-12-24)
+[5] Nothing Phone (3a) Pro eSIM support (Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33045821782545-Nothing-Phone-3a-Pro-eSIM-support (read 2026-12-24)
+[6] Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM (read 2026-12-24)
+[7] Does the Phone support eSIM? (Nothing Phone (3a) Lite, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM (read 2026-12-24)
+[8] Does the Phone support eSIM? (CMF by Nothing Phone 2 Pro, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM (read 2026-12-24)
+[9] Does the Phone support eSIM? (Nothing Phone (2a) Plus, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185287909649-Does-the-Phone-support-eSIM (read 2026-12-24)
+[10] Does the Phone support eSIM? (Nothing Phone (2a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/22960579440913-Does-the-Phone-support-eSIM (read 2026-12-24)
+[11] Does the Phone support eSIM? (Nothing Phone (2), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185123585809-Does-the-Phone-support-eSIM (read 2026-12-24)
+[12] Does the Phone support eSIM? (Nothing Phone (1), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185106413457-Does-the-Phone-support-eSIM (read 2026-12-24)
+[13] Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM (read 2026-12-24)
 
 ### Honor Magic5 / 90 or newer
 Verdict: Check. Checked 2026-12-03.
@@ -1257,6 +1259,203 @@ Sources:
 [2] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
 [3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
 [4] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
+
+### Nothing Phone (4b)
+Page: https://esim.win/phones/nothing-phone-4b/. Verdict: Check. Checked 2026-12-24.
+Nothing Phone (4b) eSIM: only the version sold in Japan. Only if it was sold in Japan. Nothing says the Phone (4b) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Country by country (sold in | eSIM | Nothing says):
+- Japan | Yes | Supported (Japan only) (our translation) [3]
+- United Kingdom | No | “Yes (Japan only)” [2]
+- Germany | No | Yes (Japan only) (our translation) [4]
+- Australia | No | “Yes (Japan only)” [5]
+- India | No | “Yes (Japan only)” [6]
+- Every other country | No | “supports eSIM only in versions sold in Japan” [1]
+- “Yes (Japan only)” on Nothing's own product pages is easy to misread: the yes counts for phones sold in Japan, not for every Phone (4b). [2]
+- The phone takes nano-SIM cards and is dual SIM. [2]
+- If you are choosing a Nothing phone for travel eSIMs, the Phone (3) and, outside India, the Phone (4a) Pro have eSIM. [7][8]
+Questions:
+Q: Does the Nothing Phone (4b) support eSIM? A: Only if it was sold in Japan. Nothing says the Phone (4b) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Q: I bought my Phone (4b) in Europe or India. Does it have eSIM? A: No. Nothing's British, German and Indian product pages all say eSIM is for Japan only, and its support centre gives the same answer. [2][4][6][1]
+Q: Can I use a travel eSIM on a Phone (4b) from outside Japan? A: No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM. [1][2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Does the Phone support eSIM? (Nothing Phone (4b), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/47859464601233-Does-the-Phone-support-eSIM (read 2026-12-24)
+[2] Phone (4b): product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4b (read 2026-12-24)
+[3] Phone (4b): product page with tech specs (Nothing Japan): https://jp.nothing.tech/products/phone-4b (read 2026-12-24)
+[4] Phone (4b): product page with tech specs (Nothing Germany): https://de.nothing.tech/products/phone-4b (read 2026-12-24)
+[5] Phone (4b): product page with tech specs (Nothing Australia): https://au.nothing.tech/products/phone-4b (read 2026-12-24)
+[6] Phone (4b): product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-4b (read 2026-12-24)
+[7] Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM (read 2026-12-24)
+[8] Phone (4a) Pro: product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[9] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[10] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[11] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
+
+### Nothing Phone (4a) Pro
+Page: https://esim.win/phones/nothing-phone-4a-pro/. Verdict: Yes. Checked 2026-12-24.
+Nothing Phone (4a) Pro eSIM: yes, except the version sold in India. Yes, unless it was sold in India. Nothing's product pages list eSIM on the Phone (4a) Pro with one exception: “Excluding India”. [1][2]
+Country by country (sold in | eSIM | Nothing says):
+- United States | Yes | “Yes (Excluding India)” [3]
+- United Kingdom | Yes | “Yes (Excluding India)” [1]
+- Germany | Yes | Yes (our translation) [4]
+- Australia | Yes | “Yes (Excluding India)” [5]
+- Japan | Yes | Supported (our translation) [6]
+- India | No | “Yes (Excluding India)” [2]
+- Don't mix it up with the Phone (4a) without Pro: that one has eSIM only in the version sold in Japan. [7]
+- Next to the eSIM, the phone takes nano-SIM cards and is dual SIM. [1]
+Questions:
+Q: Does the Nothing Phone (4a) Pro support eSIM? A: Yes, unless it was sold in India. Nothing's product pages list eSIM on the Phone (4a) Pro with one exception: “Excluding India”. [1][2]
+Q: I bought my Phone (4a) Pro in India. Does it have eSIM? A: No. Nothing's Indian product page lists eSIM as “Yes (Excluding India)”, so the version sold in India is the one without it. It is dual SIM with nano-SIM cards. [2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Nothing says dual SIM keeps both numbers on standby, but the phone can't make a call or use data on both at the same time. Pick the SIM that uses data in Settings → Network & internet → Internet. [10][9]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Phone (4a) Pro: product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[2] Phone (4a) Pro: product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[3] Phone (4a) Pro: product page with tech specs (Nothing US): https://us.nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[4] Phone (4a) Pro: product page with tech specs (Nothing Germany): https://de.nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[5] Phone (4a) Pro: product page with tech specs (Nothing Australia): https://au.nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[6] Phone (4a) Pro: product page with tech specs (Nothing Japan): https://jp.nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[7] Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM (read 2026-12-24)
+[8] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[9] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[10] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
+
+### Nothing Phone (4a)
+Page: https://esim.win/phones/nothing-phone-4a/. Verdict: Check. Checked 2026-12-24.
+Nothing Phone (4a) eSIM: only the version sold in Japan. Only if it was sold in Japan. Nothing says the Phone (4a) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Country by country (sold in | eSIM | Nothing says):
+- Japan | Yes | Supported (Japan only) (our translation) [3]
+- United Kingdom | No | “No” [2]
+- Germany | No | “No” [4]
+- Australia | No | “No” [5]
+- India | No | “No” [6]
+- Every other country | No | “supports eSIM only in versions sold in Japan” [1]
+- The Phone (4a) Pro is different: Nothing lists eSIM on it everywhere except India. [7]
+- The phone takes nano-SIM cards and is dual SIM. [2]
+Questions:
+Q: Does the Nothing Phone (4a) support eSIM? A: Only if it was sold in Japan. Nothing says the Phone (4a) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Q: I bought my Phone (4a) in Europe or India. Does it have eSIM? A: No. Nothing's British, German and Indian product pages list eSIM as “No” for the Phone (4a). Only the version sold in Japan has it. [2][4][6][1]
+Q: Can I use a travel eSIM on a Phone (4a) from outside Japan? A: No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM. [1][2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Does the Phone support eSIM? (Nothing Phone (4a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/43114736012049-Does-the-Phone-support-eSIM (read 2026-12-24)
+[2] Phone (4a): product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4a (read 2026-12-24)
+[3] Phone (4a): product page with tech specs (Nothing Japan): https://jp.nothing.tech/products/phone-4a (read 2026-12-24)
+[4] Phone (4a): product page with tech specs (Nothing Germany): https://de.nothing.tech/products/phone-4a (read 2026-12-24)
+[5] Phone (4a): product page with tech specs (Nothing Australia): https://au.nothing.tech/products/phone-4a (read 2026-12-24)
+[6] Phone (4a): product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-4a (read 2026-12-24)
+[7] Phone (4a) Pro: product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[8] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[9] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[10] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
+
+### Nothing Phone (3a) Pro
+Page: https://esim.win/phones/nothing-phone-3a-pro/. Verdict: Yes. Checked 2026-12-24.
+Nothing Phone (3a) Pro eSIM: yes, except the version sold in India. Yes, unless it was sold in India. Nothing says the Phone (3a) Pro supports eSIM in every country except India, where the phone needs a physical SIM card. [1][2]
+Country by country (sold in | eSIM | Nothing says):
+- India | No | “requires a physical SIM card” [1][2]
+- Australia | Yes | “Yes (excluding India)” [3]
+- Every other country | Yes | “You can activate an eSIM if your mobile provider supports it on your plan” [1][4]
+- The answer changed in December 2026: when we read Nothing's support page on 3 Dec 2026, it still said eSIM was only in the versions sold in Japan, and the German version of that page still does. [1][5]
+- Don't mix it up with the Phone (3a) without Pro: that one has eSIM only in the version sold in Japan. [6]
+- Next to the eSIM, the phone takes nano-SIM cards and is dual SIM. [4]
+Questions:
+Q: Does the Nothing Phone (3a) Pro support eSIM? A: Yes, unless it was sold in India. Nothing says the Phone (3a) Pro supports eSIM in every country except India, where the phone needs a physical SIM card. [1][2]
+Q: I bought my Phone (3a) Pro in India. Does it have eSIM? A: No. Nothing says the version sold in India requires a physical SIM card, and its Indian product page says “Yes (excluding India)”. It is dual SIM with nano-SIM cards. [1][2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Nothing says dual SIM keeps both numbers on standby, but the phone can't make a call or use data on both at the same time. Pick the SIM that uses data in Settings → Network & internet → Internet. [9][8]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Nothing Phone (3a) Pro eSIM support (Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33045821782545-Nothing-Phone-3a-Pro-eSIM-support (read 2026-12-24)
+[2] Phone (3a) Pro: product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-3a-pro (read 2026-12-24)
+[3] Phone (3a) Pro: product page with tech specs (Nothing Australia): https://au.nothing.tech/products/phone-3a-pro (read 2026-12-24)
+[4] Phone (3a) Pro: product page with tech specs (Nothing international store): https://intl.nothing.tech/products/phone-3a-pro (read 2026-12-24)
+[5] Unterstützt das Phone eSIM? (Nothing Phone (3a) Pro, Nothing Support Centre, German version): https://support.nothing.tech/hc/de/articles/33045821782545 (read 2026-12-24)
+[6] Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM (read 2026-12-24)
+[7] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[8] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[9] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
+
+### Nothing Phone (3a)
+Page: https://esim.win/phones/nothing-phone-3a/. Verdict: Check. Checked 2026-12-24.
+Nothing Phone (3a) eSIM: only the version sold in Japan. Only if it was sold in Japan. Nothing says the Phone (3a) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Country by country (sold in | eSIM | Nothing says):
+- Japan | Yes | Supported (Japan only) (our translation) [3]
+- India | No | “Japan only” [4]
+- Every other country | No | “supports eSIM only in versions sold in Japan” [1][2]
+- The Phone (3a) Pro is different: Nothing says it supports eSIM everywhere except India. [5]
+- The Phone (3a) Lite follows the same rule as the Phone (3a): eSIM only in the versions sold in Japan. [6]
+- The phone takes nano-SIM cards and is dual SIM. [2]
+Questions:
+Q: Does the Nothing Phone (3a) support eSIM? A: Only if it was sold in Japan. Nothing says the Phone (3a) supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Q: I bought my Phone (3a) in Europe or India. Does it have eSIM? A: No. Nothing's Indian and international product pages both say “Japan only”, and its support centre gives the same answer. [4][2][1]
+Q: Can I use a travel eSIM on a Phone (3a) from outside Japan? A: No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM. [1][2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Does the Phone support eSIM? (Nothing Phone (3a), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/32978926804753-Does-the-Phone-support-eSIM (read 2026-12-24)
+[2] Phone (3a): product page with tech specs (Nothing international store): https://intl.nothing.tech/products/phone-3a (read 2026-12-24)
+[3] Phone (3a): product page with tech specs (Nothing Japan): https://jp.nothing.tech/products/phone-3a (read 2026-12-24)
+[4] Phone (3a): product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-3a (read 2026-12-24)
+[5] Nothing Phone (3a) Pro eSIM support (Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33045821782545-Nothing-Phone-3a-Pro-eSIM-support (read 2026-12-24)
+[6] Does the Phone support eSIM? (Nothing Phone (3a) Lite, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/39997558826385-Does-the-Phone-support-eSIM (read 2026-12-24)
+[7] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[8] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[9] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
+
+### Nothing Phone (3)
+Page: https://esim.win/phones/nothing-phone-3/. Verdict: Yes. Checked 2026-12-24.
+Nothing Phone (3) eSIM: yes, and Nothing names no exception. Yes. Nothing says the Phone (3) supports eSIM and names no exception, and its product pages in six countries list it, India and Japan included. [1][2][3]
+Country by country (sold in | eSIM | Nothing says):
+- United States | Yes | “Support” [4]
+- United Kingdom | Yes | “Support” [5]
+- Germany | Yes | “Support” [6]
+- Australia | Yes | “Support” [7]
+- India | Yes | “Support” [2]
+- Japan | Yes | Supported (our translation) [3]
+- Of the Nothing and CMF phones on our list, it is the only one with eSIM in every version. [1][8][9]
+- Next to the eSIM, the phone takes nano-SIM cards and is dual SIM. [5]
+Questions:
+Q: Does the Nothing Phone (3) support eSIM? A: Yes. Nothing says the Phone (3) supports eSIM and names no exception, and its product pages in six countries list it, India and Japan included. [1][2][3]
+Q: Does the Phone (3) sold in India have eSIM? A: Yes. Nothing's Indian product page lists eSIM for the Phone (3). The Phone (4a) Pro and Phone (3a) Pro have eSIM in other countries, but not in India. [2][13][14]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Nothing says dual SIM keeps both numbers on standby, but the phone can't make a call or use data on both at the same time. Pick the SIM that uses data in Settings → Network & internet → Internet. [12][11]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457416298897-Does-the-Phone-3-support-eSIM (read 2026-12-24)
+[2] Phone (3): product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-3 (read 2026-12-24)
+[3] Phone (3): product page with tech specs (Nothing Japan): https://jp.nothing.tech/products/phone-3 (read 2026-12-24)
+[4] Phone (3): product page with tech specs (Nothing US): https://us.nothing.tech/products/phone-3 (read 2026-12-24)
+[5] Phone (3): product page with tech specs (Nothing UK): https://nothing.tech/products/phone-3 (read 2026-12-24)
+[6] Phone (3): product page with tech specs (Nothing Germany): https://de.nothing.tech/products/phone-3 (read 2026-12-24)
+[7] Phone (3): product page with tech specs (Nothing Australia): https://au.nothing.tech/products/phone-3 (read 2026-12-24)
+[8] Nothing Phone (3a) Pro eSIM support (Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33045821782545-Nothing-Phone-3a-Pro-eSIM-support (read 2026-12-24)
+[9] Phone (4a) Pro: product page with tech specs (Nothing UK): https://nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[10] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[11] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[12] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
+[13] Phone (4a) Pro: product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-4a-pro (read 2026-12-24)
+[14] Phone (3a) Pro: product page with tech specs (Nothing India): https://in.nothing.tech/products/phone-3a-pro (read 2026-12-24)
+
+### CMF Phone 2 Pro
+Page: https://esim.win/phones/cmf-phone-2-pro/. Verdict: Check. Checked 2026-12-24.
+CMF Phone 2 Pro eSIM: only the version sold in Japan. Only if it was sold in Japan. Nothing says the Phone 2 Pro supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Country by country (sold in | eSIM | Nothing says):
+- Japan | Yes | “supports eSIM only in versions sold in Japan” [1]
+- India | No | “Japan only” [3]
+- Every other country | No | “Japan only” [2][1]
+- CMF is a Nothing brand, so the answer comes from Nothing's support centre. The older CMF Phone 1 has no eSIM in any version. [1][4]
+- The phone takes nano-SIM cards and is dual SIM. [2]
+Questions:
+Q: Does the CMF Phone 2 Pro support eSIM? A: Only if it was sold in Japan. Nothing says the Phone 2 Pro supports eSIM only in versions sold in Japan. Sold anywhere else, it takes SIM cards, not an eSIM. [1][2]
+Q: I bought my Phone 2 Pro in Europe or India. Does it have eSIM? A: No. Nothing's Indian and international product pages both say “Japan only”, and its support centre gives the same answer. [3][2][1]
+Q: Can I use a travel eSIM on a Phone 2 Pro from outside Japan? A: No. Nothing says only the version sold in Japan supports eSIM. The phone is dual SIM with nano-SIM cards, so a local SIM card can sit next to your home SIM. [1][2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Does the Phone support eSIM? (CMF by Nothing Phone 2 Pro, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/33944271909137-Does-the-Phone-support-eSIM (read 2026-12-24)
+[2] CMF Phone 2 Pro: product page with tech specs (Nothing international store): https://intl.nothing.tech/products/cmf-phone-2-pro (read 2026-12-24)
+[3] CMF Phone 2 Pro: product page with tech specs (Nothing India): https://in.nothing.tech/products/cmf-phone-2-pro (read 2026-12-24)
+[4] Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM (read 2026-12-24)
+[5] What is data roaming? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457405092625-What-is-data-roaming (read 2026-12-24)
+[6] How do I switch data used from SIM1 to SIM2? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457175224465-How-do-I-switch-data-used-from-SIM1-to-SIM2 (read 2026-12-24)
+[7] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
 
 ## Guides
 
