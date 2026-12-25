@@ -20,7 +20,8 @@
   function mkey(s) {
     /* Nothing writes "Phone (4b)", people write "nothing 4b": brackets and the word "phone" don't count */
     return norm(String(s).replace(/\+/g, " plus ").replace(/[()]/g, " ")).replace(/^(samsung|google|apple) /, "").replace(/^galaxy /, "")
-      .replace(/^cmf by nothing /, "cmf ").replace(/^(nothing|cmf) phone /, "$1 ");
+      .replace(/^cmf by nothing /, "cmf ").replace(/^(nothing|cmf) phone /, "$1 ")
+      .replace(/^honor magic (?=\d)/, "honor magic"); /* Honor writes "Magic7 Pro", people write "magic 7 pro" */
   }
   var byModel = {};
   (D.models || []).forEach(function (m) {

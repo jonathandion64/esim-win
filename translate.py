@@ -43,7 +43,7 @@ def phone_names():
     names = set()
     for x in d["phones"] + d.get("exact", []):
         for k in ("line", "name", "short", "title"):
-            if isinstance(x.get(k), str):
+            if isinstance(x.get(k), str) and x[k] != "vivo":   # an exact page's "line" is a slug, here also the brand's name
                 names.add(x[k])
         for m in x.get("models", []) or []:
             names.add(m["name"])

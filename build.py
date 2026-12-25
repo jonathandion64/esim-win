@@ -299,7 +299,7 @@ class Build:
             "se": "The first iPhone SE (2016) has no eSIM. The 2020 and 2022 models do. Add the year, for example “iPhone SE 2022”.",
             "unknown": "We can't place this model on our list, so we won't guess. The steps below tell you for sure.",
             "model_yes": "The maker's own pages list eSIM for this model. Make sure it is carrier-unlocked.",
-            "model_no": "The maker says this model has no eSIM. You'd need a physical SIM instead.",
+            "model_no": "The maker lists no eSIM for this model. You'd need a physical SIM instead.",
         }
         lines = [
             {"line": p["line"], "verdict": p["verdict"], "name": p["name"], "url": p["url"],
@@ -658,7 +658,7 @@ class Build:
         pf = self.path_fact(brand)
         if pf:
             add(pf["sources"])
-        for s in bi.get("abroad", []):
+        for s in bi.get("abroad", []) if (x.get("verdict") or p["verdict"]) != "no" else []:
             add(s["sources"])
         if x.get("abroad_note"):
             add(x["abroad_note"]["sources"])
@@ -681,7 +681,7 @@ class Build:
     def exact_table(self, x):
         """Model numbers and regions. Samsung's list names regions, not model numbers, so its rows are
         regions with the model numbers read on Samsung's shop there; Apple and Google rows are model numbers.
-        A one-brand line (Nothing) has rows by country of sale with the words of the maker's page for it."""
+        A one-brand line (Nothing, Honor, vivo) has rows by country of sale with the words of the maker's page for it."""
         c = self.cite
         maker = self.exact_maker(x)
         if maker:
@@ -730,7 +730,9 @@ class Build:
         """What to look for, at a glance: the model numbers (Apple, Google), the regions Samsung lists, or
         the countries of sale (a one-brand line)."""
         if self.exact_maker(x):
-            chips = "".join(f'<li class="x">{e(r["region"])}: no eSIM</li>' if r["esim"] == "no" else f'<li>{e(r["region"])}</li>' for r in x["rows"])
+            off = {"no": "no eSIM", "unlisted": "not listed"}
+            chips = "".join(f'<li class="x">{e(r["region"])}: {off[r["esim"]]}</li>' if r["esim"] in off else f'<li>{e(r["region"])}</li>'
+                            for r in x["rows"] if r["esim"] != "listed")
             return f'<div class="plate"><span>eSIM by country of sale</span><ul>{chips}</ul></div>'
         if any(cd.get("page") for r in x["rows"] for cd in r["codes"]):
             regs = [r["region"] for r in x["rows"] if r["esim"] == "listed"]
@@ -760,8 +762,10 @@ class Build:
                  "google": f"Google's model codes for the {e(name)}, with the version label Google gives, and the SIM setup on its spec sheet.",
                  "samsung": f"Where Samsung's eSIM list names the {e(name)}, with the model numbers we read on Samsung's own shop in that region. "
                             "Samsung's list names regions, not model numbers.",
-                 "other": f"What {maker}'s product page for each country, or its support centre, says about eSIM on the {e(x.get('short', name))}. "
+                 "other": f"What {maker}'s product page for each country, or its {bi.get('exact_where', 'support centre')}, says about eSIM on the {e(x.get('short', name))}. "
                           "The country is where the phone was sold, not where you use it."}[brand]
+        if generic and any(r["esim"] == "unlisted" for r in x["rows"]):
+            intro += " “Not listed” means the page names the SIM cards and doesn't mention eSIM."
         facts = "".join(f"<li>{e(f['text'])}{c(f['sources'])}</li>" for f in x["facts"])
         if generic:
             steps = ('<ol class="steps">' + "".join(f'<li>{self.pathify(bi[k]["text"])}{c(bi[k]["sources"])}</li>' for k in ("find_step", "look_step"))
@@ -770,7 +774,7 @@ class Build:
             find, find_src = self.FIND_STEP[brand]
             steps = self.steps(brand)
             steps = steps.replace('<ol class="steps">', f'<ol class="steps"><li>{find}{c(find_src)}</li>', 1)
-        abroad = "".join(f"<li>{self.pathify(s['text'])}{c(s['sources'])}</li>" for s in bi.get("abroad", []))
+        abroad = "".join(f"<li>{self.pathify(s['text'])}{c(s['sources'])}</li>" for s in bi.get("abroad", []) if v != "no")
         note = x.get("abroad_note")
         abroad_html = (f'<h2>Use it abroad</h2><ol class="steps">{abroad}</ol>'
                        + (f'<p class="note">{e(note["text"])}{c(note["sources"])}</p>' if note else "")) if v != "no" else ""
@@ -863,6 +867,7 @@ class Build:
         n = len(models)
         yes = sum(1 for m in models if m["esim"] == "yes")
         short = BRAND_SHORT[brand]
+        checked = max(p["checked"] for p in lines)   # this brand's own pages, not the newest check on the site
         title = {"apple": "Which iPhones support eSIM? Full list with model numbers",
                  "samsung": "Which Samsung Galaxy phones support eSIM? Full list",
                  "google": "Which Pixel phones support eSIM? Full list with model codes"}[brand]
@@ -882,7 +887,7 @@ class Build:
                ("Does the phone need to be unlocked?", "Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.", [])]
         cr, bl = self.crumbs([("eSIM phones", "/phones/"), (self.data["brands"][brand], f"/phones/{slug}/")])
         body = f"""{cr}
-<p class="eyebrow">Checked {nice_date(self.checked)} · {n} models</p>
+<p class="eyebrow">Checked {nice_date(checked)} · {n} models</p>
 <h1>{e(h1)}</h1>
 <p class="lede">Every {short} model we track, with the maker's model numbers and whether it has eSIM. Find yours, then confirm on the phone in 30 seconds.</p>
 <p class="hint">{e(cn["text"])}{self.cite(list(dict.fromkeys(cn["sources"] + [s for m in models for s in m["sources"]])))}</p>
@@ -902,8 +907,8 @@ class Build:
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
         self.page(f"/phones/{slug}/", f"{title} | eSIM.win" if len(title) < 58 else title,
-                  f"Every {short} phone with its eSIM support, model by model{' and model number' if brand != 'samsung' else ''}, from the maker's own pages. Checked {nice_date(self.checked)}.",
-                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=max([self.checked, self.site.get("hubs_updated", "")] + [x["publish_at"] for x in singles.values()]),
+                  f"Every {short} phone with its eSIM support, model by model{' and model number' if brand != 'samsung' else ''}, from the maker's own pages. Checked {nice_date(checked)}.",
+                  body, current="/phones/", jsonld=[bl, faq_ld], lastmod=max([checked, self.site.get("hubs_updated", "")] + [x["publish_at"] for x in singles.values()]),
                   css=["phones.css"])
 
     # ----------------------------------------------------------------------- #
@@ -1187,7 +1192,7 @@ class Build:
 </ul>
 <p>A phone on a Yes line must still be carrier-unlocked to use another provider's eSIM.</p>
 <h2>What we add</h2>
-<p>Every other fact on a phone page (regional versions, how many eSIMs, menu names) comes from the phone maker's own support and product pages, and each page links its sources. If a maker doesn't say it, we leave it out. When a maker's page and the list differ, we show what the maker says next to the verdict. A page about one exact Nothing or CMF phone gives Nothing's own answer, country by country.</p>
+<p>Every other fact on a phone page (regional versions, how many eSIMs, menu names) comes from the phone maker's own support and product pages, and each page links its sources. If a maker doesn't say it, we leave it out. When a maker's page and the list differ, we show what the maker says next to the verdict. A page about one exact Nothing, CMF, Honor or vivo phone gives the maker's own answer, country by country. “Not listed” there means the maker's page for that country lists the SIM cards and doesn't mention eSIM.</p>
 <h2>How often we recheck</h2>
 <p>Each phone page shows the date it was checked. We recheck the list and the maker pages when a new flagship ships.</p>
 {self.this_phone_section()}

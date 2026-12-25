@@ -627,14 +627,19 @@ def check_exact(D, locs, review, today=None):
         if mk:
             yes = [r["region"] for r in x["rows"] if r["esim"] == "yes"]
             no = [r["region"] for r in x["rows"] if r["esim"] == "no"]
-            if any(r["esim"] not in ("yes", "no") or r["codes"] or not r.get("says") for r in x["rows"]):
-                fail(f"{where}: a row by country needs yes or no, the maker's words (says) and no model numbers")
+            # "unlisted": the maker's page for that country lists the SIM cards and doesn't mention eSIM;
+            # "listed": on the maker's eSIM list, without a country
+            unl = [r["region"] for r in x["rows"] if r["esim"] == "unlisted"]
+            if any(r["esim"] not in EXACT_ESIM or r["codes"] or not r.get("says") for r in x["rows"]):
+                fail(f"{where}: a row by country needs yes, no, listed or unlisted, the maker's words (says) and no model numbers")
             note = row.get("note", "")
-            ok = {"yes": not no and row["esim"] == "yes" and not note,
-                  "maybe": yes == ["Japan"] and "only in the versions sold in Japan" in note}.get(x.get("verdict"), False)
+            ok = {"yes": not no and not unl and row["esim"] == "yes" and not note,
+                  "maybe": (yes == ["Japan"] and "only in the versions sold in Japan" in note) if mk == "nothing"
+                  else bool(no + unl) and row["esim"] == "depends" and bool(note),
+                  "no": not yes and row["esim"] == "no"}.get(x.get("verdict"), False)
             if x.get("verdict") == "yes" and no:
                 ok = row["esim"] == "depends" and "every country except " + " and ".join(no) + "," in note
-            if not ok or row.get("verdict") != ("yes" if x["verdict"] == "yes" else None):
+            if not ok or row.get("verdict") != (x["verdict"] if x["verdict"] in ("yes", "no") else None):
                 fail(f"{where}: verdict, countries and the {p['slug']} table disagree (yes: {yes}, no: {no}, table: {note!r})")
         for r in () if mk else x["rows"]:
             if r.get("esim") not in EXACT_ESIM:
@@ -725,7 +730,7 @@ def check_exact(D, locs, review, today=None):
                           ("<h2>Sources</h2>", "sources"), (", read ", "dated sources"), (f'href="/phones/{p["slug"]}/"', "link to its line page")]:
             if need not in t:
                 fail(f"{rel}: missing {why}")
-        if p["verdict"] != "no" and "<h2>Use it abroad</h2>" not in t:
+        if (x.get("verdict") or p["verdict"]) != "no" and "<h2>Use it abroad</h2>" not in t:
             fail(f"{rel}: missing use abroad")
         for i in set(re.findall(r'href="#src-([^"]+)"', t)):
             if f'id="src-{i}"' not in t:

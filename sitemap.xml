@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://esim.win/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://esim.win/phones/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://esim.win/phones/apple/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://esim.win/phones/samsung/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://esim.win/phones/google/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://esim.win/phones/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/apple/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://esim.win/phones/samsung/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://esim.win/phones/google/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-a54-a55-a56/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-se/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-xr-xs/</loc><lastmod>2026-12-04</lastmod></url>
@@ -36,8 +36,8 @@
 <url><loc>https://esim.win/phones/galaxy-s25/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/pixel-10/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/nothing-phone/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://esim.win/phones/honor/</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://esim.win/phones/vivo/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://esim.win/phones/honor/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/vivo/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://esim.win/phones/iphone-18/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-s26/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/phones/galaxy-a16/</loc><lastmod>2026-12-04</lastmod></url>
@@ -67,6 +67,12 @@
 <url><loc>https://esim.win/phones/nothing-phone-3a/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://esim.win/phones/nothing-phone-3/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://esim.win/phones/cmf-phone-2-pro/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://esim.win/phones/honor-magic7-pro/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/honor-400/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/honor-400-lite/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/honor-x9c/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/vivo-v50/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://esim.win/phones/vivo-v27/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://esim.win/guides/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://esim.win/guides/find-eid/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/guides/carrier-locked-phone/</loc><lastmod>2026-12-03</lastmod></url>
@@ -82,5 +88,5 @@
 <url><loc>https://esim.win/about/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/methodology/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://esim.win/legal</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://esim.win/data/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://esim.win/data/</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>

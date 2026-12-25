@@ -4,8 +4,8 @@
  "url": "https://esim.win/data/",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
- "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 24 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
- "checked": "2026-12-24",
+ "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 25 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
+ "checked": "2026-12-25",
  "verdicts": {
   "yes": "eSIM in essentially all retail versions of the line",
   "check": "depends on the exact version, for example the country of sale: test the phone",
@@ -450,10 +450,12 @@
    "brand": "Other",
    "model_line": "Honor Magic5 / 90 or newer",
    "verdict": "check",
-   "checked": "2026-12-03",
+   "checked": "2026-12-25",
    "page": "https://esim.win/phones/honor/",
    "sources": [
-    "https://www.honor.com/global/tech/honor-esim/"
+    "https://www.honor.com/global/tech/honor-esim/",
+    "https://www.honor.com/uk/phones/honor-400-lite/spec/",
+    "https://www.honor.com/my/phones/honor-x9c/spec/"
    ]
   },
   {
@@ -468,10 +470,13 @@
    "brand": "Other",
    "model_line": "Vivo X90 or newer",
    "verdict": "check",
-   "checked": "2026-12-03",
+   "checked": "2026-12-25",
    "page": "https://esim.win/phones/vivo/",
    "sources": [
-    "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771"
+    "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
+    "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027",
+    "https://www.vivo.com/in/products/param/v50",
+    "https://www.vivo.com/in/products/param/v27"
    ]
   },
   {
