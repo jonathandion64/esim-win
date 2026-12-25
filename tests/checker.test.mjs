@@ -182,3 +182,29 @@ test("Nothing and CMF phones: the maker's answer for the exact model, however pe
   assert.equal(C.match("nothing phone").brand.line, "Nothing Phone (2) or newer");
   assert.match(C.match("nothing 4a pro").model.note, /except India/);
 });
+
+test("Honor and vivo phones with a page of their own: the maker's answer, however people type it", () => {
+  const cases = {
+    "Honor Magic7 Pro": ["Honor Magic7 Pro", "yes"],
+    "honor magic 7 pro": ["Honor Magic7 Pro", "yes"],
+    "Honor 400": ["Honor 400", "yes"],
+    "honor 400 5g": ["Honor 400", "yes"],
+    "honor 400 lite": ["Honor 400 Lite", "maybe"],
+    "Honor 400 Pro": ["Honor 400 Pro", "maybe"],
+    "honor x9c": ["Honor X9c", "maybe"],
+    "vivo V50": ["vivo V50", "maybe"],
+    "vivo v50 5g": ["vivo V50", "maybe"],
+    "vivo V50e": ["vivo V50e", "maybe"],
+    "vivo v27": ["vivo V27", "no"],
+    "vivo v27 5g": ["vivo V27", "no"],
+  };
+  for (const [typed, [name, verdict]] of Object.entries(cases)) {
+    const r = C.match(typed);
+    assert.equal(r.model && r.model.name, name, typed);
+    assert.equal(r.verdict, verdict, typed);
+  }
+  // Another phone, on no vivo list we read
+  assert.equal(C.match("vivo V27 Pro").model, null);
+  assert.match(C.match("honor 400 lite").model.note, /European model/);
+  assert.match(C.match("honor x9c").model.note, /no eSIM/);
+});

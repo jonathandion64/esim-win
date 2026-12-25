@@ -67,7 +67,7 @@ Plan W2: one page per exact phone, only where the maker's own pages settle it. 2
 - iPhone XR bought in Hong Kong or Macao: Apple lists it with two nano-SIM cards but gives no separate model number for it. The page says so and sends readers to the EID test.
 - Pixel 10a in the US: Google's dual SIM page says US Pixel 10 and later phones, except the Pixel 10 Pro Fold, can only use an eSIM; the Pixel 10a spec sheet lists one nano SIM and one eSIM for all three model codes. The page gives both statements, each with its page.
 - Where a Pixel shows its G-code in Settings: still not on Google's pages (Settings → About phone → Model shows the name). The Pixel pages ask readers to check which Pixel they have, not to match the code.
-- Newest models of the generic brands: exact pages for Nothing only (7 pages from 24 Dec 2026, read in a browser: support centre answers and the product page of each country store). Xiaomi's and vivo's per-model eSIM answers (carriers by country) load through a script after the page opens and were not readable as pages. Honor publishes one brand-wide list with no per-model regions or model numbers, so a one-model page would add nothing to the Honor page.
+- Newest models of the generic brands: exact pages for Nothing and CMF (7 pages from 24 Dec 2026), Honor (Magic7 Pro, 400, 400 Lite, X9c) and vivo (V50, V27), 6 pages from 25 Dec 2026. Honor's and vivo's spec pages per country say what their brand-wide lists don't: which countries' versions have eSIM. Xiaomi's per-model eSIM answers (carriers by country) load through a script after the page opens and were not read for this.
 
 ## Generic brands (read 2026-12-03, re-read 2026-12-22)
 Plan W1: a brand line of "Other brands" gets a page only when the maker publishes its own list of eSIM models. Pages from 4 Dec: Xiaomi, Honor, vivo and Nothing. Held (publish_at null, listed on /phones/ without a page): OnePlus, Motorola, Oppo, Sony and Huawei, for the reasons below.
@@ -104,11 +104,17 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - Model numbers and how many eSIMs at once per model: not on Honor's eSIM page.
 - The dual SIM and mobile data steps come from Honor Malaysia's support pages; no Honor global page with these steps was found.
 - Honor's eSIM Transfer list (models and carriers): not used.
+- Exact pages, read 2026-12-25 (specification page of each country site, field "SIM Card"): Magic7 Pro on 13 country sites, Honor 400 on 15, Honor 400 Lite on 15, X9c on 11, plus Honor Global for the last two. Australia, New Zealand and Egypt redirect to another page and are not in the tables; the UK and Mexican sites have no X9c page; the German site has no Magic7 Pro page any more.
+- Honor X9c: Honor's eSIM list names it, all 11 country pages and the global page list two nano-SIM cards. Honor doesn't say which version it means, so the page says Check.
+- Honor 400 Lite: Honor's pages call the eSIM version "European model Amber-N31C1". Where that name shows on the phone or the box: not on Honor's pages.
+- Two eSIMs at once: the Magic7 Pro's spec pages list "eSIM1+eSIM2", while Honor's eSIM guide says one at a time. The page gives both.
 
 ### vivo (page from 4 Dec)
 - Where to find the EID, how to pick the SIM for mobile data, and Data roaming steps: no vivo page found (vivo's eSIM FAQs and network troubleshooting FAQs read). The use-abroad section has two steps.
-- "Some regions" (V80 Lite 5G, V70 FE, V70, V50): vivo names no regions; shown as vivo says it.
-- vivo's per-model carrier lists: not copied.
+- "Some regions" (V80 Lite 5G, V70 FE, V70, V50): vivo names no regions on its list; shown as vivo says it. For the V50 its carrier list names 15 countries (read in a browser 2026-12-25): see the V50 page.
+- vivo's per-model carrier lists: the countries are used for the V50, the carriers are not copied.
+- Exact pages, read 2026-12-25 (specs page of each country site, field "Card Slot"): V50 on 23 country sites, V27 on 10 plus vivo Global. vivo's Italian V50 page lists two nano-SIM cards without eSIM although its carrier list names four Italian carriers: said on the page. Not used: vivo Global's V50 page (two nano-SIM cards, no country named). The Spanish, Polish, German, Moroccan, Pakistani and Kazakh sites show no specs for the V50.
+- vivo V27: not on vivo's eSIM list, no page says "not supported" in words. The answer No rests on the list and on two nano-SIM cards on every page read.
 
 ### Nothing (page from 4 Dec)
 - Re-read 2026-12-24 in a browser. Nothing changed its English support answer for the Phone (3a) Pro on 23 Dec 2026, from "only in versions sold in Japan" (read 3 Dec) to "all markets except India"; its product pages in India and Australia and on the international store say the same. The German, French, Spanish, Italian and Japanese versions of that support page still carry the old answer. Our table was wrong for that phone until this update.
