@@ -28,7 +28,7 @@
   "samsung-list": {
    "title": "Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026)",
    "url": "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/",
-   "read": "2026-12-03"
+   "read": "2026-12-26"
   },
   "google-dual": {
    "title": "How to use dual SIMs on your Google Pixel phone (Pixel Phone Help)",
@@ -193,7 +193,7 @@
   "samsung-esim-active": {
    "title": "How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026)",
    "url": "https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/",
-   "read": "2026-12-03"
+   "read": "2026-12-26"
   },
   "samsung-sim-types": {
    "title": "Dual SIM phones: how to configure pSIM and eSIM devices (Samsung US)",
@@ -328,7 +328,7 @@
   "vivo-list": {
    "title": "Which vivo phones support eSIM? (vivo Global support, eSIM FAQs)",
    "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "vivo-dual": {
    "title": "Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs)",
@@ -1184,6 +1184,826 @@
    "title": "vivo V27: specs page (vivo Global)",
    "url": "https://www.vivo.com/en/products/param/v27",
    "read": "2026-12-25"
+  },
+  "ss-a576q-jp": {
+   "title": "Galaxy A57 5G, SM-A576Q (Samsung Japan shop)",
+   "url": "https://www.samsung.com/jp/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576qzaasjp/",
+   "read": "2026-12-26"
+  },
+  "ss-a576d-jp": {
+   "title": "Galaxy A57 5G, SM-A576D (Samsung Japan shop)",
+   "url": "https://www.samsung.com/jp/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576dzaadcm/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-uk": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung UK shop)",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-ie": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Ireland shop)",
+   "url": "https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-de": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Germany shop)",
+   "url": "https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-fr": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung France shop)",
+   "url": "https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-it": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Italy shop)",
+   "url": "https://www.samsung.com/it/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-pl": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Poland shop)",
+   "url": "https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-es": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Spain shop)",
+   "url": "https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-tr": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Türkiye shop)",
+   "url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabtur/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-in": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung India shop)",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-256gb-sm-a576blbfins/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-pk": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Pakistan shop)",
+   "url": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzappkd/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-tw": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Taiwan shop)",
+   "url": "https://www.samsung.com/tw/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzatbri/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-id": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Indonesia shop)",
+   "url": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqxid/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-my": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Malaysia shop)",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzasxme/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-ph": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Philippines shop)",
+   "url": "https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqphl/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-sg": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Singapore shop)",
+   "url": "https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzasxsp/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-th": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Thailand shop)",
+   "url": "https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqthl/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-vn": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Vietnam shop)",
+   "url": "https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqxxv/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-sa": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Saudi Arabia shop)",
+   "url": "https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzammea/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-ae": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Gulf shop)",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzammea/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-za": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung South Africa shop)",
+   "url": "https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-8gb-sm-a576bzapafa/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-cl": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Chile shop)",
+   "url": "https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaeltl/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-co": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Colombia shop)",
+   "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaeltc/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-mx": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Mexico shop)",
+   "url": "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzajltm/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-pe": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Peru shop)",
+   "url": "https://www.samsung.com/pe/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzanltp/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-br": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Brazil shop)",
+   "url": "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaezto/",
+   "read": "2026-12-26"
+  },
+  "ss-a576b-au": {
+   "title": "Galaxy A57 5G, SM-A576B (Samsung Australia shop)",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/",
+   "read": "2026-12-26"
+  },
+  "ss-a576w-ca": {
+   "title": "Galaxy A57 5G, SM-A576W (Samsung Canada shop)",
+   "url": "https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-8gb-sm-a576wdbaxac/",
+   "read": "2026-12-26"
+  },
+  "ss-a576u-us": {
+   "title": "Galaxy A57 5G, SM-A576U1 (Samsung US shop)",
+   "url": "https://www.samsung.com/us/smartphones/galaxy-a57-5g/buy/galaxy-a57-5g-128gb-unlocked-sku-sm-a576udbaxaa/",
+   "read": "2026-12-26"
+  },
+  "ss-a5760-hk": {
+   "title": "Galaxy A57 5G, SM-A5760 (Samsung Hong Kong shop)",
+   "url": "https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a5760zactgy/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-uk": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung UK shop)",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-ie": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Ireland shop)",
+   "url": "https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-de": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Germany shop)",
+   "url": "https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-fr": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung France shop)",
+   "url": "https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-pl": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Poland shop)",
+   "url": "https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-es": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Spain shop)",
+   "url": "https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-it": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Italy shop)",
+   "url": "https://www.samsung.com/it/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-tr": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Türkiye shop)",
+   "url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabtur/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-pk": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Pakistan shop)",
+   "url": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzavpkd/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-tw": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Taiwan shop)",
+   "url": "https://www.samsung.com/tw/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasbri/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-id": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Indonesia shop)",
+   "url": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasxid/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-my": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Malaysia shop)",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzatxme/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-ph": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Philippines shop)",
+   "url": "https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasphl/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-sg": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Singapore shop)",
+   "url": "https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzaqxsp/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-th": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Thailand shop)",
+   "url": "https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasthl/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-vn": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Vietnam shop)",
+   "url": "https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzaqxxv/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-sa": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Saudi Arabia shop)",
+   "url": "https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzammea/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-ae": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Gulf shop)",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzammea/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-za": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung South Africa shop)",
+   "url": "https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-8gb-sm-a376bzavafa/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-cl": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Chile shop)",
+   "url": "https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajltl/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-co": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Colombia shop)",
+   "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajltc/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-mx": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Mexico shop)",
+   "url": "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzacltm/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-pe": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Peru shop)",
+   "url": "https://www.samsung.com/pe/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzafltp/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-br": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Brazil shop)",
+   "url": "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajzto/",
+   "read": "2026-12-26"
+  },
+  "ss-a376b-au": {
+   "title": "Galaxy A37 5G, SM-A376B (Samsung Australia shop)",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzaaats/",
+   "read": "2026-12-26"
+  },
+  "ss-a376w-ca": {
+   "title": "Galaxy A37 5G, SM-A376W (Samsung Canada shop)",
+   "url": "https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376wzaaxac/",
+   "read": "2026-12-26"
+  },
+  "ss-a376u-us": {
+   "title": "Galaxy A37 5G, SM-A376U1 (Samsung US shop)",
+   "url": "https://www.samsung.com/us/smartphones/galaxy-a37-5g/buy/galaxy-a37-5g-128gb-unlocked-sku-sm-a376uzaaxaa/",
+   "read": "2026-12-26"
+  },
+  "ss-a376e-in": {
+   "title": "Galaxy A37 5G, SM-A376E (Samsung India shop)",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/",
+   "read": "2026-12-26"
+  },
+  "ss-a376e-kz": {
+   "title": "Galaxy A37 5G, SM-A376E (Samsung Kazakhstan shop)",
+   "url": "https://www.samsung.com/kz_ru/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadskz/",
+   "read": "2026-12-26"
+  },
+  "ss-a3760-hk": {
+   "title": "Galaxy A37 5G, SM-A3760 (Samsung Hong Kong shop)",
+   "url": "https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a3760zadtgy/",
+   "read": "2026-12-26"
+  },
+  "ss-a276u-us": {
+   "title": "Galaxy A27 5G, SM-A276U1 (Samsung US shop)",
+   "url": "https://www.samsung.com/us/smartphones/galaxy-a27-5g/buy/galaxy-a27-5g-128gb-unlocked-sku-sm-a276uzkaxaa/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-uk": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung UK shop)",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-ie": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Ireland shop)",
+   "url": "https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-de": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Germany shop)",
+   "url": "https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-fr": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung France shop)",
+   "url": "https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-pl": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Poland shop)",
+   "url": "https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-es": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Spain shop)",
+   "url": "https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-tr": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Türkiye shop)",
+   "url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbtur/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-in": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung India shop)",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdins/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-pk": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Pakistan shop)",
+   "url": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkjpkd/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-bd": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Bangladesh shop)",
+   "url": "https://www.samsung.com/bd/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdbkd/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-id": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Indonesia shop)",
+   "url": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdxid/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-my": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Malaysia shop)",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkgxme/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-ph": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Philippines shop)",
+   "url": "https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdphl/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-sg": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Singapore shop)",
+   "url": "https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkhxsp/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-th": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Thailand shop)",
+   "url": "https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkgthl/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-vn": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Vietnam shop)",
+   "url": "https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdxxv/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-sa": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Saudi Arabia shop)",
+   "url": "https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkimea/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-ae": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Gulf shop)",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkimea/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-za": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung South Africa shop)",
+   "url": "https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkiafa/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-mx": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Mexico shop)",
+   "url": "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkaltm/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-pe": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Peru shop)",
+   "url": "https://www.samsung.com/pe/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkfltp/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-cl": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Chile shop)",
+   "url": "https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkkltl/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-co": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Colombia shop)",
+   "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkqltc/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-au": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Australia shop)",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdats/",
+   "read": "2026-12-26"
+  },
+  "ss-a276b-br": {
+   "title": "Galaxy A27 5G, SM-A276B (Samsung Brazil shop)",
+   "url": "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkkzto/",
+   "read": "2026-12-26"
+  },
+  "ss-a2760-hk": {
+   "title": "Galaxy A27 5G, SM-A2760 (Samsung Hong Kong shop)",
+   "url": "https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a2760zkgtgy/",
+   "read": "2026-12-26"
+  },
+  "ss-a176w-ca": {
+   "title": "Galaxy A17 5G, SM-A176W (Samsung Canada shop)",
+   "url": "https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176wzkaxac/",
+   "read": "2026-12-26"
+  },
+  "ss-a176u-us": {
+   "title": "Galaxy A17 5G, SM-A176U1 (Samsung US shop)",
+   "url": "https://www.samsung.com/us/smartphones/galaxy-a17-5g/buy/galaxy-a17-5g-128gb-unlocked-sku-sm-a176uzkaxaa/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-uk": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung UK shop)",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-ie": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Ireland shop)",
+   "url": "https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-it": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Italy shop)",
+   "url": "https://www.samsung.com/it/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-de": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Germany shop)",
+   "url": "https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-fr": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung France shop)",
+   "url": "https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-pl": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Poland shop)",
+   "url": "https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeue/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-es": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Spain shop)",
+   "url": "https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkdeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-tr": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Türkiye shop)",
+   "url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkbtur/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-in": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung India shop)",
+   "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzklins/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-pk": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Pakistan shop)",
+   "url": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkgpkd/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-bd": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Bangladesh shop)",
+   "url": "https://www.samsung.com/bd/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkibkd/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-id": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Indonesia shop)",
+   "url": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxid/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-my": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Malaysia shop)",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxme/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-ph": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Philippines shop)",
+   "url": "https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkhphl/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-sg": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Singapore shop)",
+   "url": "https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxsp/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-th": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Thailand shop)",
+   "url": "https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjthl/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-vn": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Vietnam shop)",
+   "url": "https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkhxxv/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-sa": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Saudi Arabia shop)",
+   "url": "https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkemea/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-ae": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Gulf shop)",
+   "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkemea/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-za": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung South Africa shop)",
+   "url": "https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkeafa/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-mx": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Mexico shop)",
+   "url": "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkrltm/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-cl": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Chile shop)",
+   "url": "https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkoltl/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-co": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Colombia shop)",
+   "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkqltc/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-au": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Australia shop)",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkcats/",
+   "read": "2026-12-26"
+  },
+  "ss-a176b-br": {
+   "title": "Galaxy A17 5G, SM-A176B (Samsung Brazil shop)",
+   "url": "https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkozto/",
+   "read": "2026-12-26"
+  },
+  "ss-a1760-hk": {
+   "title": "Galaxy A17 5G, SM-A1760 (Samsung Hong Kong shop)",
+   "url": "https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a1760zkbtgy/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-tr": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung Türkiye shop)",
+   "url": "https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbtur/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-uk": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung UK shop)",
+   "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-ie": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung Ireland shop)",
+   "url": "https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-id": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung Indonesia shop)",
+   "url": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkdxid/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-my": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung Malaysia shop)",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a17-black-256gb-sm-a175fzkoxme/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-ph": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung Philippines shop)",
+   "url": "https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzknphl/",
+   "read": "2026-12-26"
+  },
+  "ss-a175f-mx": {
+   "title": "Galaxy A17 4G, SM-A175F (Samsung Mexico shop)",
+   "url": "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a17-lte-black-128gb-sm-a175fzkiltm/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-my": {
+   "title": "HONOR X9d: specification page (HONOR Malaysia)",
+   "url": "https://www.honor.com/my/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-ph": {
+   "title": "HONOR X9d: specification page (HONOR Philippines)",
+   "url": "https://www.honor.com/ph/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-sg": {
+   "title": "HONOR X9d: specification page (HONOR Singapore)",
+   "url": "https://www.honor.com/sg/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-hk": {
+   "title": "HONOR X9d: specification page (HONOR Hong Kong)",
+   "url": "https://www.honor.com/hk/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-th": {
+   "title": "HONOR X9d: specification page (HONOR Thailand)",
+   "url": "https://www.honor.com/th/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-pk": {
+   "title": "HONOR X9d: specification page (HONOR Pakistan)",
+   "url": "https://www.honor.com/pk/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-lk": {
+   "title": "HONOR X9d: specification page (HONOR Sri Lanka)",
+   "url": "https://www.honor.com/lk/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-sa-en": {
+   "title": "HONOR X9d: specification page (HONOR Saudi Arabia)",
+   "url": "https://www.honor.com/sa-en/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-ae-en": {
+   "title": "HONOR X9d: specification page (HONOR UAE)",
+   "url": "https://www.honor.com/ae-en/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-eg": {
+   "title": "HONOR X9d: specification page (HONOR Egypt)",
+   "url": "https://www.honor.com/eg/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-za": {
+   "title": "HONOR X9d: specification page (HONOR South Africa)",
+   "url": "https://www.honor.com/za/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x9d-ie": {
+   "title": "HONOR X9d: specification page (HONOR Ireland)",
+   "url": "https://www.honor.com/ie/phones/honor-x9d/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x8c-ph": {
+   "title": "HONOR X8c: specification page (HONOR Philippines)",
+   "url": "https://www.honor.com/ph/phones/honor-x8c/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-600-global": {
+   "title": "HONOR 600: specification page (HONOR Global)",
+   "url": "https://www.honor.com/global/phones/honor-600/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-200-global": {
+   "title": "HONOR 200: specification page (HONOR Global)",
+   "url": "https://www.honor.com/global/phones/honor-200/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-90-global": {
+   "title": "HONOR 90: specification page (HONOR Global)",
+   "url": "https://www.honor.com/global/phones/honor-90/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-magic8-pro-global": {
+   "title": "HONOR Magic8 Pro: specification page (HONOR Global)",
+   "url": "https://www.honor.com/global/phones/honor-magic8-pro/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-magic8-lite-uk": {
+   "title": "HONOR Magic8 Lite: specification page (HONOR UK)",
+   "url": "https://www.honor.com/uk/phones/honor-magic8-lite/spec/",
+   "read": "2026-12-26"
+  },
+  "honor-spec-600-lite-uk": {
+   "title": "HONOR 600 Lite: specification page (HONOR UK)",
+   "url": "https://www.honor.com/uk/phones/honor-600-lite/spec/",
+   "read": "2026-12-26"
+  },
+  "vivo-v60-carriers": {
+   "title": "What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-in": {
+   "title": "vivo V60: specs page (vivo India)",
+   "url": "https://www.vivo.com/in/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-my": {
+   "title": "vivo V60: specs page (vivo Malaysia)",
+   "url": "https://www.vivo.com/my/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-sa": {
+   "title": "vivo V60: specs page (vivo Saudi Arabia)",
+   "url": "https://www.vivo.com/sa/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-ae": {
+   "title": "vivo V60: specs page (vivo UAE)",
+   "url": "https://www.vivo.com/ae/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-eg": {
+   "title": "vivo V60: specs page (vivo Egypt)",
+   "url": "https://www.vivo.com/eg/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-gh": {
+   "title": "vivo V60: specs page (vivo Ghana)",
+   "url": "https://www.vivo.com/gh/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-ke": {
+   "title": "vivo V60: specs page (vivo Kenya)",
+   "url": "https://www.vivo.com/ke/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-ng": {
+   "title": "vivo V60: specs page (vivo Nigeria)",
+   "url": "https://www.vivo.com/ng/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-bd": {
+   "title": "vivo V60: specs page (vivo Bangladesh)",
+   "url": "https://www.vivo.com/bd/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-np": {
+   "title": "vivo V60: specs page (vivo Nepal)",
+   "url": "https://www.vivo.com/np/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-pk": {
+   "title": "vivo V60: specs page (vivo Pakistan)",
+   "url": "https://www.vivo.com/pk/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-ph": {
+   "title": "vivo V60: specs page (vivo Philippines)",
+   "url": "https://www.vivo.com/ph/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-sg": {
+   "title": "vivo V60: specs page (vivo Singapore)",
+   "url": "https://www.vivo.com/sg/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-id": {
+   "title": "vivo V60: specs page (vivo Indonesia)",
+   "url": "https://www.vivo.com/id/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-th": {
+   "title": "vivo V60: specs page (vivo Thailand)",
+   "url": "https://www.vivo.com/th/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-vn": {
+   "title": "vivo V60: specs page (vivo Vietnam)",
+   "url": "https://www.vivo.com/vn/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-hk": {
+   "title": "vivo V60: specs page (vivo Hong Kong)",
+   "url": "https://www.vivo.com/hk/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-ru": {
+   "title": "vivo V60: specs page (vivo Russia)",
+   "url": "https://www.vivo.com/ru/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-tr": {
+   "title": "vivo V60: specs page (vivo Türkiye)",
+   "url": "https://www.vivo.com/tr/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "vivo-spec-v60-en": {
+   "title": "vivo V60: specs page (vivo Global)",
+   "url": "https://www.vivo.com/en/products/param/v60",
+   "read": "2026-12-26"
+  },
+  "honor-spec-x8c-ae-en": {
+   "title": "HONOR X8c: specification page (HONOR UAE)",
+   "url": "https://www.honor.com/ae-en/phones/honor-x8c/spec/",
+   "read": "2026-12-26"
   }
  },
  "phones": [
@@ -2163,25 +2983,32 @@
    "sources": [
     "samsung-list"
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-26",
    "publish_at": "2026-12-03",
    "list_order": 22,
    "models": [
     {
      "name": "Galaxy A57",
      "codes": [],
-     "esim": "yes",
+     "esim": "depends",
      "sources": [
-      "samsung-list"
-     ]
+      "samsung-list",
+      "ss-a576b-uk",
+      "ss-a5760-hk"
+     ],
+     "verdict": "yes",
+     "note": "eSIM on Samsung's product pages for 28 countries. Hong Kong's page lists none; the US answer comes from Samsung's eSIM list."
     },
     {
      "name": "Galaxy A37",
      "codes": [],
-     "esim": "yes",
+     "esim": "depends",
      "sources": [
-      "samsung-list"
-     ]
+      "samsung-list",
+      "ss-a376b-uk",
+      "ss-a376e-in"
+     ],
+     "note": "eSIM on Samsung's product pages in most countries, but not on the ones for India, Kazakhstan and Hong Kong."
     },
     {
      "name": "Galaxy A36",
@@ -2206,9 +3033,11 @@
      "codes": [],
      "esim": "depends",
      "sources": [
-      "samsung-list"
+      "samsung-list",
+      "ss-a276b-uk",
+      "ss-a276b-mx"
      ],
-     "note": "Samsung lists eSIM for this model only in North America."
+     "note": "Samsung lists eSIM for this model only in North America. The version sold in Mexico lists none."
     },
     {
      "name": "Galaxy A26",
@@ -2242,9 +3071,23 @@
      "codes": [],
      "esim": "depends",
      "sources": [
-      "samsung-list"
+      "samsung-list",
+      "ss-a176w-ca",
+      "ss-a176b-uk",
+      "ss-a176b-mx"
      ],
-     "note": "Samsung lists eSIM for this model only in North America."
+     "note": "Samsung lists eSIM for this model only in North America. The version sold in Mexico lists none."
+    },
+    {
+     "name": "Galaxy A17",
+     "codes": [],
+     "esim": "unlisted",
+     "sources": [
+      "samsung-list",
+      "ss-a175f-uk",
+      "ss-a176w-ca"
+     ],
+     "note": "The A17 without 5G is not on Samsung's eSIM list. Only the A17 5G sold in the US and Canada has eSIM."
     },
     {
      "name": "Galaxy A16 5G",
@@ -6221,11 +7064,11 @@
    "sources": [
     "honor-esim"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "publish_at": "2026-12-04",
    "list_order": 36,
    "maker": "honor",
-   "verdict_note": "Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. It depends on where the phone was sold: the 400 Lite has eSIM only in its European model, and the X9c product pages list no eSIM at all.",
+   "verdict_note": "Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. It depends on where the phone was sold: the 400 Lite has eSIM only in its European model, for the 600 Lite Honor names only the European models, and the product pages of the X8c, X9c and X9d list no eSIM at all.",
    "models": [
     {
      "name": "Honor Magic8 Pro",
@@ -6376,10 +7219,12 @@
     {
      "name": "Honor 600 Lite",
      "codes": [],
-     "esim": "yes",
+     "esim": "depends",
      "sources": [
-      "honor-esim"
-     ]
+      "honor-esim",
+      "honor-spec-600-lite-uk"
+     ],
+     "note": "Honor ties eSIM to the European models, Luna-N31A and Luna-N31C."
     },
     {
      "name": "Honor 400 Lite",
@@ -6394,10 +7239,12 @@
     {
      "name": "Honor X9d",
      "codes": [],
-     "esim": "yes",
+     "esim": "depends",
      "sources": [
-      "honor-esim"
-     ]
+      "honor-esim",
+      "honor-spec-x9d-my"
+     ],
+     "note": "On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM."
     },
     {
      "name": "Honor X9c",
@@ -6412,10 +7259,13 @@
     {
      "name": "Honor X8c",
      "codes": [],
-     "esim": "yes",
+     "esim": "depends",
      "sources": [
-      "honor-esim"
-     ]
+      "honor-esim",
+      "honor-spec-x8c-ph",
+      "honor-spec-x8c-ae-en"
+     ],
+     "note": "On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM."
     }
    ]
   },
@@ -6448,7 +7298,7 @@
    "sources": [
     "vivo-list"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "publish_at": "2026-12-04",
    "list_order": 38,
    "maker": "vivo",
@@ -6622,9 +7472,11 @@
      "codes": [],
      "esim": "depends",
      "sources": [
-      "vivo-list"
+      "vivo-list",
+      "vivo-v60-carriers",
+      "vivo-spec-v60-in"
      ],
-     "note": "eSIM only in the Middle East and Africa, vivo says."
+     "note": "eSIM only in the Middle East and Africa, vivo says: 11 countries on its pages. India's version lists two nano-SIM cards."
     },
     {
      "name": "vivo V60 Lite 5G",
@@ -11186,6 +12038,1385 @@
    ],
    "checked": "2026-12-25",
    "publish_at": "2026-12-25"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a57-5g",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A57",
+   "name": "Galaxy A57 5G",
+   "verdict": "yes",
+   "title": "Galaxy A57 5G eSIM: yes, except the Hong Kong version",
+   "answer": {
+    "text": "Yes. Samsung's product pages for 28 countries list eSIM for the Galaxy A57 5G, and most of them list two eSIMs as a setup too. Only the Hong Kong page, for the SM-A5760, lists two SIM cards and no eSIM.",
+    "sources": [
+     "samsung-list",
+     "ss-a576b-uk",
+     "ss-a576b-in",
+     "ss-a5760-hk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United Kingdom, Ireland, Germany, France, Italy, Poland and Spain",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-uk"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576b-uk",
+      "ss-a576b-ie",
+      "ss-a576b-de",
+      "ss-a576b-fr",
+      "ss-a576b-it",
+      "ss-a576b-pl",
+      "ss-a576b-es"
+     ]
+    },
+    {
+     "region": "Türkiye",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-tr"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576b-tr"
+     ]
+    },
+    {
+     "region": "India, Pakistan, Taiwan, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-in"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576b-in",
+      "ss-a576b-pk",
+      "ss-a576b-tw",
+      "ss-a576b-id",
+      "ss-a576b-my",
+      "ss-a576b-ph",
+      "ss-a576b-sg",
+      "ss-a576b-th",
+      "ss-a576b-vn"
+     ]
+    },
+    {
+     "region": "Saudi Arabia, the United Arab Emirates and South Africa",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-sa"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576b-sa",
+      "ss-a576b-ae",
+      "ss-a576b-za"
+     ]
+    },
+    {
+     "region": "Chile, Colombia, Mexico and Peru",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-cl"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576b-cl",
+      "ss-a576b-co",
+      "ss-a576b-mx",
+      "ss-a576b-pe"
+     ]
+    },
+    {
+     "region": "Brazil",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-br"
+      }
+     ],
+     "esim": "yes",
+     "says": "Chip 1 + Chip 2 / Chip 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576b-br"
+     ]
+    },
+    {
+     "region": "Japan",
+     "codes": [
+      {
+       "code": "SM-A576Q",
+       "source": "ss-a576q-jp"
+      },
+      {
+       "code": "SM-A576D",
+       "source": "ss-a576d-jp"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a576q-jp",
+      "ss-a576d-jp"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Australia",
+     "codes": [
+      {
+       "code": "SM-A576B",
+       "source": "ss-a576b-au"
+      }
+     ],
+     "esim": "yes",
+     "says": "Nano-SIM (4FF), Embedded-SIM",
+     "sources": [
+      "ss-a576b-au"
+     ]
+    },
+    {
+     "region": "Canada",
+     "codes": [
+      {
+       "code": "SM-A576W",
+       "source": "ss-a576w-ca"
+      }
+     ],
+     "esim": "yes",
+     "says": "Nano-SIM (4FF), Embedded-SIM",
+     "sources": [
+      "ss-a576w-ca"
+     ]
+    },
+    {
+     "region": "United States",
+     "codes": [
+      {
+       "code": "SM-A576U1",
+       "source": "ss-a576u-us"
+      },
+      {
+       "code": "SM-A576U",
+       "source": "ss-a576u-us"
+      }
+     ],
+     "esim": "listed",
+     "says": "A57, A37",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "Hong Kong",
+     "codes": [
+      {
+       "code": "SM-A5760",
+       "source": "ss-a5760-hk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + SIM 2",
+     "sources": [
+      "ss-a5760-hk"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's three setups in plain words: two SIM cards, one SIM card with one eSIM, or two eSIMs. In Japan the phone has one card slot, so the second line is always an eSIM.",
+     "sources": [
+      "ss-a576b-uk",
+      "ss-a576q-jp",
+      "ss-a576d-jp"
+     ]
+    },
+    {
+     "text": "Samsung's eSIM list names the A57 with no region note. The A27 and the A17 5G next to it carry the note “Only North America”.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "Samsung's Gulf support site says only one eSIM can be active at a time on most Galaxy phones. The A57's own pages list “Dual eSIM”, and they are the ones about this phone.",
+     "sources": [
+      "samsung-esim-active",
+      "ss-a576b-ae"
+     ]
+    },
+    {
+     "text": "Not in the table: mainland China and South Korea. Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for the versions with eSIM. With the SM-A5760 from Hong Kong, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "ss-a5760-hk"
+    ]
+   },
+   "faq": [
+    {
+     "q": "Does the Galaxy A57 5G sold in India have eSIM?",
+     "a": "Yes. Samsung India lists “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” for the SM-A576B. The Galaxy A37 5G is a different case: its Indian version lists two SIM cards only.",
+     "sources": [
+      "ss-a576b-in",
+      "ss-a376e-in"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "On the versions with eSIM, yes. “SIM 1 + eSIM” is one of Samsung's setups. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual",
+      "ss-a576b-uk"
+     ]
+    }
+   ],
+   "checked": "2026-12-26",
+   "publish_at": "2026-12-26"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a37-5g",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A37",
+   "name": "Galaxy A37 5G",
+   "verdict": "maybe",
+   "title": "Galaxy A37 5G eSIM: yes in most countries, not in India",
+   "answer": {
+    "text": "It depends on the model number. Samsung's product pages list eSIM for the SM-A376B, sold from Europe to Latin America, and for Canada's SM-A376W. The SM-A376E sold in India and Kazakhstan and Hong Kong's SM-A3760 list two SIM cards and no eSIM.",
+    "sources": [
+     "ss-a376b-uk",
+     "ss-a376b-mx",
+     "ss-a376w-ca",
+     "ss-a376e-in",
+     "ss-a376e-kz",
+     "ss-a3760-hk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United Kingdom, Ireland, Germany, France, Poland and Spain",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-uk"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a376b-uk",
+      "ss-a376b-ie",
+      "ss-a376b-de",
+      "ss-a376b-fr",
+      "ss-a376b-pl",
+      "ss-a376b-es"
+     ]
+    },
+    {
+     "region": "Italy",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-it"
+      }
+     ],
+     "esim": "yes",
+     "says": "Nano-SIM (4FF), Embedded-SIM",
+     "sources": [
+      "ss-a376b-it"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Türkiye",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-tr"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a376b-tr"
+     ]
+    },
+    {
+     "region": "Pakistan, Taiwan, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-pk"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a376b-pk",
+      "ss-a376b-tw",
+      "ss-a376b-id",
+      "ss-a376b-my",
+      "ss-a376b-ph",
+      "ss-a376b-sg",
+      "ss-a376b-th",
+      "ss-a376b-vn"
+     ]
+    },
+    {
+     "region": "Saudi Arabia, the United Arab Emirates and South Africa",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-sa"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a376b-sa",
+      "ss-a376b-ae",
+      "ss-a376b-za"
+     ]
+    },
+    {
+     "region": "Chile, Colombia, Mexico and Peru",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-cl"
+      }
+     ],
+     "esim": "yes",
+     "says": "SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a376b-cl",
+      "ss-a376b-co",
+      "ss-a376b-mx",
+      "ss-a376b-pe"
+     ]
+    },
+    {
+     "region": "Brazil",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-br"
+      }
+     ],
+     "esim": "yes",
+     "says": "Chip 1 + Chip 2 / Chip 1 + eSIM / Dual eSIM",
+     "sources": [
+      "ss-a376b-br"
+     ]
+    },
+    {
+     "region": "Australia",
+     "codes": [
+      {
+       "code": "SM-A376B",
+       "source": "ss-a376b-au"
+      }
+     ],
+     "esim": "yes",
+     "says": "Nano-SIM (4FF), Embedded-SIM",
+     "sources": [
+      "ss-a376b-au"
+     ]
+    },
+    {
+     "region": "Canada",
+     "codes": [
+      {
+       "code": "SM-A376W",
+       "source": "ss-a376w-ca"
+      }
+     ],
+     "esim": "yes",
+     "says": "Nano-SIM (4FF), Embedded-SIM",
+     "sources": [
+      "ss-a376w-ca"
+     ]
+    },
+    {
+     "region": "United States",
+     "codes": [
+      {
+       "code": "SM-A376U1",
+       "source": "ss-a376u-us"
+      },
+      {
+       "code": "SM-A376U",
+       "source": "ss-a376u-us"
+      }
+     ],
+     "esim": "listed",
+     "says": "A57, A37",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "India",
+     "codes": [
+      {
+       "code": "SM-A376E",
+       "source": "ss-a376e-in"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + SIM 2",
+     "sources": [
+      "ss-a376e-in"
+     ]
+    },
+    {
+     "region": "Kazakhstan",
+     "codes": [
+      {
+       "code": "SM-A376E",
+       "source": "ss-a376e-kz"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + SIM 2",
+     "sources": [
+      "ss-a376e-kz"
+     ]
+    },
+    {
+     "region": "Hong Kong",
+     "codes": [
+      {
+       "code": "SM-A3760",
+       "source": "ss-a3760-hk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + SIM 2",
+     "sources": [
+      "ss-a3760-hk"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A37 with no region note, so the list alone would tell a buyer in India yes. Samsung's Indian product page doesn't mention eSIM.",
+     "sources": [
+      "samsung-list",
+      "ss-a376e-in"
+     ]
+    },
+    {
+     "text": "Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list.",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "text": "On the versions with eSIM, most pages also list “Dual eSIM”: two eSIMs and no SIM card.",
+     "sources": [
+      "ss-a376b-uk"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for the versions with eSIM. With an SM-A376E or SM-A3760, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "ss-a376e-in",
+     "ss-a3760-hk"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Galaxy A37 5G in India. Does it have eSIM?",
+     "a": "Not by Samsung's pages. Samsung India sells the SM-A376E and lists “Nano-SIM (4FF)” and “SIM 1 + SIM 2” for it. The Galaxy A57 5G sold in India does list eSIM.",
+     "sources": [
+      "ss-a376e-in",
+      "ss-a576b-in"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM.",
+     "sources": [
+      "samsung-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-26",
+   "publish_at": "2026-12-26"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a17",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A17 5G",
+   "name": "Galaxy A17",
+   "verdict": "maybe",
+   "title": "Galaxy A17 eSIM: only the A17 5G sold in the US and Canada",
+   "answer": {
+    "text": "Only the A17 5G sold in the US and Canada. Samsung Canada lists eSIM for its SM-A176W, and Samsung's eSIM list names the A17 5G for “Only North America”. The A17 5G sold elsewhere (SM-A176B, in Hong Kong SM-A1760) and the A17 without 5G list SIM cards only.",
+    "sources": [
+     "samsung-list",
+     "ss-a176w-ca",
+     "ss-a176b-uk",
+     "ss-a175f-uk"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Canada",
+     "codes": [
+      {
+       "code": "SM-A176W",
+       "source": "ss-a176w-ca"
+      }
+     ],
+     "esim": "yes",
+     "says": "Nano-SIM (4FF), Embedded-SIM",
+     "sources": [
+      "ss-a176w-ca"
+     ]
+    },
+    {
+     "region": "United States",
+     "codes": [
+      {
+       "code": "SM-A176U1",
+       "source": "ss-a176u-us"
+      },
+      {
+       "code": "SM-A176U",
+       "source": "ss-a176u-us"
+      }
+     ],
+     "esim": "listed",
+     "says": "A17 5G(Only North America)",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "United Kingdom, Ireland and Italy",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-uk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a176b-uk",
+      "ss-a176b-ie",
+      "ss-a176b-it"
+     ]
+    },
+    {
+     "region": "Germany, France, Poland and Spain",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-de"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a176b-de",
+      "ss-a176b-fr",
+      "ss-a176b-pl",
+      "ss-a176b-es"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Türkiye",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-tr"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a176b-tr"
+     ],
+     "translated": true
+    },
+    {
+     "region": "India, Pakistan, Bangladesh, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-in"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a176b-in",
+      "ss-a176b-pk",
+      "ss-a176b-bd",
+      "ss-a176b-id",
+      "ss-a176b-my",
+      "ss-a176b-ph",
+      "ss-a176b-sg",
+      "ss-a176b-th",
+      "ss-a176b-vn"
+     ]
+    },
+    {
+     "region": "Saudi Arabia, the United Arab Emirates and South Africa",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-sa"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a176b-sa",
+      "ss-a176b-ae",
+      "ss-a176b-za"
+     ]
+    },
+    {
+     "region": "Mexico",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-mx"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + microSD",
+     "sources": [
+      "ss-a176b-mx"
+     ]
+    },
+    {
+     "region": "Chile and Colombia",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-cl"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a176b-cl",
+      "ss-a176b-co"
+     ]
+    },
+    {
+     "region": "Australia and Brazil",
+     "codes": [
+      {
+       "code": "SM-A176B",
+       "source": "ss-a176b-au"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "Nano-SIM (4FF)",
+     "sources": [
+      "ss-a176b-au",
+      "ss-a176b-br"
+     ]
+    },
+    {
+     "region": "Hong Kong",
+     "codes": [
+      {
+       "code": "SM-A1760",
+       "source": "ss-a1760-hk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a1760-hk"
+     ]
+    },
+    {
+     "region": "Türkiye, the A17 without 5G",
+     "codes": [
+      {
+       "code": "SM-A175F",
+       "source": "ss-a175f-tr"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a175f-tr"
+     ],
+     "translated": true
+    },
+    {
+     "region": "United Kingdom, Ireland, Indonesia, Malaysia and the Philippines, the A17 without 5G",
+     "codes": [
+      {
+       "code": "SM-A175F",
+       "source": "ss-a175f-uk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a175f-uk",
+      "ss-a175f-ie",
+      "ss-a175f-id",
+      "ss-a175f-my",
+      "ss-a175f-ph"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Mexico is the exception inside North America: Samsung Mexico sells the SM-A176B and lists one SIM card and a memory card, no eSIM.",
+     "sources": [
+      "ss-a176b-mx"
+     ]
+    },
+    {
+     "text": "The A17 without 5G (SM-A175F) is not on Samsung's eSIM list at all.",
+     "sources": [
+      "samsung-list",
+      "ss-a175f-uk"
+     ]
+    },
+    {
+     "text": "“Hybrid” means the second slot takes a SIM card or a memory card, not both. For a trip with two SIM cards, the memory card has to come out.",
+     "sources": [
+      "ss-a176b-uk"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for the A17 5G sold in the US or Canada. With any other A17, use a SIM card abroad.",
+    "sources": [
+     "samsung-list",
+     "ss-a176b-uk"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Galaxy A17 in Türkiye or Europe. Does it have eSIM?",
+     "a": "No page of Samsung's we read says so. The SM-A176B and the SM-A175F sold there list a nano-SIM slot and a slot for a second SIM or a memory card.",
+     "sources": [
+      "ss-a176b-tr",
+      "ss-a176b-uk",
+      "ss-a175f-tr"
+     ]
+    },
+    {
+     "q": "Can I use a travel SIM without taking out my home SIM?",
+     "a": "Where the table says “Hybrid”, yes: put the travel SIM card in the second slot and take the memory card out. The A17 sold in Mexico, with or without 5G, has one SIM slot, so there the home SIM has to come out. Samsung Australia doesn't mention a second slot.",
+     "sources": [
+      "ss-a176b-uk",
+      "ss-a176b-mx",
+      "ss-a175f-mx",
+      "ss-a176b-au"
+     ]
+    }
+   ],
+   "checked": "2026-12-26",
+   "publish_at": "2026-12-26"
+  },
+  {
+   "kind": "model",
+   "slug": "galaxy-a27-5g",
+   "line": "galaxy-a-m-series",
+   "row": "Galaxy A27",
+   "name": "Galaxy A27 5G",
+   "verdict": "maybe",
+   "title": "Galaxy A27 5G eSIM: in North America only, not in Mexico",
+   "answer": {
+    "text": "Only the North American model, for example the SM-A276U1 on Samsung US. Samsung's product pages for the 26 other countries in the table, from the UK and India to Mexico, list SIM cards and no eSIM.",
+    "sources": [
+     "samsung-list",
+     "ss-a276u-us",
+     "ss-a276b-uk",
+     "ss-a276b-in",
+     "ss-a276b-mx"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United States",
+     "codes": [
+      {
+       "code": "SM-A276U1",
+       "source": "ss-a276u-us"
+      }
+     ],
+     "esim": "listed",
+     "says": "A27(Only North America)",
+     "sources": [
+      "samsung-list"
+     ]
+    },
+    {
+     "region": "United Kingdom and Ireland",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-uk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a276b-uk",
+      "ss-a276b-ie"
+     ]
+    },
+    {
+     "region": "Germany, France, Poland and Spain",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-de"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a276b-de",
+      "ss-a276b-fr",
+      "ss-a276b-pl",
+      "ss-a276b-es"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Türkiye",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-tr"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a276b-tr"
+     ],
+     "translated": true
+    },
+    {
+     "region": "India, Pakistan, Bangladesh, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-in"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a276b-in",
+      "ss-a276b-pk",
+      "ss-a276b-bd",
+      "ss-a276b-id",
+      "ss-a276b-my",
+      "ss-a276b-ph",
+      "ss-a276b-sg",
+      "ss-a276b-th",
+      "ss-a276b-vn"
+     ]
+    },
+    {
+     "region": "Saudi Arabia, the United Arab Emirates and South Africa",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-sa"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a276b-sa",
+      "ss-a276b-ae",
+      "ss-a276b-za"
+     ]
+    },
+    {
+     "region": "Mexico",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-mx"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + microSD",
+     "sources": [
+      "ss-a276b-mx"
+     ]
+    },
+    {
+     "region": "Peru",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-pe"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + MicroSD",
+     "sources": [
+      "ss-a276b-pe"
+     ]
+    },
+    {
+     "region": "Chile and Colombia",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-cl"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a276b-cl",
+      "ss-a276b-co"
+     ]
+    },
+    {
+     "region": "Australia and Brazil",
+     "codes": [
+      {
+       "code": "SM-A276B",
+       "source": "ss-a276b-au"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "Nano-SIM (4FF)",
+     "sources": [
+      "ss-a276b-au",
+      "ss-a276b-br"
+     ]
+    },
+    {
+     "region": "Hong Kong",
+     "codes": [
+      {
+       "code": "SM-A2760",
+       "source": "ss-a2760-hk"
+      }
+     ],
+     "esim": "unlisted",
+     "says": "SIM 1 + Hybrid (SIM or MicroSD)",
+     "sources": [
+      "ss-a2760-hk"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Samsung's eSIM list names the A27 with the note “Only North America”. Mexico isn't covered by it: Samsung Mexico lists one SIM card and a memory card.",
+     "sources": [
+      "samsung-list",
+      "ss-a276b-mx"
+     ]
+    },
+    {
+     "text": "“Hybrid” means the second slot takes a SIM card or a memory card, not both. For a trip with two SIM cards, the memory card has to come out.",
+     "sources": [
+      "ss-a276b-uk"
+     ]
+    },
+    {
+     "text": "For a Galaxy A phone with eSIM in nearly every country, look at the A57 5G. The A37 5G has it in most countries, but not in India.",
+     "sources": [
+      "samsung-list",
+      "ss-a576b-uk",
+      "ss-a376e-in"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for the North American model. With any other version, use a SIM card abroad.",
+    "sources": [
+     "samsung-list",
+     "ss-a276b-uk"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my Galaxy A27 5G in Europe. Does it have eSIM?",
+     "a": "No page of Samsung's we read says so. The European SM-A276B is not on Samsung's eSIM list, and the pages for the UK, Ireland, Germany, France, Poland and Spain list a nano-SIM slot and a slot for a second SIM or a memory card.",
+     "sources": [
+      "samsung-list",
+      "ss-a276b-uk",
+      "ss-a276b-de"
+     ]
+    },
+    {
+     "q": "Can I use a travel SIM without taking out my home SIM?",
+     "a": "Where the table says “Hybrid”, yes: put the travel SIM card in the second slot and take the memory card out. The versions sold in Mexico and Peru have one SIM slot, so there the home SIM has to come out. Samsung Australia doesn't mention a second slot.",
+     "sources": [
+      "ss-a276b-uk",
+      "ss-a276b-mx",
+      "ss-a276b-pe",
+      "ss-a276b-au"
+     ]
+    }
+   ],
+   "checked": "2026-12-26",
+   "publish_at": "2026-12-26"
+  },
+  {
+   "kind": "model",
+   "slug": "honor-x9d",
+   "line": "honor",
+   "row": "Honor X9d",
+   "name": "Honor X9d",
+   "short": "X9d",
+   "verdict": "maybe",
+   "title": "Honor X9d eSIM: on Honor's list, not on its product pages",
+   "answer": {
+    "text": "Check the phone before you buy an eSIM. Honor's eSIM list names the X9d, but its product pages in all 12 countries we read list two nano-SIM cards and no eSIM.",
+    "sources": [
+     "honor-esim",
+     "honor-spec-x9d-my",
+     "honor-spec-x9d-ph"
+    ]
+   },
+   "rows": [
+    {
+     "region": "No country named (Honor's eSIM page)",
+     "codes": [],
+     "esim": "listed",
+     "says": "HONOR X8c/HONOR X9c/HONOR X9d",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "region": "Malaysia, the Philippines and Singapore",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9d-my",
+      "honor-spec-x9d-ph",
+      "honor-spec-x9d-sg"
+     ]
+    },
+    {
+     "region": "Hong Kong and Thailand",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM. SIM Card 2: Nano SIM",
+     "sources": [
+      "honor-spec-x9d-hk",
+      "honor-spec-x9d-th"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Pakistan and Sri Lanka",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9d-pk",
+      "honor-spec-x9d-lk"
+     ]
+    },
+    {
+     "region": "Saudi Arabia and the United Arab Emirates",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9d-sa-en",
+      "honor-spec-x9d-ae-en"
+     ]
+    },
+    {
+     "region": "Egypt",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM. SIM Card 2: Nano SIM",
+     "sources": [
+      "honor-spec-x9d-eg"
+     ],
+     "translated": true
+    },
+    {
+     "region": "South Africa",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9d-za"
+     ]
+    },
+    {
+     "region": "Ireland",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9d-ie"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "Honor's own note under its list: “Depending on the country of origin, eSIM may not be supported even if your device is listed above.”",
+     "sources": [
+      "honor-esim"
+     ]
+    },
+    {
+     "text": "When a product page includes eSIM, Honor writes it on the SIM line: the Malaysian Honor 400 page says “Nano SIM card/eSIM” for SIM 2. The Malaysian X9d page says “Nano SIM card”.",
+     "sources": [
+      "honor-spec-400-my",
+      "honor-spec-x9d-my"
+     ]
+    },
+    {
+     "text": "Same case for the X9c and X8c: listed, but no eSIM on their product pages.",
+     "sources": [
+      "honor-esim",
+      "honor-spec-x9c-my",
+      "honor-spec-x8c-ph"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps only work if your X9d shows Add eSIM. If it doesn't, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "honor-esim",
+     "honor-spec-x9d-my"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my X9d in Malaysia or the Philippines. Does it have eSIM?",
+     "a": "Honor's pages for both countries list two nano-SIM cards and no eSIM. Before you pay for a travel eSIM, look for Add eSIM in Settings → Mobile network → SIM management.",
+     "sources": [
+      "honor-spec-x9d-my",
+      "honor-spec-x9d-ph",
+      "honor-esim"
+     ]
+    },
+    {
+     "q": "Which Honor phones list eSIM on their product pages?",
+     "a": "On the pages we read: Honor 400, 600, 200 and 90, Magic7 Pro, Magic8 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only.",
+     "sources": [
+      "honor-spec-400-uk",
+      "honor-spec-600-global",
+      "honor-spec-200-global",
+      "honor-spec-90-global",
+      "honor-spec-magic7-pro-uk",
+      "honor-spec-magic8-pro-global",
+      "honor-spec-magic8-lite-uk",
+      "honor-spec-400-lite-uk",
+      "honor-spec-600-lite-uk"
+     ]
+    }
+   ],
+   "checked": "2026-12-26",
+   "publish_at": "2026-12-26"
+  },
+  {
+   "kind": "model",
+   "slug": "vivo-v60",
+   "line": "vivo",
+   "row": "vivo V60",
+   "name": "vivo V60",
+   "short": "V60",
+   "verdict": "maybe",
+   "title": "vivo V60 eSIM: only in the Middle East and Africa",
+   "answer": {
+    "text": "Only if it was sold in the Middle East or Africa. vivo's pages give eSIM on the V60 in 11 countries, from the Emirates to Kenya. In India and Southeast Asia they list two nano-SIM cards.",
+    "sources": [
+     "vivo-list",
+     "vivo-v60-carriers",
+     "vivo-spec-v60-in",
+     "vivo-spec-v60-my"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Saudi Arabia and the United Arab Emirates",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v60-sa",
+      "vivo-spec-v60-ae"
+     ]
+    },
+    {
+     "region": "Egypt",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v60-eg"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Ghana, Kenya and Nigeria",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v60-gh",
+      "vivo-spec-v60-ke",
+      "vivo-spec-v60-ng"
+     ]
+    },
+    {
+     "region": "Bahrain, Kuwait, Oman, Qatar and Tanzania",
+     "codes": [],
+     "esim": "yes",
+     "says": "All the above-listed carriers support eSIM service on this model",
+     "sources": [
+      "vivo-v60-carriers"
+     ]
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v60-in"
+     ]
+    },
+    {
+     "region": "Bangladesh, Nepal and Pakistan",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v60-bd",
+      "vivo-spec-v60-np",
+      "vivo-spec-v60-pk"
+     ]
+    },
+    {
+     "region": "Malaysia, the Philippines and Singapore",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v60-my",
+      "vivo-spec-v60-ph",
+      "vivo-spec-v60-sg"
+     ]
+    },
+    {
+     "region": "Indonesia, Thailand and Vietnam",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v60-id",
+      "vivo-spec-v60-th",
+      "vivo-spec-v60-vn"
+     ]
+    },
+    {
+     "region": "Hong Kong, Russia and Türkiye",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v60-hk",
+      "vivo-spec-v60-ru",
+      "vivo-spec-v60-tr"
+     ],
+     "translated": true
+    }
+   ],
+   "facts": [
+    {
+     "text": "vivo's list of eSIM phones says “Only supported in Middle East and Africa” for the V60. Its global specs page is narrower: eSIM for Saudi Arabia, the UAE, Nigeria and Kenya, “2 nano SIMs” for “Others”.",
+     "sources": [
+      "vivo-list",
+      "vivo-spec-v60-en"
+     ]
+    },
+    {
+     "text": "For Egypt and Ghana, eSIM is on vivo's own page for the country. For Bahrain, Kuwait, Oman, Qatar and Tanzania it is only on vivo's carrier list: there, check that the phone offers to add an eSIM before you pay.",
+     "sources": [
+      "vivo-v60-carriers",
+      "vivo-spec-v60-eg",
+      "vivo-spec-v60-gh"
+     ]
+    },
+    {
+     "text": "The V60 Lite 5G is another phone: vivo lists it with no region limit.",
+     "sources": [
+      "vivo-list"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for a V60 sold in the Middle East or Africa. With any other V60, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "vivo-list",
+     "vivo-spec-v60-in"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my V60 in India. Does it have eSIM?",
+     "a": "Not by vivo's pages. The Indian specs page lists two nano-SIM cards, and vivo's eSIM list limits the V60 to the Middle East and Africa.",
+     "sources": [
+      "vivo-spec-v60-in",
+      "vivo-list"
+     ]
+    },
+    {
+     "q": "Can the V60 run two SIM cards and an eSIM together?",
+     "a": "No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line.",
+     "sources": [
+      "vivo-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-26",
+   "publish_at": "2026-12-26"
   }
  ]
 }

@@ -284,7 +284,8 @@ class Build:
         for i, p in enumerate(self.data["phones"]):
             if p["slug"] == "iphone-mainland-china":
                 continue
-            own = {x["row"]: x["url"] for x in self.exact_for(p)} if p["url"] else {}
+            # the page of a model, also under the page's own name ("Galaxy A17": both the 5G and the 4G phone)
+            own = {k: x["url"] for x in self.exact_for(p) for k in (x["name"], x["row"])} if p["url"] else {}
             for m in p.get("models", []):
                 idx.append([m["name"], i, m.get("note", "")] + ([own[m["name"]]] if m["name"] in own else [""] if m.get("verdict") else [])
                            + ([m["verdict"]] if m.get("verdict") else []))
@@ -305,12 +306,18 @@ class Build:
             {"line": p["line"], "verdict": p["verdict"], "name": p["name"], "url": p["url"],
              **({"reason": p["reason"]} if p.get("reason") else {})} for p in self.data["phones"]
         ]
+        # Many rows share a note: each sentence is written once, a row holds its number (0 = no note)
+        models = self.model_index()
+        notes = list(dict.fromkeys([""] + [m[2] for m in models]))
+        for m in models:
+            m[2] = notes.index(m[2])
         D = {
             "lines": lines,
             "reason": reason,
             "checked": nice_date(self.checked),
             "steps": {b: self.steps(b, with_cites=False) for b in BRAND_ORDER},
-            "models": self.model_index(),
+            "models": models,
+            "notes": notes,
             "codes": {c["stem"]: c["name"] for c in self.codes["samsung"]},
             "how": "/methodology/samsung-model-numbers/",
         }
@@ -491,7 +498,7 @@ class Build:
             msrc = list(dict.fromkeys(s for m in models for s in m["sources"]))
             table_html = (f'<h2 id="models">Model by model</h2><p class="hint">{len(models)} model{"s" if len(models) > 1 else ""}: {e(summary)}.{self.cite(msrc)}'
                           + (f" {e(cn['text'])}{self.cite([s for s in cn['sources'] if s not in msrc])}" if cn else "") + "</p>"
-                          + self.model_table(models, link={x["row"]: x["url"] for x in singles}))
+                          + self.model_table(models, link={k: x["url"] for x in singles for k in (x["name"], x["row"])}))
             if singles:
                 table_html += ('<p class="singles"><span>One page per model</span>'
                                + "".join(f'<a href="{x["url"]}">{e(x["name"])}</a>' for x in singles) + "</p>")
@@ -681,9 +688,20 @@ class Build:
     def exact_table(self, x):
         """Model numbers and regions. Samsung's list names regions, not model numbers, so its rows are
         regions with the model numbers read on Samsung's shop there; Apple and Google rows are model numbers.
-        A one-brand line (Nothing, Honor, vivo) has rows by country of sale with the words of the maker's page for it."""
+        A one-brand line (Nothing, Honor, vivo) has rows by country of sale with the words of the maker's page for it;
+        so has a Galaxy whose Samsung product pages were read country by country, with the model number sold there."""
         c = self.cite
         maker = self.exact_maker(x)
+        if self.by_country(x):
+            rows = []
+            for r in x["rows"]:
+                w, cls = self.EXACT_ESIM[r["esim"]]
+                codes = '<ul class="codes">' + "".join(f'<li><code>{e(cd["code"])}</code></li>' for cd in r["codes"]) + "</ul>"
+                rows.append(f'<tr><th scope="row" data-l="Sold in">{e(r["region"])}</th><td data-l="Model number">{codes}</td>'
+                            f'<td data-l="eSIM"><span class="pill {cls}">{w}</span></td>'
+                            f'<td data-l="Samsung says">{self.exact_says(r)}{c(self.row_ids(r))}</td></tr>')
+            head = "".join(f'<th scope="col">{h}</th>' for h in ("Sold in", "Model number", "eSIM", "Samsung says"))
+            return f'<div class="mt x1"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
         if maker:
             rows = []
             for r in x["rows"]:
@@ -717,6 +735,15 @@ class Build:
             head = f'<th scope="col">Model number</th><th scope="col">{where}</th><th scope="col">eSIM</th><th scope="col">SIM</th>'
         return f'<div class="mt x1"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
 
+    def by_country(self, x):
+        """A Samsung page whose rows are countries of sale, each with the SIM line of Samsung's product page there."""
+        return self.line_by_slug[x["line"]]["brand"] == "samsung" and any(r.get("says") for r in x["rows"])
+
+    @staticmethod
+    def row_ids(r):
+        """The sources of a table row: the pages behind the words, then those behind the model numbers."""
+        return list(dict.fromkeys(r["sources"] + [cd["source"] for cd in r["codes"] if cd.get("source")]))
+
     def exact_says(self, r):
         """The maker's words, in quotation marks unless we translated them."""
         return f'{e(r["says"])} <span class="soon">· our translation</span>' if r.get("translated") else f'“{e(r["says"])}”'
@@ -729,6 +756,16 @@ class Build:
     def exact_plate(self, x):
         """What to look for, at a glance: the model numbers (Apple, Google), the regions Samsung lists, or
         the countries of sale (a one-brand line)."""
+        if self.by_country(x):
+            # many countries: count them (source ids end in the country), name a lone country or a few exceptions
+            chips = ""
+            for k, words in (("yes", "eSIM"), ("listed", "on Samsung's eSIM list"), ("unlisted", "no eSIM listed")):
+                rows = [r for r in x["rows"] if r["esim"] == k]
+                n = len({s.rsplit("-", 1)[1] for r in rows for s in self.row_ids(r) if s.startswith("ss-")})
+                labels = [r["region"] for r in rows] if n <= 3 else [f"{n} countries"]
+                cls = ' class="x"' if k == "unlisted" else ""
+                chips += "".join(f"<li{cls}>{e(g)}: {words}</li>" for g in labels)
+            return f'<div class="plate"><span>eSIM by country of sale</span><ul>{chips}</ul></div>'
         if self.exact_maker(x):
             off = {"no": "no eSIM", "unlisted": "not listed"}
             chips = "".join(f'<li class="x">{e(r["region"])}: {off[r["esim"]]}</li>' if r["esim"] in off else f'<li>{e(r["region"])}</li>'
@@ -752,11 +789,12 @@ class Build:
         brand = p["brand"]
         bi = self.maker_info(p)
         generic = self.exact_maker(x)  # one-brand line: by country of sale, the maker's own answer
+        country = generic or self.by_country(x)  # rows are countries of sale
         maker = generic or self.MAKER_NAME[brand]
         v = x.get("verdict") or p["verdict"]
         name = x["name"]
-        # The answer for one phone of a one-brand line is the maker's, not the partner's list
-        sources_html = self.source_list(self.exact_ids(x), verdicts=not generic)  # sets citation numbers
+        # The answer read country by country is the maker's, not the partner's list
+        sources_html = self.source_list(self.exact_ids(x), verdicts=not country)  # sets citation numbers
         c = self.cite
         intro = {"apple": f"Apple's model numbers for the {e(name)}, where Apple says each is sold, and the SIM setup Apple gives.",
                  "google": f"Google's model codes for the {e(name)}, with the version label Google gives, and the SIM setup on its spec sheet.",
@@ -764,7 +802,12 @@ class Build:
                             "Samsung's list names regions, not model numbers.",
                  "other": f"What {maker}'s product page for each country, or its {bi.get('exact_where', 'support centre')}, says about eSIM on the {e(x.get('short', name))}. "
                           "The country is where the phone was sold, not where you use it."}[brand]
-        if generic and any(r["esim"] == "unlisted" for r in x["rows"]):
+        if country and not generic:
+            intro = (f"The SIM line on Samsung's product page for the {e(name)} in each country, with the model number sold there. "
+                     "The country is where the phone was sold, not where you use it.")
+            if any(r["esim"] == "listed" for r in x["rows"]):
+                intro += " “Listed” means the product page gives no SIM details and the answer comes from Samsung's eSIM list."
+        if country and any(r["esim"] == "unlisted" for r in x["rows"]):
             intro += " “Not listed” means the page names the SIM cards and doesn't mention eSIM."
         facts = "".join(f"<li>{e(f['text'])}{c(f['sources'])}</li>" for f in x["facts"])
         if generic:
@@ -800,9 +843,9 @@ class Build:
 <p class="line">{e(name)}</p>
 <p>{e(x["answer"]["text"])}{c(x["answer"]["sources"])}</p>
 {self.exact_plate(x)}
-<p class="meta">Checked {nice_date(x["checked"])} · {f'<a href="{p["url"]}">every {generic} phone</a>' if generic else f'verdict of the <a href="{p["url"]}">{e(p["line"])}</a> line'}</p>
+<p class="meta">Checked {nice_date(x["checked"])} · {f'<a href="{p["url"]}">every {generic} phone</a>' if generic else "Samsung's answer, country by country" if country else f'verdict of the <a href="{p["url"]}">{e(p["line"])}</a> line'}</p>
 </div>
-<h2 id="codes">{"Country by country" if generic else "Model numbers and regions"}</h2>
+<h2 id="codes">{"Country by country" if country else "Model numbers and regions"}</h2>
 <p class="hint">{intro}</p>
 {self.exact_table(x)}
 <ul class="facts">{facts}</ul>
@@ -821,7 +864,7 @@ class Build:
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": strip(q_), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q_, a, _ in faq]}
         title = x["title"]
-        desc = (f"{title}. What {maker}'s own pages say country by country, and a 30-second check." if generic else
+        desc = (f"{title}. What {maker}'s own pages say country by country, and a 30-second check." if country else
                 f"{title}. {maker}'s model numbers by region, a 30-second check on the phone, and use abroad.")
         self.page(x["url"], f"{title} | eSIM.win" if len(title) <= 55 else title, desc, body, current="/phones/",
                   jsonld=[bl, faq_ld], lastmod=max(x["checked"], x["publish_at"]), css=["phones.css"])
@@ -879,7 +922,7 @@ class Build:
         dep = sum(1 for m in models if m["esim"] in ("depends", "listed"))
         none = n - yes - dep
         count = {"apple": f"{yes} of the {n} iPhones in the table have eSIM. {part} of those also exist in a version without it, sold in China mainland and often in Hong Kong and Macao: the table marks its model number “no eSIM”. The other {none} have no eSIM in any version.",
-                 "samsung": f"{yes} of the {n} Galaxy entries in the table are on Samsung's eSIM list without a region note, {dep} are listed for certain regions only, and {none} are not on the list. Samsung adds that eSIM can depend on the country the phone comes from.",
+                 "samsung": f"{yes} of the {n} Galaxy entries in the table are on Samsung's eSIM list with no region limit we know of, {dep} have eSIM only in the versions sold in certain countries, and {none} are not on the list. Samsung adds that eSIM can depend on the country the phone comes from.",
                  "google": f"{yes} of the {n} Pixel phones in the table support eSIM in every version listed. {dep} older ones depend on where or from which carrier the phone was bought, and {none} have no eSIM."}[brand]
         faq = [(h1, count, []),
                (bi["find"].get("q", "How do I find which model I have?"), e(bi["find"]["text"]), bi["find"]["sources"]),
@@ -1179,7 +1222,12 @@ class Build:
 
     def methodology(self):
         cr, ld = self.crumbs([("How we check", "/methodology/")])
-        srcs = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a></li>' for s in self.src.values())
+        # The product pages read country by country are too many to list here: one line per maker
+        by_country = {"ss-": "Samsung", "honor-spec-": "Honor", "vivo-spec-": "vivo"}
+        srcs = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a></li>'
+                       for i, s in self.src.items() if not i.startswith(tuple(by_country)))
+        for name in by_country.values():
+            srcs += f"<li>{name}'s own product pages, one per phone and country, each linked on the page of its phone.</li>"
         body = f"""{cr}
 <h1>How we check</h1>
 <p class="lede">Where each verdict comes from, what we add, and how to tell us about a mistake.</p>
@@ -1432,13 +1480,18 @@ Rates used: web browsing 15 MB an hour, a photo upload 5 MB, an email with attac
             ref = lambda s_: " " + "".join(f"[{num[i]}]" for i in s_) if s_ else ""
             maker = self.exact_maker(x)
             L = [f"### {x['name']}", f"Page: {SITE}{x['url']}. "
-                 + (f"Verdict: {WORD[x['verdict']]}." if maker else f"Verdict of the {p['line']} line: {WORD[p['verdict']]}.") + f" Checked {x['checked']}.",
+                 + (f"Verdict: {WORD[x['verdict']]}." if x.get("verdict") else f"Verdict of the {p['line']} line: {WORD[p['verdict']]}.") + f" Checked {x['checked']}.",
                  f"{x['title']}. {x['answer']['text']}{ref(x['answer']['sources'])}",
-                 f"Country by country (sold in | eSIM | {maker} says):" if maker else "Model numbers and regions (sold in | model numbers | eSIM | SIM):"]
+                 f"Country by country (sold in | eSIM | {maker} says):" if maker else
+                 "Country by country (sold in | model number | eSIM | Samsung says):" if self.by_country(x) else "Model numbers and regions (sold in | model numbers | eSIM | SIM):"]
             for r in x["rows"]:
                 if maker:
                     L.append(f"- {r['region']} | {self.EXACT_ESIM[r['esim']][0]} | "
                              + (f"{r['says']} (our translation)" if r.get("translated") else f"“{r['says']}”") + ref(r["sources"]))
+                    continue
+                if self.by_country(x):
+                    L.append(f"- {r['region']} | {', '.join(cd['code'] for cd in r['codes'])} | {self.EXACT_ESIM[r['esim']][0]} | "
+                             + (f"{r['says']} (our translation)" if r.get("translated") else f"“{r['says']}”") + ref(self.row_ids(r)))
                     continue
                 cs = "; ".join(cd["code"] + (f" ({cd['page']})" if cd.get("page") else "") for cd in r["codes"]) or r.get("codes_text", "not checked")
                 L.append(f"- {r['region'] or 'no region given'}" + (f" ({r['model']})" if r.get("model") else "") + f" | {cs} | {self.EXACT_ESIM[r['esim']][0]}"

@@ -106,6 +106,10 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - Honor's eSIM Transfer list (models and carriers): not used.
 - Exact pages, read 2026-12-25 (specification page of each country site, field "SIM Card"): Magic7 Pro on 13 country sites, Honor 400 on 15, Honor 400 Lite on 15, X9c on 11, plus Honor Global for the last two. Australia, New Zealand and Egypt redirect to another page and are not in the tables; the UK and Mexican sites have no X9c page; the German site has no Magic7 Pro page any more.
 - Honor X9c: Honor's eSIM list names it, all 11 country pages and the global page list two nano-SIM cards. Honor doesn't say which version it means, so the page says Check.
+- Exact page, read 2026-12-26: X9d on 12 country sites plus Honor Global, two nano-SIM cards on all of them although Honor's eSIM list names it, so the page says Check. The UK, German, French, Spanish, Italian, Polish, Turkish, Mexican, Colombian, Peruvian, Chilean and Indonesian sites have no X9d page (404).
+- Honor X8c: same case on Honor Global, the Philippines and the UAE (two "Nano Card", no eSIM; Malaysia 404). Row changed from Yes to Check on 2026-12-26, no page of its own.
+- Honor 600 Lite: Honor's UK and global pages say "The European model Luna-N31A and Luna-N31C support eSim". Row changed from Yes to Check on 2026-12-26.
+- Checked the same day, SIM line with eSIM: Magic8 Pro, 600, 200 and 90 (Honor Global), Magic8 Lite (UK).
 - Honor 400 Lite: Honor's pages call the eSIM version "European model Amber-N31C1". Where that name shows on the phone or the box: not on Honor's pages.
 - Two eSIMs at once: the Magic7 Pro's spec pages list "eSIM1+eSIM2", while Honor's eSIM guide says one at a time. The page gives both.
 
@@ -116,6 +120,9 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - Exact pages, read 2026-12-25 (specs page of each country site, field "Card Slot"): V50 on 23 country sites, V27 on 10 plus vivo Global. vivo's Italian V50 page lists two nano-SIM cards without eSIM although its carrier list names four Italian carriers: said on the page. Not used: vivo Global's V50 page (two nano-SIM cards, no country named). The Spanish, Polish, German, Moroccan, Pakistani and Kazakh sites show no specs for the V50.
 - vivo V27: not on vivo's eSIM list, no page says "not supported" in words. The answer No rests on the list and on two nano-SIM cards on every page read.
 
+- vivo V60, read 2026-12-26: specs pages of 19 country sites, vivo Global and its carrier list (in a browser: 10 countries, Tanzania to Bahrain). Ghana's page lists eSIM although the carrier list has no carrier there; Qatar, Kuwait, Oman, Bahrain and Tanzania are on the carrier list only. The South African, Mexican, Colombian, Peruvian, Chilean and EU sites show no V60 specs; Taiwan's page names no SIM type; the Kazakh page splits the countries like vivo Global. Not used.
+- vivo V40 Lite: its carrier list is a picture. No page yet.
+
 ### Nothing (page from 4 Dec)
 - Re-read 2026-12-24 in a browser. Nothing changed its English support answer for the Phone (3a) Pro on 23 Dec 2026, from "only in versions sold in Japan" (read 3 Dec) to "all markets except India"; its product pages in India and Australia and on the international store say the same. The German, French, Spanish, Italian and Japanese versions of that support page still carry the old answer. Our table was wrong for that phone until this update.
 - Nothing Phone (4a) Pro: no eSIM answer on the support centre, but the product pages in the US, UK, Germany, Australia, India and Japan give one ("Yes (Excluding India)"): in the table since 24 Dec 2026.
@@ -125,3 +132,10 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - Whether any Nothing phone sold in mainland China exists or has eSIM: no Nothing page read says so.
 - How to add an eSIM and where to find the EID: no Nothing support page found. The 30-second check sends readers to the table, then to Settings.
 - CMF watches: not phones.
+
+### Samsung Galaxy A by country of sale (exact pages from 26 Dec)
+- Read 2026-12-26: Samsung's product page for the A57, A37, A27, A17 5G and A17 in every country whose sitemap lists one, fields "SIM size" and "SIM Slot Type". The pages give more than Samsung's eSIM list: the list names the A57 and A37 with no region note, while the product pages for Hong Kong (A57, A37), India and Kazakhstan (A37) list two SIM cards only.
+- "Not listed" and not "No": those pages name the SIM cards and never say eSIM is missing.
+- US shop pages give the model numbers (unlocked SM-A576U1, SM-A376U1, SM-A276U1, SM-A176U1; carrier versions SM-A576U, SM-A376U, SM-A176U) and no SIM details: the row says Listed, from Samsung's eSIM list. No product page found on Samsung's Korean site.
+- Read and not shown, to keep the tables short: Portugal, Romania, Czechia, Hungary, Israel, Argentina, New Zealand, the Levant and the African regional sites, Kazakhstan for the A57 (eSIM), the A27 and the A17 without 5G (no eSIM), and Italy for the A27 (same answers as their neighbours), and Taiwan for the A27 and A17 5G (same as Hong Kong). Argentina lists "Dual SIM / SIM 1 + eSIM" for the A57 and A37.
+- Samsung Mexico and Peru list one SIM slot plus a memory card for the A27 (Mexico also for the A17 5G). Mexico is in North America, but its page lists no eSIM.

@@ -4,8 +4,8 @@
  "url": "https://esim.win/data/",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
- "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 25 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
- "checked": "2026-12-25",
+ "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 26 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
+ "checked": "2026-12-26",
  "verdicts": {
   "yes": "eSIM in essentially all retail versions of the line",
   "check": "depends on the exact version, for example the country of sale: test the phone",
@@ -290,10 +290,20 @@
    "brand": "Samsung",
    "model_line": "Other Galaxy A / M series",
    "verdict": "check",
-   "checked": "2026-12-03",
+   "checked": "2026-12-26",
    "page": "https://esim.win/phones/galaxy-a-m-series/",
    "sources": [
-    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/"
+    "https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/",
+    "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/",
+    "https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a5760zactgy/",
+    "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/",
+    "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/",
+    "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/",
+    "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkaltm/",
+    "https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176wzkaxac/",
+    "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/",
+    "https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkrltm/",
+    "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/"
    ]
   },
   {
@@ -450,12 +460,16 @@
    "brand": "Other",
    "model_line": "Honor Magic5 / 90 or newer",
    "verdict": "check",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "page": "https://esim.win/phones/honor/",
    "sources": [
     "https://www.honor.com/global/tech/honor-esim/",
+    "https://www.honor.com/uk/phones/honor-600-lite/spec/",
     "https://www.honor.com/uk/phones/honor-400-lite/spec/",
-    "https://www.honor.com/my/phones/honor-x9c/spec/"
+    "https://www.honor.com/my/phones/honor-x9d/spec/",
+    "https://www.honor.com/my/phones/honor-x9c/spec/",
+    "https://www.honor.com/ph/phones/honor-x8c/spec/",
+    "https://www.honor.com/ae-en/phones/honor-x8c/spec/"
    ]
   },
   {
@@ -470,10 +484,12 @@
    "brand": "Other",
    "model_line": "Vivo X90 or newer",
    "verdict": "check",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "page": "https://esim.win/phones/vivo/",
    "sources": [
     "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
+    "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179",
+    "https://www.vivo.com/in/products/param/v60",
     "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027",
     "https://www.vivo.com/in/products/param/v50",
     "https://www.vivo.com/in/products/param/v27"

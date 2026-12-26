@@ -9,7 +9,7 @@
 .mt tbody th small{display:block;font:400 .8rem/1.45 var(--body);color:var(--muted);margin-top:.35rem}
 .mt .pill{display:inline-block;white-space:nowrap}
 .codes{list-style:none;margin:0;padding:0;display:grid;gap:.25rem;color:var(--muted);font-size:.84rem;line-height:1.4}
-.codes code{color:var(--ink);font-weight:600;background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:0 .3rem;margin-right:.15rem}
+.codes code{white-space:nowrap;color:var(--ink);font-weight:600;background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:0 .3rem;margin-right:.15rem}
 .codes .x code{color:var(--no);border-color:currentColor}
 .codes b{font:700 .72rem/1 var(--mono);text-transform:uppercase;color:var(--no)}
 @media (max-width:40rem){

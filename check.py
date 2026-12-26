@@ -372,8 +372,10 @@ def check_model_pages(D, locs):
                 fail(f"{p['slug']}: no models[] (W1 version 2)")
             if p["publish_at"]:
                 per_day[p["publish_at"]] = per_day.get(p["publish_at"], 0) + 1
+        # rows whose page has Samsung's answer country by country may carry a verdict of their own
+        by_country = {x["row"] for x in phones.get("exact", []) if x["line"] == p["slug"] and any(r.get("says") for r in x["rows"])}
         for m in p.get("models", []):
-            if set(m) - {"name", "codes", "esim", "dual", "note", "sources"} - ({"verdict"} if p.get("maker") else set()):
+            if set(m) - {"name", "codes", "esim", "dual", "note", "sources"} - ({"verdict"} if p.get("maker") or m["name"] in by_country else set()):
                 fail(f"{p['slug']}/{m.get('name')}: unexpected fields {sorted(set(m))}")
             if m.get("esim") not in esims:
                 fail(f"{p['slug']}/{m.get('name')}: bad esim value {m.get('esim')!r}")
@@ -641,6 +643,14 @@ def check_exact(D, locs, review, today=None):
                 ok = row["esim"] == "depends" and "every country except " + " and ".join(no) + "," in note
             if not ok or row.get("verdict") != (x["verdict"] if x["verdict"] in ("yes", "no") else None):
                 fail(f"{where}: verdict, countries and the {p['slug']} table disagree (yes: {yes}, no: {no}, table: {note!r})")
+        country = brand == "samsung" and any(r.get("says") for r in x["rows"])  # build.py Build.by_country
+        if country:
+            off = [r["region"] for r in x["rows"] if r["esim"] == "unlisted"]
+            v = x.get("verdict")
+            ok = {"yes": len(off) <= 1 and row["esim"] == ("depends" if off else "yes"),
+                  "maybe": bool(off) and row["esim"] == "depends"}.get(v, False)
+            if not ok or row.get("verdict") != ("yes" if v == "yes" else None) or any(o not in row.get("note", "") for o in off if v == "yes"):
+                fail(f"{where}: verdict, countries and the {p['slug']} table disagree (verdict {v}, no eSIM line in: {off}, table: {row.get('note')!r})")
         for r in () if mk else x["rows"]:
             if r.get("esim") not in EXACT_ESIM:
                 fail(f"{where}: bad esim value {r.get('esim')!r}")
@@ -652,9 +662,18 @@ def check_exact(D, locs, review, today=None):
             if brand == "samsung":
                 for cd in r["codes"]:
                     u = src.get(cd.get("source"), {}).get("url", "").lower()
-                    if not cd.get("page") or cd["code"][:7].lower() not in u:
+                    if (not cd.get("page") and not country) or cd["code"][:7].lower() not in u:
                         fail(f"{where}: {cd['code']} needs the Samsung shop page that names it")
-                if r["esim"] not in ("listed", "unlisted"):
+                if country:
+                    # the SIM line of Samsung's product page in that country; "listed" = only Samsung's eSIM list says so
+                    if not r.get("says") or not r["codes"]:
+                        fail(f"{where}: row {r['region']} needs Samsung's words (says) and the model number sold there")
+                    has = bool(re.search(r"e-?sim|embedded", r.get("says", ""), flags=re.I))
+                    if r["esim"] not in ("yes", "unlisted", "listed") or (r["esim"] != "listed" and has != (r["esim"] == "yes")):
+                        fail(f"{where}: row {r['region']}: {r['esim']} doesn't match the words {r.get('says')!r}")
+                    if r["esim"] == "listed" and "samsung-list" not in r["sources"]:
+                        fail(f"{where}: row {r['region']}: listed needs Samsung's eSIM list")
+                elif r["esim"] not in ("listed", "unlisted"):
                     fail(f"{where}: Samsung rows say listed or unlisted (Samsung's list names regions)")
             else:
                 if not r.get("sim"):
@@ -671,7 +690,7 @@ def check_exact(D, locs, review, today=None):
             mine = [cd["code"] for r in x["rows"] for cd in r["codes"]]
             if sorted(mine) != sorted(pcodes):
                 fail(f"{where}: model numbers {sorted(mine)} differ from the {p['slug']} table {sorted(pcodes)}")
-        elif row["esim"] == "depends" and row.get("note"):
+        elif row["esim"] == "depends" and row.get("note") and not country:
             for r in x["rows"]:
                 if r["esim"] == "listed" and r["region"] not in row["note"] and not r.get("model"):
                     fail(f"{where}: {r['region']} listed, but the {p['slug']} table says: {row['note']}")
@@ -704,7 +723,11 @@ def check_exact(D, locs, review, today=None):
         if not art:
             fail(f"{rel}: no <article class=\"exact\">")
             continue
-        words = len(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>.*?</sup>", "", art.group(1), flags=re.S))).split())
+        # The country table of a Galaxy is data, up to 14 rows: there the limit is on the text around it
+        prose = re.sub(r"<table>.*?</table>", "", art.group(1), flags=re.S) if country else art.group(1)
+        words = len(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>.*?</sup>", "", prose, flags=re.S))).split())
+        if country and len(x["rows"]) > 14:
+            fail(f"{rel}: {len(x['rows'])} rows, merge countries with the same words (at most 14)")
         if not EXACT_WORDS[0] <= words <= EXACT_WORDS[1]:
             fail(f"{rel}: {words} words (want {EXACT_WORDS[0]} to {EXACT_WORDS[1]})")
         tb = re.search(r'<div class="mt x1"><table>(.*?)</table></div>', t, flags=re.S)
