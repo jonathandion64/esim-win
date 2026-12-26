@@ -208,3 +208,31 @@ test("Honor and vivo phones with a page of their own: the maker's answer, howeve
   assert.match(C.match("honor 400 lite").model.note, /European model/);
   assert.match(C.match("honor x9c").model.note, /no eSIM/);
 });
+
+test("Galaxy A phones answered country by country, and the X9d and V60", () => {
+  const cases = {
+    "Galaxy A57": ["Galaxy A57", "yes"],
+    "samsung a57 5g": ["Galaxy A57", "yes"],
+    "Galaxy A37 5G": ["Galaxy A37", "maybe"],
+    "Galaxy A27 5G": ["Galaxy A27", "maybe"],
+    "Galaxy A17 5G": ["Galaxy A17 5G", "maybe"],
+    "samsung a17": ["Galaxy A17", "maybe"],
+    "honor x9d": ["Honor X9d", "maybe"],
+    "honor x8c": ["Honor X8c", "maybe"],
+    "honor 600 lite": ["Honor 600 Lite", "maybe"],
+    "vivo v60": ["vivo V60", "maybe"],
+  };
+  for (const [typed, [name, verdict]] of Object.entries(cases)) {
+    const r = C.match(typed);
+    assert.equal(r.model && r.model.name, name, typed);
+    assert.equal(r.verdict, verdict, typed);
+  }
+  assert.match(C.match("Galaxy A57").model.note, /Hong Kong.s page lists none/);
+  assert.match(C.match("Galaxy A37").model.note, /India, Kazakhstan and Hong Kong/);
+  assert.match(C.match("samsung a17").model.note, /not on Samsung's eSIM list/);
+  // Both A17 phones are on the same page
+  assert.equal(C.match("samsung a17").model.url, C.match("Galaxy A17 5G").model.url);
+  // The model number a phone reports leads to the same row
+  assert.equal(C.match(C.readModel("SM-A376E").name).model.name, "Galaxy A37");
+  assert.equal(C.match(C.readModel("SM-A175F").name).model.name, "Galaxy A17");
+});

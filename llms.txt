@@ -1,6 +1,6 @@
 # eSIM.win
 
-> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-25.
+> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-26.
 
 ## Pages
 - [Phone eSIM checker](https://esim.win/): type a phone model, get the verdict
@@ -91,6 +91,12 @@
 - [Honor X9c eSIM: on Honor's list, not on its product pages](https://esim.win/phones/honor-x9c/)
 - [vivo V50 eSIM: yes in 15 countries, not in India](https://esim.win/phones/vivo-v50/)
 - [vivo V27 eSIM: no, it isn't on vivo's eSIM list](https://esim.win/phones/vivo-v27/)
+- [Galaxy A57 5G eSIM: yes, except the Hong Kong version](https://esim.win/phones/galaxy-a57-5g/)
+- [Galaxy A37 5G eSIM: yes in most countries, not in India](https://esim.win/phones/galaxy-a37-5g/)
+- [Galaxy A17 eSIM: only the A17 5G sold in the US and Canada](https://esim.win/phones/galaxy-a17/)
+- [Galaxy A27 5G eSIM: in North America only, not in Mexico](https://esim.win/phones/galaxy-a27-5g/)
+- [Honor X9d eSIM: on Honor's list, not on its product pages](https://esim.win/phones/honor-x9d/)
+- [vivo V60 eSIM: only in the Middle East and Africa](https://esim.win/phones/vivo-v60/)
 
 ## Guides
 - [How to find your EID on iPhone, Samsung and Pixel](https://esim.win/guides/find-eid/): Where Apple, Samsung and Google say the EID is: the exact Settings menus, the box, and when a carrier asks for it. Checked on the makers' pages.

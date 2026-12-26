@@ -1,8 +1,8 @@
 # eSIM.win: full text
 
-> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-25. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
+> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-26. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
 
-How to cite: eSIM.win, “eSIM phone compatibility list”, checked 25 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
+How to cite: eSIM.win, “eSIM phone compatibility list”, checked 26 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
 
 ## Verdicts
 - Yes: eSIM in essentially all retail versions of the line.
@@ -320,7 +320,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S26 Ultra | - | Yes | - [1]
 - Galaxy S26 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy S25 series / S25 Edge
 Verdict: Yes. Checked 2026-12-03.
@@ -335,7 +335,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S25 Edge | - | Yes | - [1]
 - Galaxy S25 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy S24 series
 Verdict: Yes. Checked 2026-12-03.
@@ -350,7 +350,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S24 Ultra | - | Yes | eSIM + nano-SIM [1][2]
 - Galaxy S24 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] How to install Nano-SIM card & eSIM on the Galaxy S24 Series (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-install-nano-sim-card-and-esim-on-the-galaxy-s24-series/ (read 2026-12-03)
 
 ### Galaxy S23 series
@@ -365,7 +365,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S23 Ultra | - | Yes | - [1]
 - Galaxy S23 FE | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy S22 series
 Verdict: Yes. Checked 2026-12-03.
@@ -378,7 +378,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S22+ | - | Yes | - [1]
 - Galaxy S22 Ultra | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy S21 series
 Verdict: Yes. Checked 2026-12-03.
@@ -391,7 +391,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S21+ | - | Yes | - [1]
 - Galaxy S21 Ultra | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy S20 series / Note20
 Verdict: Yes. Checked 2026-12-03.
@@ -406,7 +406,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy Note20 | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
 - Galaxy Note20 Ultra | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy Z Flip / Z Fold (any)
 Verdict: Yes. Checked 2026-12-03.
@@ -435,7 +435,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy Z Flip | - | Yes | - [1]
 - Galaxy Fold | - | Yes | - [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy S20 FE / S21 FE
 Verdict: Check. Checked 2026-12-03.
@@ -447,7 +447,7 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy S20 FE | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
 - Galaxy S21 FE | - | Not listed | - | Not on Samsung's current eSIM list. Test the phone. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Galaxy A54 / A55 / A56
 Verdict: Check. Checked 2026-12-03.
@@ -461,29 +461,40 @@ Models (name | model numbers | eSIM | at once):
 - Galaxy A55 | - | Yes | - [1]
 - Galaxy A54 | - | Depends | - | Samsung lists eSIM for this model only in Europe, North America, Korea and Japan. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### Other Galaxy A / M series
-Verdict: Check. Checked 2026-12-03.
+Verdict: Check. Checked 2026-12-26.
 Page: https://esim.win/phones/galaxy-a-m-series/
 - Samsung's list names only some A models, several of them for one region only: for example the A36 (Europe, North America, Korea), the A26 (North America) and the A25 5G (Japan). [1]
 - No Galaxy M model is on Samsung's eSIM list. [1]
 - Samsung warns that, depending on the country the phone comes from, eSIM may not be supported even on a listed model. [1]
 - To add an eSIM: Settings → Connections → SIM manager → Add eSIM. [1]
 Models (name | model numbers | eSIM | at once):
-- Galaxy A57 | - | Yes | - [1]
-- Galaxy A37 | - | Yes | - [1]
+- Galaxy A57 | - | Depends | - | eSIM on Samsung's product pages for 28 countries. Hong Kong's page lists none; the US answer comes from Samsung's eSIM list. [1][2][3]
+- Galaxy A37 | - | Depends | - | eSIM on Samsung's product pages in most countries, but not on the ones for India, Kazakhstan and Hong Kong. [1][4][5]
 - Galaxy A36 | - | Depends | - | Samsung lists eSIM for this model only in Europe, North America and Korea. [1]
 - Galaxy A35 | - | Depends | - | Samsung lists eSIM for this model only in Europe, North America and Korea. [1]
-- Galaxy A27 | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
+- Galaxy A27 | - | Depends | - | Samsung lists eSIM for this model only in North America. The version sold in Mexico lists none. [1][6][7]
 - Galaxy A26 | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
 - Galaxy A25 5G | - | Depends | - | Samsung lists eSIM for this model only in Japan. [1]
 - Galaxy A23 5G | - | Depends | - | Samsung lists eSIM for this model only in Japan. [1]
-- Galaxy A17 5G | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
+- Galaxy A17 5G | - | Depends | - | Samsung lists eSIM for this model only in North America. The version sold in Mexico lists none. [1][8][9][10]
+- Galaxy A17 | - | Not listed | - | The A17 without 5G is not on Samsung's eSIM list. Only the A17 5G sold in the US and Canada has eSIM. [1][11][8]
 - Galaxy A16 5G | - | Depends | - | Samsung lists eSIM for this model only in North America. [1]
 - Galaxy M series (any) | - | Not listed | - | No Galaxy M model is on Samsung's eSIM list. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
+[2] Galaxy A57 5G, SM-A576B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[3] Galaxy A57 5G, SM-A5760 (Samsung Hong Kong shop): https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a5760zactgy/ (read 2026-12-26)
+[4] Galaxy A37 5G, SM-A376B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/ (read 2026-12-26)
+[5] Galaxy A37 5G, SM-A376E (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/ (read 2026-12-26)
+[6] Galaxy A27 5G, SM-A276B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/ (read 2026-12-26)
+[7] Galaxy A27 5G, SM-A276B (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkaltm/ (read 2026-12-26)
+[8] Galaxy A17 5G, SM-A176W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176wzkaxac/ (read 2026-12-26)
+[9] Galaxy A17 5G, SM-A176B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ (read 2026-12-26)
+[10] Galaxy A17 5G, SM-A176B (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkrltm/ (read 2026-12-26)
+[11] Galaxy A17 4G, SM-A175F (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/ (read 2026-12-26)
 
 ### Galaxy S10 or older
 Verdict: No. Checked 2026-12-03.
@@ -492,7 +503,7 @@ Page: https://esim.win/phones/galaxy-s10-older/
 Models (name | model numbers | eSIM | at once):
 - Galaxy S10, S10+, S10e and older S models | - | Not listed | - | Not on Samsung's eSIM list: the oldest S model on it is the Galaxy S20. [1]
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ## Google Pixel
 
@@ -711,8 +722,8 @@ Sources:
 [13] Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM (read 2026-12-24)
 
 ### Honor Magic5 / 90 or newer
-Verdict: Check. Checked 2026-12-25.
-Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. It depends on where the phone was sold: the 400 Lite has eSIM only in its European model, and the X9c product pages list no eSIM at all.
+Verdict: Check. Checked 2026-12-26.
+Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. It depends on where the phone was sold: the 400 Lite has eSIM only in its European model, for the 600 Lite Honor names only the European models, and the product pages of the X8c, X9c and X9d list no eSIM at all.
 Page: https://esim.win/phones/honor/
 - Honor's eSIM page lists 23 phones with eSIM and, country by country, the carriers that support eSIM. [1]
 Models (name | model numbers | eSIM | at once):
@@ -734,21 +745,25 @@ Models (name | model numbers | eSIM | at once):
 - Honor 90 | - | Yes | - [1]
 - Honor Magic8 Lite | - | Yes | - [1]
 - Honor Magic7 Lite | - | Yes | - [1]
-- Honor 600 Lite | - | Yes | - [1]
-- Honor 400 Lite | - | Depends | - | eSIM only in the European model, Honor says. [1][2]
-- Honor X9d | - | Yes | - [1]
-- Honor X9c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][3]
-- Honor X8c | - | Yes | - [1]
+- Honor 600 Lite | - | Depends | - | Honor ties eSIM to the European models, Luna-N31A and Luna-N31C. [1][2]
+- Honor 400 Lite | - | Depends | - | eSIM only in the European model, Honor says. [1][3]
+- Honor X9d | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][4]
+- Honor X9c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][5]
+- Honor X8c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][6][7]
 Sources:
 [1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
-[2] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
-[3] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
+[2] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
+[3] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
+[4] HONOR X9d: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9d/spec/ (read 2026-12-26)
+[5] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
+[6] HONOR X8c: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x8c/spec/ (read 2026-12-26)
+[7] HONOR X8c: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-x8c/spec/ (read 2026-12-26)
 
 ### Sony Xperia 1 IV or newer
 Verdict: Check. Checked 2026-12-03.
 
 ### Vivo X90 or newer
-Verdict: Check. Checked 2026-12-25.
+Verdict: Check. Checked 2026-12-26.
 vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions. Find yours in the table, then test it with the steps below.
 Page: https://esim.win/phones/vivo/
 - vivo's eSIM list names 32 phones; on 10 of them vivo supports eSIM only in some regions. [1]
@@ -773,9 +788,9 @@ Models (name | model numbers | eSIM | at once):
 - vivo V80 Lite 5G | - | Depends | - | eSIM only in some regions, vivo says. [1]
 - vivo V70 FE | - | Depends | - | eSIM only in some regions, vivo says. [1]
 - vivo V70 | - | Depends | - | eSIM only in some regions, vivo says. [1]
-- vivo V60 | - | Depends | - | eSIM only in the Middle East and Africa, vivo says. [1]
+- vivo V60 | - | Depends | - | eSIM only in the Middle East and Africa, vivo says: 11 countries on its pages. India's version lists two nano-SIM cards. [1][2][3]
 - vivo V60 Lite 5G | - | Yes | - [1]
-- vivo V50 | - | Depends | - | eSIM only in some regions, vivo says. It names carriers in 15 countries; India's version has none. [1][2][3]
+- vivo V50 | - | Depends | - | eSIM only in some regions, vivo says. It names carriers in 15 countries; India's version has none. [1][4][5]
 - vivo V50e | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V50 Lite 5G | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V40 | - | Depends | - | eSIM only in Europe and Latin America, vivo says. [1]
@@ -784,13 +799,15 @@ Models (name | model numbers | eSIM | at once):
 - vivo V40 Lite | - | Yes | - [1]
 - vivo V29 Lite 5G | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V29 | - | Depends | - | eSIM only in Europe and Latin America, vivo says. [1]
-- vivo V27 | - | No | - | Not on vivo's eSIM list; its product pages list two nano-SIM cards. [1][4]
+- vivo V27 | - | No | - | Not on vivo's eSIM list; its product pages list two nano-SIM cards. [1][6]
 - vivo Y31 5G | - | Yes | - [1]
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-25)
-[2] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
-[3] vivo V50: specs page (vivo India): https://www.vivo.com/in/products/param/v50 (read 2026-12-25)
-[4] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
+[2] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
+[3] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
+[4] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
+[5] vivo V50: specs page (vivo India): https://www.vivo.com/in/products/param/v50 (read 2026-12-25)
+[6] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
 
 ### Huawei P40 or newer
 Verdict: Check. Checked 2026-12-03.
@@ -818,7 +835,7 @@ Q: I bought my Galaxy A16 5G in Europe. Does it have eSIM? A: Samsung's eSIM lis
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A16 5G, SM-A166W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166wzkaxac/ (read 2026-12-03)
 [3] Galaxy A16 5G, SM-A166B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166bzkdeub/ (read 2026-12-03)
 [4] Galaxy A16 4G, SM-A165F (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-grey-128gb-sm-a165fzabeub/ (read 2026-12-03)
@@ -841,7 +858,7 @@ Q: Does the European Galaxy A26 5G have eSIM? A: It is not on Samsung's eSIM lis
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A26 5G, SM-A266U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a26/buy/galaxy-a26-5g-black-128gb-sku-sm-a266uzkaxaa/ (read 2026-12-03)
 [3] Galaxy A26 5G, SM-A266B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a26-5g-mint-256gb-sm-a266blgceub/ (read 2026-12-03)
 [4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
@@ -864,7 +881,7 @@ Q: My Galaxy A36 5G is from another country. Does it have eSIM? A: Samsung's lis
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A36 5G, SM-A366B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-lime-256gb-sm-a366blggeub/ (read 2026-12-03)
 [3] Galaxy A36 5G, SM-A366U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a36/buy/galaxy-a36-5g-128gb-unlocked-sku-sm-a366ulvaxaa/ (read 2026-12-03)
 [4] Galaxy A36 5G, SM-A366W (Samsung Canada shop): https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366wzkaxac/ (read 2026-12-03)
@@ -887,7 +904,7 @@ Q: Why is the verdict Check and not Yes? A: Our verdicts come from the compatibi
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A56 5G, SM-A566B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a56-5g-awesome-pink-256gb-sm-a566bliceub/ (read 2026-12-03)
 [3] Galaxy A56 5G, SM-A566W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566wzkaxac/ (read 2026-12-03)
 [4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
@@ -910,7 +927,7 @@ Q: My Galaxy A35 5G is from another country. Does it have eSIM? A: Samsung's lis
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A35 5G, SM-A356B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356bzkbeub/ (read 2026-12-03)
 [3] Galaxy A35 5G, SM-A356W (Samsung Canada shop): https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a35-5g-sm-a356wzkaxac/ (read 2026-12-03)
 [4] Galaxy A35 5G, SM-A356N (Samsung Korea shop, in Korean): https://www.samsung.com/sec/smartphones/galaxy-a35-5g-a356/SM-A356NZKWKOO/ (read 2026-12-03)
@@ -932,7 +949,7 @@ Q: Why is the verdict Check and not Yes? A: Our verdicts come from the compatibi
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [5]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A55 5G, SM-A556B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a55-5g-awesome-iceblue-128gb-sm-a556blbaeub/ (read 2026-12-03)
 [3] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
 [4] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
@@ -953,7 +970,7 @@ Q: Which Galaxy FE phones are on Samsung's eSIM list? A: Samsung lists the Galax
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy S23 FE, SM-S711B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s23-fe-mint-128gb-sm-s711blgdeub/ (read 2026-12-03)
 [3] Galaxy S23 FE, SM-S711N (Samsung Korea shop, in Korean): https://www.samsung.com/sec/smartphones/galaxy-s23-fe-5g-s711/SM-S711NZAWKOD/ (read 2026-12-03)
 [4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
@@ -976,7 +993,7 @@ Q: Which Galaxy FE phones are on Samsung's eSIM list? A: Samsung lists the Galax
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [7]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy S24 FE, SM-S721B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-fe-blue-128gb-sm-s721blbdeub/ (read 2026-12-03)
 [3] Galaxy S24 FE, SM-S721W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-s/galaxy-s24-fe-blue-256gb-sm-s721wlbexac/ (read 2026-12-03)
 [4] Galaxy S24 FE, SM-S721N (Samsung Korea shop, in Korean): https://www.samsung.com/sec/smartphones/galaxy-s24-fe-s721/SM-S721NZKWKOO/ (read 2026-12-03)
@@ -1186,7 +1203,7 @@ Q: My Galaxy A54 5G is from another country. Does it have eSIM? A: Samsung's lis
 Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [6]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Galaxy A54 5G, SM-A546B (Samsung UK shop): https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a54-5g-green-128gb-sm-a546blgceub/ (read 2026-12-03)
 [3] Galaxy A54 5G, SM-A546W (Samsung Canada shop): https://www.samsung.com/ca/business/smartphones/galaxy-a/galaxy-a54-5g-awesome-graphite-128gb-sm-a546wzkbxac/ (read 2026-12-03)
 [4] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
@@ -1670,7 +1687,7 @@ Sources:
 [21] vivo V50: specs page (vivo Chile): https://www.vivo.com/cl/products/param/v50 (read 2026-12-25)
 [22] vivo V50: specs page (vivo Mexico): https://www.vivo.com/mx/products/param/v50 (read 2026-12-25)
 [23] vivo V50: specs page (vivo Peru): https://www.vivo.com/pe/products/param/v50 (read 2026-12-25)
-[24] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-25)
+[24] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
 [25] vivo V50: specs page (vivo Italy): https://www.vivo.com/it/products/param/v50 (read 2026-12-25)
 [26] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-03)
 [27] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-03)
@@ -1694,7 +1711,7 @@ Q: Can I add eSIM to a V27 with an update or an app? A: vivo doesn't offer one o
 Q: Which vivo V series phones have eSIM? A: Without a limit, vivo lists the V80, V60 Lite 5G, V40 SE, V40 SE 5G and V40 Lite. Only in some regions: the V80 Lite 5G, V70, V70 FE, V60, V50, V50e, V50 Lite 5G, V40, V29 and V29 Lite 5G. [1]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-25)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
 [2] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
 [3] vivo V27: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v27 (read 2026-12-25)
 [4] vivo V27: specs page (vivo Philippines): https://www.vivo.com/ph/products/param/v27 (read 2026-12-25)
@@ -1709,6 +1726,351 @@ Sources:
 [13] vivo V50: specs page (vivo UAE): https://www.vivo.com/ae/products/param/v50 (read 2026-12-25)
 [14] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-03)
 [15] What is eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72770 (read 2026-12-03)
+
+### Galaxy A57 5G
+Page: https://esim.win/phones/galaxy-a57-5g/. Verdict: Yes. Checked 2026-12-26.
+Galaxy A57 5G eSIM: yes, except the Hong Kong version. Yes. Samsung's product pages for 28 countries list eSIM for the Galaxy A57 5G, and most of them list two eSIMs as a setup too. Only the Hong Kong page, for the SM-A5760, lists two SIM cards and no eSIM. [1][2][3][4]
+Country by country (sold in | model number | eSIM | Samsung says):
+- United Kingdom, Ireland, Germany, France, Italy, Poland and Spain | SM-A576B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [2][5][6][7][8][9][10]
+- Türkiye | SM-A576B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [11]
+- India, Pakistan, Taiwan, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam | SM-A576B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [3][12][13][14][15][16][17][18][19]
+- Saudi Arabia, the United Arab Emirates and South Africa | SM-A576B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [20][21][22]
+- Chile, Colombia, Mexico and Peru | SM-A576B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [23][24][25][26]
+- Brazil | SM-A576B | Yes | “Chip 1 + Chip 2 / Chip 1 + eSIM / Dual eSIM” [27]
+- Japan | SM-A576Q, SM-A576D | Yes | SIM 1 + eSIM / Dual eSIM (our translation) [28][29]
+- Australia | SM-A576B | Yes | “Nano-SIM (4FF), Embedded-SIM” [30]
+- Canada | SM-A576W | Yes | “Nano-SIM (4FF), Embedded-SIM” [31]
+- United States | SM-A576U1, SM-A576U | Listed | “A57, A37” [1][32]
+- Hong Kong | SM-A5760 | Not listed | “SIM 1 + SIM 2” [4]
+- Samsung's three setups in plain words: two SIM cards, one SIM card with one eSIM, or two eSIMs. In Japan the phone has one card slot, so the second line is always an eSIM. [2][28][29]
+- Samsung's eSIM list names the A57 with no region note. The A27 and the A17 5G next to it carry the note “Only North America”. [1]
+- Samsung's Gulf support site says only one eSIM can be active at a time on most Galaxy phones. The A57's own pages list “Dual eSIM”, and they are the ones about this phone. [33][21]
+- Not in the table: mainland China and South Korea. Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [1]
+Questions:
+Q: Does the Galaxy A57 5G support eSIM? A: Yes. Samsung's product pages for 28 countries list eSIM for the Galaxy A57 5G, and most of them list two eSIMs as a setup too. Only the Hong Kong page, for the SM-A5760, lists two SIM cards and no eSIM. [1][2][3][4]
+Q: Does the Galaxy A57 5G sold in India have eSIM? A: Yes. Samsung India lists “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” for the SM-A576B. The Galaxy A37 5G is a different case: its Indian version lists two SIM cards only. [3][37]
+Q: Can I keep my home SIM and add a travel eSIM? A: On the versions with eSIM, yes. “SIM 1 + eSIM” is one of Samsung's setups. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [36][2]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
+[2] Galaxy A57 5G, SM-A576B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[3] Galaxy A57 5G, SM-A576B (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-256gb-sm-a576blbfins/ (read 2026-12-26)
+[4] Galaxy A57 5G, SM-A5760 (Samsung Hong Kong shop): https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a5760zactgy/ (read 2026-12-26)
+[5] Galaxy A57 5G, SM-A576B (Samsung Ireland shop): https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[6] Galaxy A57 5G, SM-A576B (Samsung Germany shop): https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[7] Galaxy A57 5G, SM-A576B (Samsung France shop): https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[8] Galaxy A57 5G, SM-A576B (Samsung Italy shop): https://www.samsung.com/it/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeue/ (read 2026-12-26)
+[9] Galaxy A57 5G, SM-A576B (Samsung Poland shop): https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeue/ (read 2026-12-26)
+[10] Galaxy A57 5G, SM-A576B (Samsung Spain shop): https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[11] Galaxy A57 5G, SM-A576B (Samsung Türkiye shop): https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabtur/ (read 2026-12-26)
+[12] Galaxy A57 5G, SM-A576B (Samsung Pakistan shop): https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzappkd/ (read 2026-12-26)
+[13] Galaxy A57 5G, SM-A576B (Samsung Taiwan shop): https://www.samsung.com/tw/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzatbri/ (read 2026-12-26)
+[14] Galaxy A57 5G, SM-A576B (Samsung Indonesia shop): https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqxid/ (read 2026-12-26)
+[15] Galaxy A57 5G, SM-A576B (Samsung Malaysia shop): https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzasxme/ (read 2026-12-26)
+[16] Galaxy A57 5G, SM-A576B (Samsung Philippines shop): https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqphl/ (read 2026-12-26)
+[17] Galaxy A57 5G, SM-A576B (Samsung Singapore shop): https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzasxsp/ (read 2026-12-26)
+[18] Galaxy A57 5G, SM-A576B (Samsung Thailand shop): https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqthl/ (read 2026-12-26)
+[19] Galaxy A57 5G, SM-A576B (Samsung Vietnam shop): https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqxxv/ (read 2026-12-26)
+[20] Galaxy A57 5G, SM-A576B (Samsung Saudi Arabia shop): https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzammea/ (read 2026-12-26)
+[21] Galaxy A57 5G, SM-A576B (Samsung Gulf shop): https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzammea/ (read 2026-12-26)
+[22] Galaxy A57 5G, SM-A576B (Samsung South Africa shop): https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-8gb-sm-a576bzapafa/ (read 2026-12-26)
+[23] Galaxy A57 5G, SM-A576B (Samsung Chile shop): https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaeltl/ (read 2026-12-26)
+[24] Galaxy A57 5G, SM-A576B (Samsung Colombia shop): https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaeltc/ (read 2026-12-26)
+[25] Galaxy A57 5G, SM-A576B (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzajltm/ (read 2026-12-26)
+[26] Galaxy A57 5G, SM-A576B (Samsung Peru shop): https://www.samsung.com/pe/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzanltp/ (read 2026-12-26)
+[27] Galaxy A57 5G, SM-A576B (Samsung Brazil shop): https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaezto/ (read 2026-12-26)
+[28] Galaxy A57 5G, SM-A576Q (Samsung Japan shop): https://www.samsung.com/jp/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576qzaasjp/ (read 2026-12-26)
+[29] Galaxy A57 5G, SM-A576D (Samsung Japan shop): https://www.samsung.com/jp/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576dzaadcm/ (read 2026-12-26)
+[30] Galaxy A57 5G, SM-A576B (Samsung Australia shop): https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/ (read 2026-12-26)
+[31] Galaxy A57 5G, SM-A576W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-8gb-sm-a576wdbaxac/ (read 2026-12-26)
+[32] Galaxy A57 5G, SM-A576U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a57-5g/buy/galaxy-a57-5g-128gb-unlocked-sku-sm-a576udbaxaa/ (read 2026-12-26)
+[33] How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026): https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/ (read 2026-12-26)
+[34] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[35] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[36] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+[37] Galaxy A37 5G, SM-A376E (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/ (read 2026-12-26)
+
+### Galaxy A37 5G
+Page: https://esim.win/phones/galaxy-a37-5g/. Verdict: Check. Checked 2026-12-26.
+Galaxy A37 5G eSIM: yes in most countries, not in India. It depends on the model number. Samsung's product pages list eSIM for the SM-A376B, sold from Europe to Latin America, and for Canada's SM-A376W. The SM-A376E sold in India and Kazakhstan and Hong Kong's SM-A3760 list two SIM cards and no eSIM. [1][2][3][4][5][6]
+Country by country (sold in | model number | eSIM | Samsung says):
+- United Kingdom, Ireland, Germany, France, Poland and Spain | SM-A376B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [1][7][8][9][10][11]
+- Italy | SM-A376B | Yes | Nano-SIM (4FF), Embedded-SIM (our translation) [12]
+- Türkiye | SM-A376B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [13]
+- Pakistan, Taiwan, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam | SM-A376B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [14][15][16][17][18][19][20][21]
+- Saudi Arabia, the United Arab Emirates and South Africa | SM-A376B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [22][23][24]
+- Chile, Colombia, Mexico and Peru | SM-A376B | Yes | “SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM” [25][26][2][27]
+- Brazil | SM-A376B | Yes | “Chip 1 + Chip 2 / Chip 1 + eSIM / Dual eSIM” [28]
+- Australia | SM-A376B | Yes | “Nano-SIM (4FF), Embedded-SIM” [29]
+- Canada | SM-A376W | Yes | “Nano-SIM (4FF), Embedded-SIM” [3]
+- United States | SM-A376U1, SM-A376U | Listed | “A57, A37” [31][30]
+- India | SM-A376E | Not listed | “SIM 1 + SIM 2” [4]
+- Kazakhstan | SM-A376E | Not listed | “SIM 1 + SIM 2” [5]
+- Hong Kong | SM-A3760 | Not listed | “SIM 1 + SIM 2” [6]
+- Samsung's eSIM list names the A37 with no region note, so the list alone would tell a buyer in India yes. Samsung's Indian product page doesn't mention eSIM. [31][4]
+- Samsung adds that, depending on the country of origin, eSIM may not be supported even if a phone is on its list. [31]
+- On the versions with eSIM, most pages also list “Dual eSIM”: two eSIMs and no SIM card. [1]
+Questions:
+Q: Does the Galaxy A37 5G support eSIM? A: It depends on the model number. Samsung's product pages list eSIM for the SM-A376B, sold from Europe to Latin America, and for Canada's SM-A376W. The SM-A376E sold in India and Kazakhstan and Hong Kong's SM-A3760 list two SIM cards and no eSIM. [1][2][3][4][5][6]
+Q: I bought my Galaxy A37 5G in India. Does it have eSIM? A: Not by Samsung's pages. Samsung India sells the SM-A376E and lists “Nano-SIM (4FF)” and “SIM 1 + SIM 2” for it. The Galaxy A57 5G sold in India does list eSIM. [4][35]
+Q: Can I keep my home SIM and add a travel eSIM? A: If your phone has eSIM, yes. Samsung says dual SIM lets you use a local number while keeping your original number active abroad. Set mobile data to the travel eSIM and keep calls and texts on your home SIM. [34]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy A37 5G, SM-A376B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/ (read 2026-12-26)
+[2] Galaxy A37 5G, SM-A376B (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzacltm/ (read 2026-12-26)
+[3] Galaxy A37 5G, SM-A376W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376wzaaxac/ (read 2026-12-26)
+[4] Galaxy A37 5G, SM-A376E (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/ (read 2026-12-26)
+[5] Galaxy A37 5G, SM-A376E (Samsung Kazakhstan shop): https://www.samsung.com/kz_ru/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadskz/ (read 2026-12-26)
+[6] Galaxy A37 5G, SM-A3760 (Samsung Hong Kong shop): https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a3760zadtgy/ (read 2026-12-26)
+[7] Galaxy A37 5G, SM-A376B (Samsung Ireland shop): https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/ (read 2026-12-26)
+[8] Galaxy A37 5G, SM-A376B (Samsung Germany shop): https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/ (read 2026-12-26)
+[9] Galaxy A37 5G, SM-A376B (Samsung France shop): https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/ (read 2026-12-26)
+[10] Galaxy A37 5G, SM-A376B (Samsung Poland shop): https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeue/ (read 2026-12-26)
+[11] Galaxy A37 5G, SM-A376B (Samsung Spain shop): https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeub/ (read 2026-12-26)
+[12] Galaxy A37 5G, SM-A376B (Samsung Italy shop): https://www.samsung.com/it/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabeue/ (read 2026-12-26)
+[13] Galaxy A37 5G, SM-A376B (Samsung Türkiye shop): https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzabtur/ (read 2026-12-26)
+[14] Galaxy A37 5G, SM-A376B (Samsung Pakistan shop): https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzavpkd/ (read 2026-12-26)
+[15] Galaxy A37 5G, SM-A376B (Samsung Taiwan shop): https://www.samsung.com/tw/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasbri/ (read 2026-12-26)
+[16] Galaxy A37 5G, SM-A376B (Samsung Indonesia shop): https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasxid/ (read 2026-12-26)
+[17] Galaxy A37 5G, SM-A376B (Samsung Malaysia shop): https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzatxme/ (read 2026-12-26)
+[18] Galaxy A37 5G, SM-A376B (Samsung Philippines shop): https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasphl/ (read 2026-12-26)
+[19] Galaxy A37 5G, SM-A376B (Samsung Singapore shop): https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzaqxsp/ (read 2026-12-26)
+[20] Galaxy A37 5G, SM-A376B (Samsung Thailand shop): https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasthl/ (read 2026-12-26)
+[21] Galaxy A37 5G, SM-A376B (Samsung Vietnam shop): https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzaqxxv/ (read 2026-12-26)
+[22] Galaxy A37 5G, SM-A376B (Samsung Saudi Arabia shop): https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzammea/ (read 2026-12-26)
+[23] Galaxy A37 5G, SM-A376B (Samsung Gulf shop): https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzammea/ (read 2026-12-26)
+[24] Galaxy A37 5G, SM-A376B (Samsung South Africa shop): https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-8gb-sm-a376bzavafa/ (read 2026-12-26)
+[25] Galaxy A37 5G, SM-A376B (Samsung Chile shop): https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajltl/ (read 2026-12-26)
+[26] Galaxy A37 5G, SM-A376B (Samsung Colombia shop): https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajltc/ (read 2026-12-26)
+[27] Galaxy A37 5G, SM-A376B (Samsung Peru shop): https://www.samsung.com/pe/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzafltp/ (read 2026-12-26)
+[28] Galaxy A37 5G, SM-A376B (Samsung Brazil shop): https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzajzto/ (read 2026-12-26)
+[29] Galaxy A37 5G, SM-A376B (Samsung Australia shop): https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzaaats/ (read 2026-12-26)
+[30] Galaxy A37 5G, SM-A376U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a37-5g/buy/galaxy-a37-5g-128gb-unlocked-sku-sm-a376uzaaxaa/ (read 2026-12-26)
+[31] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
+[32] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[33] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[34] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+[35] Galaxy A57 5G, SM-A576B (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-256gb-sm-a576blbfins/ (read 2026-12-26)
+
+### Galaxy A17
+Page: https://esim.win/phones/galaxy-a17/. Verdict: Check. Checked 2026-12-26.
+Galaxy A17 eSIM: only the A17 5G sold in the US and Canada. Only the A17 5G sold in the US and Canada. Samsung Canada lists eSIM for its SM-A176W, and Samsung's eSIM list names the A17 5G for “Only North America”. The A17 5G sold elsewhere (SM-A176B, in Hong Kong SM-A1760) and the A17 without 5G list SIM cards only. [1][2][3][4]
+Country by country (sold in | model number | eSIM | Samsung says):
+- Canada | SM-A176W | Yes | “Nano-SIM (4FF), Embedded-SIM” [2]
+- United States | SM-A176U1, SM-A176U | Listed | “A17 5G(Only North America)” [1][5]
+- United Kingdom, Ireland and Italy | SM-A176B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [3][6][7]
+- Germany, France, Poland and Spain | SM-A176B | Not listed | SIM 1 + Hybrid (SIM or MicroSD) (our translation) [8][9][10][11]
+- Türkiye | SM-A176B | Not listed | SIM 1 + Hybrid (SIM or MicroSD) (our translation) [12]
+- India, Pakistan, Bangladesh, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam | SM-A176B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [13][14][15][16][17][18][19][20][21]
+- Saudi Arabia, the United Arab Emirates and South Africa | SM-A176B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [22][23][24]
+- Mexico | SM-A176B | Not listed | “SIM 1 + microSD” [25]
+- Chile and Colombia | SM-A176B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [26][27]
+- Australia and Brazil | SM-A176B | Not listed | “Nano-SIM (4FF)” [28][29]
+- Hong Kong | SM-A1760 | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [30]
+- Türkiye, the A17 without 5G | SM-A175F | Not listed | SIM 1 + Hybrid (SIM or MicroSD) (our translation) [31]
+- United Kingdom, Ireland, Indonesia, Malaysia and the Philippines, the A17 without 5G | SM-A175F | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [4][32][33][34][35]
+- Mexico is the exception inside North America: Samsung Mexico sells the SM-A176B and lists one SIM card and a memory card, no eSIM. [25]
+- The A17 without 5G (SM-A175F) is not on Samsung's eSIM list at all. [1][4]
+- “Hybrid” means the second slot takes a SIM card or a memory card, not both. For a trip with two SIM cards, the memory card has to come out. [3]
+Questions:
+Q: Does the Galaxy A17 support eSIM? A: Only the A17 5G sold in the US and Canada. Samsung Canada lists eSIM for its SM-A176W, and Samsung's eSIM list names the A17 5G for “Only North America”. The A17 5G sold elsewhere (SM-A176B, in Hong Kong SM-A1760) and the A17 without 5G list SIM cards only. [1][2][3][4]
+Q: I bought my Galaxy A17 in Türkiye or Europe. Does it have eSIM? A: No page of Samsung's we read says so. The SM-A176B and the SM-A175F sold there list a nano-SIM slot and a slot for a second SIM or a memory card. [12][3][31]
+Q: Can I use a travel SIM without taking out my home SIM? A: Where the table says “Hybrid”, yes: put the travel SIM card in the second slot and take the memory card out. The A17 sold in Mexico, with or without 5G, has one SIM slot, so there the home SIM has to come out. Samsung Australia doesn't mention a second slot. [3][25][39][28]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
+[2] Galaxy A17 5G, SM-A176W (Samsung Canada shop): https://www.samsung.com/ca/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176wzkaxac/ (read 2026-12-26)
+[3] Galaxy A17 5G, SM-A176B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ (read 2026-12-26)
+[4] Galaxy A17 4G, SM-A175F (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/ (read 2026-12-26)
+[5] Galaxy A17 5G, SM-A176U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a17-5g/buy/galaxy-a17-5g-128gb-unlocked-sku-sm-a176uzkaxaa/ (read 2026-12-26)
+[6] Galaxy A17 5G, SM-A176B (Samsung Ireland shop): https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ (read 2026-12-26)
+[7] Galaxy A17 5G, SM-A176B (Samsung Italy shop): https://www.samsung.com/it/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeue/ (read 2026-12-26)
+[8] Galaxy A17 5G, SM-A176B (Samsung Germany shop): https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ (read 2026-12-26)
+[9] Galaxy A17 5G, SM-A176B (Samsung France shop): https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ (read 2026-12-26)
+[10] Galaxy A17 5G, SM-A176B (Samsung Poland shop): https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeue/ (read 2026-12-26)
+[11] Galaxy A17 5G, SM-A176B (Samsung Spain shop): https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkdeub/ (read 2026-12-26)
+[12] Galaxy A17 5G, SM-A176B (Samsung Türkiye shop): https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkbtur/ (read 2026-12-26)
+[13] Galaxy A17 5G, SM-A176B (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzklins/ (read 2026-12-26)
+[14] Galaxy A17 5G, SM-A176B (Samsung Pakistan shop): https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkgpkd/ (read 2026-12-26)
+[15] Galaxy A17 5G, SM-A176B (Samsung Bangladesh shop): https://www.samsung.com/bd/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkibkd/ (read 2026-12-26)
+[16] Galaxy A17 5G, SM-A176B (Samsung Indonesia shop): https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxid/ (read 2026-12-26)
+[17] Galaxy A17 5G, SM-A176B (Samsung Malaysia shop): https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxme/ (read 2026-12-26)
+[18] Galaxy A17 5G, SM-A176B (Samsung Philippines shop): https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkhphl/ (read 2026-12-26)
+[19] Galaxy A17 5G, SM-A176B (Samsung Singapore shop): https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxsp/ (read 2026-12-26)
+[20] Galaxy A17 5G, SM-A176B (Samsung Thailand shop): https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjthl/ (read 2026-12-26)
+[21] Galaxy A17 5G, SM-A176B (Samsung Vietnam shop): https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkhxxv/ (read 2026-12-26)
+[22] Galaxy A17 5G, SM-A176B (Samsung Saudi Arabia shop): https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkemea/ (read 2026-12-26)
+[23] Galaxy A17 5G, SM-A176B (Samsung Gulf shop): https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkemea/ (read 2026-12-26)
+[24] Galaxy A17 5G, SM-A176B (Samsung South Africa shop): https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkeafa/ (read 2026-12-26)
+[25] Galaxy A17 5G, SM-A176B (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkrltm/ (read 2026-12-26)
+[26] Galaxy A17 5G, SM-A176B (Samsung Chile shop): https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkoltl/ (read 2026-12-26)
+[27] Galaxy A17 5G, SM-A176B (Samsung Colombia shop): https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkqltc/ (read 2026-12-26)
+[28] Galaxy A17 5G, SM-A176B (Samsung Australia shop): https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkcats/ (read 2026-12-26)
+[29] Galaxy A17 5G, SM-A176B (Samsung Brazil shop): https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkozto/ (read 2026-12-26)
+[30] Galaxy A17 5G, SM-A1760 (Samsung Hong Kong shop): https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a1760zkbtgy/ (read 2026-12-26)
+[31] Galaxy A17 4G, SM-A175F (Samsung Türkiye shop): https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbtur/ (read 2026-12-26)
+[32] Galaxy A17 4G, SM-A175F (Samsung Ireland shop): https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkbeub/ (read 2026-12-26)
+[33] Galaxy A17 4G, SM-A175F (Samsung Indonesia shop): https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkdxid/ (read 2026-12-26)
+[34] Galaxy A17 4G, SM-A175F (Samsung Malaysia shop): https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a17-black-256gb-sm-a175fzkoxme/ (read 2026-12-26)
+[35] Galaxy A17 4G, SM-A175F (Samsung Philippines shop): https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzknphl/ (read 2026-12-26)
+[36] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[37] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[38] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+[39] Galaxy A17 4G, SM-A175F (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a17-lte-black-128gb-sm-a175fzkiltm/ (read 2026-12-26)
+
+### Galaxy A27 5G
+Page: https://esim.win/phones/galaxy-a27-5g/. Verdict: Check. Checked 2026-12-26.
+Galaxy A27 5G eSIM: in North America only, not in Mexico. Only the North American model, for example the SM-A276U1 on Samsung US. Samsung's product pages for the 26 other countries in the table, from the UK and India to Mexico, list SIM cards and no eSIM. [1][2][3][4][5]
+Country by country (sold in | model number | eSIM | Samsung says):
+- United States | SM-A276U1 | Listed | “A27(Only North America)” [1][2]
+- United Kingdom and Ireland | SM-A276B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [3][6]
+- Germany, France, Poland and Spain | SM-A276B | Not listed | SIM 1 + Hybrid (SIM or MicroSD) (our translation) [7][8][9][10]
+- Türkiye | SM-A276B | Not listed | SIM 1 + Hybrid (SIM or MicroSD) (our translation) [11]
+- India, Pakistan, Bangladesh, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Vietnam | SM-A276B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [4][12][13][14][15][16][17][18][19]
+- Saudi Arabia, the United Arab Emirates and South Africa | SM-A276B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [20][21][22]
+- Mexico | SM-A276B | Not listed | “SIM 1 + microSD” [5]
+- Peru | SM-A276B | Not listed | “SIM 1 + MicroSD” [23]
+- Chile and Colombia | SM-A276B | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [24][25]
+- Australia and Brazil | SM-A276B | Not listed | “Nano-SIM (4FF)” [26][27]
+- Hong Kong | SM-A2760 | Not listed | “SIM 1 + Hybrid (SIM or MicroSD)” [28]
+- Samsung's eSIM list names the A27 with the note “Only North America”. Mexico isn't covered by it: Samsung Mexico lists one SIM card and a memory card. [1][5]
+- “Hybrid” means the second slot takes a SIM card or a memory card, not both. For a trip with two SIM cards, the memory card has to come out. [3]
+- For a Galaxy A phone with eSIM in nearly every country, look at the A57 5G. The A37 5G has it in most countries, but not in India. [1][29][30]
+Questions:
+Q: Does the Galaxy A27 5G support eSIM? A: Only the North American model, for example the SM-A276U1 on Samsung US. Samsung's product pages for the 26 other countries in the table, from the UK and India to Mexico, list SIM cards and no eSIM. [1][2][3][4][5]
+Q: I bought my Galaxy A27 5G in Europe. Does it have eSIM? A: No page of Samsung's we read says so. The European SM-A276B is not on Samsung's eSIM list, and the pages for the UK, Ireland, Germany, France, Poland and Spain list a nano-SIM slot and a slot for a second SIM or a memory card. [1][3][7]
+Q: Can I use a travel SIM without taking out my home SIM? A: Where the table says “Hybrid”, yes: put the travel SIM card in the second slot and take the memory card out. The versions sold in Mexico and Peru have one SIM slot, so there the home SIM has to come out. Samsung Australia doesn't mention a second slot. [3][5][23][26]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
+[2] Galaxy A27 5G, SM-A276U1 (Samsung US shop): https://www.samsung.com/us/smartphones/galaxy-a27-5g/buy/galaxy-a27-5g-128gb-unlocked-sku-sm-a276uzkaxaa/ (read 2026-12-26)
+[3] Galaxy A27 5G, SM-A276B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/ (read 2026-12-26)
+[4] Galaxy A27 5G, SM-A276B (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdins/ (read 2026-12-26)
+[5] Galaxy A27 5G, SM-A276B (Samsung Mexico shop): https://www.samsung.com/mx/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkaltm/ (read 2026-12-26)
+[6] Galaxy A27 5G, SM-A276B (Samsung Ireland shop): https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/ (read 2026-12-26)
+[7] Galaxy A27 5G, SM-A276B (Samsung Germany shop): https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/ (read 2026-12-26)
+[8] Galaxy A27 5G, SM-A276B (Samsung France shop): https://www.samsung.com/fr/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/ (read 2026-12-26)
+[9] Galaxy A27 5G, SM-A276B (Samsung Poland shop): https://www.samsung.com/pl/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeue/ (read 2026-12-26)
+[10] Galaxy A27 5G, SM-A276B (Samsung Spain shop): https://www.samsung.com/es/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbeub/ (read 2026-12-26)
+[11] Galaxy A27 5G, SM-A276B (Samsung Türkiye shop): https://www.samsung.com/tr/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkbtur/ (read 2026-12-26)
+[12] Galaxy A27 5G, SM-A276B (Samsung Pakistan shop): https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkjpkd/ (read 2026-12-26)
+[13] Galaxy A27 5G, SM-A276B (Samsung Bangladesh shop): https://www.samsung.com/bd/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdbkd/ (read 2026-12-26)
+[14] Galaxy A27 5G, SM-A276B (Samsung Indonesia shop): https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdxid/ (read 2026-12-26)
+[15] Galaxy A27 5G, SM-A276B (Samsung Malaysia shop): https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkgxme/ (read 2026-12-26)
+[16] Galaxy A27 5G, SM-A276B (Samsung Philippines shop): https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdphl/ (read 2026-12-26)
+[17] Galaxy A27 5G, SM-A276B (Samsung Singapore shop): https://www.samsung.com/sg/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkhxsp/ (read 2026-12-26)
+[18] Galaxy A27 5G, SM-A276B (Samsung Thailand shop): https://www.samsung.com/th/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkgthl/ (read 2026-12-26)
+[19] Galaxy A27 5G, SM-A276B (Samsung Vietnam shop): https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdxxv/ (read 2026-12-26)
+[20] Galaxy A27 5G, SM-A276B (Samsung Saudi Arabia shop): https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkimea/ (read 2026-12-26)
+[21] Galaxy A27 5G, SM-A276B (Samsung Gulf shop): https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkimea/ (read 2026-12-26)
+[22] Galaxy A27 5G, SM-A276B (Samsung South Africa shop): https://www.samsung.com/za/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkiafa/ (read 2026-12-26)
+[23] Galaxy A27 5G, SM-A276B (Samsung Peru shop): https://www.samsung.com/pe/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkfltp/ (read 2026-12-26)
+[24] Galaxy A27 5G, SM-A276B (Samsung Chile shop): https://www.samsung.com/cl/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkkltl/ (read 2026-12-26)
+[25] Galaxy A27 5G, SM-A276B (Samsung Colombia shop): https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkqltc/ (read 2026-12-26)
+[26] Galaxy A27 5G, SM-A276B (Samsung Australia shop): https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdats/ (read 2026-12-26)
+[27] Galaxy A27 5G, SM-A276B (Samsung Brazil shop): https://www.samsung.com/br/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkkzto/ (read 2026-12-26)
+[28] Galaxy A27 5G, SM-A2760 (Samsung Hong Kong shop): https://www.samsung.com/hk_en/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a2760zkgtgy/ (read 2026-12-26)
+[29] Galaxy A57 5G, SM-A576B (Samsung UK shop): https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzabeub/ (read 2026-12-26)
+[30] Galaxy A37 5G, SM-A376E (Samsung India shop): https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/ (read 2026-12-26)
+[31] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
+[32] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
+[33] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
+
+### Honor X9d
+Page: https://esim.win/phones/honor-x9d/. Verdict: Check. Checked 2026-12-26.
+Honor X9d eSIM: on Honor's list, not on its product pages. Check the phone before you buy an eSIM. Honor's eSIM list names the X9d, but its product pages in all 12 countries we read list two nano-SIM cards and no eSIM. [1][2][3]
+Country by country (sold in | eSIM | Honor says):
+- No country named (Honor's eSIM page) | Listed | “HONOR X8c/HONOR X9c/HONOR X9d” [1]
+- Malaysia, the Philippines and Singapore | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [2][3][4]
+- Hong Kong and Thailand | Not listed | SIM Card 1: Nano SIM. SIM Card 2: Nano SIM (our translation) [5][6]
+- Pakistan and Sri Lanka | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [7][8]
+- Saudi Arabia and the United Arab Emirates | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [9][10]
+- Egypt | Not listed | SIM Card 1: Nano SIM. SIM Card 2: Nano SIM (our translation) [11]
+- South Africa | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [12]
+- Ireland | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [13]
+- Honor's own note under its list: “Depending on the country of origin, eSIM may not be supported even if your device is listed above.” [1]
+- When a product page includes eSIM, Honor writes it on the SIM line: the Malaysian Honor 400 page says “Nano SIM card/eSIM” for SIM 2. The Malaysian X9d page says “Nano SIM card”. [14][2]
+- Same case for the X9c and X8c: listed, but no eSIM on their product pages. [1][15][16]
+Questions:
+Q: Does the Honor X9d support eSIM? A: Check the phone before you buy an eSIM. Honor's eSIM list names the X9d, but its product pages in all 12 countries we read list two nano-SIM cards and no eSIM. [1][2][3]
+Q: I bought my X9d in Malaysia or the Philippines. Does it have eSIM? A: Honor's pages for both countries list two nano-SIM cards and no eSIM. Before you pay for a travel eSIM, look for Add eSIM in Settings → Mobile network → SIM management. [2][3][1]
+Q: Which Honor phones list eSIM on their product pages? A: On the pages we read: Honor 400, 600, 200 and 90, Magic7 Pro, Magic8 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only. [19][20][21][22][23][24][25][26][27]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
+[2] HONOR X9d: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9d/spec/ (read 2026-12-26)
+[3] HONOR X9d: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x9d/spec/ (read 2026-12-26)
+[4] HONOR X9d: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-x9d/spec/ (read 2026-12-26)
+[5] HONOR X9d: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-x9d/spec/ (read 2026-12-26)
+[6] HONOR X9d: specification page (HONOR Thailand): https://www.honor.com/th/phones/honor-x9d/spec/ (read 2026-12-26)
+[7] HONOR X9d: specification page (HONOR Pakistan): https://www.honor.com/pk/phones/honor-x9d/spec/ (read 2026-12-26)
+[8] HONOR X9d: specification page (HONOR Sri Lanka): https://www.honor.com/lk/phones/honor-x9d/spec/ (read 2026-12-26)
+[9] HONOR X9d: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-x9d/spec/ (read 2026-12-26)
+[10] HONOR X9d: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-x9d/spec/ (read 2026-12-26)
+[11] HONOR X9d: specification page (HONOR Egypt): https://www.honor.com/eg/phones/honor-x9d/spec/ (read 2026-12-26)
+[12] HONOR X9d: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-x9d/spec/ (read 2026-12-26)
+[13] HONOR X9d: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-x9d/spec/ (read 2026-12-26)
+[14] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-25)
+[15] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
+[16] HONOR X8c: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x8c/spec/ (read 2026-12-26)
+[17] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
+[18] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
+[19] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-25)
+[20] HONOR 600: specification page (HONOR Global): https://www.honor.com/global/phones/honor-600/spec/ (read 2026-12-26)
+[21] HONOR 200: specification page (HONOR Global): https://www.honor.com/global/phones/honor-200/spec/ (read 2026-12-26)
+[22] HONOR 90: specification page (HONOR Global): https://www.honor.com/global/phones/honor-90/spec/ (read 2026-12-26)
+[23] HONOR Magic7 Pro: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic7-pro/spec/ (read 2026-12-25)
+[24] HONOR Magic8 Pro: specification page (HONOR Global): https://www.honor.com/global/phones/honor-magic8-pro/spec/ (read 2026-12-26)
+[25] HONOR Magic8 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic8-lite/spec/ (read 2026-12-26)
+[26] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
+[27] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
+
+### vivo V60
+Page: https://esim.win/phones/vivo-v60/. Verdict: Check. Checked 2026-12-26.
+vivo V60 eSIM: only in the Middle East and Africa. Only if it was sold in the Middle East or Africa. vivo's pages give eSIM on the V60 in 11 countries, from the Emirates to Kenya. In India and Southeast Asia they list two nano-SIM cards. [1][2][3][4]
+Country by country (sold in | eSIM | vivo says):
+- Saudi Arabia and the United Arab Emirates | Yes | “2 nano SIMs (eSIM supported)” [5][6]
+- Egypt | Yes | 2 nano SIMs (eSIM supported) (our translation) [7]
+- Ghana, Kenya and Nigeria | Yes | “2 nano SIMs (eSIM supported)” [8][9][10]
+- Bahrain, Kuwait, Oman, Qatar and Tanzania | Yes | “All the above-listed carriers support eSIM service on this model” [2]
+- India | Not listed | “2 nano SIMs” [3]
+- Bangladesh, Nepal and Pakistan | Not listed | “2 nano SIMs” [11][12][13]
+- Malaysia, the Philippines and Singapore | Not listed | “2 nano SIMs” [4][14][15]
+- Indonesia, Thailand and Vietnam | Not listed | “2 nano SIMs” [16][17][18]
+- Hong Kong, Russia and Türkiye | Not listed | 2 nano SIMs (our translation) [19][20][21]
+- vivo's list of eSIM phones says “Only supported in Middle East and Africa” for the V60. Its global specs page is narrower: eSIM for Saudi Arabia, the UAE, Nigeria and Kenya, “2 nano SIMs” for “Others”. [1][22]
+- For Egypt and Ghana, eSIM is on vivo's own page for the country. For Bahrain, Kuwait, Oman, Qatar and Tanzania it is only on vivo's carrier list: there, check that the phone offers to add an eSIM before you pay. [2][7][8]
+- The V60 Lite 5G is another phone: vivo lists it with no region limit. [1]
+Questions:
+Q: Does the vivo V60 support eSIM? A: Only if it was sold in the Middle East or Africa. vivo's pages give eSIM on the V60 in 11 countries, from the Emirates to Kenya. In India and Southeast Asia they list two nano-SIM cards. [1][2][3][4]
+Q: I bought my V60 in India. Does it have eSIM? A: Not by vivo's pages. The Indian specs page lists two nano-SIM cards, and vivo's eSIM list limits the V60 to the Middle East and Africa. [3][1]
+Q: Can the V60 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [24]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
+[2] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
+[3] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
+[4] vivo V60: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v60 (read 2026-12-26)
+[5] vivo V60: specs page (vivo Saudi Arabia): https://www.vivo.com/sa/products/param/v60 (read 2026-12-26)
+[6] vivo V60: specs page (vivo UAE): https://www.vivo.com/ae/products/param/v60 (read 2026-12-26)
+[7] vivo V60: specs page (vivo Egypt): https://www.vivo.com/eg/products/param/v60 (read 2026-12-26)
+[8] vivo V60: specs page (vivo Ghana): https://www.vivo.com/gh/products/param/v60 (read 2026-12-26)
+[9] vivo V60: specs page (vivo Kenya): https://www.vivo.com/ke/products/param/v60 (read 2026-12-26)
+[10] vivo V60: specs page (vivo Nigeria): https://www.vivo.com/ng/products/param/v60 (read 2026-12-26)
+[11] vivo V60: specs page (vivo Bangladesh): https://www.vivo.com/bd/products/param/v60 (read 2026-12-26)
+[12] vivo V60: specs page (vivo Nepal): https://www.vivo.com/np/products/param/v60 (read 2026-12-26)
+[13] vivo V60: specs page (vivo Pakistan): https://www.vivo.com/pk/products/param/v60 (read 2026-12-26)
+[14] vivo V60: specs page (vivo Philippines): https://www.vivo.com/ph/products/param/v60 (read 2026-12-26)
+[15] vivo V60: specs page (vivo Singapore): https://www.vivo.com/sg/products/param/v60 (read 2026-12-26)
+[16] vivo V60: specs page (vivo Indonesia): https://www.vivo.com/id/products/param/v60 (read 2026-12-26)
+[17] vivo V60: specs page (vivo Thailand): https://www.vivo.com/th/products/param/v60 (read 2026-12-26)
+[18] vivo V60: specs page (vivo Vietnam): https://www.vivo.com/vn/products/param/v60 (read 2026-12-26)
+[19] vivo V60: specs page (vivo Hong Kong): https://www.vivo.com/hk/products/param/v60 (read 2026-12-26)
+[20] vivo V60: specs page (vivo Russia): https://www.vivo.com/ru/products/param/v60 (read 2026-12-26)
+[21] vivo V60: specs page (vivo Türkiye): https://www.vivo.com/tr/products/param/v60 (read 2026-12-26)
+[22] vivo V60: specs page (vivo Global): https://www.vivo.com/en/products/param/v60 (read 2026-12-26)
+[23] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-03)
+[24] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-03)
 
 ## Guides
 
@@ -1749,7 +2111,7 @@ Sources:
 [2] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
 [3] Find your IMEI and other Pixel phone ID numbers (Pixel Phone Help): https://support.google.com/pixelphone/answer/10402530?hl=en (read 2026-12-03)
 [4] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
-[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [6] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
 [7] If you can't set up an eSIM on your iPhone (Apple Support): https://support.apple.com/en-us/102478 (read 2026-12-03)
 
@@ -1791,7 +2153,7 @@ Sources:
 [2] Why is my Galaxy phone network locked? (Samsung Gulf support, updated 17 Jun 2026): https://www.samsung.com/ae/support/mobile-devices/what-to-do-if-galaxy-phone-has-network-lock-issue (read 2026-12-03)
 [3] Use your Pixel phone with any mobile carrier (Pixel Phone Help): https://support.google.com/pixelphone/answer/7107188?hl=en (read 2026-12-03)
 [4] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
-[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 
 ### No “Add eSIM” option on Android: what it means
 Page: https://esim.win/guides/no-add-esim-option-android/. Published 2026-12-03, maker pages read 2026-12-03.
@@ -1824,7 +2186,7 @@ Q: Which Pixel phones take an eSIM? A: Google says Pixel 3a and later phones can
 Q: Can the carrier be the reason? A: It can. Samsung says eSIM service varies by carrier, and Google says dual SIM and eSIM work with some carriers only, so ask yours. [1][3]
 Q: What if my phone has no eSIM? A: An eSIM needs eSIM hardware. The usual alternatives are a physical SIM card or another phone that supports eSIM.
 Sources:
-[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[1] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [2] Set up a new eSIM (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115470?hl=en (read 2026-12-03)
 [3] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
 [4] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
@@ -1874,7 +2236,7 @@ Sources:
 [5] If you can't activate your iPhone or iPad (Wi-Fi + Cellular) (Apple Support): https://support.apple.com/en-us/109326 (read 2026-12-03)
 [6] Use your Pixel phone with any mobile carrier (Pixel Phone Help): https://support.google.com/pixelphone/answer/7107188?hl=en (read 2026-12-03)
 [7] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
-[8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [9] Set up a new eSIM (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115470?hl=en (read 2026-12-03)
 
 ### Home SIM plus travel eSIM: use two lines without paying for data roaming
@@ -1918,7 +2280,7 @@ Sources:
 [4] Connect to mobile networks on a Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/2926415?hl=en (read 2026-12-03)
 [5] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
 [6] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
-[7] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[7] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [8] Learn more about eSIMs (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115741?hl=en (read 2026-12-03)
 [9] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
 [10] Fix mobile connectivity issues (Pixel Phone Help): https://support.google.com/pixelphone/answer/14116080?hl=en (read 2026-12-03)
@@ -1959,7 +2321,7 @@ Q: Can I reinstall a deleted eSIM from the same QR code? A: Don't count on it. A
 Q: Should I erase the eSIM before selling my phone? A: Yes. Apple says to erase it when you sell, trade in or give away the device, and to choose to erase the device and the eSIM profile when asked. [4][9]
 Sources:
 [1] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
-[2] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[2] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [3] Transfer a SIM to a new phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115951?hl=en (read 2026-12-03)
 [4] How to erase an eSIM on your iPhone or iPad (Apple Support): https://support.apple.com/en-us/102421 (read 2026-12-03)
 [5] Transfer your eSIM from Android to iPhone (Apple Support): https://support.apple.com/en-us/123878 (read 2026-12-03)
@@ -2002,7 +2364,7 @@ Sources:
 [2] How to find phones model number, serial number or IMEI number (Samsung Australia support, updated 20 Aug 2026): https://www.samsung.com/au/support/mobile-devices/how-to-find-phone-model-number-serial-number-or-imei-number/ (read 2026-12-03)
 [3] Find your device serial number & model (Google Store Help): https://support.google.com/store/answer/3333000?hl=en (read 2026-12-03)
 [4] Using Dual SIM with two nano-SIM cards (Apple Support): https://support.apple.com/en-us/108898 (read 2026-12-03)
-[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[5] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [6] Identify your iPhone model (Apple Support): https://support.apple.com/en-us/108044 (read 2026-12-03)
 [7] Learn more about eSIMs (Pixel Phone Help): https://support.google.com/pixelphone/answer/16115741?hl=en (read 2026-12-03)
 [8] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
@@ -2051,11 +2413,11 @@ Sources:
 [1] Set up eSIM on iPhone (Apple Support): https://support.apple.com/en-us/118669 (read 2026-12-03)
 [2] Using Dual SIM with an eSIM (Apple Support): https://support.apple.com/en-us/109317 (read 2026-12-03)
 [3] What is the maximum number of eSIM profiles for my Galaxy device? (Samsung Gulf support, updated 2 Jun 2025): https://www.samsung.com/ae/support/mobile-devices/what-is-the-maximum-number-of-esim-profiles-for-my-galaxy-device/ (read 2026-12-03)
-[4] How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026): https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/ (read 2026-12-03)
+[4] How to set up an eSIM and Nano-SIM card on your Samsung Galaxy device (Samsung Gulf support, updated 24 Jun 2026): https://www.samsung.com/ae/support/mobile-devices/how-to-set-up-an-esim-and-nano-sim-card-on-your-galaxy-device/ (read 2026-12-26)
 [5] How to use dual SIMs on your Google Pixel phone (Pixel Phone Help): https://support.google.com/pixelphone/answer/9449293?hl=en (read 2026-12-03)
 [6] Use eSIM while traveling internationally with your iPhone (Apple Support): https://support.apple.com/en-us/118227 (read 2026-12-03)
 [7] Using eSIM with your iPhone in China mainland (Apple Support): https://support.apple.com/en-us/123879 (read 2026-12-03)
-[8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-03)
+[8] Galaxy eSIM and supported network carriers (Samsung UK support, updated 16 Sep 2026): https://www.samsung.com/uk/support/mobile-devices/galaxy-esim-and-supported-network-carriers/ (read 2026-12-26)
 [9] How to use or manage dual SIM cards (Samsung UK support, updated 8 Oct 2026): https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/ (read 2026-12-03)
 [10] How to use an eSIM with your Galaxy phone (Samsung UK support): https://www.samsung.com/uk/support/mobile-devices/how-to-use-an-esim-with-your-galaxy-phone/ (read 2026-12-03)
 [11] Dual SIM phones: how to configure pSIM and eSIM devices (Samsung US): https://www.samsung.com/us/smartphones/dual-sim-psim-esim-phones/ (read 2026-12-03)

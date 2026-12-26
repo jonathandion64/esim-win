@@ -326,9 +326,7 @@ def script_strings(lang, data):
         if ln.get("reason"):
             ln["reason"] = html.unescape(lang.text(html.escape(ln["reason"]), w))
         ln["name"] = html.unescape(lang.text(html.escape(ln["name"]), w, attr=True))
-    for m in d["models"]:
-        if len(m) > 2 and m[2]:
-            m[2] = html.unescape(lang.text(html.escape(m[2]), w, attr=True))
+    d["notes"] = [html.unescape(lang.text(html.escape(n), w, attr=True)) if n else n for n in d["notes"]]
     return d
 
 

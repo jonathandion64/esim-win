@@ -25,7 +25,7 @@
   }
   var byModel = {};
   (D.models || []).forEach(function (m) {
-    var rec = {name: m[0], line: D.lines[m[1]], note: m[2] || "", url: m[3] || "", verdict: m[4] || ""}, k = mkey(m[0]);
+    var rec = {name: m[0], line: D.lines[m[1]], note: D.notes[m[2]], url: m[3] || "", verdict: m[4] || ""}, k = mkey(m[0]);
     if (!byModel[k]) byModel[k] = rec;
     if (!/ 5g$/.test(k) && !byModel[k + " 5g"]) byModel[k + " 5g"] = rec;
   });
