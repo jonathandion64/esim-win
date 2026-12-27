@@ -1,6 +1,6 @@
 # eSIM.win
 
-> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-26.
+> Free checker: does a phone support eSIM? Verdicts per phone model line (Yes / Check your version / No), a 30-second on-phone test, and a travel data calculator. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-27.
 
 ## Pages
 - [Phone eSIM checker](https://esim.win/): type a phone model, get the verdict
@@ -58,12 +58,12 @@
 - [Vivo X90 or newer](https://esim.win/phones/vivo/): Check
 
 ## Single-model pages
-- [Galaxy A16 eSIM: only the A16 5G sold in North America](https://esim.win/phones/galaxy-a16/)
-- [Galaxy A26 5G eSIM: Samsung lists North America only](https://esim.win/phones/galaxy-a26-5g/)
-- [Galaxy A36 5G eSIM: yes in Europe, North America and Korea](https://esim.win/phones/galaxy-a36-5g/)
-- [Galaxy A56 5G eSIM: yes, on Samsung's list with no region limit](https://esim.win/phones/galaxy-a56-5g/)
-- [Galaxy A35 5G eSIM: yes in Europe, North America and Korea](https://esim.win/phones/galaxy-a35-5g/)
-- [Galaxy A55 5G eSIM: yes, on Samsung's list with no region limit](https://esim.win/phones/galaxy-a55-5g/)
+- [Galaxy A16 eSIM: only the North American A16 5G, not in Mexico](https://esim.win/phones/galaxy-a16/)
+- [Galaxy A26 5G eSIM: in North America only, not in Mexico](https://esim.win/phones/galaxy-a26-5g/)
+- [Galaxy A36 5G eSIM: yes in Türkiye and Europe, not in India](https://esim.win/phones/galaxy-a36-5g/)
+- [Galaxy A56 5G eSIM: yes, except in Hong Kong and Taiwan](https://esim.win/phones/galaxy-a56-5g/)
+- [Galaxy A35 5G eSIM: yes in Europe, not in Türkiye or India](https://esim.win/phones/galaxy-a35-5g/)
+- [Galaxy A55 5G eSIM: yes, except in Hong Kong and Taiwan](https://esim.win/phones/galaxy-a55-5g/)
 - [Galaxy S23 FE eSIM: yes, it is on Samsung's eSIM list](https://esim.win/phones/galaxy-s23-fe/)
 - [Galaxy S24 FE eSIM: yes, it is on Samsung's eSIM list](https://esim.win/phones/galaxy-s24-fe/)
 - [iPhone 17e eSIM: yes, in every version, China included](https://esim.win/phones/iphone-17e/)
