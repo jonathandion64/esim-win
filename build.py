@@ -808,7 +808,8 @@ class Build:
             if any(r["esim"] == "listed" for r in x["rows"]):
                 intro += " “Listed” means the product page gives no SIM details and the answer comes from Samsung's eSIM list."
         if country and any(r["esim"] == "unlisted" for r in x["rows"]):
-            intro += " “Not listed” means the page names the SIM cards and doesn't mention eSIM."
+            intro += (" “Not listed” means the page names the SIM cards and doesn't mention eSIM." if generic
+                      else " “Not listed” means the SIM line names SIM cards and no eSIM.")
         facts = "".join(f"<li>{e(f['text'])}{c(f['sources'])}</li>" for f in x["facts"])
         if generic:
             steps = ('<ol class="steps">' + "".join(f'<li>{self.pathify(bi[k]["text"])}{c(bi[k]["sources"])}</li>' for k in ("find_step", "look_step"))

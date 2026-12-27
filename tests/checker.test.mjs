@@ -76,7 +76,7 @@ test("exact model names use the maker tables, typed names still work", () => {
   assert.equal(lineOf("Galaxy S24 Plus"), "Galaxy S24 series");
   assert.equal(lineOf("Galaxy A16 5G"), "Other Galaxy A / M series");
   assert.equal(C.match("Galaxy A16 5G").model.name, "Galaxy A16 5G");
-  assert.equal(C.match("Galaxy A16").model, null);
+  assert.equal(C.match("Galaxy A16").model.name, "Galaxy A16"); // the A16 without 5G has its own row since 27 Dec 2026
   assert.equal(lineOf("iPhone 13"), "iPhone 13 / 13 mini / 13 Pro");
   assert.equal(lineOf("iPhone 16"), "iPhone 16 / 16 Pro / 16e");
   assert.equal(lineOf("iPhone SE"), null);
