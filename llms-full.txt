@@ -1,8 +1,8 @@
 # eSIM.win: full text
 
-> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-27. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
+> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-28. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
 
-How to cite: eSIM.win, “eSIM phone compatibility list”, checked 27 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
+How to cite: eSIM.win, “eSIM phone compatibility list”, checked 28 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
 
 ## Verdicts
 - Yes: eSIM in essentially all retail versions of the line.
@@ -739,49 +739,53 @@ Sources:
 [13] Does the Phone support eSIM? (CMF by Nothing Phone 1, Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/26185233606289-Does-the-Phone-support-eSIM (read 2026-12-24)
 
 ### Honor Magic5 / 90 or newer
-Verdict: Check. Checked 2026-12-26.
-Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. It depends on where the phone was sold: the 400 Lite has eSIM only in its European model, for the 600 Lite Honor names only the European models, and the product pages of the X8c, X9c and X9d list no eSIM at all.
+Verdict: Check. Checked 2026-12-28.
+Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro, and its product pages add the Magic V6. It depends on where the phone was sold: versions sold in mainland China have no eSIM listed, the 400 Lite has it only in its European model, for the 600 Lite Honor names only the European models, and the product pages of the X8c, X9c and X9d list none at all.
 Page: https://esim.win/phones/honor/
 - Honor's eSIM page lists 23 phones with eSIM and, country by country, the carriers that support eSIM. [1]
 Models (name | model numbers | eSIM | at once):
-- Honor Magic8 Pro | - | Yes | - [1]
-- Honor Magic7 Pro | - | Yes | - [1]
-- Honor Magic6 Pro | - | Yes | - [1]
-- Honor Magic5 Pro | - | Yes | - [1]
-- Honor Magic4 Pro | - | Yes | - [1]
-- Honor Magic V5 | - | Yes | - [1]
-- Honor Magic V3 | - | Yes | - [1]
-- Honor Magic V2 | - | Yes | - [1]
-- Honor Magic Vs | - | Yes | - [1]
-- Honor 600 Pro | - | Yes | - [1]
-- Honor 600 | - | Yes | - [1]
-- Honor 400 Pro | - | Yes | - [1]
-- Honor 400 | - | Yes | - [1]
-- Honor 200 Pro | - | Yes | - [1]
-- Honor 200 | - | Yes | - [1]
-- Honor 90 | - | Yes | - [1]
+- Honor Magic8 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic7 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic6 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic5 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic4 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic V6 | - | Yes | - | Except the version sold in mainland China. [2]
+- Honor Magic V5 | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic V3 | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic V2 | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor Magic Vs | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 600 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 600 | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 400 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 400 | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 200 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 200 | - | Yes | - | Except the version sold in mainland China. [1]
+- Honor 90 | - | Yes | - | Except the version sold in mainland China. [1]
 - Honor Magic8 Lite | - | Yes | - [1]
 - Honor Magic7 Lite | - | Yes | - [1]
-- Honor 600 Lite | - | Depends | - | Honor ties eSIM to the European models, Luna-N31A and Luna-N31C. [1][2]
-- Honor 400 Lite | - | Depends | - | eSIM only in the European model, Honor says. [1][3]
-- Honor X9d | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][4]
-- Honor X9c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][5]
-- Honor X8c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][6][7]
+- Honor 600 Lite | - | Depends | - | Honor ties eSIM to the European models, Luna-N31A and Luna-N31C. [1][3]
+- Honor 400 Lite | - | Depends | - | eSIM only in the European model, Honor says. [1][4]
+- Honor X9e Pro | - | No | - | Not on Honor's eSIM list; its product pages list two nano-SIM cards. [1][5]
+- Honor X9d | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][6]
+- Honor X9c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][7]
+- Honor X8c | - | Depends | - | On Honor's eSIM list, but its product pages list two nano-SIM cards and no eSIM. [1][8][9]
 Sources:
-[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
-[2] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
-[3] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
-[4] HONOR X9d: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9d/spec/ (read 2026-12-26)
-[5] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
-[6] HONOR X8c: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x8c/spec/ (read 2026-12-26)
-[7] HONOR X8c: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-x8c/spec/ (read 2026-12-26)
+[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[2] HONOR Magic V6: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[3] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
+[4] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
+[5] HONOR X9e Pro: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[6] HONOR X9d: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9d/spec/ (read 2026-12-26)
+[7] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
+[8] HONOR X8c: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x8c/spec/ (read 2026-12-26)
+[9] HONOR X8c: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-x8c/spec/ (read 2026-12-26)
 
 ### Sony Xperia 1 IV or newer
 Verdict: Check. Checked 2026-12-03.
 
 ### Vivo X90 or newer
-Verdict: Check. Checked 2026-12-26.
-vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions. Find yours in the table, then test it with the steps below.
+Verdict: Check. Checked 2026-12-28.
+vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions, and for the V40 Lite its carrier list names five European countries only. Find yours in the table, then test it with the steps below.
 Page: https://esim.win/phones/vivo/
 - vivo's eSIM list names 32 phones; on 10 of them vivo supports eSIM only in some regions. [1]
 Models (name | model numbers | eSIM | at once):
@@ -804,27 +808,31 @@ Models (name | model numbers | eSIM | at once):
 - vivo V80 | - | Yes | - [1]
 - vivo V80 Lite 5G | - | Depends | - | eSIM only in some regions, vivo says. [1]
 - vivo V70 FE | - | Depends | - | eSIM only in some regions, vivo says. [1]
-- vivo V70 | - | Depends | - | eSIM only in some regions, vivo says. [1]
-- vivo V60 | - | Depends | - | eSIM only in the Middle East and Africa, vivo says: 11 countries on its pages. India's version lists two nano-SIM cards. [1][2][3]
+- vivo V70 | - | Depends | - | eSIM only in some regions, vivo says: 28 countries on its pages. India's page lists two nano-SIM cards. [1][2][3]
+- vivo V60 | - | Depends | - | eSIM only in the Middle East and Africa, vivo says: 11 countries on its pages. India's version lists two nano-SIM cards. [1][4][5]
 - vivo V60 Lite 5G | - | Yes | - [1]
-- vivo V50 | - | Depends | - | eSIM only in some regions, vivo says. It names carriers in 15 countries; India's version has none. [1][4][5]
+- vivo V50 | - | Depends | - | eSIM only in some regions, vivo says. It names carriers in 15 countries; India's version has none. [1][6][7]
 - vivo V50e | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V50 Lite 5G | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V40 | - | Depends | - | eSIM only in Europe and Latin America, vivo says. [1]
 - vivo V40 SE | - | Yes | - [1]
 - vivo V40 SE 5G | - | Yes | - [1]
-- vivo V40 Lite | - | Yes | - [1]
+- vivo V40 Lite | - | Depends | - | vivo's carrier list names Austria, Czechia, Italy, Portugal and Spain only, and no product page we read mentions eSIM. [1][8][9]
 - vivo V29 Lite 5G | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V29 | - | Depends | - | eSIM only in Europe and Latin America, vivo says. [1]
-- vivo V27 | - | No | - | Not on vivo's eSIM list; its product pages list two nano-SIM cards. [1][6]
+- vivo V27 | - | No | - | Not on vivo's eSIM list; its product pages list two nano-SIM cards. [1][10]
 - vivo Y31 5G | - | Yes | - [1]
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
-[2] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
-[3] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
-[4] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
-[5] vivo V50: specs page (vivo India): https://www.vivo.com/in/products/param/v50 (read 2026-12-25)
-[6] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[2] What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178 (read 2026-12-28)
+[3] vivo V70: specs page (vivo India): https://www.vivo.com/in/products/param/v70 (read 2026-12-28)
+[4] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
+[5] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
+[6] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
+[7] vivo V50: specs page (vivo India): https://www.vivo.com/in/products/param/v50 (read 2026-12-25)
+[8] What carriers' eSIM services does V40 Lite support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=86330 (read 2026-12-28)
+[9] vivo V40 Lite: specs page (vivo Austria): https://www.vivo.com/at/products/param/v40-lite-5g (read 2026-12-28)
+[10] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
 
 ### Huawei P40 or newer
 Verdict: Check. Checked 2026-12-03.
@@ -1727,85 +1735,91 @@ Sources:
 [7] How does dual SIM work? (Nothing Phone (3), Nothing Support Centre): https://support.nothing.tech/hc/en-us/articles/36457381663889-How-does-dual-SIM-work (read 2026-12-24)
 
 ### Honor Magic7 Pro
-Page: https://esim.win/phones/honor-magic7-pro/. Verdict: Yes. Checked 2026-12-25.
-Honor Magic7 Pro eSIM: yes, and it can run two at once. Yes. Honor lists eSIM for the Magic7 Pro on every country page we read, 13 in all, and 12 of them give a setup with two eSIMs at once. Honor adds that eSIM availability may vary by country and carrier. [1][2]
+Page: https://esim.win/phones/honor-magic7-pro/. Verdict: Yes. Checked 2026-12-28.
+Honor Magic7 Pro eSIM: yes, and it can run two at once. Yes, unless it was sold in mainland China. Honor lists eSIM for the Magic7 Pro on all 13 other country pages we read, and 12 of them give a setup with two eSIMs at once. Honor adds that eSIM availability may vary by country and carrier. [1][2][3]
 Country by country (sold in | eSIM | Honor says):
-- United Kingdom and Ireland | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [1][3]
-- France, Italy and Spain | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [4][5][6]
-- Poland | Yes | Nano SIM card / Nano SIM card / eSIM (our translation) [7]
-- Malaysia and Singapore | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [8][9]
-- Hong Kong | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [10]
-- Saudi Arabia and the United Arab Emirates | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [11][12]
-- South Africa | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [13]
-- Mexico | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [14]
+- United Kingdom and Ireland | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [1][4]
+- France, Italy and Spain | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [5][6][7]
+- Poland | Yes | Nano SIM card / Nano SIM card / eSIM (our translation) [8]
+- Malaysia and Singapore | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [9][10]
+- Hong Kong | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [11]
+- Saudi Arabia and the United Arab Emirates | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [12][13]
+- South Africa | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [14]
+- Mexico | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [15]
+- Mainland China | Not listed | SIM card 1: nano card. SIM card 2: nano card (our translation) [2]
 - Honor's three setups in plain words: two SIM cards, one SIM card with one eSIM, or two eSIMs. [1]
-- Honor's general eSIM guide says only one eSIM can be used at a time. The Magic7 Pro's own pages list two, and they are the ones about this phone. [15][1]
-- The Magic7 Pro is also on Honor's own list of phones that support eSIM. [2]
+- Honor's Chinese page for the Magic7 Pro lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first. [2]
+- Honor's general eSIM guide says only one eSIM can be used at a time. The Magic7 Pro's own pages list two, and they are the ones about this phone. [16][1]
+- The Magic7 Pro is also on Honor's own list of phones that support eSIM. [3]
 Questions:
-Q: Does the Honor Magic7 Pro support eSIM? A: Yes. Honor lists eSIM for the Magic7 Pro on every country page we read, 13 in all, and 12 of them give a setup with two eSIMs at once. Honor adds that eSIM availability may vary by country and carrier. [1][2]
-Q: Can the Magic7 Pro use two eSIMs at the same time? A: Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups. Only the Polish page doesn't list it. You can also pair one eSIM with a SIM card. [1][7]
-Q: Can I keep my home SIM and add a travel eSIM? A: Yes. “SIM1+eSIM” is one of Honor's setups. In Settings → Mobile network → SIM management, make the travel eSIM the default for mobile data and your home SIM the default for calls. [1][16]
+Q: Does the Honor Magic7 Pro support eSIM? A: Yes, unless it was sold in mainland China. Honor lists eSIM for the Magic7 Pro on all 13 other country pages we read, and 12 of them give a setup with two eSIMs at once. Honor adds that eSIM availability may vary by country and carrier. [1][2][3]
+Q: Can the Magic7 Pro use two eSIMs at the same time? A: Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups. Outside mainland China, only the Polish page doesn't list it. You can also pair one eSIM with a SIM card. [1][8]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. “SIM1+eSIM” is one of Honor's setups. In Settings → Mobile network → SIM management, make the travel eSIM the default for mobile data and your home SIM the default for calls. [1][17]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] HONOR Magic7 Pro: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[2] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
-[3] HONOR Magic7 Pro: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[4] HONOR Magic7 Pro: specification page (HONOR France): https://www.honor.com/fr/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[5] HONOR Magic7 Pro: specification page (HONOR Italy): https://www.honor.com/it/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[6] HONOR Magic7 Pro: specification page (HONOR Spain): https://www.honor.com/es/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[7] HONOR Magic7 Pro: specification page (HONOR Poland): https://www.honor.com/pl/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[8] HONOR Magic7 Pro: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[9] HONOR Magic7 Pro: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[10] HONOR Magic7 Pro: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[11] HONOR Magic7 Pro: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[12] HONOR Magic7 Pro: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[13] HONOR Magic7 Pro: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[14] HONOR Magic7 Pro: specification page (HONOR Mexico): https://www.honor.com/mx/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[15] eSIM (HONOR Global support): https://www.honor.com/global/support/content/en-us15873146/ (read 2026-12-03)
-[16] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
-[17] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
+[1] HONOR Magic7 Pro: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[2] HONOR Magic7 Pro: specification page (HONOR China): https://www.honor.com/cn/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[3] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[4] HONOR Magic7 Pro: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[5] HONOR Magic7 Pro: specification page (HONOR France): https://www.honor.com/fr/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[6] HONOR Magic7 Pro: specification page (HONOR Italy): https://www.honor.com/it/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[7] HONOR Magic7 Pro: specification page (HONOR Spain): https://www.honor.com/es/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[8] HONOR Magic7 Pro: specification page (HONOR Poland): https://www.honor.com/pl/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[9] HONOR Magic7 Pro: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[10] HONOR Magic7 Pro: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[11] HONOR Magic7 Pro: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[12] HONOR Magic7 Pro: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[13] HONOR Magic7 Pro: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[14] HONOR Magic7 Pro: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[15] HONOR Magic7 Pro: specification page (HONOR Mexico): https://www.honor.com/mx/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[16] eSIM (HONOR Global support): https://www.honor.com/global/support/content/en-us15873146/ (read 2026-12-03)
+[17] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
+[18] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
 
 ### Honor 400
-Page: https://esim.win/phones/honor-400/. Verdict: Yes. Checked 2026-12-25.
-Honor 400 eSIM: yes, as the second SIM. Yes. On all 15 country pages we read, Honor lists the second SIM of the Honor 400 as a nano-SIM card or an eSIM. Honor adds that eSIM availability may vary by country and carrier. [1][2]
+Page: https://esim.win/phones/honor-400/. Verdict: Yes. Checked 2026-12-28.
+Honor 400 eSIM: yes, as the second SIM. Yes, unless it was sold in mainland China. On all 15 other country pages we read, Honor lists the second SIM of the Honor 400 as a nano-SIM card or an eSIM. Honor adds that eSIM availability may vary by country and carrier. [1][2][3]
 Country by country (sold in | eSIM | Honor says):
-- United Kingdom and Ireland | Yes | “SIM Card 2: Nano SIM card/eSIM” [1][3]
-- Germany, France, Italy, Poland and Spain | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [4][5][6][7][8]
-- Türkiye | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [9]
-- Malaysia and the Philippines | Yes | “SIM Card 2: Nano SIM card/eSIM” [10][11]
-- Hong Kong | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [12]
-- Saudi Arabia and the United Arab Emirates | Yes | “SIM Card 2: Nano SIM card/eSIM” [13][14]
-- South Africa | Yes | “SIM Card 2: Nano SIM card/eSIM” [15]
-- Mexico | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [16]
+- United Kingdom and Ireland | Yes | “SIM Card 2: Nano SIM card/eSIM” [1][4]
+- Germany, France, Italy, Poland and Spain | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [5][6][7][8][9]
+- Türkiye | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [10]
+- Malaysia and the Philippines | Yes | “SIM Card 2: Nano SIM card/eSIM” [11][12]
+- Hong Kong | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [13]
+- Saudi Arabia and the United Arab Emirates | Yes | “SIM Card 2: Nano SIM card/eSIM” [14][15]
+- South Africa | Yes | “SIM Card 2: Nano SIM card/eSIM” [16]
+- Mexico | Yes | SIM Card 2: Nano SIM card/eSIM (our translation) [17]
+- Mainland China | Not listed | SIM card 1: nano card. SIM card 2: nano card (our translation) [2]
 - Honor describes two versions. On the dual SIM one, SIM 2 can be a nano-SIM card or an eSIM. On the single SIM one, SIM 2 can only be an eSIM. [1]
-- Don't mix it up with the Honor 400 Lite: Honor says only that phone's European model supports eSIM. [17]
-- The Honor 400 is also on Honor's own list of phones that support eSIM. [2]
+- Honor's Chinese page for the Honor 400 lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first. [2]
+- Don't mix it up with the Honor 400 Lite: Honor says only that phone's European model supports eSIM. [18]
+- The Honor 400 is also on Honor's own list of phones that support eSIM. [3]
 Questions:
-Q: Does the Honor 400 support eSIM? A: Yes. On all 15 country pages we read, Honor lists the second SIM of the Honor 400 as a nano-SIM card or an eSIM. Honor adds that eSIM availability may vary by country and carrier. [1][2]
+Q: Does the Honor 400 support eSIM? A: Yes, unless it was sold in mainland China. On all 15 other country pages we read, Honor lists the second SIM of the Honor 400 as a nano-SIM card or an eSIM. Honor adds that eSIM availability may vary by country and carrier. [1][2][3]
 Q: What does “Nano SIM card/eSIM” mean on Honor's page? A: On the dual SIM version, the second SIM can be either a nano-SIM card or an eSIM. On the single SIM version, it can only be an eSIM. The first SIM is always a nano-SIM card. [1]
-Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Keep your home SIM card in slot 1, because the eSIM takes the place of SIM 2. If there is a card in slot 2, the phone asks you to turn it off when you add the eSIM. [20][1]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. Keep your home SIM card in slot 1, because the eSIM takes the place of SIM 2. If there is a card in slot 2, the phone asks you to turn it off when you add the eSIM. [21][1]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-25)
-[2] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
-[3] HONOR 400: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-400/spec/ (read 2026-12-25)
-[4] HONOR 400: specification page (HONOR Germany): https://www.honor.com/de/phones/honor-400/spec/ (read 2026-12-25)
-[5] HONOR 400: specification page (HONOR France): https://www.honor.com/fr/phones/honor-400/spec/ (read 2026-12-25)
-[6] HONOR 400: specification page (HONOR Italy): https://www.honor.com/it/phones/honor-400/spec/ (read 2026-12-25)
-[7] HONOR 400: specification page (HONOR Poland): https://www.honor.com/pl/phones/honor-400/spec/ (read 2026-12-25)
-[8] HONOR 400: specification page (HONOR Spain): https://www.honor.com/es/phones/honor-400/spec/ (read 2026-12-25)
-[9] HONOR 400: specification page (HONOR Türkiye): https://www.honor.com/tr/phones/honor-400/spec/ (read 2026-12-25)
-[10] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-25)
-[11] HONOR 400: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-400/spec/ (read 2026-12-25)
-[12] HONOR 400: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-400/spec/ (read 2026-12-25)
-[13] HONOR 400: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-400/spec/ (read 2026-12-25)
-[14] HONOR 400: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-400/spec/ (read 2026-12-25)
-[15] HONOR 400: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-400/spec/ (read 2026-12-25)
-[16] HONOR 400: specification page (HONOR Mexico): https://www.honor.com/mx/phones/honor-400/spec/ (read 2026-12-25)
-[17] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
-[18] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
-[19] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
-[20] eSIM (HONOR Global support): https://www.honor.com/global/support/content/en-us15873146/ (read 2026-12-03)
+[1] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-28)
+[2] HONOR 400: specification page (HONOR China): https://www.honor.com/cn/phones/honor-400/spec/ (read 2026-12-28)
+[3] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[4] HONOR 400: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-400/spec/ (read 2026-12-28)
+[5] HONOR 400: specification page (HONOR Germany): https://www.honor.com/de/phones/honor-400/spec/ (read 2026-12-28)
+[6] HONOR 400: specification page (HONOR France): https://www.honor.com/fr/phones/honor-400/spec/ (read 2026-12-28)
+[7] HONOR 400: specification page (HONOR Italy): https://www.honor.com/it/phones/honor-400/spec/ (read 2026-12-28)
+[8] HONOR 400: specification page (HONOR Poland): https://www.honor.com/pl/phones/honor-400/spec/ (read 2026-12-28)
+[9] HONOR 400: specification page (HONOR Spain): https://www.honor.com/es/phones/honor-400/spec/ (read 2026-12-28)
+[10] HONOR 400: specification page (HONOR Türkiye): https://www.honor.com/tr/phones/honor-400/spec/ (read 2026-12-28)
+[11] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-28)
+[12] HONOR 400: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-400/spec/ (read 2026-12-28)
+[13] HONOR 400: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-400/spec/ (read 2026-12-28)
+[14] HONOR 400: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-400/spec/ (read 2026-12-28)
+[15] HONOR 400: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-400/spec/ (read 2026-12-28)
+[16] HONOR 400: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-400/spec/ (read 2026-12-28)
+[17] HONOR 400: specification page (HONOR Mexico): https://www.honor.com/mx/phones/honor-400/spec/ (read 2026-12-28)
+[18] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
+[19] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
+[20] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
+[21] eSIM (HONOR Global support): https://www.honor.com/global/support/content/en-us15873146/ (read 2026-12-03)
 
 ### Honor 400 Lite
 Page: https://esim.win/phones/honor-400-lite/. Verdict: Check. Checked 2026-12-25.
@@ -1820,7 +1834,7 @@ Country by country (sold in | eSIM | Honor says):
 - Hong Kong and Thailand | Not listed | SIM Card 1: Nano SIM. SIM Card 2: Nano SIM (our translation) [14][15]
 - The SIM line on Honor's pages for the Emirates, Saudi Arabia, Mexico and Colombia reads “Nano SIM card/eSIM” too. The limit is in the small print under it. [2][9][12][11]
 - Honor's eSIM list names the 400 Lite without that limit. It does say that a phone on the list may not support eSIM, depending on the country it comes from. [16]
-- The Honor 400 without Lite is a different case: Honor lists eSIM for it in every country we read. [17]
+- The Honor 400 without Lite is a different case: Honor lists eSIM for it in every country we read, except mainland China. [17][18]
 Questions:
 Q: Does the Honor 400 Lite support eSIM? A: Only the European model. Honor's product pages say “Only the European model Amber-N31C1 supports eSim”. Bought outside Europe, expect a phone with two SIM cards and no eSIM. [1][2][3]
 Q: I bought my 400 Lite outside Europe. Does it have eSIM? A: Not by Honor's pages. The ones for the Emirates, Saudi Arabia, South Africa, Mexico and Colombia say only the European model supports it. In Malaysia, Honor lists two nano-SIM cards. [2][10][12][13]
@@ -1842,10 +1856,11 @@ Sources:
 [13] HONOR 400 Lite: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400-lite/spec/ (read 2026-12-25)
 [14] HONOR 400 Lite: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-400-lite/spec/ (read 2026-12-25)
 [15] HONOR 400 Lite: specification page (HONOR Thailand): https://www.honor.com/th/phones/honor-400-lite/spec/ (read 2026-12-25)
-[16] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
-[17] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-25)
-[18] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
-[19] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
+[16] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[17] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-28)
+[18] HONOR 400: specification page (HONOR China): https://www.honor.com/cn/phones/honor-400/spec/ (read 2026-12-28)
+[19] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
+[20] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
 
 ### Honor X9c
 Page: https://esim.win/phones/honor-x9c/. Verdict: Check. Checked 2026-12-25.
@@ -1868,7 +1883,7 @@ Q: I bought my X9c in Malaysia or the Philippines. Does it have eSIM? A: Honor's
 Q: Why do Honor's pages disagree? A: Honor doesn't explain it. Its eSIM list covers all countries at once and warns that a listed phone may not support eSIM, depending on where it comes from. The product pages are written country by country. [1][2]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
+[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
 [2] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
 [3] HONOR X9c: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x9c/spec/ (read 2026-12-25)
 [4] HONOR X9c: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-x9c/spec/ (read 2026-12-25)
@@ -1880,7 +1895,7 @@ Sources:
 [10] HONOR X9c: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-x9c/spec/ (read 2026-12-25)
 [11] HONOR X9c: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-x9c/spec/ (read 2026-12-25)
 [12] HONOR X9c: specification page (HONOR Colombia): https://www.honor.com/co/phones/honor-x9c/spec/ (read 2026-12-25)
-[13] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-25)
+[13] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-28)
 [14] HONOR X9c: specification page (HONOR Global): https://www.honor.com/global/phones/honor-x9c/spec/ (read 2026-12-25)
 [15] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
 [16] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
@@ -1907,7 +1922,7 @@ Country by country (sold in | eSIM | vivo says):
 Questions:
 Q: Does the vivo V50 support eSIM? A: It depends on where it was sold. vivo names carriers for eSIM on the V50 in 15 countries, from Spain to Saudi Arabia. Its Indian page says “Not supported”. [1][2]
 Q: I bought my V50 in India. Does it have eSIM? A: No. vivo's Indian product page lists E-SIM as “Not supported”. [2]
-Q: Can the V50 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [27]
+Q: Can the V50 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [28]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
 [1] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
@@ -1933,10 +1948,11 @@ Sources:
 [21] vivo V50: specs page (vivo Chile): https://www.vivo.com/cl/products/param/v50 (read 2026-12-25)
 [22] vivo V50: specs page (vivo Mexico): https://www.vivo.com/mx/products/param/v50 (read 2026-12-25)
 [23] vivo V50: specs page (vivo Peru): https://www.vivo.com/pe/products/param/v50 (read 2026-12-25)
-[24] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
+[24] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
 [25] vivo V50: specs page (vivo Italy): https://www.vivo.com/it/products/param/v50 (read 2026-12-25)
-[26] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-03)
-[27] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-03)
+[26] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
+[27] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
+[28] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-28)
 
 ### vivo V27
 Page: https://esim.win/phones/vivo-v27/. Verdict: No. Checked 2026-12-25.
@@ -1953,11 +1969,11 @@ Country by country (sold in | eSIM | vivo says):
 - For a trip, use a local or travel SIM card. The V27 takes two, so your home SIM can stay in for calls. [2]
 Questions:
 Q: Does the vivo V27 support eSIM? A: No. vivo's list of phones that support eSIM doesn't include the V27, and its product pages in all 10 countries we read list two nano-SIM cards. [1][2][3]
-Q: Can I add eSIM to a V27 with an update or an app? A: vivo doesn't offer one on the pages we read. eSIM needs a chip inside the phone, and vivo lists only two nano-SIM cards for the V27. [15][2]
-Q: Which vivo V series phones have eSIM? A: Without a limit, vivo lists the V80, V60 Lite 5G, V40 SE, V40 SE 5G and V40 Lite. Only in some regions: the V80 Lite 5G, V70, V70 FE, V60, V50, V50e, V50 Lite 5G, V40, V29 and V29 Lite 5G. [1]
+Q: Can I add eSIM to a V27 with an update or an app? A: vivo doesn't offer one on the pages we read. eSIM needs a chip inside the phone, and vivo lists only two nano-SIM cards for the V27. [16][2]
+Q: Which vivo V series phones have eSIM? A: Without a limit, vivo lists the V80, V60 Lite 5G, V40 SE, V40 SE 5G and V40 Lite, but its carrier list for the V40 Lite names five European countries only. Only in some regions: the V80 Lite 5G, V70, V70 FE, V60, V50, V50e, V50 Lite 5G, V40, V29 and V29 Lite 5G. [1][17]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
 [2] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
 [3] vivo V27: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v27 (read 2026-12-25)
 [4] vivo V27: specs page (vivo Philippines): https://www.vivo.com/ph/products/param/v27 (read 2026-12-25)
@@ -1970,8 +1986,10 @@ Sources:
 [11] vivo V27: specs page (vivo Taiwan): https://www.vivo.com/tw/products/param/v27 (read 2026-12-25)
 [12] vivo V27: specs page (vivo Global): https://www.vivo.com/en/products/param/v27 (read 2026-12-25)
 [13] vivo V50: specs page (vivo UAE): https://www.vivo.com/ae/products/param/v50 (read 2026-12-25)
-[14] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-03)
-[15] What is eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72770 (read 2026-12-03)
+[14] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
+[15] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
+[16] What is eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72770 (read 2026-12-03)
+[17] What carriers' eSIM services does V40 Lite support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=86330 (read 2026-12-28)
 
 ### Galaxy A57 5G
 Page: https://esim.win/phones/galaxy-a57-5g/. Verdict: Yes. Checked 2026-12-26.
@@ -2240,10 +2258,10 @@ Country by country (sold in | eSIM | Honor says):
 Questions:
 Q: Does the Honor X9d support eSIM? A: Check the phone before you buy an eSIM. Honor's eSIM list names the X9d, but its product pages in all 12 countries we read list two nano-SIM cards and no eSIM. [1][2][3]
 Q: I bought my X9d in Malaysia or the Philippines. Does it have eSIM? A: Honor's pages for both countries list two nano-SIM cards and no eSIM. Before you pay for a travel eSIM, look for Add eSIM in Settings → Mobile network → SIM management. [2][3][1]
-Q: Which Honor phones list eSIM on their product pages? A: On the pages we read: Honor 400, 600, 200 and 90, Magic7 Pro, Magic8 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only. [19][20][21][22][23][24][25][26][27]
+Q: Which Honor phones list eSIM on their product pages? A: On the pages we read outside mainland China: Honor 400, 600, 200 and 90, Magic V6, Magic V5, Magic8 Pro, Magic7 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only. [19][20][21][22][23][24][25][26][27][28][29]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-25)
+[1] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
 [2] HONOR X9d: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9d/spec/ (read 2026-12-26)
 [3] HONOR X9d: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x9d/spec/ (read 2026-12-26)
 [4] HONOR X9d: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-x9d/spec/ (read 2026-12-26)
@@ -2256,20 +2274,22 @@ Sources:
 [11] HONOR X9d: specification page (HONOR Egypt): https://www.honor.com/eg/phones/honor-x9d/spec/ (read 2026-12-26)
 [12] HONOR X9d: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-x9d/spec/ (read 2026-12-26)
 [13] HONOR X9d: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-x9d/spec/ (read 2026-12-26)
-[14] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-25)
+[14] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-28)
 [15] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
 [16] HONOR X8c: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-x8c/spec/ (read 2026-12-26)
 [17] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
 [18] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
-[19] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-25)
+[19] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-28)
 [20] HONOR 600: specification page (HONOR Global): https://www.honor.com/global/phones/honor-600/spec/ (read 2026-12-26)
 [21] HONOR 200: specification page (HONOR Global): https://www.honor.com/global/phones/honor-200/spec/ (read 2026-12-26)
 [22] HONOR 90: specification page (HONOR Global): https://www.honor.com/global/phones/honor-90/spec/ (read 2026-12-26)
-[23] HONOR Magic7 Pro: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic7-pro/spec/ (read 2026-12-25)
-[24] HONOR Magic8 Pro: specification page (HONOR Global): https://www.honor.com/global/phones/honor-magic8-pro/spec/ (read 2026-12-26)
-[25] HONOR Magic8 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic8-lite/spec/ (read 2026-12-26)
-[26] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
-[27] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
+[23] HONOR Magic V6: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[24] HONOR Magic V5: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[25] HONOR Magic8 Pro: specification page (HONOR Global): https://www.honor.com/global/phones/honor-magic8-pro/spec/ (read 2026-12-26)
+[26] HONOR Magic7 Pro: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[27] HONOR Magic8 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic8-lite/spec/ (read 2026-12-26)
+[28] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
+[29] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
 
 ### vivo V60
 Page: https://esim.win/phones/vivo-v60/. Verdict: Check. Checked 2026-12-26.
@@ -2290,10 +2310,10 @@ Country by country (sold in | eSIM | vivo says):
 Questions:
 Q: Does the vivo V60 support eSIM? A: Only if it was sold in the Middle East or Africa. vivo's pages give eSIM on the V60 in 11 countries, from the Emirates to Kenya. In India and Southeast Asia they list two nano-SIM cards. [1][2][3][4]
 Q: I bought my V60 in India. Does it have eSIM? A: Not by vivo's pages. The Indian specs page lists two nano-SIM cards, and vivo's eSIM list limits the V60 to the Middle East and Africa. [3][1]
-Q: Can the V60 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [24]
+Q: Can the V60 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [25]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-26)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
 [2] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
 [3] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
 [4] vivo V60: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v60 (read 2026-12-26)
@@ -2315,8 +2335,293 @@ Sources:
 [20] vivo V60: specs page (vivo Russia): https://www.vivo.com/ru/products/param/v60 (read 2026-12-26)
 [21] vivo V60: specs page (vivo Türkiye): https://www.vivo.com/tr/products/param/v60 (read 2026-12-26)
 [22] vivo V60: specs page (vivo Global): https://www.vivo.com/en/products/param/v60 (read 2026-12-26)
-[23] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-03)
-[24] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-03)
+[23] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
+[24] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
+[25] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-28)
+
+### Honor Magic V5
+Page: https://esim.win/phones/honor-magic-v5/. Verdict: Yes. Checked 2026-12-28.
+Honor Magic V5 eSIM: yes, and it can run two at once. Yes, unless it was sold in mainland China. On all 28 other country sites we read, Honor lists eSIM for the Magic V5, with two eSIMs at once as one of the setups. Honor adds that eSIM availability may vary by country and carrier. [1][2]
+Country by country (sold in | eSIM | Honor says):
+- United Kingdom, Ireland, Germany, France, Italy, Portugal and Spain | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [1][3][4][5][6][7][8]
+- Czechia, Hungary, Poland and Romania | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [9][10][11][12]
+- Benelux, Finland and Norway | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [13][14][15]
+- Malaysia, the Philippines, Singapore, Thailand and Vietnam | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [16][17][18][19][20]
+- Hong Kong | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [21]
+- Bangladesh and Sri Lanka | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [22][23]
+- Egypt, Saudi Arabia, South Africa and the United Arab Emirates | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [24][25][26][27]
+- Australia and New Zealand | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [28][29]
+- Mainland China | Not listed | SIM card 1: nano card. SIM card 2: nano card (our translation) [2]
+- Honor's three setups in plain words: two SIM cards, one SIM card with one eSIM, or two eSIMs. [1]
+- Honor's Chinese page for the Magic V5 lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first. [2]
+- Honor's general eSIM guide says only one eSIM can be used at a time. The Magic V5's own pages list two, and they are the ones about this phone. [30][1]
+Questions:
+Q: Does the Honor Magic V5 support eSIM? A: Yes, unless it was sold in mainland China. On all 28 other country sites we read, Honor lists eSIM for the Magic V5, with two eSIMs at once as one of the setups. Honor adds that eSIM availability may vary by country and carrier. [1][2]
+Q: Can the Magic V5 use two eSIMs at the same time? A: Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups on every page we read outside mainland China. You can also pair one eSIM with a SIM card. [1]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. “SIM1+eSIM” is one of Honor's setups. In Settings → Mobile network → SIM management, make the travel eSIM the default for mobile data and your home SIM the default for calls. [1][32]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] HONOR Magic V5: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[2] HONOR Magic V5: specification page (HONOR China): https://www.honor.com/cn/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[3] HONOR Magic V5: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[4] HONOR Magic V5: specification page (HONOR Germany): https://www.honor.com/de/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[5] HONOR Magic V5: specification page (HONOR France): https://www.honor.com/fr/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[6] HONOR Magic V5: specification page (HONOR Italy): https://www.honor.com/it/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[7] HONOR Magic V5: specification page (HONOR Portugal): https://www.honor.com/pt/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[8] HONOR Magic V5: specification page (HONOR Spain): https://www.honor.com/es/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[9] HONOR Magic V5: specification page (HONOR Czechia): https://www.honor.com/cz/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[10] HONOR Magic V5: specification page (HONOR Hungary): https://www.honor.com/hu/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[11] HONOR Magic V5: specification page (HONOR Poland): https://www.honor.com/pl/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[12] HONOR Magic V5: specification page (HONOR Romania): https://www.honor.com/ro/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[13] HONOR Magic V5: specification page (HONOR Benelux): https://www.honor.com/benelux/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[14] HONOR Magic V5: specification page (HONOR Finland): https://www.honor.com/fi/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[15] HONOR Magic V5: specification page (HONOR Norway): https://www.honor.com/no/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[16] HONOR Magic V5: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[17] HONOR Magic V5: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[18] HONOR Magic V5: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[19] HONOR Magic V5: specification page (HONOR Thailand): https://www.honor.com/th/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[20] HONOR Magic V5: specification page (HONOR Vietnam): https://www.honor.com/vn/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[21] HONOR Magic V5: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[22] HONOR Magic V5: specification page (HONOR Bangladesh): https://www.honor.com/bd/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[23] HONOR Magic V5: specification page (HONOR Sri Lanka): https://www.honor.com/lk/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[24] HONOR Magic V5: specification page (HONOR Egypt): https://www.honor.com/eg/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[25] HONOR Magic V5: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[26] HONOR Magic V5: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[27] HONOR Magic V5: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[28] HONOR Magic V5: specification page (HONOR Australia): https://www.honor.com/au/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[29] HONOR Magic V5: specification page (HONOR New Zealand): https://www.honor.com/nz/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[30] eSIM (HONOR Global support): https://www.honor.com/global/support/content/en-us15873146/ (read 2026-12-03)
+[31] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[32] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
+[33] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
+
+### Honor Magic V6
+Page: https://esim.win/phones/honor-magic-v6/. Verdict: Yes. Checked 2026-12-28.
+Honor Magic V6 eSIM: yes, two at once in most countries. Yes, unless it was sold in mainland China. Honor lists eSIM for the Magic V6 on all 28 other country sites we read. On 27 of them it can run two eSIMs at once; in Australia it is one SIM card plus one eSIM. [1][2][3]
+Country by country (sold in | eSIM | Honor says):
+- United Kingdom, Ireland, Germany, France, Italy, Portugal and Spain | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [1][4][5][6][7][8][9]
+- Czechia, Hungary, Poland and Romania | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [10][11][12][13]
+- Benelux, Finland and Norway | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [14][15][16]
+- Türkiye | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [17]
+- Malaysia, the Philippines, Singapore and Thailand | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [18][19][20][21]
+- Hong Kong | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [22]
+- Bangladesh | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [23]
+- Egypt, Kuwait, Saudi Arabia, South Africa and the United Arab Emirates | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [24][25][26][27][28]
+- New Zealand | Yes | “SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2” [29]
+- Australia | Yes | “SIM1+eSIM” [2]
+- Mainland China | Not listed | SIM card 1: nano card. SIM card 2: nano card (our translation) [3]
+- The Magic V6 is missing from Honor's list of phones that support eSIM, last updated in May 2026. Its product pages give the answer. [30][1]
+- Honor's Chinese page for the Magic V6 lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first. [3]
+- Honor adds that eSIM availability may vary by country and carrier. [1]
+Questions:
+Q: Does the Honor Magic V6 support eSIM? A: Yes, unless it was sold in mainland China. Honor lists eSIM for the Magic V6 on all 28 other country sites we read. On 27 of them it can run two eSIMs at once; in Australia it is one SIM card plus one eSIM. [1][2][3]
+Q: Can the Magic V6 use two eSIMs at the same time? A: Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups. The Australian page lists only one SIM card with one eSIM. [1][2]
+Q: Can I keep my home SIM and add a travel eSIM? A: Yes. “SIM1+eSIM” is one of Honor's setups. In Settings → Mobile network → SIM management, make the travel eSIM the default for mobile data and your home SIM the default for calls. [1][31]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] HONOR Magic V6: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[2] HONOR Magic V6: specification page (HONOR Australia): https://www.honor.com/au/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[3] HONOR Magic V6: specification page (HONOR China): https://www.honor.com/cn/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[4] HONOR Magic V6: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[5] HONOR Magic V6: specification page (HONOR Germany): https://www.honor.com/de/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[6] HONOR Magic V6: specification page (HONOR France): https://www.honor.com/fr/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[7] HONOR Magic V6: specification page (HONOR Italy): https://www.honor.com/it/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[8] HONOR Magic V6: specification page (HONOR Portugal): https://www.honor.com/pt/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[9] HONOR Magic V6: specification page (HONOR Spain): https://www.honor.com/es/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[10] HONOR Magic V6: specification page (HONOR Czechia): https://www.honor.com/cz/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[11] HONOR Magic V6: specification page (HONOR Hungary): https://www.honor.com/hu/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[12] HONOR Magic V6: specification page (HONOR Poland): https://www.honor.com/pl/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[13] HONOR Magic V6: specification page (HONOR Romania): https://www.honor.com/ro/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[14] HONOR Magic V6: specification page (HONOR Benelux): https://www.honor.com/benelux/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[15] HONOR Magic V6: specification page (HONOR Finland): https://www.honor.com/fi/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[16] HONOR Magic V6: specification page (HONOR Norway): https://www.honor.com/no/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[17] HONOR Magic V6: specification page (HONOR Türkiye): https://www.honor.com/tr/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[18] HONOR Magic V6: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[19] HONOR Magic V6: specification page (HONOR Philippines): https://www.honor.com/ph/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[20] HONOR Magic V6: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[21] HONOR Magic V6: specification page (HONOR Thailand): https://www.honor.com/th/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[22] HONOR Magic V6: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[23] HONOR Magic V6: specification page (HONOR Bangladesh): https://www.honor.com/bd/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[24] HONOR Magic V6: specification page (HONOR Egypt): https://www.honor.com/eg/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[25] HONOR Magic V6: specification page (HONOR Kuwait): https://www.honor.com/kw-en/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[26] HONOR Magic V6: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[27] HONOR Magic V6: specification page (HONOR South Africa): https://www.honor.com/za/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[28] HONOR Magic V6: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[29] HONOR Magic V6: specification page (HONOR New Zealand): https://www.honor.com/nz/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[30] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[31] Configure Dual SIM Settings (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us15832339/ (read 2026-12-03)
+[32] Unable to access the Internet using mobile data (HONOR Malaysia support): https://www.honor.com/my/support/content/en-us00409919/ (read 2026-12-03)
+
+### Honor X9e Pro
+Page: https://esim.win/phones/honor-x9e-pro/. Verdict: No. Checked 2026-12-28.
+Honor X9e Pro eSIM: no, it takes two nano-SIM cards. No, by Honor's own pages. In all 15 countries we read, the X9e Pro's product page lists two nano-SIM cards and no eSIM, and Honor's list of phones that support eSIM doesn't name it. [1][2][3]
+Country by country (sold in | eSIM | Honor says):
+- Malaysia and Singapore | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [1][4]
+- Hong Kong and Vietnam | Not listed | SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card (our translation) [5][6]
+- Pakistan | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [7]
+- Kuwait, Saudi Arabia and the United Arab Emirates | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [8][9][2]
+- Egypt and Morocco | Not listed | SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card (our translation) [10][11]
+- Azerbaijan, Kazakhstan, Türkiye and Uzbekistan | Not listed | SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card (our translation) [12][13][14][15]
+- Ireland | Not listed | “SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card” [16]
+- When a product page includes eSIM, Honor writes it on the SIM line: the Malaysian Honor 400 page says “Nano SIM card/eSIM” for SIM 2. The Malaysian X9e Pro page says “Nano SIM card”. [17][1]
+- Honor's eSIM list, last updated in May 2026, does name the X9c and the X9d. Their product pages list no eSIM either. [3][18][19]
+- For a trip, use a local or travel SIM card. The X9e Pro takes two, so your home SIM can stay in for calls. [1]
+Questions:
+Q: Does the Honor X9e Pro support eSIM? A: No, by Honor's own pages. In all 15 countries we read, the X9e Pro's product page lists two nano-SIM cards and no eSIM, and Honor's list of phones that support eSIM doesn't name it. [1][2][3]
+Q: Can I add eSIM to an X9e Pro with an update or an app? A: Honor doesn't offer one on the pages we read. eSIM needs a chip inside the phone, and Honor lists only two nano-SIM cards for the X9e Pro. [3][1]
+Q: Which Honor phones do list eSIM on their product pages? A: On the pages we read outside mainland China: Honor 400, 600, 200 and 90, Magic V6, Magic V5, Magic8 Pro, Magic7 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only. [20][21][22][23][24][25][26][27][28][29][30]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] HONOR X9e Pro: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[2] HONOR X9e Pro: specification page (HONOR UAE): https://www.honor.com/ae-en/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[3] HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026): https://www.honor.com/global/tech/honor-esim/ (read 2026-12-28)
+[4] HONOR X9e Pro: specification page (HONOR Singapore): https://www.honor.com/sg/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[5] HONOR X9e Pro: specification page (HONOR Hong Kong): https://www.honor.com/hk/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[6] HONOR X9e Pro: specification page (HONOR Vietnam): https://www.honor.com/vn/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[7] HONOR X9e Pro: specification page (HONOR Pakistan): https://www.honor.com/pk/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[8] HONOR X9e Pro: specification page (HONOR Kuwait): https://www.honor.com/kw-en/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[9] HONOR X9e Pro: specification page (HONOR Saudi Arabia): https://www.honor.com/sa-en/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[10] HONOR X9e Pro: specification page (HONOR Egypt): https://www.honor.com/eg/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[11] HONOR X9e Pro: specification page (HONOR Morocco): https://www.honor.com/ma/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[12] HONOR X9e Pro: specification page (HONOR Azerbaijan): https://www.honor.com/az/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[13] HONOR X9e Pro: specification page (HONOR Kazakhstan): https://www.honor.com/kz/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[14] HONOR X9e Pro: specification page (HONOR Türkiye): https://www.honor.com/tr/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[15] HONOR X9e Pro: specification page (HONOR Uzbekistan): https://www.honor.com/uz-ru/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[16] HONOR X9e Pro: specification page (HONOR Ireland): https://www.honor.com/ie/phones/honor-x9e-pro/spec/ (read 2026-12-28)
+[17] HONOR 400: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-400/spec/ (read 2026-12-28)
+[18] HONOR X9c: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9c/spec/ (read 2026-12-25)
+[19] HONOR X9d: specification page (HONOR Malaysia): https://www.honor.com/my/phones/honor-x9d/spec/ (read 2026-12-26)
+[20] HONOR 400: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400/spec/ (read 2026-12-28)
+[21] HONOR 600: specification page (HONOR Global): https://www.honor.com/global/phones/honor-600/spec/ (read 2026-12-26)
+[22] HONOR 200: specification page (HONOR Global): https://www.honor.com/global/phones/honor-200/spec/ (read 2026-12-26)
+[23] HONOR 90: specification page (HONOR Global): https://www.honor.com/global/phones/honor-90/spec/ (read 2026-12-26)
+[24] HONOR Magic V6: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v6/spec/ (read 2026-12-28)
+[25] HONOR Magic V5: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic-v5/spec/ (read 2026-12-28)
+[26] HONOR Magic8 Pro: specification page (HONOR Global): https://www.honor.com/global/phones/honor-magic8-pro/spec/ (read 2026-12-26)
+[27] HONOR Magic7 Pro: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic7-pro/spec/ (read 2026-12-28)
+[28] HONOR Magic8 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-magic8-lite/spec/ (read 2026-12-26)
+[29] HONOR 400 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-400-lite/spec/ (read 2026-12-25)
+[30] HONOR 600 Lite: specification page (HONOR UK): https://www.honor.com/uk/phones/honor-600-lite/spec/ (read 2026-12-26)
+
+### vivo V70
+Page: https://esim.win/phones/vivo-v70/. Verdict: Check. Checked 2026-12-28.
+vivo V70 eSIM: yes in 28 countries, not listed in India. It depends on where it was sold. vivo gives eSIM on the V70 in 28 countries, from Spain and Mexico to Malaysia. In India and 15 other countries its product page lists two nano-SIM cards and no eSIM. [1][2][3][4][5]
+Country by country (sold in | eSIM | vivo says):
+- Austria, Czechia, Hungary, Italy, Poland and Spain | Yes | 2 nano SIMs (eSIM supported) (our translation) [6][7][8][9][10][1]
+- Dominican Republic, Germany and Nicaragua | Yes | “All the above-listed carriers support eSIM service on this model” [4]
+- Saudi Arabia and the United Arab Emirates | Yes | “2 nano SIMs (eSIM supported)” [11][12]
+- Bahrain, Egypt, Iraq, Kuwait, Oman and Qatar | Yes | 2 nano SIMs (eSIM supported) (our translation) [13][14][15][16][17][18]
+- Ghana, Kenya and Nigeria | Yes | “2 nano SIMs (eSIM supported)” [19][20][21]
+- Malaysia, Myanmar and Singapore | Yes | “2 nano SIMs (eSIM supported)” [3][22][23]
+- Chile, Colombia and Peru | Yes | Single SIM (Claro). 2 nano SIMs (eSIM supported) (others) (our translation) [24][25][26]
+- Mexico | Yes | Single SIM (Telcel in Mexico). 2 nano SIMs (eSIM supported) (others) (our translation) [2]
+- Panama | Yes | 2 nano SIMs (eSIM supported) (our translation) [27]
+- India | Not listed | “2 nano SIMs” [5]
+- Bangladesh, Nepal and Pakistan | Not listed | “2 nano SIMs” [28][29][30]
+- Cambodia, Indonesia, the Philippines, Thailand and Vietnam | Not listed | “2 nano SIMs” [31][32][33][34][35]
+- South Africa | Not listed | “2 nano SIMs” [36]
+- Hong Kong, Kazakhstan, Russia, Taiwan, Türkiye and Uzbekistan | Not listed | 2 nano SIMs (our translation) [37][38][39][40][41][42]
+- vivo's list of eSIM phones says “Only supported in some regions” for the V70 and doesn't name them. The countries above come from its product pages and its carrier list. [43][4]
+- Indonesia and South Africa need a look at the phone: vivo's carrier list names carriers there, but the product pages only say two nano-SIM cards. [4][32][36]
+- In Mexico a V70 from Telcel, and in Chile, Colombia and Peru one from Claro, has a single SIM. vivo writes eSIM only next to the other version. [2][24][25][26]
+Questions:
+Q: Does the vivo V70 support eSIM? A: It depends on where it was sold. vivo gives eSIM on the V70 in 28 countries, from Spain and Mexico to Malaysia. In India and 15 other countries its product page lists two nano-SIM cards and no eSIM. [1][2][3][4][5]
+Q: I bought my V70 in India. Does it have eSIM? A: Not by vivo's pages. The Indian specs page lists two nano-SIM cards, and vivo India's own eSIM page names 11 other phones, from the X90 Pro to the V80. [5][45]
+Q: Can the V70 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [46]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] vivo V70: specs page (vivo Spain): https://www.vivo.com/es/products/param/v70 (read 2026-12-28)
+[2] vivo V70: specs page (vivo Mexico): https://www.vivo.com/mx/products/param/v70 (read 2026-12-28)
+[3] vivo V70: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v70 (read 2026-12-28)
+[4] What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178 (read 2026-12-28)
+[5] vivo V70: specs page (vivo India): https://www.vivo.com/in/products/param/v70 (read 2026-12-28)
+[6] vivo V70: specs page (vivo Austria): https://www.vivo.com/at/products/param/v70 (read 2026-12-28)
+[7] vivo V70: specs page (vivo Czechia): https://www.vivo.com/cz/products/param/v70 (read 2026-12-28)
+[8] vivo V70: specs page (vivo Hungary): https://www.vivo.com/hu/products/param/v70 (read 2026-12-28)
+[9] vivo V70: specs page (vivo Italy): https://www.vivo.com/it/products/param/v70 (read 2026-12-28)
+[10] vivo V70: specs page (vivo Poland): https://www.vivo.com/pl/products/param/v70 (read 2026-12-28)
+[11] vivo V70: specs page (vivo Saudi Arabia): https://www.vivo.com/sa/products/param/v70 (read 2026-12-28)
+[12] vivo V70: specs page (vivo UAE): https://www.vivo.com/ae/products/param/v70 (read 2026-12-28)
+[13] vivo V70: specs page (vivo Bahrain): https://www.vivo.com/bh/products/param/v70 (read 2026-12-28)
+[14] vivo V70: specs page (vivo Egypt): https://www.vivo.com/eg/products/param/v70 (read 2026-12-28)
+[15] vivo V70: specs page (vivo Iraq): https://www.vivo.com/iq/products/param/v70 (read 2026-12-28)
+[16] vivo V70: specs page (vivo Kuwait): https://www.vivo.com/kw/products/param/v70 (read 2026-12-28)
+[17] vivo V70: specs page (vivo Oman): https://www.vivo.com/om/products/param/v70 (read 2026-12-28)
+[18] vivo V70: specs page (vivo Qatar): https://www.vivo.com/qa/products/param/v70 (read 2026-12-28)
+[19] vivo V70: specs page (vivo Ghana): https://www.vivo.com/gh/products/param/v70 (read 2026-12-28)
+[20] vivo V70: specs page (vivo Kenya): https://www.vivo.com/ke/products/param/v70 (read 2026-12-28)
+[21] vivo V70: specs page (vivo Nigeria): https://www.vivo.com/ng/products/param/v70 (read 2026-12-28)
+[22] vivo V70: specs page (vivo Myanmar): https://www.vivo.com/mm/products/param/v70 (read 2026-12-28)
+[23] vivo V70: specs page (vivo Singapore): https://www.vivo.com/sg/products/param/v70 (read 2026-12-28)
+[24] vivo V70: specs page (vivo Chile): https://www.vivo.com/cl/products/param/v70 (read 2026-12-28)
+[25] vivo V70: specs page (vivo Colombia): https://www.vivo.com/co/products/param/v70 (read 2026-12-28)
+[26] vivo V70: specs page (vivo Peru): https://www.vivo.com/pe/products/param/v70 (read 2026-12-28)
+[27] vivo V70: specs page (vivo Panama): https://www.vivo.com/pa/products/param/v70 (read 2026-12-28)
+[28] vivo V70: specs page (vivo Bangladesh): https://www.vivo.com/bd/products/param/v70 (read 2026-12-28)
+[29] vivo V70: specs page (vivo Nepal): https://www.vivo.com/np/products/param/v70 (read 2026-12-28)
+[30] vivo V70: specs page (vivo Pakistan): https://www.vivo.com/pk/products/param/v70 (read 2026-12-28)
+[31] vivo V70: specs page (vivo Cambodia): https://www.vivo.com/kh/products/param/v70 (read 2026-12-28)
+[32] vivo V70: specs page (vivo Indonesia): https://www.vivo.com/id/products/param/v70 (read 2026-12-28)
+[33] vivo V70: specs page (vivo Philippines): https://www.vivo.com/ph/products/param/v70 (read 2026-12-28)
+[34] vivo V70: specs page (vivo Thailand): https://www.vivo.com/th/products/param/v70 (read 2026-12-28)
+[35] vivo V70: specs page (vivo Vietnam): https://www.vivo.com/vn/products/param/v70 (read 2026-12-28)
+[36] vivo V70: specs page (vivo South Africa): https://www.vivo.com/za/products/param/v70 (read 2026-12-28)
+[37] vivo V70: specs page (vivo Hong Kong): https://www.vivo.com/hk/products/param/v70 (read 2026-12-28)
+[38] vivo V70: specs page (vivo Kazakhstan): https://www.vivo.com/kz/products/param/v70 (read 2026-12-28)
+[39] vivo V70: specs page (vivo Russia): https://www.vivo.com/ru/products/param/v70 (read 2026-12-28)
+[40] vivo V70: specs page (vivo Taiwan): https://www.vivo.com/tw/products/param/v70 (read 2026-12-28)
+[41] vivo V70: specs page (vivo Türkiye): https://www.vivo.com/tr/products/param/v70 (read 2026-12-28)
+[42] vivo V70: specs page (vivo Uzbekistan): https://www.vivo.com/uz/products/param/v70 (read 2026-12-28)
+[43] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[44] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
+[45] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
+[46] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-28)
+
+### vivo V40 Lite
+Page: https://esim.win/phones/vivo-v40-lite/. Verdict: Check. Checked 2026-12-28.
+vivo V40 Lite eSIM: five European countries, so check yours. By vivo's carrier list, only in Austria, Czechia, Italy, Portugal and Spain. But no product page we read mentions eSIM, not even in Austria, Czechia and Italy, so look on the phone before you pay for one. [1][2][3][4]
+Country by country (sold in | eSIM | vivo says):
+- Austria, Czechia, Italy, Portugal and Spain | Listed | “All the above-listed carriers support eSIM service on this model” [1]
+- Colombia and Mexico | Not listed | Mexico, Claro Colombia, Claro Peru: 1 nano SIM. [Others] 1 nano SIM + 1 nano SIM / 1 microSD (our translation) [5][6]
+- Malaysia, the Philippines, Singapore and Vietnam | Not listed | “1 nano SIM + 1 nano SIM / microSD” [7][8][9][10]
+- Indonesia | Not listed | “1 nano SIM + 1 nano SIM / microSD” [11]
+- Kenya, Nepal and Nigeria | Not listed | “1 nano SIM + 1 nano SIM / microSD” [12][13][14]
+- Saudi Arabia and the United Arab Emirates | Not listed | “1 nano SIM + 1 nano SIM / microSD” [15][16]
+- Kazakhstan, Russia, Taiwan and Türkiye | Not listed | 1 nano SIM + 1 nano SIM / microSD (our translation) [17][18][19][20]
+- vivo's list of eSIM phones names the V40 Lite without a region limit. The limit to five countries comes from its carrier list. [21][1]
+- The Austrian, Czech and Italian product pages list a nano-SIM card plus a second nano-SIM or a microSD card, and no eSIM. [2][3][4]
+- vivo uses this name for more than one phone: with a Snapdragon 6 Gen 1 chip in Austria, Czechia, Italy, Spain, Mexico and Colombia, and with a Snapdragon 4 Gen 2 or a 4G Snapdragon 685 on the other pages we read. Some pages call the Snapdragon 4 Gen 2 phone V40 Lite 5G. [2][3][4][22][6][5][7][12][9]
+Questions:
+Q: Does the vivo V40 Lite support eSIM? A: By vivo's carrier list, only in Austria, Czechia, Italy, Portugal and Spain. But no product page we read mentions eSIM, not even in Austria, Czechia and Italy, so look on the phone before you pay for one. [1][2][3][4]
+Q: I bought my V40 Lite outside Europe. Does it have eSIM? A: Not by vivo's pages. On the pages for 16 countries outside the EU, from Mexico to Vietnam, vivo lists nano-SIM and microSD cards and no eSIM. [6][10]
+Q: Can the V40 Lite run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [25]
+Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
+Sources:
+[1] What carriers' eSIM services does V40 Lite support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=86330 (read 2026-12-28)
+[2] vivo V40 Lite: specs page (vivo Austria): https://www.vivo.com/at/products/param/v40-lite-5g (read 2026-12-28)
+[3] vivo V40 Lite: specs page (vivo Czechia): https://www.vivo.com/cz/products/param/v40-lite-5g (read 2026-12-28)
+[4] vivo V40 Lite: specs page (vivo Italy): https://www.vivo.com/it/products/param/v40-lite-5g (read 2026-12-28)
+[5] vivo V40 Lite: specs page (vivo Colombia): https://www.vivo.com/co/products/param/v40-lite (read 2026-12-28)
+[6] vivo V40 Lite: specs page (vivo Mexico): https://www.vivo.com/mx/products/param/v40-lite (read 2026-12-28)
+[7] vivo V40 Lite: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v40-lite (read 2026-12-28)
+[8] vivo V40 Lite: specs page (vivo Philippines): https://www.vivo.com/ph/products/param/v40-lite (read 2026-12-28)
+[9] vivo V40 Lite: specs page (vivo Singapore): https://www.vivo.com/sg/products/param/v40-lite (read 2026-12-28)
+[10] vivo V40 Lite: specs page (vivo Vietnam): https://www.vivo.com/vn/products/param/v40-lite (read 2026-12-28)
+[11] vivo V40 Lite: specs page (vivo Indonesia): https://www.vivo.com/id/products/param/v40-lite-5g (read 2026-12-28)
+[12] vivo V40 Lite: specs page (vivo Kenya): https://www.vivo.com/ke/products/param/v40-lite (read 2026-12-28)
+[13] vivo V40 Lite: specs page (vivo Nepal): https://www.vivo.com/np/products/param/v40-lite (read 2026-12-28)
+[14] vivo V40 Lite: specs page (vivo Nigeria): https://www.vivo.com/ng/products/param/v40-lite (read 2026-12-28)
+[15] vivo V40 Lite: specs page (vivo Saudi Arabia): https://www.vivo.com/sa/products/param/v40-lite (read 2026-12-28)
+[16] vivo V40 Lite: specs page (vivo UAE): https://www.vivo.com/ae/products/param/v40-lite-5g (read 2026-12-28)
+[17] vivo V40 Lite: specs page (vivo Kazakhstan): https://www.vivo.com/kz/products/param/v40-lite (read 2026-12-28)
+[18] vivo V40 Lite: specs page (vivo Russia): https://www.vivo.com/ru/products/param/v40-lite (read 2026-12-28)
+[19] vivo V40 Lite: specs page (vivo Taiwan): https://www.vivo.com/tw/products/param/v40-lite (read 2026-12-28)
+[20] vivo V40 Lite: specs page (vivo Türkiye): https://www.vivo.com/tr/products/param/v40-lite (read 2026-12-28)
+[21] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[22] vivo V40 Lite: specs page (vivo Spain): https://www.vivo.com/es/products/param/v40-lite-5g (read 2026-12-28)
+[23] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
+[24] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
+[25] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-28)
 
 ## Guides
 

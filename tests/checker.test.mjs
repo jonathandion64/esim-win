@@ -236,3 +236,26 @@ test("Galaxy A phones answered country by country, and the X9d and V60", () => {
   assert.equal(C.match(C.readModel("SM-A376E").name).model.name, "Galaxy A37");
   assert.equal(C.match(C.readModel("SM-A175F").name).model.name, "Galaxy A17");
 });
+
+test("Honor and vivo pages of 28 Dec: Magic V5 and V6, X9e Pro, V70, V40 Lite", () => {
+  const cases = {
+    "honor magic v5": ["Honor Magic V5", "yes"],
+    "Honor Magic V6": ["Honor Magic V6", "yes"],
+    "honor x9e pro": ["Honor X9e Pro", "no"],
+    "honor x9e pro 5g": ["Honor X9e Pro", "no"],
+    "vivo v70": ["vivo V70", "maybe"],
+    "vivo v70 5g": ["vivo V70", "maybe"],
+    "vivo v70 fe": ["vivo V70 FE", "maybe"],
+    "vivo V40 Lite": ["vivo V40 Lite", "maybe"],
+    "vivo v40 lite 5g": ["vivo V40 Lite", "maybe"],
+  };
+  for (const [typed, [name, verdict]] of Object.entries(cases)) {
+    const r = C.match(typed);
+    assert.equal(r.model && r.model.name, name, typed);
+    assert.equal(r.verdict, verdict, typed);
+  }
+  // The version sold in mainland China is named wherever Honor's Chinese page lists no eSIM
+  for (const typed of ["honor magic v5", "honor magic 7 pro", "honor 400", "honor 200"]) {
+    assert.match(C.match(typed).model.note, /mainland China/, typed);
+  }
+});

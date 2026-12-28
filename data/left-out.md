@@ -110,6 +110,9 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - Honor X8c: same case on Honor Global, the Philippines and the UAE (two "Nano Card", no eSIM; Malaysia 404). Row changed from Yes to Check on 2026-12-26, no page of its own.
 - Honor 600 Lite: Honor's UK and global pages say "The European model Luna-N31A and Luna-N31C support eSim". Row changed from Yes to Check on 2026-12-26.
 - Checked the same day, SIM line with eSIM: Magic8 Pro, 600, 200 and 90 (Honor Global), Magic8 Lite (UK).
+- Read 2026-12-28 (field "SIM Card" of each specification page): Magic V5 on 28 country sites and Magic V6 on 28, all with eSIM; X9e Pro on 15, two nano-SIM cards on all. The UK, German, French, Philippine, Thai, Indonesian, South African, Mexican and Colombian sites have no X9e Pro page (404).
+- Versions sold in mainland China, read the same day on honor.com/cn: 17 phones of the table list two nano-SIM cards and no eSIM (Magic8, 7, 6, 5 and 4 Pro, Magic V6, V5, V3, V2 and Vs, 600 Pro, 600, 400 Pro, 400, 200 Pro, 200, 90). Rows stay Yes with a note, as for iPhones; until 2026-12-28 the Magic7 Pro and Honor 400 pages didn't say it. No Chinese page (404): Magic7 Lite, Magic8 Lite, 600 Lite, X9e Pro.
+- Magic V6: not on Honor's eSIM list (updated 7 May 2026). The answer rests on its product pages.
 - Honor 400 Lite: Honor's pages call the eSIM version "European model Amber-N31C1". Where that name shows on the phone or the box: not on Honor's pages.
 - Two eSIMs at once: the Magic7 Pro's spec pages list "eSIM1+eSIM2", while Honor's eSIM guide says one at a time. The page gives both.
 
@@ -121,7 +124,10 @@ Plan W1: a brand line of "Other brands" gets a page only when the maker publishe
 - vivo V27: not on vivo's eSIM list, no page says "not supported" in words. The answer No rests on the list and on two nano-SIM cards on every page read.
 
 - vivo V60, read 2026-12-26: specs pages of 19 country sites, vivo Global and its carrier list (in a browser: 10 countries, Tanzania to Bahrain). Ghana's page lists eSIM although the carrier list has no carrier there; Qatar, Kuwait, Oman, Bahrain and Tanzania are on the carrier list only. The South African, Mexican, Colombian, Peruvian, Chilean and EU sites show no V60 specs; Taiwan's page names no SIM type; the Kazakh page splits the countries like vivo Global. Not used.
-- vivo V40 Lite: its carrier list is a picture. No page yet.
+- vivo V70, read 2026-12-28: specs pages of 41 country sites and its carrier list (in a browser, 24 countries). The Dominican Republic, Germany and Nicaragua are on the carrier list only. Indonesia and South Africa are on the carrier list, but their specs pages list two nano-SIM cards without eSIM: shown as Not listed and said on the page. Not used: vivo EU (eSIM) and vivo Global (two nano-SIM cards), no country named.
+- vivo V40 Lite, read 2026-12-28: its carrier list is a picture (Austria, Italy, Czechia, Spain, Portugal); no specs page mentions eSIM, not even the Austrian, Czech and Italian ones. Row changed from Yes to Check; the five countries are shown as Listed, because no product page confirms them. Not used: Hong Kong (says only "two of three"), Egypt (no SIM line), Spain (no SIM type).
+- vivo India's eSIM FAQ (read 2026-12-28) names 11 phones, gives the menu path for OriginOS 6, and says vivo phones generally hold up to 8 eSIMs, one active at a time on most models, two on selected new ones "such as X300, X300 Pro". On the vivo page; not per model, because vivo gives no full list.
+- Versions sold in mainland China: vivo's Chinese site (vivo.com.cn) not read yet.
 
 ### Nothing (page from 4 Dec)
 - Re-read 2026-12-24 in a browser. Nothing changed its English support answer for the Phone (3a) Pro on 23 Dec 2026, from "only in versions sold in Japan" (read 3 Dec) to "all markets except India"; its product pages in India and Australia and on the international store say the same. The German, French, Spanish, Italian and Japanese versions of that support page still carry the old answer. Our table was wrong for that phone until this update.
