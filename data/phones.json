@@ -308,7 +308,7 @@
   "honor-esim": {
    "title": "HONOR eSIM and supported network carriers (HONOR Global, updated 7 May 2026)",
    "url": "https://www.honor.com/global/tech/honor-esim/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-esim-guide": {
    "title": "eSIM (HONOR Global support)",
@@ -328,17 +328,17 @@
   "vivo-list": {
    "title": "Which vivo phones support eSIM? (vivo Global support, eSIM FAQs)",
    "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
-   "read": "2026-12-26"
+   "read": "2026-12-28"
   },
   "vivo-dual": {
    "title": "Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs)",
    "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777",
-   "read": "2026-12-03"
+   "read": "2026-12-28"
   },
   "vivo-add": {
    "title": "How to activate eSIM? (vivo Global support, eSIM FAQs)",
    "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772",
-   "read": "2026-12-03"
+   "read": "2026-12-28"
   },
   "vivo-what": {
    "title": "What is eSIM? (vivo Global support, eSIM FAQs)",
@@ -353,7 +353,7 @@
   "vivo-carriers": {
    "title": "What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs)",
    "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178",
-   "read": "2026-12-03"
+   "read": "2026-12-28"
   },
   "nothing-phone-3": {
    "title": "Does the Phone (3) support eSIM? (Nothing Phone (3), Nothing Support Centre)",
@@ -743,142 +743,142 @@
   "honor-spec-magic7-pro-uk": {
    "title": "HONOR Magic7 Pro: specification page (HONOR UK)",
    "url": "https://www.honor.com/uk/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-ie": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Ireland)",
    "url": "https://www.honor.com/ie/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-fr": {
    "title": "HONOR Magic7 Pro: specification page (HONOR France)",
    "url": "https://www.honor.com/fr/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-it": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Italy)",
    "url": "https://www.honor.com/it/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-es": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Spain)",
    "url": "https://www.honor.com/es/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-pl": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Poland)",
    "url": "https://www.honor.com/pl/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-my": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Malaysia)",
    "url": "https://www.honor.com/my/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-sg": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Singapore)",
    "url": "https://www.honor.com/sg/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-hk": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Hong Kong)",
    "url": "https://www.honor.com/hk/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-sa-en": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Saudi Arabia)",
    "url": "https://www.honor.com/sa-en/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-ae-en": {
    "title": "HONOR Magic7 Pro: specification page (HONOR UAE)",
    "url": "https://www.honor.com/ae-en/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-za": {
    "title": "HONOR Magic7 Pro: specification page (HONOR South Africa)",
    "url": "https://www.honor.com/za/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-magic7-pro-mx": {
    "title": "HONOR Magic7 Pro: specification page (HONOR Mexico)",
    "url": "https://www.honor.com/mx/phones/honor-magic7-pro/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-uk": {
    "title": "HONOR 400: specification page (HONOR UK)",
    "url": "https://www.honor.com/uk/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-ie": {
    "title": "HONOR 400: specification page (HONOR Ireland)",
    "url": "https://www.honor.com/ie/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-de": {
    "title": "HONOR 400: specification page (HONOR Germany)",
    "url": "https://www.honor.com/de/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-fr": {
    "title": "HONOR 400: specification page (HONOR France)",
    "url": "https://www.honor.com/fr/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-it": {
    "title": "HONOR 400: specification page (HONOR Italy)",
    "url": "https://www.honor.com/it/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-pl": {
    "title": "HONOR 400: specification page (HONOR Poland)",
    "url": "https://www.honor.com/pl/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-es": {
    "title": "HONOR 400: specification page (HONOR Spain)",
    "url": "https://www.honor.com/es/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-tr": {
    "title": "HONOR 400: specification page (HONOR Türkiye)",
    "url": "https://www.honor.com/tr/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-my": {
    "title": "HONOR 400: specification page (HONOR Malaysia)",
    "url": "https://www.honor.com/my/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-ph": {
    "title": "HONOR 400: specification page (HONOR Philippines)",
    "url": "https://www.honor.com/ph/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-hk": {
    "title": "HONOR 400: specification page (HONOR Hong Kong)",
    "url": "https://www.honor.com/hk/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-sa-en": {
    "title": "HONOR 400: specification page (HONOR Saudi Arabia)",
    "url": "https://www.honor.com/sa-en/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-ae-en": {
    "title": "HONOR 400: specification page (HONOR UAE)",
    "url": "https://www.honor.com/ae-en/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-za": {
    "title": "HONOR 400: specification page (HONOR South Africa)",
    "url": "https://www.honor.com/za/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-mx": {
    "title": "HONOR 400: specification page (HONOR Mexico)",
    "url": "https://www.honor.com/mx/phones/honor-400/spec/",
-   "read": "2026-12-25"
+   "read": "2026-12-28"
   },
   "honor-spec-400-lite-uk": {
    "title": "HONOR 400 Lite: specification page (HONOR UK)",
@@ -2794,6 +2794,711 @@
    "title": "Galaxy A35 5G, SM-A356E (Samsung Kazakhstan shop)",
    "url": "https://www.samsung.com/kz_ru/smartphones/galaxy-a/galaxy-a35-5g-awesome-iceblue-128gb-sm-a356elbdskz/",
    "read": "2026-12-27"
+  },
+  "honor-spec-magic-v5-uk": {
+   "title": "HONOR Magic V5: specification page (HONOR UK)",
+   "url": "https://www.honor.com/uk/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-ie": {
+   "title": "HONOR Magic V5: specification page (HONOR Ireland)",
+   "url": "https://www.honor.com/ie/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-de": {
+   "title": "HONOR Magic V5: specification page (HONOR Germany)",
+   "url": "https://www.honor.com/de/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-fr": {
+   "title": "HONOR Magic V5: specification page (HONOR France)",
+   "url": "https://www.honor.com/fr/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-it": {
+   "title": "HONOR Magic V5: specification page (HONOR Italy)",
+   "url": "https://www.honor.com/it/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-pt": {
+   "title": "HONOR Magic V5: specification page (HONOR Portugal)",
+   "url": "https://www.honor.com/pt/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-es": {
+   "title": "HONOR Magic V5: specification page (HONOR Spain)",
+   "url": "https://www.honor.com/es/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-cz": {
+   "title": "HONOR Magic V5: specification page (HONOR Czechia)",
+   "url": "https://www.honor.com/cz/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-hu": {
+   "title": "HONOR Magic V5: specification page (HONOR Hungary)",
+   "url": "https://www.honor.com/hu/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-pl": {
+   "title": "HONOR Magic V5: specification page (HONOR Poland)",
+   "url": "https://www.honor.com/pl/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-ro": {
+   "title": "HONOR Magic V5: specification page (HONOR Romania)",
+   "url": "https://www.honor.com/ro/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-benelux": {
+   "title": "HONOR Magic V5: specification page (HONOR Benelux)",
+   "url": "https://www.honor.com/benelux/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-fi": {
+   "title": "HONOR Magic V5: specification page (HONOR Finland)",
+   "url": "https://www.honor.com/fi/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-no": {
+   "title": "HONOR Magic V5: specification page (HONOR Norway)",
+   "url": "https://www.honor.com/no/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-my": {
+   "title": "HONOR Magic V5: specification page (HONOR Malaysia)",
+   "url": "https://www.honor.com/my/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-ph": {
+   "title": "HONOR Magic V5: specification page (HONOR Philippines)",
+   "url": "https://www.honor.com/ph/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-sg": {
+   "title": "HONOR Magic V5: specification page (HONOR Singapore)",
+   "url": "https://www.honor.com/sg/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-th": {
+   "title": "HONOR Magic V5: specification page (HONOR Thailand)",
+   "url": "https://www.honor.com/th/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-vn": {
+   "title": "HONOR Magic V5: specification page (HONOR Vietnam)",
+   "url": "https://www.honor.com/vn/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-hk": {
+   "title": "HONOR Magic V5: specification page (HONOR Hong Kong)",
+   "url": "https://www.honor.com/hk/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-bd": {
+   "title": "HONOR Magic V5: specification page (HONOR Bangladesh)",
+   "url": "https://www.honor.com/bd/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-lk": {
+   "title": "HONOR Magic V5: specification page (HONOR Sri Lanka)",
+   "url": "https://www.honor.com/lk/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-eg": {
+   "title": "HONOR Magic V5: specification page (HONOR Egypt)",
+   "url": "https://www.honor.com/eg/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-sa-en": {
+   "title": "HONOR Magic V5: specification page (HONOR Saudi Arabia)",
+   "url": "https://www.honor.com/sa-en/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-za": {
+   "title": "HONOR Magic V5: specification page (HONOR South Africa)",
+   "url": "https://www.honor.com/za/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-ae-en": {
+   "title": "HONOR Magic V5: specification page (HONOR UAE)",
+   "url": "https://www.honor.com/ae-en/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-au": {
+   "title": "HONOR Magic V5: specification page (HONOR Australia)",
+   "url": "https://www.honor.com/au/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-nz": {
+   "title": "HONOR Magic V5: specification page (HONOR New Zealand)",
+   "url": "https://www.honor.com/nz/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v5-cn": {
+   "title": "HONOR Magic V5: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-uk": {
+   "title": "HONOR Magic V6: specification page (HONOR UK)",
+   "url": "https://www.honor.com/uk/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-ie": {
+   "title": "HONOR Magic V6: specification page (HONOR Ireland)",
+   "url": "https://www.honor.com/ie/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-de": {
+   "title": "HONOR Magic V6: specification page (HONOR Germany)",
+   "url": "https://www.honor.com/de/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-fr": {
+   "title": "HONOR Magic V6: specification page (HONOR France)",
+   "url": "https://www.honor.com/fr/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-it": {
+   "title": "HONOR Magic V6: specification page (HONOR Italy)",
+   "url": "https://www.honor.com/it/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-pt": {
+   "title": "HONOR Magic V6: specification page (HONOR Portugal)",
+   "url": "https://www.honor.com/pt/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-es": {
+   "title": "HONOR Magic V6: specification page (HONOR Spain)",
+   "url": "https://www.honor.com/es/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-cz": {
+   "title": "HONOR Magic V6: specification page (HONOR Czechia)",
+   "url": "https://www.honor.com/cz/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-hu": {
+   "title": "HONOR Magic V6: specification page (HONOR Hungary)",
+   "url": "https://www.honor.com/hu/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-pl": {
+   "title": "HONOR Magic V6: specification page (HONOR Poland)",
+   "url": "https://www.honor.com/pl/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-ro": {
+   "title": "HONOR Magic V6: specification page (HONOR Romania)",
+   "url": "https://www.honor.com/ro/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-benelux": {
+   "title": "HONOR Magic V6: specification page (HONOR Benelux)",
+   "url": "https://www.honor.com/benelux/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-fi": {
+   "title": "HONOR Magic V6: specification page (HONOR Finland)",
+   "url": "https://www.honor.com/fi/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-no": {
+   "title": "HONOR Magic V6: specification page (HONOR Norway)",
+   "url": "https://www.honor.com/no/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-tr": {
+   "title": "HONOR Magic V6: specification page (HONOR Türkiye)",
+   "url": "https://www.honor.com/tr/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-my": {
+   "title": "HONOR Magic V6: specification page (HONOR Malaysia)",
+   "url": "https://www.honor.com/my/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-ph": {
+   "title": "HONOR Magic V6: specification page (HONOR Philippines)",
+   "url": "https://www.honor.com/ph/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-sg": {
+   "title": "HONOR Magic V6: specification page (HONOR Singapore)",
+   "url": "https://www.honor.com/sg/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-th": {
+   "title": "HONOR Magic V6: specification page (HONOR Thailand)",
+   "url": "https://www.honor.com/th/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-hk": {
+   "title": "HONOR Magic V6: specification page (HONOR Hong Kong)",
+   "url": "https://www.honor.com/hk/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-bd": {
+   "title": "HONOR Magic V6: specification page (HONOR Bangladesh)",
+   "url": "https://www.honor.com/bd/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-eg": {
+   "title": "HONOR Magic V6: specification page (HONOR Egypt)",
+   "url": "https://www.honor.com/eg/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-kw-en": {
+   "title": "HONOR Magic V6: specification page (HONOR Kuwait)",
+   "url": "https://www.honor.com/kw-en/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-sa-en": {
+   "title": "HONOR Magic V6: specification page (HONOR Saudi Arabia)",
+   "url": "https://www.honor.com/sa-en/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-za": {
+   "title": "HONOR Magic V6: specification page (HONOR South Africa)",
+   "url": "https://www.honor.com/za/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-ae-en": {
+   "title": "HONOR Magic V6: specification page (HONOR UAE)",
+   "url": "https://www.honor.com/ae-en/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-nz": {
+   "title": "HONOR Magic V6: specification page (HONOR New Zealand)",
+   "url": "https://www.honor.com/nz/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-au": {
+   "title": "HONOR Magic V6: specification page (HONOR Australia)",
+   "url": "https://www.honor.com/au/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic-v6-cn": {
+   "title": "HONOR Magic V6: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-my": {
+   "title": "HONOR X9e Pro: specification page (HONOR Malaysia)",
+   "url": "https://www.honor.com/my/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-ae-en": {
+   "title": "HONOR X9e Pro: specification page (HONOR UAE)",
+   "url": "https://www.honor.com/ae-en/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-sg": {
+   "title": "HONOR X9e Pro: specification page (HONOR Singapore)",
+   "url": "https://www.honor.com/sg/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-hk": {
+   "title": "HONOR X9e Pro: specification page (HONOR Hong Kong)",
+   "url": "https://www.honor.com/hk/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-vn": {
+   "title": "HONOR X9e Pro: specification page (HONOR Vietnam)",
+   "url": "https://www.honor.com/vn/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-pk": {
+   "title": "HONOR X9e Pro: specification page (HONOR Pakistan)",
+   "url": "https://www.honor.com/pk/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-kw-en": {
+   "title": "HONOR X9e Pro: specification page (HONOR Kuwait)",
+   "url": "https://www.honor.com/kw-en/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-sa-en": {
+   "title": "HONOR X9e Pro: specification page (HONOR Saudi Arabia)",
+   "url": "https://www.honor.com/sa-en/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-eg": {
+   "title": "HONOR X9e Pro: specification page (HONOR Egypt)",
+   "url": "https://www.honor.com/eg/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-ma": {
+   "title": "HONOR X9e Pro: specification page (HONOR Morocco)",
+   "url": "https://www.honor.com/ma/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-az": {
+   "title": "HONOR X9e Pro: specification page (HONOR Azerbaijan)",
+   "url": "https://www.honor.com/az/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-kz": {
+   "title": "HONOR X9e Pro: specification page (HONOR Kazakhstan)",
+   "url": "https://www.honor.com/kz/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-tr": {
+   "title": "HONOR X9e Pro: specification page (HONOR Türkiye)",
+   "url": "https://www.honor.com/tr/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-uz-ru": {
+   "title": "HONOR X9e Pro: specification page (HONOR Uzbekistan)",
+   "url": "https://www.honor.com/uz-ru/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-x9e-pro-ie": {
+   "title": "HONOR X9e Pro: specification page (HONOR Ireland)",
+   "url": "https://www.honor.com/ie/phones/honor-x9e-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic7-pro-cn": {
+   "title": "HONOR Magic7 Pro: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-400-cn": {
+   "title": "HONOR 400: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-400/spec/",
+   "read": "2026-12-28"
+  },
+  "vivo-v40-lite-carriers": {
+   "title": "What carriers' eSIM services does V40 Lite support? (vivo Global support, eSIM FAQs)",
+   "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=86330",
+   "read": "2026-12-28"
+  },
+  "vivo-in-esim": {
+   "title": "eSIM (vivo India support, FAQs)",
+   "url": "https://www.vivo.com/in/support/questionList?categoryId=50851",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-es": {
+   "title": "vivo V70: specs page (vivo Spain)",
+   "url": "https://www.vivo.com/es/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-mx": {
+   "title": "vivo V70: specs page (vivo Mexico)",
+   "url": "https://www.vivo.com/mx/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-my": {
+   "title": "vivo V70: specs page (vivo Malaysia)",
+   "url": "https://www.vivo.com/my/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-in": {
+   "title": "vivo V70: specs page (vivo India)",
+   "url": "https://www.vivo.com/in/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-at": {
+   "title": "vivo V70: specs page (vivo Austria)",
+   "url": "https://www.vivo.com/at/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-cz": {
+   "title": "vivo V70: specs page (vivo Czechia)",
+   "url": "https://www.vivo.com/cz/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-hu": {
+   "title": "vivo V70: specs page (vivo Hungary)",
+   "url": "https://www.vivo.com/hu/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-it": {
+   "title": "vivo V70: specs page (vivo Italy)",
+   "url": "https://www.vivo.com/it/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-pl": {
+   "title": "vivo V70: specs page (vivo Poland)",
+   "url": "https://www.vivo.com/pl/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-sa": {
+   "title": "vivo V70: specs page (vivo Saudi Arabia)",
+   "url": "https://www.vivo.com/sa/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-ae": {
+   "title": "vivo V70: specs page (vivo UAE)",
+   "url": "https://www.vivo.com/ae/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-bh": {
+   "title": "vivo V70: specs page (vivo Bahrain)",
+   "url": "https://www.vivo.com/bh/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-eg": {
+   "title": "vivo V70: specs page (vivo Egypt)",
+   "url": "https://www.vivo.com/eg/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-iq": {
+   "title": "vivo V70: specs page (vivo Iraq)",
+   "url": "https://www.vivo.com/iq/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-kw": {
+   "title": "vivo V70: specs page (vivo Kuwait)",
+   "url": "https://www.vivo.com/kw/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-om": {
+   "title": "vivo V70: specs page (vivo Oman)",
+   "url": "https://www.vivo.com/om/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-qa": {
+   "title": "vivo V70: specs page (vivo Qatar)",
+   "url": "https://www.vivo.com/qa/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-gh": {
+   "title": "vivo V70: specs page (vivo Ghana)",
+   "url": "https://www.vivo.com/gh/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-ke": {
+   "title": "vivo V70: specs page (vivo Kenya)",
+   "url": "https://www.vivo.com/ke/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-ng": {
+   "title": "vivo V70: specs page (vivo Nigeria)",
+   "url": "https://www.vivo.com/ng/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-mm": {
+   "title": "vivo V70: specs page (vivo Myanmar)",
+   "url": "https://www.vivo.com/mm/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-sg": {
+   "title": "vivo V70: specs page (vivo Singapore)",
+   "url": "https://www.vivo.com/sg/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-cl": {
+   "title": "vivo V70: specs page (vivo Chile)",
+   "url": "https://www.vivo.com/cl/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-co": {
+   "title": "vivo V70: specs page (vivo Colombia)",
+   "url": "https://www.vivo.com/co/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-pe": {
+   "title": "vivo V70: specs page (vivo Peru)",
+   "url": "https://www.vivo.com/pe/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-pa": {
+   "title": "vivo V70: specs page (vivo Panama)",
+   "url": "https://www.vivo.com/pa/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-bd": {
+   "title": "vivo V70: specs page (vivo Bangladesh)",
+   "url": "https://www.vivo.com/bd/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-np": {
+   "title": "vivo V70: specs page (vivo Nepal)",
+   "url": "https://www.vivo.com/np/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-pk": {
+   "title": "vivo V70: specs page (vivo Pakistan)",
+   "url": "https://www.vivo.com/pk/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-kh": {
+   "title": "vivo V70: specs page (vivo Cambodia)",
+   "url": "https://www.vivo.com/kh/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-id": {
+   "title": "vivo V70: specs page (vivo Indonesia)",
+   "url": "https://www.vivo.com/id/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-ph": {
+   "title": "vivo V70: specs page (vivo Philippines)",
+   "url": "https://www.vivo.com/ph/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-th": {
+   "title": "vivo V70: specs page (vivo Thailand)",
+   "url": "https://www.vivo.com/th/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-vn": {
+   "title": "vivo V70: specs page (vivo Vietnam)",
+   "url": "https://www.vivo.com/vn/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-za": {
+   "title": "vivo V70: specs page (vivo South Africa)",
+   "url": "https://www.vivo.com/za/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-hk": {
+   "title": "vivo V70: specs page (vivo Hong Kong)",
+   "url": "https://www.vivo.com/hk/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-kz": {
+   "title": "vivo V70: specs page (vivo Kazakhstan)",
+   "url": "https://www.vivo.com/kz/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-ru": {
+   "title": "vivo V70: specs page (vivo Russia)",
+   "url": "https://www.vivo.com/ru/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-tw": {
+   "title": "vivo V70: specs page (vivo Taiwan)",
+   "url": "https://www.vivo.com/tw/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-tr": {
+   "title": "vivo V70: specs page (vivo Türkiye)",
+   "url": "https://www.vivo.com/tr/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v70-uz": {
+   "title": "vivo V70: specs page (vivo Uzbekistan)",
+   "url": "https://www.vivo.com/uz/products/param/v70",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-at": {
+   "title": "vivo V40 Lite: specs page (vivo Austria)",
+   "url": "https://www.vivo.com/at/products/param/v40-lite-5g",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-cz": {
+   "title": "vivo V40 Lite: specs page (vivo Czechia)",
+   "url": "https://www.vivo.com/cz/products/param/v40-lite-5g",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-it": {
+   "title": "vivo V40 Lite: specs page (vivo Italy)",
+   "url": "https://www.vivo.com/it/products/param/v40-lite-5g",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-co": {
+   "title": "vivo V40 Lite: specs page (vivo Colombia)",
+   "url": "https://www.vivo.com/co/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-mx": {
+   "title": "vivo V40 Lite: specs page (vivo Mexico)",
+   "url": "https://www.vivo.com/mx/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-my": {
+   "title": "vivo V40 Lite: specs page (vivo Malaysia)",
+   "url": "https://www.vivo.com/my/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-ph": {
+   "title": "vivo V40 Lite: specs page (vivo Philippines)",
+   "url": "https://www.vivo.com/ph/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-sg": {
+   "title": "vivo V40 Lite: specs page (vivo Singapore)",
+   "url": "https://www.vivo.com/sg/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-vn": {
+   "title": "vivo V40 Lite: specs page (vivo Vietnam)",
+   "url": "https://www.vivo.com/vn/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-id": {
+   "title": "vivo V40 Lite: specs page (vivo Indonesia)",
+   "url": "https://www.vivo.com/id/products/param/v40-lite-5g",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-ke": {
+   "title": "vivo V40 Lite: specs page (vivo Kenya)",
+   "url": "https://www.vivo.com/ke/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-np": {
+   "title": "vivo V40 Lite: specs page (vivo Nepal)",
+   "url": "https://www.vivo.com/np/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-ng": {
+   "title": "vivo V40 Lite: specs page (vivo Nigeria)",
+   "url": "https://www.vivo.com/ng/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-sa": {
+   "title": "vivo V40 Lite: specs page (vivo Saudi Arabia)",
+   "url": "https://www.vivo.com/sa/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-ae": {
+   "title": "vivo V40 Lite: specs page (vivo UAE)",
+   "url": "https://www.vivo.com/ae/products/param/v40-lite-5g",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-kz": {
+   "title": "vivo V40 Lite: specs page (vivo Kazakhstan)",
+   "url": "https://www.vivo.com/kz/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-ru": {
+   "title": "vivo V40 Lite: specs page (vivo Russia)",
+   "url": "https://www.vivo.com/ru/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-tw": {
+   "title": "vivo V40 Lite: specs page (vivo Taiwan)",
+   "url": "https://www.vivo.com/tw/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-tr": {
+   "title": "vivo V40 Lite: specs page (vivo Türkiye)",
+   "url": "https://www.vivo.com/tr/products/param/v40-lite",
+   "read": "2026-12-28"
+  },
+  "honor-spec-magic8-pro-cn": {
+   "title": "HONOR Magic8 Pro: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-600-cn": {
+   "title": "HONOR 600: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-600/spec/",
+   "read": "2026-12-28"
+  },
+  "honor-spec-90-cn": {
+   "title": "HONOR 90: specification page (HONOR China)",
+   "url": "https://www.honor.com/cn/phones/honor-90/spec/",
+   "read": "2026-12-28"
+  },
+  "vivo-spec-v40-lite-es": {
+   "title": "vivo V40 Lite: specs page (vivo Spain)",
+   "url": "https://www.vivo.com/es/products/param/v40-lite-5g",
+   "read": "2026-12-28"
   }
  },
  "phones": [
@@ -7883,11 +8588,11 @@
    "sources": [
     "honor-esim"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "publish_at": "2026-12-04",
    "list_order": 36,
    "maker": "honor",
-   "verdict_note": "Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro. It depends on where the phone was sold: the 400 Lite has eSIM only in its European model, for the 600 Lite Honor names only the European models, and the product pages of the X8c, X9c and X9d list no eSIM at all.",
+   "verdict_note": "Honor lists eSIM on 23 phones, from the Honor 90 and Magic4 Pro to the Honor 600 and Magic8 Pro, and its product pages add the Magic V6. It depends on where the phone was sold: versions sold in mainland China have no eSIM listed, the 400 Lite has it only in its European model, for the 600 Lite Honor names only the European models, and the product pages of the X8c, X9c and X9d list none at all.",
    "models": [
     {
      "name": "Honor Magic8 Pro",
@@ -7895,7 +8600,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic7 Pro",
@@ -7904,7 +8610,8 @@
      "sources": [
       "honor-esim"
      ],
-     "verdict": "yes"
+     "verdict": "yes",
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic6 Pro",
@@ -7912,7 +8619,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic5 Pro",
@@ -7920,7 +8628,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic4 Pro",
@@ -7928,7 +8637,18 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
+    },
+    {
+     "name": "Honor Magic V6",
+     "codes": [],
+     "esim": "yes",
+     "sources": [
+      "honor-spec-magic-v6-uk"
+     ],
+     "verdict": "yes",
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic V5",
@@ -7936,7 +8656,9 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "verdict": "yes",
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic V3",
@@ -7944,7 +8666,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic V2",
@@ -7952,7 +8675,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic Vs",
@@ -7960,7 +8684,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 600 Pro",
@@ -7968,7 +8693,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 600",
@@ -7976,7 +8702,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 400 Pro",
@@ -7984,7 +8711,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 400",
@@ -7993,7 +8721,8 @@
      "sources": [
       "honor-esim"
      ],
-     "verdict": "yes"
+     "verdict": "yes",
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 200 Pro",
@@ -8001,7 +8730,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 200",
@@ -8009,7 +8739,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor 90",
@@ -8017,7 +8748,8 @@
      "esim": "yes",
      "sources": [
       "honor-esim"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "Honor Magic8 Lite",
@@ -8054,6 +8786,17 @@
       "honor-spec-400-lite-uk"
      ],
      "note": "eSIM only in the European model, Honor says."
+    },
+    {
+     "name": "Honor X9e Pro",
+     "codes": [],
+     "esim": "no",
+     "sources": [
+      "honor-esim",
+      "honor-spec-x9e-pro-my"
+     ],
+     "verdict": "no",
+     "note": "Not on Honor's eSIM list; its product pages list two nano-SIM cards."
     },
     {
      "name": "Honor X9d",
@@ -8117,11 +8860,11 @@
    "sources": [
     "vivo-list"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-28",
    "publish_at": "2026-12-04",
    "list_order": 38,
    "maker": "vivo",
-   "verdict_note": "vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions. Find yours in the table, then test it with the steps below.",
+   "verdict_note": "vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions, and for the V40 Lite its carrier list names five European countries only. Find yours in the table, then test it with the steps below.",
    "models": [
     {
      "name": "vivo X500 E",
@@ -8282,9 +9025,11 @@
      "codes": [],
      "esim": "depends",
      "sources": [
-      "vivo-list"
+      "vivo-list",
+      "vivo-carriers",
+      "vivo-spec-v70-in"
      ],
-     "note": "eSIM only in some regions, vivo says."
+     "note": "eSIM only in some regions, vivo says: 28 countries on its pages. India's page lists two nano-SIM cards."
     },
     {
      "name": "vivo V60",
@@ -8362,10 +9107,13 @@
     {
      "name": "vivo V40 Lite",
      "codes": [],
-     "esim": "yes",
+     "esim": "depends",
      "sources": [
-      "vivo-list"
-     ]
+      "vivo-list",
+      "vivo-v40-lite-carriers",
+      "vivo-spec-v40-lite-at"
+     ],
+     "note": "vivo's carrier list names Austria, Czechia, Italy, Portugal and Spain only, and no product page we read mentions eSIM."
     },
     {
      "name": "vivo V29 Lite 5G",
@@ -8975,9 +9723,11 @@
   "honor": {
    "name": "Honor",
    "codes_note": {
-    "text": "The phones on Honor's eSIM page, as Honor names them. For a phone that is not here, use the test below.",
+    "text": "The phones on Honor's eSIM page, as Honor names them, plus the Magic V6 and the X9e Pro, which aren't on it: their answers come from Honor's product pages. For a phone that is not here, use the test below.",
     "sources": [
-     "honor-esim"
+     "honor-esim",
+     "honor-spec-magic-v6-uk",
+     "honor-spec-x9e-pro-my"
     ]
    },
    "eid": {
@@ -9020,16 +9770,27 @@
      ]
     },
     {
+     "text": "Bought in mainland China? Honor's Chinese product pages list two nano-SIM cards and no eSIM for 17 phones of this table, from the Honor 90 to the Magic8 Pro and the Magic V6.",
+     "sources": [
+      "honor-spec-magic8-pro-cn",
+      "honor-spec-magic-v6-cn",
+      "honor-spec-600-cn",
+      "honor-spec-90-cn"
+     ]
+    },
+    {
      "text": "eSIM service may vary depending on the country and carrier.",
      "sources": [
       "honor-esim"
      ]
     },
     {
-     "text": "Honor's eSIM guide says only one eSIM can be used at a time. The Magic7 Pro is an exception: its product page lists two at once.",
+     "text": "Honor's eSIM guide says only one eSIM can be used at a time. The Magic7 Pro, Magic V5 and Magic V6 are exceptions: their product pages list two at once.",
      "sources": [
       "honor-esim-guide",
-      "honor-spec-magic7-pro-uk"
+      "honor-spec-magic7-pro-uk",
+      "honor-spec-magic-v5-uk",
+      "honor-spec-magic-v6-uk"
      ]
     },
     {
@@ -9047,10 +9808,12 @@
     ]
    },
    "store": {
-    "text": "Several, up to the capacity of the phone's eSIM chip. Honor's guide says one can be used at a time; the Magic7 Pro's product page lists two.",
+    "text": "Several, up to the capacity of the phone's eSIM chip. Honor's guide says one can be used at a time; the product pages of the Magic7 Pro, Magic V5 and Magic V6 list two.",
     "sources": [
      "honor-esim-guide",
-     "honor-spec-magic7-pro-uk"
+     "honor-spec-magic7-pro-uk",
+     "honor-spec-magic-v5-uk",
+     "honor-spec-magic-v6-uk"
     ]
    },
    "find": {
@@ -9081,16 +9844,18 @@
     ]
    },
    "add": {
-    "text": "Settings → Network & internet → SIM card & mobile network, then Add next to eSIM",
+    "text": "Settings → Network & internet → SIM card & mobile network, then Add next to eSIM. With OriginOS 6 or newer: Settings → SIMs & mobile network, then eSIM and Add eSIM",
     "sources": [
-     "vivo-add"
+     "vivo-add",
+     "vivo-in-esim"
     ]
    },
    "abroad": [
     {
-     "text": "Add the travel eSIM: Settings → Network & internet → SIM card & mobile network, tap Add next to eSIM and scan the QR code.",
+     "text": "Add the travel eSIM: Settings → Network & internet → SIM card & mobile network, tap Add next to eSIM and scan the QR code. With OriginOS 6 or newer: Settings → SIMs & mobile network, then eSIM and Add eSIM.",
      "sources": [
-      "vivo-add"
+      "vivo-add",
+      "vivo-in-esim"
      ]
     },
     {
@@ -9114,6 +9879,12 @@
      ]
     },
     {
+     "text": "On most models only one eSIM can be active at a time. Selected new ones, such as the X300 and X300 Pro, can use two, vivo India says.",
+     "sources": [
+      "vivo-in-esim"
+     ]
+    },
+    {
      "text": "vivo's carrier lists add that eSIM availability may vary depending on country, region and carrier.",
      "sources": [
       "vivo-carriers"
@@ -9133,9 +9904,9 @@
     ]
    },
    "store": {
-    "text": "vivo says the eSIM chip can store several eSIM numbers and switch between them, and that you can download several eSIMs while two SIM cards are inserted.",
+    "text": "vivo India says its phones generally hold up to 8 eSIMs, as long as the eSIM storage has room. On most models one is active at a time. You can download several eSIMs while two SIM cards are inserted, vivo says.",
     "sources": [
-     "vivo-what",
+     "vivo-in-esim",
      "vivo-dual"
     ]
    },
@@ -9144,9 +9915,10 @@
     "sources": []
    },
    "look_step": {
-    "text": "Look on the phone: open Settings → Network & internet → SIM card & mobile network. If you see an eSIM line with an Add button, the phone has eSIM.",
+    "text": "Look on the phone: open Settings → Network & internet → SIM card & mobile network, or with OriginOS 6 and newer Settings → SIMs & mobile network. If you can add an eSIM there, the phone has eSIM.",
     "sources": [
-     "vivo-add"
+     "vivo-add",
+     "vivo-in-esim"
     ]
    }
   },
@@ -13016,9 +13788,10 @@
    "verdict": "yes",
    "title": "Honor Magic7 Pro eSIM: yes, and it can run two at once",
    "answer": {
-    "text": "Yes. Honor lists eSIM for the Magic7 Pro on every country page we read, 13 in all, and 12 of them give a setup with two eSIMs at once. Honor adds that eSIM availability may vary by country and carrier.",
+    "text": "Yes, unless it was sold in mainland China. Honor lists eSIM for the Magic7 Pro on all 13 other country pages we read, and 12 of them give a setup with two eSIMs at once. Honor adds that eSIM availability may vary by country and carrier.",
     "sources": [
      "honor-spec-magic7-pro-uk",
+     "honor-spec-magic7-pro-cn",
      "honor-esim"
     ]
    },
@@ -13100,6 +13873,16 @@
      "sources": [
       "honor-spec-magic7-pro-mx"
      ]
+    },
+    {
+     "region": "Mainland China",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM card 1: nano card. SIM card 2: nano card",
+     "sources": [
+      "honor-spec-magic7-pro-cn"
+     ],
+     "translated": true
     }
    ],
    "facts": [
@@ -13107,6 +13890,12 @@
      "text": "Honor's three setups in plain words: two SIM cards, one SIM card with one eSIM, or two eSIMs.",
      "sources": [
       "honor-spec-magic7-pro-uk"
+     ]
+    },
+    {
+     "text": "Honor's Chinese page for the Magic7 Pro lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first.",
+     "sources": [
+      "honor-spec-magic7-pro-cn"
      ]
     },
     {
@@ -13126,7 +13915,7 @@
    "faq": [
     {
      "q": "Can the Magic7 Pro use two eSIMs at the same time?",
-     "a": "Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups. Only the Polish page doesn't list it. You can also pair one eSIM with a SIM card.",
+     "a": "Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups. Outside mainland China, only the Polish page doesn't list it. You can also pair one eSIM with a SIM card.",
      "sources": [
       "honor-spec-magic7-pro-uk",
       "honor-spec-magic7-pro-pl"
@@ -13141,8 +13930,14 @@
      ]
     }
    ],
-   "checked": "2026-12-25",
-   "publish_at": "2026-12-25"
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-25",
+   "abroad_note": {
+    "text": "With a Magic7 Pro sold in mainland China, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "honor-spec-magic7-pro-cn"
+    ]
+   }
   },
   {
    "kind": "model",
@@ -13154,9 +13949,10 @@
    "verdict": "yes",
    "title": "Honor 400 eSIM: yes, as the second SIM",
    "answer": {
-    "text": "Yes. On all 15 country pages we read, Honor lists the second SIM of the Honor 400 as a nano-SIM card or an eSIM. Honor adds that eSIM availability may vary by country and carrier.",
+    "text": "Yes, unless it was sold in mainland China. On all 15 other country pages we read, Honor lists the second SIM of the Honor 400 as a nano-SIM card or an eSIM. Honor adds that eSIM availability may vary by country and carrier.",
     "sources": [
      "honor-spec-400-uk",
+     "honor-spec-400-cn",
      "honor-esim"
     ]
    },
@@ -13243,6 +14039,16 @@
       "honor-spec-400-mx"
      ],
      "translated": true
+    },
+    {
+     "region": "Mainland China",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM card 1: nano card. SIM card 2: nano card",
+     "sources": [
+      "honor-spec-400-cn"
+     ],
+     "translated": true
     }
    ],
    "facts": [
@@ -13250,6 +14056,12 @@
      "text": "Honor describes two versions. On the dual SIM one, SIM 2 can be a nano-SIM card or an eSIM. On the single SIM one, SIM 2 can only be an eSIM.",
      "sources": [
       "honor-spec-400-uk"
+     ]
+    },
+    {
+     "text": "Honor's Chinese page for the Honor 400 lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first.",
+     "sources": [
+      "honor-spec-400-cn"
      ]
     },
     {
@@ -13282,8 +14094,14 @@
      ]
     }
    ],
-   "checked": "2026-12-25",
-   "publish_at": "2026-12-25"
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-25",
+   "abroad_note": {
+    "text": "With an Honor 400 sold in mainland China, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "honor-spec-400-cn"
+    ]
+   }
   },
   {
    "kind": "model",
@@ -13395,9 +14213,10 @@
      ]
     },
     {
-     "text": "The Honor 400 without Lite is a different case: Honor lists eSIM for it in every country we read.",
+     "text": "The Honor 400 without Lite is a different case: Honor lists eSIM for it in every country we read, except mainland China.",
      "sources": [
-      "honor-spec-400-uk"
+      "honor-spec-400-uk",
+      "honor-spec-400-cn"
      ]
     }
    ],
@@ -13878,9 +14697,10 @@
     },
     {
      "q": "Which vivo V series phones have eSIM?",
-     "a": "Without a limit, vivo lists the V80, V60 Lite 5G, V40 SE, V40 SE 5G and V40 Lite. Only in some regions: the V80 Lite 5G, V70, V70 FE, V60, V50, V50e, V50 Lite 5G, V40, V29 and V29 Lite 5G.",
+     "a": "Without a limit, vivo lists the V80, V60 Lite 5G, V40 SE, V40 SE 5G and V40 Lite, but its carrier list for the V40 Lite names five European countries only. Only in some regions: the V80 Lite 5G, V70, V70 FE, V60, V50, V50e, V50 Lite 5G, V40, V29 and V29 Lite 5G.",
      "sources": [
-      "vivo-list"
+      "vivo-list",
+      "vivo-v40-lite-carriers"
      ]
     }
    ],
@@ -15085,14 +15905,16 @@
     },
     {
      "q": "Which Honor phones list eSIM on their product pages?",
-     "a": "On the pages we read: Honor 400, 600, 200 and 90, Magic7 Pro, Magic8 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only.",
+     "a": "On the pages we read outside mainland China: Honor 400, 600, 200 and 90, Magic V6, Magic V5, Magic8 Pro, Magic7 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only.",
      "sources": [
       "honor-spec-400-uk",
       "honor-spec-600-global",
       "honor-spec-200-global",
       "honor-spec-90-global",
-      "honor-spec-magic7-pro-uk",
+      "honor-spec-magic-v6-uk",
+      "honor-spec-magic-v5-uk",
       "honor-spec-magic8-pro-global",
+      "honor-spec-magic7-pro-uk",
       "honor-spec-magic8-lite-uk",
       "honor-spec-400-lite-uk",
       "honor-spec-600-lite-uk"
@@ -15265,6 +16087,889 @@
    ],
    "checked": "2026-12-26",
    "publish_at": "2026-12-26"
+  },
+  {
+   "kind": "model",
+   "slug": "honor-magic-v5",
+   "line": "honor",
+   "row": "Honor Magic V5",
+   "name": "Honor Magic V5",
+   "short": "Magic V5",
+   "verdict": "yes",
+   "title": "Honor Magic V5 eSIM: yes, and it can run two at once",
+   "answer": {
+    "text": "Yes, unless it was sold in mainland China. On all 28 other country sites we read, Honor lists eSIM for the Magic V5, with two eSIMs at once as one of the setups. Honor adds that eSIM availability may vary by country and carrier.",
+    "sources": [
+     "honor-spec-magic-v5-uk",
+     "honor-spec-magic-v5-cn"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United Kingdom, Ireland, Germany, France, Italy, Portugal and Spain",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-uk",
+      "honor-spec-magic-v5-ie",
+      "honor-spec-magic-v5-de",
+      "honor-spec-magic-v5-fr",
+      "honor-spec-magic-v5-it",
+      "honor-spec-magic-v5-pt",
+      "honor-spec-magic-v5-es"
+     ]
+    },
+    {
+     "region": "Czechia, Hungary, Poland and Romania",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-cz",
+      "honor-spec-magic-v5-hu",
+      "honor-spec-magic-v5-pl",
+      "honor-spec-magic-v5-ro"
+     ]
+    },
+    {
+     "region": "Benelux, Finland and Norway",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-benelux",
+      "honor-spec-magic-v5-fi",
+      "honor-spec-magic-v5-no"
+     ]
+    },
+    {
+     "region": "Malaysia, the Philippines, Singapore, Thailand and Vietnam",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-my",
+      "honor-spec-magic-v5-ph",
+      "honor-spec-magic-v5-sg",
+      "honor-spec-magic-v5-th",
+      "honor-spec-magic-v5-vn"
+     ]
+    },
+    {
+     "region": "Hong Kong",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-hk"
+     ]
+    },
+    {
+     "region": "Bangladesh and Sri Lanka",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-bd",
+      "honor-spec-magic-v5-lk"
+     ]
+    },
+    {
+     "region": "Egypt, Saudi Arabia, South Africa and the United Arab Emirates",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-eg",
+      "honor-spec-magic-v5-sa-en",
+      "honor-spec-magic-v5-za",
+      "honor-spec-magic-v5-ae-en"
+     ]
+    },
+    {
+     "region": "Australia and New Zealand",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v5-au",
+      "honor-spec-magic-v5-nz"
+     ]
+    },
+    {
+     "region": "Mainland China",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM card 1: nano card. SIM card 2: nano card",
+     "sources": [
+      "honor-spec-magic-v5-cn"
+     ],
+     "translated": true
+    }
+   ],
+   "facts": [
+    {
+     "text": "Honor's three setups in plain words: two SIM cards, one SIM card with one eSIM, or two eSIMs.",
+     "sources": [
+      "honor-spec-magic-v5-uk"
+     ]
+    },
+    {
+     "text": "Honor's Chinese page for the Magic V5 lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first.",
+     "sources": [
+      "honor-spec-magic-v5-cn"
+     ]
+    },
+    {
+     "text": "Honor's general eSIM guide says only one eSIM can be used at a time. The Magic V5's own pages list two, and they are the ones about this phone.",
+     "sources": [
+      "honor-esim-guide",
+      "honor-spec-magic-v5-uk"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "With a Magic V5 sold in mainland China, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "honor-spec-magic-v5-cn"
+    ]
+   },
+   "faq": [
+    {
+     "q": "Can the Magic V5 use two eSIMs at the same time?",
+     "a": "Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups on every page we read outside mainland China. You can also pair one eSIM with a SIM card.",
+     "sources": [
+      "honor-spec-magic-v5-uk"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. “SIM1+eSIM” is one of Honor's setups. In Settings → Mobile network → SIM management, make the travel eSIM the default for mobile data and your home SIM the default for calls.",
+     "sources": [
+      "honor-spec-magic-v5-uk",
+      "honor-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-28"
+  },
+  {
+   "kind": "model",
+   "slug": "honor-magic-v6",
+   "line": "honor",
+   "row": "Honor Magic V6",
+   "name": "Honor Magic V6",
+   "short": "Magic V6",
+   "verdict": "yes",
+   "title": "Honor Magic V6 eSIM: yes, two at once in most countries",
+   "answer": {
+    "text": "Yes, unless it was sold in mainland China. Honor lists eSIM for the Magic V6 on all 28 other country sites we read. On 27 of them it can run two eSIMs at once; in Australia it is one SIM card plus one eSIM.",
+    "sources": [
+     "honor-spec-magic-v6-uk",
+     "honor-spec-magic-v6-au",
+     "honor-spec-magic-v6-cn"
+    ]
+   },
+   "rows": [
+    {
+     "region": "United Kingdom, Ireland, Germany, France, Italy, Portugal and Spain",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-uk",
+      "honor-spec-magic-v6-ie",
+      "honor-spec-magic-v6-de",
+      "honor-spec-magic-v6-fr",
+      "honor-spec-magic-v6-it",
+      "honor-spec-magic-v6-pt",
+      "honor-spec-magic-v6-es"
+     ]
+    },
+    {
+     "region": "Czechia, Hungary, Poland and Romania",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-cz",
+      "honor-spec-magic-v6-hu",
+      "honor-spec-magic-v6-pl",
+      "honor-spec-magic-v6-ro"
+     ]
+    },
+    {
+     "region": "Benelux, Finland and Norway",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-benelux",
+      "honor-spec-magic-v6-fi",
+      "honor-spec-magic-v6-no"
+     ]
+    },
+    {
+     "region": "Türkiye",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-tr"
+     ]
+    },
+    {
+     "region": "Malaysia, the Philippines, Singapore and Thailand",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-my",
+      "honor-spec-magic-v6-ph",
+      "honor-spec-magic-v6-sg",
+      "honor-spec-magic-v6-th"
+     ]
+    },
+    {
+     "region": "Hong Kong",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-hk"
+     ]
+    },
+    {
+     "region": "Bangladesh",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-bd"
+     ]
+    },
+    {
+     "region": "Egypt, Kuwait, Saudi Arabia, South Africa and the United Arab Emirates",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-eg",
+      "honor-spec-magic-v6-kw-en",
+      "honor-spec-magic-v6-sa-en",
+      "honor-spec-magic-v6-za",
+      "honor-spec-magic-v6-ae-en"
+     ]
+    },
+    {
+     "region": "New Zealand",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+SIM2 / SIM1+eSIM / eSIM1+eSIM2",
+     "sources": [
+      "honor-spec-magic-v6-nz"
+     ]
+    },
+    {
+     "region": "Australia",
+     "codes": [],
+     "esim": "yes",
+     "says": "SIM1+eSIM",
+     "sources": [
+      "honor-spec-magic-v6-au"
+     ]
+    },
+    {
+     "region": "Mainland China",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM card 1: nano card. SIM card 2: nano card",
+     "sources": [
+      "honor-spec-magic-v6-cn"
+     ],
+     "translated": true
+    }
+   ],
+   "facts": [
+    {
+     "text": "The Magic V6 is missing from Honor's list of phones that support eSIM, last updated in May 2026. Its product pages give the answer.",
+     "sources": [
+      "honor-esim",
+      "honor-spec-magic-v6-uk"
+     ]
+    },
+    {
+     "text": "Honor's Chinese page for the Magic V6 lists two nano-SIM cards and no eSIM. If you bought yours in mainland China, or second-hand, do the check below first.",
+     "sources": [
+      "honor-spec-magic-v6-cn"
+     ]
+    },
+    {
+     "text": "Honor adds that eSIM availability may vary by country and carrier.",
+     "sources": [
+      "honor-spec-magic-v6-uk"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "With a Magic V6 sold in mainland China, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "honor-spec-magic-v6-cn"
+    ]
+   },
+   "faq": [
+    {
+     "q": "Can the Magic V6 use two eSIMs at the same time?",
+     "a": "Yes, by Honor's product pages: “eSIM1+eSIM2” is one of the three setups. The Australian page lists only one SIM card with one eSIM.",
+     "sources": [
+      "honor-spec-magic-v6-uk",
+      "honor-spec-magic-v6-au"
+     ]
+    },
+    {
+     "q": "Can I keep my home SIM and add a travel eSIM?",
+     "a": "Yes. “SIM1+eSIM” is one of Honor's setups. In Settings → Mobile network → SIM management, make the travel eSIM the default for mobile data and your home SIM the default for calls.",
+     "sources": [
+      "honor-spec-magic-v6-uk",
+      "honor-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-28"
+  },
+  {
+   "kind": "model",
+   "slug": "honor-x9e-pro",
+   "line": "honor",
+   "row": "Honor X9e Pro",
+   "name": "Honor X9e Pro",
+   "short": "X9e Pro",
+   "verdict": "no",
+   "title": "Honor X9e Pro eSIM: no, it takes two nano-SIM cards",
+   "answer": {
+    "text": "No, by Honor's own pages. In all 15 countries we read, the X9e Pro's product page lists two nano-SIM cards and no eSIM, and Honor's list of phones that support eSIM doesn't name it.",
+    "sources": [
+     "honor-spec-x9e-pro-my",
+     "honor-spec-x9e-pro-ae-en",
+     "honor-esim"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Malaysia and Singapore",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-my",
+      "honor-spec-x9e-pro-sg"
+     ]
+    },
+    {
+     "region": "Hong Kong and Vietnam",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-hk",
+      "honor-spec-x9e-pro-vn"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Pakistan",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-pk"
+     ]
+    },
+    {
+     "region": "Kuwait, Saudi Arabia and the United Arab Emirates",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-kw-en",
+      "honor-spec-x9e-pro-sa-en",
+      "honor-spec-x9e-pro-ae-en"
+     ]
+    },
+    {
+     "region": "Egypt and Morocco",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-eg",
+      "honor-spec-x9e-pro-ma"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Azerbaijan, Kazakhstan, Türkiye and Uzbekistan",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-az",
+      "honor-spec-x9e-pro-kz",
+      "honor-spec-x9e-pro-tr",
+      "honor-spec-x9e-pro-uz-ru"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Ireland",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "SIM Card 1: Nano SIM card. SIM Card 2: Nano SIM card",
+     "sources": [
+      "honor-spec-x9e-pro-ie"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "text": "When a product page includes eSIM, Honor writes it on the SIM line: the Malaysian Honor 400 page says “Nano SIM card/eSIM” for SIM 2. The Malaysian X9e Pro page says “Nano SIM card”.",
+     "sources": [
+      "honor-spec-400-my",
+      "honor-spec-x9e-pro-my"
+     ]
+    },
+    {
+     "text": "Honor's eSIM list, last updated in May 2026, does name the X9c and the X9d. Their product pages list no eSIM either.",
+     "sources": [
+      "honor-esim",
+      "honor-spec-x9c-my",
+      "honor-spec-x9d-my"
+     ]
+    },
+    {
+     "text": "For a trip, use a local or travel SIM card. The X9e Pro takes two, so your home SIM can stay in for calls.",
+     "sources": [
+      "honor-spec-x9e-pro-my"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I add eSIM to an X9e Pro with an update or an app?",
+     "a": "Honor doesn't offer one on the pages we read. eSIM needs a chip inside the phone, and Honor lists only two nano-SIM cards for the X9e Pro.",
+     "sources": [
+      "honor-esim",
+      "honor-spec-x9e-pro-my"
+     ]
+    },
+    {
+     "q": "Which Honor phones do list eSIM on their product pages?",
+     "a": "On the pages we read outside mainland China: Honor 400, 600, 200 and 90, Magic V6, Magic V5, Magic8 Pro, Magic7 Pro and Magic8 Lite. For the 400 Lite and 600 Lite: European models only.",
+     "sources": [
+      "honor-spec-400-uk",
+      "honor-spec-600-global",
+      "honor-spec-200-global",
+      "honor-spec-90-global",
+      "honor-spec-magic-v6-uk",
+      "honor-spec-magic-v5-uk",
+      "honor-spec-magic8-pro-global",
+      "honor-spec-magic7-pro-uk",
+      "honor-spec-magic8-lite-uk",
+      "honor-spec-400-lite-uk",
+      "honor-spec-600-lite-uk"
+     ]
+    }
+   ],
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-28"
+  },
+  {
+   "kind": "model",
+   "slug": "vivo-v70",
+   "line": "vivo",
+   "row": "vivo V70",
+   "name": "vivo V70",
+   "short": "V70",
+   "verdict": "maybe",
+   "title": "vivo V70 eSIM: yes in 28 countries, not listed in India",
+   "answer": {
+    "text": "It depends on where it was sold. vivo gives eSIM on the V70 in 28 countries, from Spain and Mexico to Malaysia. In India and 15 other countries its product page lists two nano-SIM cards and no eSIM.",
+    "sources": [
+     "vivo-spec-v70-es",
+     "vivo-spec-v70-mx",
+     "vivo-spec-v70-my",
+     "vivo-carriers",
+     "vivo-spec-v70-in"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Austria, Czechia, Hungary, Italy, Poland and Spain",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v70-at",
+      "vivo-spec-v70-cz",
+      "vivo-spec-v70-hu",
+      "vivo-spec-v70-it",
+      "vivo-spec-v70-pl",
+      "vivo-spec-v70-es"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Dominican Republic, Germany and Nicaragua",
+     "codes": [],
+     "esim": "yes",
+     "says": "All the above-listed carriers support eSIM service on this model",
+     "sources": [
+      "vivo-carriers"
+     ]
+    },
+    {
+     "region": "Saudi Arabia and the United Arab Emirates",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v70-sa",
+      "vivo-spec-v70-ae"
+     ]
+    },
+    {
+     "region": "Bahrain, Egypt, Iraq, Kuwait, Oman and Qatar",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v70-bh",
+      "vivo-spec-v70-eg",
+      "vivo-spec-v70-iq",
+      "vivo-spec-v70-kw",
+      "vivo-spec-v70-om",
+      "vivo-spec-v70-qa"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Ghana, Kenya and Nigeria",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v70-gh",
+      "vivo-spec-v70-ke",
+      "vivo-spec-v70-ng"
+     ]
+    },
+    {
+     "region": "Malaysia, Myanmar and Singapore",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v70-my",
+      "vivo-spec-v70-mm",
+      "vivo-spec-v70-sg"
+     ]
+    },
+    {
+     "region": "Chile, Colombia and Peru",
+     "codes": [],
+     "esim": "yes",
+     "says": "Single SIM (Claro). 2 nano SIMs (eSIM supported) (others)",
+     "sources": [
+      "vivo-spec-v70-cl",
+      "vivo-spec-v70-co",
+      "vivo-spec-v70-pe"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Mexico",
+     "codes": [],
+     "esim": "yes",
+     "says": "Single SIM (Telcel in Mexico). 2 nano SIMs (eSIM supported) (others)",
+     "sources": [
+      "vivo-spec-v70-mx"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Panama",
+     "codes": [],
+     "esim": "yes",
+     "says": "2 nano SIMs (eSIM supported)",
+     "sources": [
+      "vivo-spec-v70-pa"
+     ],
+     "translated": true
+    },
+    {
+     "region": "India",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v70-in"
+     ]
+    },
+    {
+     "region": "Bangladesh, Nepal and Pakistan",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v70-bd",
+      "vivo-spec-v70-np",
+      "vivo-spec-v70-pk"
+     ]
+    },
+    {
+     "region": "Cambodia, Indonesia, the Philippines, Thailand and Vietnam",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v70-kh",
+      "vivo-spec-v70-id",
+      "vivo-spec-v70-ph",
+      "vivo-spec-v70-th",
+      "vivo-spec-v70-vn"
+     ]
+    },
+    {
+     "region": "South Africa",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v70-za"
+     ]
+    },
+    {
+     "region": "Hong Kong, Kazakhstan, Russia, Taiwan, Türkiye and Uzbekistan",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "2 nano SIMs",
+     "sources": [
+      "vivo-spec-v70-hk",
+      "vivo-spec-v70-kz",
+      "vivo-spec-v70-ru",
+      "vivo-spec-v70-tw",
+      "vivo-spec-v70-tr",
+      "vivo-spec-v70-uz"
+     ],
+     "translated": true
+    }
+   ],
+   "facts": [
+    {
+     "text": "vivo's list of eSIM phones says “Only supported in some regions” for the V70 and doesn't name them. The countries above come from its product pages and its carrier list.",
+     "sources": [
+      "vivo-list",
+      "vivo-carriers"
+     ]
+    },
+    {
+     "text": "Indonesia and South Africa need a look at the phone: vivo's carrier list names carriers there, but the product pages only say two nano-SIM cards.",
+     "sources": [
+      "vivo-carriers",
+      "vivo-spec-v70-id",
+      "vivo-spec-v70-za"
+     ]
+    },
+    {
+     "text": "In Mexico a V70 from Telcel, and in Chile, Colombia and Peru one from Claro, has a single SIM. vivo writes eSIM only next to the other version.",
+     "sources": [
+      "vivo-spec-v70-mx",
+      "vivo-spec-v70-cl",
+      "vivo-spec-v70-co",
+      "vivo-spec-v70-pe"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps are for a V70 sold where vivo gives eSIM. With an Indian V70, use a SIM card abroad: the phone takes two, so your home SIM can stay in.",
+    "sources": [
+     "vivo-spec-v70-in"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my V70 in India. Does it have eSIM?",
+     "a": "Not by vivo's pages. The Indian specs page lists two nano-SIM cards, and vivo India's own eSIM page names 11 other phones, from the X90 Pro to the V80.",
+     "sources": [
+      "vivo-spec-v70-in",
+      "vivo-in-esim"
+     ]
+    },
+    {
+     "q": "Can the V70 run two SIM cards and an eSIM together?",
+     "a": "No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line.",
+     "sources": [
+      "vivo-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-28"
+  },
+  {
+   "kind": "model",
+   "slug": "vivo-v40-lite",
+   "line": "vivo",
+   "row": "vivo V40 Lite",
+   "name": "vivo V40 Lite",
+   "short": "V40 Lite",
+   "verdict": "maybe",
+   "title": "vivo V40 Lite eSIM: five European countries, so check yours",
+   "answer": {
+    "text": "By vivo's carrier list, only in Austria, Czechia, Italy, Portugal and Spain. But no product page we read mentions eSIM, not even in Austria, Czechia and Italy, so look on the phone before you pay for one.",
+    "sources": [
+     "vivo-v40-lite-carriers",
+     "vivo-spec-v40-lite-at",
+     "vivo-spec-v40-lite-cz",
+     "vivo-spec-v40-lite-it"
+    ]
+   },
+   "rows": [
+    {
+     "region": "Austria, Czechia, Italy, Portugal and Spain",
+     "codes": [],
+     "esim": "listed",
+     "says": "All the above-listed carriers support eSIM service on this model",
+     "sources": [
+      "vivo-v40-lite-carriers"
+     ]
+    },
+    {
+     "region": "Colombia and Mexico",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "Mexico, Claro Colombia, Claro Peru: 1 nano SIM. [Others] 1 nano SIM + 1 nano SIM / 1 microSD",
+     "sources": [
+      "vivo-spec-v40-lite-co",
+      "vivo-spec-v40-lite-mx"
+     ],
+     "translated": true
+    },
+    {
+     "region": "Malaysia, the Philippines, Singapore and Vietnam",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "1 nano SIM + 1 nano SIM / microSD",
+     "sources": [
+      "vivo-spec-v40-lite-my",
+      "vivo-spec-v40-lite-ph",
+      "vivo-spec-v40-lite-sg",
+      "vivo-spec-v40-lite-vn"
+     ]
+    },
+    {
+     "region": "Indonesia",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "1 nano SIM + 1 nano SIM / microSD",
+     "sources": [
+      "vivo-spec-v40-lite-id"
+     ]
+    },
+    {
+     "region": "Kenya, Nepal and Nigeria",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "1 nano SIM + 1 nano SIM / microSD",
+     "sources": [
+      "vivo-spec-v40-lite-ke",
+      "vivo-spec-v40-lite-np",
+      "vivo-spec-v40-lite-ng"
+     ]
+    },
+    {
+     "region": "Saudi Arabia and the United Arab Emirates",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "1 nano SIM + 1 nano SIM / microSD",
+     "sources": [
+      "vivo-spec-v40-lite-sa",
+      "vivo-spec-v40-lite-ae"
+     ]
+    },
+    {
+     "region": "Kazakhstan, Russia, Taiwan and Türkiye",
+     "codes": [],
+     "esim": "unlisted",
+     "says": "1 nano SIM + 1 nano SIM / microSD",
+     "sources": [
+      "vivo-spec-v40-lite-kz",
+      "vivo-spec-v40-lite-ru",
+      "vivo-spec-v40-lite-tw",
+      "vivo-spec-v40-lite-tr"
+     ],
+     "translated": true
+    }
+   ],
+   "facts": [
+    {
+     "text": "vivo's list of eSIM phones names the V40 Lite without a region limit. The limit to five countries comes from its carrier list.",
+     "sources": [
+      "vivo-list",
+      "vivo-v40-lite-carriers"
+     ]
+    },
+    {
+     "text": "The Austrian, Czech and Italian product pages list a nano-SIM card plus a second nano-SIM or a microSD card, and no eSIM.",
+     "sources": [
+      "vivo-spec-v40-lite-at",
+      "vivo-spec-v40-lite-cz",
+      "vivo-spec-v40-lite-it"
+     ]
+    },
+    {
+     "text": "vivo uses this name for more than one phone: with a Snapdragon 6 Gen 1 chip in Austria, Czechia, Italy, Spain, Mexico and Colombia, and with a Snapdragon 4 Gen 2 or a 4G Snapdragon 685 on the other pages we read. Some pages call the Snapdragon 4 Gen 2 phone V40 Lite 5G.",
+     "sources": [
+      "vivo-spec-v40-lite-at",
+      "vivo-spec-v40-lite-cz",
+      "vivo-spec-v40-lite-it",
+      "vivo-spec-v40-lite-es",
+      "vivo-spec-v40-lite-mx",
+      "vivo-spec-v40-lite-co",
+      "vivo-spec-v40-lite-my",
+      "vivo-spec-v40-lite-ke",
+      "vivo-spec-v40-lite-sg"
+     ]
+    }
+   ],
+   "abroad_note": {
+    "text": "These steps only work if your V40 Lite shows the eSIM option. If it doesn't, use a SIM card abroad: most versions take two, so your home SIM can stay in.",
+    "sources": [
+     "vivo-spec-v40-lite-my"
+    ]
+   },
+   "faq": [
+    {
+     "q": "I bought my V40 Lite outside Europe. Does it have eSIM?",
+     "a": "Not by vivo's pages. On the pages for 16 countries outside the EU, from Mexico to Vietnam, vivo lists nano-SIM and microSD cards and no eSIM.",
+     "sources": [
+      "vivo-spec-v40-lite-mx",
+      "vivo-spec-v40-lite-vn"
+     ]
+    },
+    {
+     "q": "Can the V40 Lite run two SIM cards and an eSIM together?",
+     "a": "No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line.",
+     "sources": [
+      "vivo-dual"
+     ]
+    }
+   ],
+   "checked": "2026-12-28",
+   "publish_at": "2026-12-28"
   }
  ]
 }

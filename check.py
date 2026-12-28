@@ -635,7 +635,10 @@ def check_exact(D, locs, review, today=None):
             if any(r["esim"] not in EXACT_ESIM or r["codes"] or not r.get("says") for r in x["rows"]):
                 fail(f"{where}: a row by country needs yes, no, listed or unlisted, the maker's words (says) and no model numbers")
             note = row.get("note", "")
-            ok = {"yes": not no and not unl and row["esim"] == "yes" and not note,
+            # Honor's Chinese site lists two nano-SIM cards and no eSIM for phones that have eSIM everywhere else:
+            # still a Yes, as for iPhones with a China version, if the page has the row and the table has the note
+            china = unl == ["Mainland China"]
+            ok = {"yes": not no and row["esim"] == "yes" and (note == "Except the version sold in mainland China." if china else not unl and not note),
                   "maybe": (yes == ["Japan"] and "only in the versions sold in Japan" in note) if mk == "nothing"
                   else bool(no + unl) and row["esim"] == "depends" and bool(note),
                   "no": not yes and row["esim"] == "no"}.get(x.get("verdict"), False)
@@ -723,10 +726,12 @@ def check_exact(D, locs, review, today=None):
         if not art:
             fail(f"{rel}: no <article class=\"exact\">")
             continue
-        # The country table of a Galaxy is data, up to 14 rows: there the limit is on the text around it
-        prose = re.sub(r"<table>.*?</table>", "", art.group(1), flags=re.S) if country else art.group(1)
-        words = len(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>.*?</sup>", "", prose, flags=re.S))).split())
-        if country and len(x["rows"]) > 14:
+        # The country table (a Galaxy, or a one-brand line) is data, up to 14 rows: there the limit is on the text around it
+        bare = lambda h: len(html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>.*?</sup>", "", h, flags=re.S))).split())
+        words = bare(re.sub(r"<table>.*?</table>", "", art.group(1), flags=re.S) if country or mk else art.group(1))
+        if mk and words < EXACT_WORDS[0]:  # a short text with its table still answers the question
+            words = min(bare(art.group(1)), EXACT_WORDS[1])
+        if (country or mk) and len(x["rows"]) > 14:
             fail(f"{rel}: {len(x['rows'])} rows, merge countries with the same words (at most 14)")
         if not EXACT_WORDS[0] <= words <= EXACT_WORDS[1]:
             fail(f"{rel}: {words} words (want {EXACT_WORDS[0]} to {EXACT_WORDS[1]})")
