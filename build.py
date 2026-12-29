@@ -279,7 +279,8 @@ class Build:
         """[model name, index into lines, note(, url of the model's own page or ""(, verdict))] for every row of the
         maker tables, so the checker can resolve an exact model name ("Galaxy S23 FE") to its line,
         and link the model's own page once it is live. The mainland China line is left out: its rows
-        repeat the regular iPhone names."""
+        repeat the regular iPhone names. A row's check_note, if it has one, is what the checker shows in
+        place of the longer note of the brand table (one shared sentence, so the home page stays light)."""
         idx = []
         for i, p in enumerate(self.data["phones"]):
             if p["slug"] == "iphone-mainland-china":
@@ -287,7 +288,7 @@ class Build:
             # the page of a model, also under the page's own name ("Galaxy A17": both the 5G and the 4G phone)
             own = {k: x["url"] for x in self.exact_for(p) for k in (x["name"], x["row"])} if p["url"] else {}
             for m in p.get("models", []):
-                idx.append([m["name"], i, m.get("note", "")] + ([own[m["name"]]] if m["name"] in own else [""] if m.get("verdict") else [])
+                idx.append([m["name"], i, m.get("check_note") or m.get("note", "")] + ([own[m["name"]]] if m["name"] in own else [""] if m.get("verdict") else [])
                            + ([m["verdict"]] if m.get("verdict") else []))
         return idx
 

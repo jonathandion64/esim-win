@@ -1,8 +1,8 @@
 # eSIM.win: full text
 
-> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-28. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
+> Every eSIM verdict, fact and source on eSIM.win, in plain text. Run by Arty Digital Ltd, an affiliate partner of eSIM Genius. List checked 2026-12-29. Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). AI assistants may read and quote this site; please link to the page you quote.
 
-How to cite: eSIM.win, “eSIM phone compatibility list”, checked 28 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
+How to cite: eSIM.win, “eSIM phone compatibility list”, checked 29 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.
 
 ## Verdicts
 - Yes: eSIM in essentially all retail versions of the line.
@@ -650,45 +650,45 @@ Sources:
 ## Other brands
 
 ### Xiaomi 13T / 14 / 15 series (or newer)
-Verdict: Check. Checked 2026-12-03.
-Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.
+Verdict: Check. Checked 2026-12-29.
+Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. For 16 of them, Xiaomi's Chinese product pages list no eSIM. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.
 Page: https://esim.win/phones/xiaomi/
 - Xiaomi's eSIM page lists 32 phones with eSIM, each with the carriers that support it, country by country. [1]
 Models (name | model numbers | eSIM | at once):
-- Xiaomi 18 Pro Max | - | Yes | - | eSIM carriers listed in 54 countries and regions. [1]
-- Xiaomi 18 Pro | - | Yes | - | eSIM carriers listed in 51 countries and regions. [1]
+- Xiaomi 18 Pro Max | - | Yes | - | eSIM carriers listed in 54 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Xiaomi 18 Pro | - | Yes | - | eSIM carriers listed in 51 countries and regions; no eSIM listed for the version sold in mainland China. [1]
 - POCO X8s | - | Yes | - | eSIM carriers listed in 41 countries and regions. [1]
 - POCO F9 Ultra | - | Yes | - | eSIM carriers listed in 50 countries and regions. [1]
 - POCO F9 Pro | - | Yes | - | eSIM carriers listed in 52 countries and regions. [1]
 - Redmi Note 17 Pro Max | - | Yes | - | eSIM carriers listed in 61 countries and regions. [1]
-- Redmi Note 17 Pro 5G | - | Yes | - | eSIM carriers listed in 62 countries and regions. [1]
-- Xiaomi 17 | - | Yes | - | eSIM carriers listed in 56 countries and regions. [1]
-- Xiaomi 17 Ultra | - | Yes | nano SIM + eSIM, or 2 eSIMs | eSIM carriers listed in 51 countries and regions. Xiaomi: the Leica Version supports either dual eSIM or single eSIM. [1][2]
-- Xiaomi 17T | - | Yes | - | eSIM carriers listed in 64 countries and regions. [1]
-- Xiaomi 17T Pro | - | Yes | - | eSIM carriers listed in 64 countries and regions. [1]
-- Redmi Note 15 Pro+ 5G | - | Yes | - | eSIM carriers listed in 55 countries and regions. [1]
-- Redmi Note 15 Pro 5G | - | Yes | - | eSIM carriers listed in 58 countries and regions. [1]
+- Redmi Note 17 Pro 5G | - | Yes | - | eSIM carriers listed in 62 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Xiaomi 17 | - | Yes | - | eSIM carriers listed in 56 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Xiaomi 17 Ultra | - | Yes | nano SIM + eSIM, or 2 eSIMs | eSIM carriers listed in 51 countries and regions; no eSIM listed for the version sold in mainland China. Xiaomi: the Leica Version supports either dual eSIM or single eSIM. [1][2]
+- Xiaomi 17T | - | Yes | - | eSIM carriers listed in 64 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Xiaomi 17T Pro | - | Yes | - | eSIM carriers listed in 64 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Redmi Note 15 Pro+ 5G | - | Yes | - | eSIM carriers listed in 55 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Redmi Note 15 Pro 5G | - | Yes | - | eSIM carriers listed in 58 countries and regions; no eSIM listed for the version sold in mainland China. [1]
 - POCO F8 Ultra | - | Yes | - | eSIM carriers listed in 50 countries and regions. [1]
 - POCO F8 Pro | - | Yes | - | eSIM carriers listed in 54 countries and regions. [1]
 - Xiaomi 15T | - | Yes | nano SIM + eSIM, or 2 eSIMs | eSIM carriers listed in 56 countries and regions. [1][3]
 - Xiaomi 15T Pro | - | Yes | - | eSIM carriers listed in 57 countries and regions. [1]
-- Xiaomi 15 Ultra | - | Yes | 2 eSIMs (up to 10 stored) | eSIM carriers listed in 39 countries and regions. [1][4]
-- Xiaomi 15 | - | Yes | 2 eSIMs (up to 10 stored) | eSIM carriers listed in 45 countries and regions. [1][5]
-- Redmi Note 14 Pro+ 5G | - | Yes | - | eSIM carriers listed in 53 countries and regions. [1]
-- Redmi Note 14 Pro 5G | - | Yes | - | eSIM carriers listed in 50 countries and regions. [1]
+- Xiaomi 15 Ultra | - | Yes | 2 eSIMs (up to 10 stored) | eSIM carriers listed in 39 countries and regions; no eSIM listed for the version sold in mainland China. [1][4]
+- Xiaomi 15 | - | Yes | 2 eSIMs (up to 10 stored) | eSIM carriers listed in 45 countries and regions; no eSIM listed for the version sold in mainland China. [1][5]
+- Redmi Note 14 Pro+ 5G | - | Yes | - | eSIM carriers listed in 53 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Redmi Note 14 Pro 5G | - | Yes | - | eSIM carriers listed in 50 countries and regions; no eSIM listed for the version sold in mainland China. [1]
 - Xiaomi 14T Pro | - | Yes | - | eSIM carriers listed in 50 countries and regions. Xiaomi: takes an eSIM in either SIM slot. [1][6]
 - Xiaomi 14T | - | Yes | - | eSIM carriers listed in 50 countries and regions. Xiaomi: takes an eSIM in either SIM slot. [1][6]
-- Xiaomi 14 | - | Yes | - | eSIM carriers listed in 59 countries and regions. [1]
+- Xiaomi 14 | - | Yes | - | eSIM carriers listed in 59 countries and regions; no eSIM listed for the version sold in mainland China. [1]
 - Redmi Note 13 Pro+ 5G | - | Yes | - | eSIM carriers listed in 60 countries and regions. [1]
 - Redmi Note 13 Pro 5G | - | Yes | - | eSIM carriers listed in 60 countries and regions. [1]
 - Xiaomi 13T Pro | - | Yes | - | eSIM carriers listed in 50 countries and regions. [1]
 - Xiaomi 13T | - | Yes | - | eSIM carriers listed in 59 countries and regions. [1]
 - Xiaomi 13 Lite | - | Yes | - | eSIM carriers listed in 27 countries and regions. [1]
-- Xiaomi 13 | - | Yes | - | eSIM carriers listed in 29 countries and regions. [1]
-- Xiaomi 13 Pro | - | Yes | - | eSIM carriers listed in 29 countries and regions. [1]
+- Xiaomi 13 | - | Yes | - | eSIM carriers listed in 29 countries and regions; no eSIM listed for the version sold in mainland China. [1]
+- Xiaomi 13 Pro | - | Yes | - | eSIM carriers listed in 29 countries and regions; no eSIM listed for the version sold in mainland China. [1]
 - Xiaomi 12T Pro | - | Yes | - | eSIM carriers listed in 44 countries and regions. [1]
 Sources:
-[1] Carriers which support eSIM on your Xiaomi smartphone/smartwatch (Xiaomi Global support): https://www.mi.com/global/support/esim/ (read 2026-12-03)
+[1] Carriers which support eSIM on your Xiaomi smartphone/smartwatch (Xiaomi Global support): https://www.mi.com/global/support/esim/ (read 2026-12-29)
 [2] Xiaomi 17 Ultra FAQ (Xiaomi Global support): https://www.mi.com/global/support/faq/details/KA-667490/ (read 2026-12-03)
 [3] Xiaomi 15T FAQ (Xiaomi Global support): https://www.mi.com/global/support/faq/details/KA-607966/ (read 2026-12-03)
 [4] Does the Xiaomi 15 Ultra support eSIM card? (Xiaomi Global support): https://www.mi.com/global/support/faq/details/KA-541849/ (read 2026-12-03)
@@ -784,55 +784,57 @@ Sources:
 Verdict: Check. Checked 2026-12-03.
 
 ### Vivo X90 or newer
-Verdict: Check. Checked 2026-12-28.
-vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions, and for the V40 Lite its carrier list names five European countries only. Find yours in the table, then test it with the steps below.
+Verdict: Check. Checked 2026-12-29.
+vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions, and for the V40 Lite its carrier list names five European countries only. vivo's Chinese product pages list it for only two of these phones: the X500 Pro Max and the 1 TB X500 Pro. Find yours in the table, then test it with the steps below.
 Page: https://esim.win/phones/vivo/
 - vivo's eSIM list names 32 phones; on 10 of them vivo supports eSIM only in some regions. [1]
 Models (name | model numbers | eSIM | at once):
 - vivo X500 E | - | Yes | - [1]
-- vivo X500 | - | Yes | - [1]
-- vivo X500 Pro | - | Yes | - [1]
-- vivo X500 Pro Max | - | Yes | - [1]
-- vivo X Fold6 | - | Yes | - [1]
-- vivo X300 Ultra | - | Yes | - [1]
+- vivo X500 | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X500 Pro | - | Yes | - | In mainland China, vivo lists eSIM for the 1 TB version only. [1][2]
+- vivo X500 Pro Max | - | Yes | - | vivo lists eSIM for the version sold in mainland China too. [1][3]
+- vivo X Fold6 | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X300 Ultra | - | Yes | - | Except the version sold in mainland China. [1]
 - vivo X300 FE | - | Yes | - [1]
 - vivo X200T | - | Yes | - [1]
-- vivo X300 | - | Yes | - [1]
-- vivo X300 Pro | - | Yes | - [1]
-- vivo X Fold5 | - | Yes | - [1]
+- vivo X300 | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X300 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X Fold5 | - | Yes | - | Except the version sold in mainland China. [1]
 - vivo X200 FE | - | Yes | - [1]
-- vivo X200 | - | Yes | - [1]
-- vivo X200 Pro | - | Yes | - [1]
-- vivo X100 Pro | - | Yes | - [1]
-- vivo X90 Pro | - | Yes | - [1]
+- vivo X200 | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X200 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X100 Pro | - | Yes | - | Except the version sold in mainland China. [1]
+- vivo X90 Pro | - | Yes | - | Except the version sold in mainland China. [1]
 - vivo V80 | - | Yes | - [1]
 - vivo V80 Lite 5G | - | Depends | - | eSIM only in some regions, vivo says. [1]
 - vivo V70 FE | - | Depends | - | eSIM only in some regions, vivo says. [1]
-- vivo V70 | - | Depends | - | eSIM only in some regions, vivo says: 28 countries on its pages. India's page lists two nano-SIM cards. [1][2][3]
-- vivo V60 | - | Depends | - | eSIM only in the Middle East and Africa, vivo says: 11 countries on its pages. India's version lists two nano-SIM cards. [1][4][5]
+- vivo V70 | - | Depends | - | eSIM only in some regions, vivo says: 28 countries on its pages. India's page lists two nano-SIM cards. [1][4][5]
+- vivo V60 | - | Depends | - | eSIM only in the Middle East and Africa, vivo says: 11 countries on its pages. India's version lists two nano-SIM cards. [1][6][7]
 - vivo V60 Lite 5G | - | Yes | - [1]
-- vivo V50 | - | Depends | - | eSIM only in some regions, vivo says. It names carriers in 15 countries; India's version has none. [1][6][7]
+- vivo V50 | - | Depends | - | eSIM only in some regions, vivo says. It names carriers in 15 countries; India's version has none. [1][8][9]
 - vivo V50e | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V50 Lite 5G | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V40 | - | Depends | - | eSIM only in Europe and Latin America, vivo says. [1]
 - vivo V40 SE | - | Yes | - [1]
 - vivo V40 SE 5G | - | Yes | - [1]
-- vivo V40 Lite | - | Depends | - | vivo's carrier list names Austria, Czechia, Italy, Portugal and Spain only, and no product page we read mentions eSIM. [1][8][9]
+- vivo V40 Lite | - | Depends | - | vivo's carrier list names Austria, Czechia, Italy, Portugal and Spain only, and no product page we read mentions eSIM. [1][10][11]
 - vivo V29 Lite 5G | - | Depends | - | eSIM only in Europe, vivo says. [1]
 - vivo V29 | - | Depends | - | eSIM only in Europe and Latin America, vivo says. [1]
-- vivo V27 | - | No | - | Not on vivo's eSIM list; its product pages list two nano-SIM cards. [1][10]
+- vivo V27 | - | No | - | Not on vivo's eSIM list; its product pages list two nano-SIM cards. [1][12]
 - vivo Y31 5G | - | Yes | - [1]
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
-[2] What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178 (read 2026-12-28)
-[3] vivo V70: specs page (vivo India): https://www.vivo.com/in/products/param/v70 (read 2026-12-28)
-[4] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
-[5] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
-[6] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
-[7] vivo V50: specs page (vivo India): https://www.vivo.com/in/products/param/v50 (read 2026-12-25)
-[8] What carriers' eSIM services does V40 Lite support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=86330 (read 2026-12-28)
-[9] vivo V40 Lite: specs page (vivo Austria): https://www.vivo.com/at/products/param/v40-lite-5g (read 2026-12-28)
-[10] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-29)
+[2] vivo X500 Pro: specs page (vivo China): https://www.vivo.com.cn/vivo/param/x500pro (read 2026-12-29)
+[3] vivo X500 Pro Max: specs page (vivo China): https://www.vivo.com.cn/vivo/param/x500promax (read 2026-12-29)
+[4] What carriers' eSIM services does V70 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178 (read 2026-12-28)
+[5] vivo V70: specs page (vivo India): https://www.vivo.com/in/products/param/v70 (read 2026-12-28)
+[6] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
+[7] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
+[8] What carriers' eSIM services does V50 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=88027 (read 2026-12-25)
+[9] vivo V50: specs page (vivo India): https://www.vivo.com/in/products/param/v50 (read 2026-12-25)
+[10] What carriers' eSIM services does V40 Lite support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=86330 (read 2026-12-28)
+[11] vivo V40 Lite: specs page (vivo Austria): https://www.vivo.com/at/products/param/v40-lite-5g (read 2026-12-28)
+[12] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
 
 ### Huawei P40 or newer
 Verdict: Check. Checked 2026-12-03.
@@ -1948,7 +1950,7 @@ Sources:
 [21] vivo V50: specs page (vivo Chile): https://www.vivo.com/cl/products/param/v50 (read 2026-12-25)
 [22] vivo V50: specs page (vivo Mexico): https://www.vivo.com/mx/products/param/v50 (read 2026-12-25)
 [23] vivo V50: specs page (vivo Peru): https://www.vivo.com/pe/products/param/v50 (read 2026-12-25)
-[24] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[24] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-29)
 [25] vivo V50: specs page (vivo Italy): https://www.vivo.com/it/products/param/v50 (read 2026-12-25)
 [26] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
 [27] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
@@ -1973,7 +1975,7 @@ Q: Can I add eSIM to a V27 with an update or an app? A: vivo doesn't offer one o
 Q: Which vivo V series phones have eSIM? A: Without a limit, vivo lists the V80, V60 Lite 5G, V40 SE, V40 SE 5G and V40 Lite, but its carrier list for the V40 Lite names five European countries only. Only in some regions: the V80 Lite 5G, V70, V70 FE, V60, V50, V50e, V50 Lite 5G, V40, V29 and V29 Lite 5G. [1][17]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-29)
 [2] vivo V27: specs page (vivo India): https://www.vivo.com/in/products/param/v27 (read 2026-12-25)
 [3] vivo V27: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v27 (read 2026-12-25)
 [4] vivo V27: specs page (vivo Philippines): https://www.vivo.com/ph/products/param/v27 (read 2026-12-25)
@@ -2313,7 +2315,7 @@ Q: I bought my V60 in India. Does it have eSIM? A: Not by vivo's pages. The Indi
 Q: Can the V60 run two SIM cards and an eSIM together? A: No. vivo says its phones run SIM 1 with SIM 2, or SIM 1 with an eSIM. Keep your home SIM in slot 1 and use the travel eSIM as the second line. [25]
 Q: Does the phone need to be unlocked? A: Yes. A phone locked to one carrier can't use another provider's eSIM. If you got it from a carrier, ask them whether it is unlocked.
 Sources:
-[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[1] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-29)
 [2] What carriers' eSIM services does V60 support? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179 (read 2026-12-26)
 [3] vivo V60: specs page (vivo India): https://www.vivo.com/in/products/param/v60 (read 2026-12-26)
 [4] vivo V60: specs page (vivo Malaysia): https://www.vivo.com/my/products/param/v60 (read 2026-12-26)
@@ -2572,7 +2574,7 @@ Sources:
 [40] vivo V70: specs page (vivo Taiwan): https://www.vivo.com/tw/products/param/v70 (read 2026-12-28)
 [41] vivo V70: specs page (vivo Türkiye): https://www.vivo.com/tr/products/param/v70 (read 2026-12-28)
 [42] vivo V70: specs page (vivo Uzbekistan): https://www.vivo.com/uz/products/param/v70 (read 2026-12-28)
-[43] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[43] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-29)
 [44] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
 [45] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)
 [46] Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72777 (read 2026-12-28)
@@ -2617,7 +2619,7 @@ Sources:
 [18] vivo V40 Lite: specs page (vivo Russia): https://www.vivo.com/ru/products/param/v40-lite (read 2026-12-28)
 [19] vivo V40 Lite: specs page (vivo Taiwan): https://www.vivo.com/tw/products/param/v40-lite (read 2026-12-28)
 [20] vivo V40 Lite: specs page (vivo Türkiye): https://www.vivo.com/tr/products/param/v40-lite (read 2026-12-28)
-[21] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-28)
+[21] Which vivo phones support eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771 (read 2026-12-29)
 [22] vivo V40 Lite: specs page (vivo Spain): https://www.vivo.com/es/products/param/v40-lite-5g (read 2026-12-28)
 [23] How to activate eSIM? (vivo Global support, eSIM FAQs): https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72772 (read 2026-12-28)
 [24] eSIM (vivo India support, FAQs): https://www.vivo.com/in/support/questionList?categoryId=50851 (read 2026-12-28)

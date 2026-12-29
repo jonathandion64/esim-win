@@ -375,8 +375,12 @@ def check_model_pages(D, locs):
         # rows whose page has Samsung's answer country by country may carry a verdict of their own
         by_country = {x["row"] for x in phones.get("exact", []) if x["line"] == p["slug"] and any(r.get("says") for r in x["rows"])}
         for m in p.get("models", []):
-            if set(m) - {"name", "codes", "esim", "dual", "note", "sources"} - ({"verdict"} if p.get("maker") or m["name"] in by_country else set()):
+            if set(m) - {"name", "codes", "esim", "dual", "note", "sources", "check_note"} - ({"verdict"} if p.get("maker") or m["name"] in by_country else set()):
                 fail(f"{p['slug']}/{m.get('name')}: unexpected fields {sorted(set(m))}")
+            # the checker's short note may only repeat a limit that the table's own note gives
+            if "check_note" in m and not (m["check_note"] == "Except the version sold in mainland China."
+                                          and m["esim"] == "yes" and "for the version sold in mainland China" in m.get("note", "")):
+                fail(f"{p['slug']}/{m.get('name')}: check_note doesn't match the note")
             if m.get("esim") not in esims:
                 fail(f"{p['slug']}/{m.get('name')}: bad esim value {m.get('esim')!r}")
             if not m.get("sources") or any(i not in src for i in m["sources"]):
@@ -464,7 +468,7 @@ def check_model_pages(D, locs):
 # One-brand lines of "Other brands" (W1, generic brands): the maker's own eSIM list or no page.
 # maker key (data/phones.json "maker", brand_info key) -> the maker's own domain; every fact on the
 # page must come from it.
-MAKER_DOMAINS = {"xiaomi": ("www.mi.com",), "honor": ("www.honor.com",), "vivo": ("www.vivo.com",),
+MAKER_DOMAINS = {"xiaomi": ("www.mi.com",), "honor": ("www.honor.com",), "vivo": ("www.vivo.com", "www.vivo.com.cn"),
                  # the support centre, and the shop with one product page per country (nothing.tech = UK)
                  "nothing": ("support.nothing.tech",) + tuple(f"{c}nothing.tech" for c in ("", "us.", "de.", "au.", "in.", "jp.", "intl."))}
 

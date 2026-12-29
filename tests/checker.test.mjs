@@ -259,3 +259,13 @@ test("Honor and vivo pages of 28 Dec: Magic V5 and V6, X9e Pro, V70, V40 Lite", 
     assert.match(C.match(typed).model.note, /mainland China/, typed);
   }
 });
+
+test("vivo and Xiaomi versions sold in mainland China (29 Dec): the checker says so, and only where a Chinese page was read", () => {
+  const note = (typed) => C.match(typed).model.note;
+  for (const typed of ["Xiaomi 15", "xiaomi 18 pro max", "Xiaomi 17T", "Redmi Note 15 Pro 5G", "vivo X300", "vivo x90 pro", "vivo X Fold6"])
+    assert.equal(note(typed), "Except the version sold in mainland China.", typed);
+  assert.match(note("vivo X500 Pro"), /1 TB version only/);
+  assert.match(note("vivo X500 Pro Max"), /mainland China too/);
+  for (const typed of ["Xiaomi 15T", "Xiaomi 14T Pro", "Redmi Note 17 Pro Max", "POCO F9 Pro", "vivo X300 FE", "vivo V80"])
+    assert.doesNotMatch(note(typed) || "", /mainland China/, typed);
+});
