@@ -4,8 +4,8 @@
  "url": "https://esim.win/data/",
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
- "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 28 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
- "checked": "2026-12-28",
+ "how_to_cite": "eSIM.win, “eSIM phone compatibility list”, checked 29 Dec 2026, https://esim.win/data/, licensed CC BY 4.0.",
+ "checked": "2026-12-29",
  "verdicts": {
   "yes": "eSIM in essentially all retail versions of the line",
   "check": "depends on the exact version, for example the country of sale: test the phone",
@@ -415,7 +415,7 @@
    "brand": "Other",
    "model_line": "Xiaomi 13T / 14 / 15 series (or newer)",
    "verdict": "check",
-   "checked": "2026-12-03",
+   "checked": "2026-12-29",
    "page": "https://esim.win/phones/xiaomi/",
    "sources": [
     "https://www.mi.com/global/support/esim/",
@@ -502,10 +502,12 @@
    "brand": "Other",
    "model_line": "Vivo X90 or newer",
    "verdict": "check",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "page": "https://esim.win/phones/vivo/",
    "sources": [
     "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
+    "https://www.vivo.com.cn/vivo/param/x500pro",
+    "https://www.vivo.com.cn/vivo/param/x500promax",
     "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89178",
     "https://www.vivo.com/in/products/param/v70",
     "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=89179",

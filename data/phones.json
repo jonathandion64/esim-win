@@ -253,7 +253,7 @@
   "xiaomi-esim": {
    "title": "Carriers which support eSIM on your Xiaomi smartphone/smartwatch (Xiaomi Global support)",
    "url": "https://www.mi.com/global/support/esim/",
-   "read": "2026-12-03"
+   "read": "2026-12-29"
   },
   "xiaomi-count": {
    "title": "How many eSIM cards can be added to Xiaomi phones? (Xiaomi Global support)",
@@ -328,7 +328,7 @@
   "vivo-list": {
    "title": "Which vivo phones support eSIM? (vivo Global support, eSIM FAQs)",
    "url": "https://www.vivo.com/en/support/questionList?categoryId=53810&FAQId=72771",
-   "read": "2026-12-28"
+   "read": "2026-12-29"
   },
   "vivo-dual": {
    "title": "Do vivo phones support SIM1+SIM2+eSIM mode? (vivo Global support, eSIM FAQs)",
@@ -3499,6 +3499,51 @@
    "title": "vivo V40 Lite: specs page (vivo Spain)",
    "url": "https://www.vivo.com/es/products/param/v40-lite-5g",
    "read": "2026-12-28"
+  },
+  "vivo-spec-x500-cn": {
+   "title": "vivo X500: specs page (vivo China)",
+   "url": "https://www.vivo.com.cn/vivo/param/x500",
+   "read": "2026-12-29"
+  },
+  "vivo-spec-x500pro-cn": {
+   "title": "vivo X500 Pro: specs page (vivo China)",
+   "url": "https://www.vivo.com.cn/vivo/param/x500pro",
+   "read": "2026-12-29"
+  },
+  "vivo-spec-x500promax-cn": {
+   "title": "vivo X500 Pro Max: specs page (vivo China)",
+   "url": "https://www.vivo.com.cn/vivo/param/x500promax",
+   "read": "2026-12-29"
+  },
+  "vivo-spec-xfold6-cn": {
+   "title": "vivo X Fold6: specs page (vivo China)",
+   "url": "https://www.vivo.com.cn/vivo/param/xfold6",
+   "read": "2026-12-29"
+  },
+  "vivo-spec-x90pro-cn": {
+   "title": "vivo X90 Pro: specs page (vivo China)",
+   "url": "https://www.vivo.com.cn/vivo/param/x90pro",
+   "read": "2026-12-29"
+  },
+  "xiaomi-spec-18-pro-max-cn": {
+   "title": "Xiaomi 18 Pro Max: specs page (Xiaomi China)",
+   "url": "https://www.mi.com/prod/xiaomi-18-pro-max/specs",
+   "read": "2026-12-29"
+  },
+  "xiaomi-spec-15-cn": {
+   "title": "Xiaomi 15: specs page (Xiaomi China)",
+   "url": "https://www.mi.com/prod/xiaomi-15/specs",
+   "read": "2026-12-29"
+  },
+  "xiaomi-spec-13-cn": {
+   "title": "Xiaomi 13: specs page (Xiaomi China)",
+   "url": "https://www.mi.com/xiaomi-13/specs",
+   "read": "2026-12-29"
+  },
+  "xiaomi-spec-redmi-note-15-pro-cn": {
+   "title": "Redmi Note 15 Pro: specs page (Xiaomi China)",
+   "url": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+   "read": "2026-12-29"
   }
  },
  "phones": [
@@ -7556,11 +7601,11 @@
    "sources": [
     "xiaomi-esim"
    ],
-   "checked": "2026-12-03",
+   "checked": "2026-12-29",
    "publish_at": "2026-12-04",
    "list_order": 31,
    "maker": "xiaomi",
-   "verdict_note": "Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.",
+   "verdict_note": "Xiaomi lists eSIM on 32 phones, from the Xiaomi 12T Pro to the Xiaomi 18 Pro Max, including some Redmi Note and POCO models. For 16 of them, Xiaomi's Chinese product pages list no eSIM. Find yours in the table; for a phone that is not on Xiaomi's list, use the test below.",
    "models": [
     {
      "name": "Xiaomi 18 Pro Max",
@@ -7569,7 +7614,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 54 countries and regions."
+     "note": "eSIM carriers listed in 54 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 18 Pro",
@@ -7578,7 +7624,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 51 countries and regions."
+     "note": "eSIM carriers listed in 51 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "POCO X8s",
@@ -7623,7 +7670,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 62 countries and regions."
+     "note": "eSIM carriers listed in 62 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 17",
@@ -7632,7 +7680,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 56 countries and regions."
+     "note": "eSIM carriers listed in 56 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 17 Ultra",
@@ -7643,7 +7692,8 @@
       "xiaomi-17u"
      ],
      "dual": "nano SIM + eSIM, or 2 eSIMs",
-     "note": "eSIM carriers listed in 51 countries and regions. Xiaomi: the Leica Version supports either dual eSIM or single eSIM."
+     "note": "eSIM carriers listed in 51 countries and regions; no eSIM listed for the version sold in mainland China. Xiaomi: the Leica Version supports either dual eSIM or single eSIM.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 17T",
@@ -7652,7 +7702,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 64 countries and regions."
+     "note": "eSIM carriers listed in 64 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 17T Pro",
@@ -7661,7 +7712,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 64 countries and regions."
+     "note": "eSIM carriers listed in 64 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Redmi Note 15 Pro+ 5G",
@@ -7670,7 +7722,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 55 countries and regions."
+     "note": "eSIM carriers listed in 55 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Redmi Note 15 Pro 5G",
@@ -7679,7 +7732,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 58 countries and regions."
+     "note": "eSIM carriers listed in 58 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "POCO F8 Ultra",
@@ -7728,7 +7782,8 @@
       "xiaomi-15u"
      ],
      "dual": "2 eSIMs (up to 10 stored)",
-     "note": "eSIM carriers listed in 39 countries and regions."
+     "note": "eSIM carriers listed in 39 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 15",
@@ -7739,7 +7794,8 @@
       "xiaomi-15"
      ],
      "dual": "2 eSIMs (up to 10 stored)",
-     "note": "eSIM carriers listed in 45 countries and regions."
+     "note": "eSIM carriers listed in 45 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Redmi Note 14 Pro+ 5G",
@@ -7748,7 +7804,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 53 countries and regions."
+     "note": "eSIM carriers listed in 53 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Redmi Note 14 Pro 5G",
@@ -7757,7 +7814,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 50 countries and regions."
+     "note": "eSIM carriers listed in 50 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 14T Pro",
@@ -7786,7 +7844,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 59 countries and regions."
+     "note": "eSIM carriers listed in 59 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Redmi Note 13 Pro+ 5G",
@@ -7840,7 +7899,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 29 countries and regions."
+     "note": "eSIM carriers listed in 29 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 13 Pro",
@@ -7849,7 +7909,8 @@
      "sources": [
       "xiaomi-esim"
      ],
-     "note": "eSIM carriers listed in 29 countries and regions."
+     "note": "eSIM carriers listed in 29 countries and regions; no eSIM listed for the version sold in mainland China.",
+     "check_note": "Except the version sold in mainland China."
     },
     {
      "name": "Xiaomi 12T Pro",
@@ -8860,11 +8921,11 @@
    "sources": [
     "vivo-list"
    ],
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "publish_at": "2026-12-04",
    "list_order": 38,
    "maker": "vivo",
-   "verdict_note": "vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions, and for the V40 Lite its carrier list names five European countries only. Find yours in the table, then test it with the steps below.",
+   "verdict_note": "vivo lists eSIM on 32 phones in its X, V and Y series. On 10 of them vivo supports eSIM only in some regions, and for the V40 Lite its carrier list names five European countries only. vivo's Chinese product pages list it for only two of these phones: the X500 Pro Max and the 1 TB X500 Pro. Find yours in the table, then test it with the steps below.",
    "models": [
     {
      "name": "vivo X500 E",
@@ -8880,23 +8941,28 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X500 Pro",
      "codes": [],
      "esim": "yes",
      "sources": [
-      "vivo-list"
-     ]
+      "vivo-list",
+      "vivo-spec-x500pro-cn"
+     ],
+     "note": "In mainland China, vivo lists eSIM for the 1 TB version only."
     },
     {
      "name": "vivo X500 Pro Max",
      "codes": [],
      "esim": "yes",
      "sources": [
-      "vivo-list"
-     ]
+      "vivo-list",
+      "vivo-spec-x500promax-cn"
+     ],
+     "note": "vivo lists eSIM for the version sold in mainland China too."
     },
     {
      "name": "vivo X Fold6",
@@ -8904,7 +8970,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X300 Ultra",
@@ -8912,7 +8979,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X300 FE",
@@ -8936,7 +9004,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X300 Pro",
@@ -8944,7 +9013,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X Fold5",
@@ -8952,7 +9022,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X200 FE",
@@ -8968,7 +9039,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X200 Pro",
@@ -8976,7 +9048,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X100 Pro",
@@ -8984,7 +9057,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo X90 Pro",
@@ -8992,7 +9066,8 @@
      "esim": "yes",
      "sources": [
       "vivo-list"
-     ]
+     ],
+     "note": "Except the version sold in mainland China."
     },
     {
      "name": "vivo V80",
@@ -9684,6 +9759,16 @@
      ]
     },
     {
+     "text": "Bought in mainland China? Xiaomi's Chinese product pages list two nano-SIM cards and no eSIM for 16 phones of this table, from the Xiaomi 13 to the Xiaomi 18 Pro Max. Xiaomi's carrier list names Hong Kong and Taiwan for most phones, and mainland China for none.",
+     "sources": [
+      "xiaomi-spec-13-cn",
+      "xiaomi-spec-15-cn",
+      "xiaomi-spec-redmi-note-15-pro-cn",
+      "xiaomi-spec-18-pro-max-cn",
+      "xiaomi-esim"
+     ]
+    },
+    {
      "text": "On some phones, Xiaomi says, the eSIM and SIM 2 can't be used at the same time: with two SIM cards inserted, the eSIM can't be activated until SIM 2 is turned off.",
      "sources": [
       "xiaomi-add"
@@ -9870,6 +9955,23 @@
      "text": "On 10 of the models on its list, vivo supports eSIM only in some regions, for example Europe only: see the table.",
      "sources": [
       "vivo-list"
+     ]
+    },
+    {
+     "text": "Bought in mainland China? vivo's Chinese product pages list two nano-SIM cards and no eSIM for 10 phones of this table, from the X90 Pro to the X500 and the X Fold6. Two have it there: the X500 Pro Max, and the X500 Pro in its 1 TB version only.",
+     "sources": [
+      "vivo-spec-x90pro-cn",
+      "vivo-spec-x500-cn",
+      "vivo-spec-xfold6-cn",
+      "vivo-spec-x500promax-cn",
+      "vivo-spec-x500pro-cn"
+     ]
+    },
+    {
+     "text": "For those two, vivo's Chinese pages name China Mobile, China Unicom and China Telecom as eSIM carriers and don't mention foreign ones. Ask vivo before you buy a travel eSIM.",
+     "sources": [
+      "vivo-spec-x500promax-cn",
+      "vivo-spec-x500pro-cn"
      ]
     },
     {
